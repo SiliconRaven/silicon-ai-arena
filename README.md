@@ -137,10 +137,10 @@ python3 server.py
 
 ## 许可证与美术署名
 
-- **[角色立绘](arts/)**　21 个角色各有一个原图目录和单独的 `LICENSE.md`。[立绘许可清单](arts/LICENSE.md)区分 SiliconRaven 的六张 CC BY 4.0 立绘、B 站 UP 主 ZipZipPipe 的非商用署名作品、参考豆包官方形象制作的立绘和参考图来源不明的 MiMo。MiMo 未授权再使用。
 - **仓库源代码**：采用 [MIT 许可证](LICENSE)。
-- **作者原创美术素材**：采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)（可商用，需署名）。
-- **第三方与官方形象衍生素材（不可商用）**：前两期部分角色立绘及参考其生成的角色小人源自 B 站用户 **ZipZipPipe**，沿用原作者的**不可商用**许可；豆包（`doubao`）角色素材系参考豆包官方形象生成，亦**不可商用**。具体清单见 [击退擂台美术说明](games/ai-knockback/assets/CREDITS.md) 与 [全明星大乱斗美术说明](games/ai-smash/assets/CREDITS.md)。
+- **Helium 立绘**：[原图](arts/helium/) 采用 [CC BY 4.0](arts/helium/LICENSE.md)。
+- **场景与特效**：全明星大乱斗的场景和特效图采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)，不含任何角色。
+- **角色头像和 Q 版小人（全部不可商用）**：角色原画大多来自 B 站 UP 主 **ZipZipPipe**，头像裁自立绘，小人由仓库作者参考原画用 AI 重新生成或改作，使用时须署名 ZipZipPipe，仅限非商业用途。豆包参考官方形象生成，同样不可商用。仓库不再提供这些角色的完整立绘。清单见 [击退擂台](games/ai-knockback/assets/CREDITS.md)、[全明星大乱斗](games/ai-smash/assets/CREDITS.md) 和 [机器人小队](games/ai-dungeon/assets/CREDITS.md)。
 - **推车护送（`ai-escort`）**：不含外部 3D 模型，全部由代码程序化生成，详见 [推车护送说明](games/ai-escort/assets/CREDITS.md)。
 - **AI 链球大战（`ai-chain`）**：使用按席位着色的程序化陪练小人，不含外部角色模型或立绘，详见 [链球大战回放说明](games/ai-chain/assets/CREDITS.md)。
 - **机器人小队**的正式队长使用八帧行走图，机器人、陪练和未知队长使用几何标记。角色署名与许可见[队长美术说明](games/ai-dungeon/assets/CREDITS.md)。
