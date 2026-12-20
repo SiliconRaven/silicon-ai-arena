@@ -2,6 +2,8 @@
 
 在同一个本地控制台选择六款游戏和参赛程序，本机运行对局、观看回放，或一键安排几千到几万局、覆盖所有组合的并行批量循环赛。机器人小队使用 Python，其余五款使用 C++17。
 
+**[比赛结果与比分](results/README.md)** 收录六款游戏和链球番外的正式积分榜、分轮成绩及计分方法。可以直接查 [链球](results/chain.md) · [推车](results/escort.md) · [机甲](results/mech.md) · [全明星](results/smash.md) · [击退](results/knockback.md) · [机器人小队](results/dungeon.md)。
+
 **想先试一局？** 按 [Docker 离线自测指南](selftest/README.md) 构建一次环境，就能用六款游戏的示例程序或自己的交卷对战陪练。对局不会调用模型，也不需要 API 密钥。指南末尾提供自测包导出命令。
 
 豆包 Seed Evolving 使用滚动更新的模型名。各期交卷的开题日期和可核实的版本信息见[豆包选手记录](selftest/SEED_EVOLVING.md)。

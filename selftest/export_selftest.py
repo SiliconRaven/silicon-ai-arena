@@ -24,8 +24,10 @@ def export(revision, output):
     commit = git('rev-parse', '--verify', '--end-of-options', revision + '^{commit}').decode().strip()
     required = {'LICENSE', 'README.md', 'arena/tournament.py', 'games/ai-mech/workspace/my-bot/loadout.json'}
     required.update('selftest/' + name for name in TOOLS)
+    required.add('results/README.md')
     roots = ['arena/', 'arts/', 'tests/', 'index.html', 'server.py', 'start.cmd']
     for game in GAMES:
+        required.add(f'results/{game}.md')
         base = f'games/ai-{game}/'
         roots.append(base)
         required.add(base + 'workspace.zip')

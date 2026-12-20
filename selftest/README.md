@@ -53,4 +53,4 @@ docker build -t ai-arena-selftest:707a004 .
 python selftest/export_selftest.py ../AI-Arena-selftest.zip
 ```
 
-默认导出 `HEAD`，可在末尾加 `--commit 提交号`。只读取指定提交中的公开源码和自测工具，不读取本地改动、未跟踪文件或比赛输出。ZIP 内附空 `output/`，不含 Git 历史或 Docker 镜像。指定提交缺少 `selftest` 或输出文件已存在时会报错。脚本无法替你审查已提交文件的内容，分享前请确认源码和素材许可范围。
+默认导出 `HEAD`，可在末尾加 `--commit 提交号`。只读取指定提交中的公开源码、自测工具和[正式成绩表](../results/README.md)，不读取本地改动、未跟踪文件或比赛输出。ZIP 内附空 `output/`，不含 Git 历史或 Docker 镜像。指定提交缺少自测文件、成绩表或输出文件已存在时会报错。脚本无法替你审查已提交文件的内容，分享前请确认源码和素材许可范围。
