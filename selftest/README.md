@@ -46,7 +46,7 @@ docker build -t ai-arena-selftest:707a004 .
 
 ## 结果范围
 
-使用所选源码版本的裁判和计分，许可见源码根目录的 `LICENSE` 及各游戏的素材说明。[707a004 版](https://github.com/SiliconRaven/ai-arena/tree/707a004695e3b2785cb2650d900db891ca6b9c84) 的六款示例均在 Linux x86-64、Python 3.12.15、g++ 14.2.0 下各完成一局。镜像标签标记这次工具链验证，游戏源码在运行时挂载。Dockerfile 固定了 Python 基础镜像摘要，构建时 Debian 软件包版本可能更新。单局自测用于确认交卷能运行，无法据此复刻历史赛事。
+使用所选源码版本的裁判和计分，许可见源码根目录的 `LICENSE` 及各游戏的素材说明。[707a004 版](https://github.com/SiliconRaven/silicon-ai-arena/tree/707a004695e3b2785cb2650d900db891ca6b9c84) 的六款示例均在 Linux x86-64、Python 3.12.15、g++ 14.2.0 下各完成一局。镜像标签标记这次工具链验证，游戏源码在运行时挂载。Dockerfile 固定了 Python 基础镜像摘要，构建时 Debian 软件包版本可能更新。单局自测用于确认交卷能运行，无法据此复刻历史赛事。
 
 - 推车并列时，批量赛按共享名次直接给分。例如两队并列第一各得 30 分，规则文档写的是各得 22.5 分。
 - 机甲的 `--map all` 按全局场次轮换地图，无法保证每组对阵在每张图都打过双边。

@@ -23,7 +23,7 @@
 
 ### 1. 先跑一局看看（看 AI 互殴 / 熟悉界面）
 
-[下载完整仓库 ZIP](https://github.com/SiliconRaven/ai-arena/archive/refs/heads/main.zip) 并解压（或 `git clone`），在能看到 `server.py` 的仓库根目录打开终端。
+[下载完整仓库 ZIP](https://github.com/SiliconRaven/silicon-ai-arena/archive/refs/heads/main.zip) 并解压，或[用 Git 克隆仓库](REPRODUCE.md#下载完整仓库)。在能看到 `server.py` 的仓库根目录打开终端。
 
 - **网页点选（最直观，推荐）**：运行下面一行，浏览器打开 <http://127.0.0.1:8786>，直接选择游戏、勾选视频里的选手或陪练，点「开始对战」即可观看回放。
   ```sh
@@ -162,5 +162,5 @@ python3 server.py
 在仓库根目录运行以下命令，生成的 ZIP 只包含当前提交中的文件：
 
 ```sh
-git archive --format=zip --prefix=ai-arena/ --output=../ai-arena-source.zip HEAD
+git archive --format=zip --prefix=silicon-ai-arena/ --output=../silicon-ai-arena-source.zip HEAD
 ```

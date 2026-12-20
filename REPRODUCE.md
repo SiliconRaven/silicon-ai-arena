@@ -27,11 +27,11 @@
 
 在空文件夹中用以下任一方式取得代码。看成绩、复算榜单或运行现成选手都不用解压 `workspace.zip`。
 
-- **下载 ZIP**：在 [GitHub 首页](https://github.com/SiliconRaven/ai-arena) 点 **Code → Download ZIP**，或[直接下载 main 分支](https://github.com/SiliconRaven/ai-arena/archive/refs/heads/main.zip)。解压全部文件并进入 `ai-arena-main` 文件夹。
-- **用 Git**：
+- 在 [GitHub 仓库首页](https://github.com/SiliconRaven/silicon-ai-arena) 点 **Code → Download ZIP**，或[直接下载 main 分支](https://github.com/SiliconRaven/silicon-ai-arena/archive/refs/heads/main.zip)。解压全部文件并进入 `silicon-ai-arena-main` 文件夹。
+- 用 Git 克隆仓库并进入目录。
   ```sh
-  git clone https://github.com/SiliconRaven/ai-arena.git
-  cd ai-arena
+  git clone https://github.com/SiliconRaven/silicon-ai-arena.git
+  cd silicon-ai-arena
   ```
 
 同时看见 `README.md`、`server.py`、`arena/`、`games/`、`results/` 和 `selftest/` 的那一层就是**仓库根目录**。下文命令都从这里执行。先检查 Python 3.10+ 环境（第二行应打印 `True`）：
