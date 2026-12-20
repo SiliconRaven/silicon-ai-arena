@@ -29,7 +29,8 @@ def export(revision, output):
     required.update('selftest/' + name for name in TOOLS)
     required.update({'AGENTS.md', 'CHALLENGE.md', 'REPRODUCE.md', 'arena/verify_chain.py', 'results/README.md',
                      'arena/verify_results.py', 'arena/play.py', 'arena/coding.py', 'coding/README.md',
-                     'coding/VERSIONS.md', 'games/ai-mech/prompts/LOCAL.md',
+                     'coding/VERSIONS.md', 'coding/LEGACY_LIMITS.md', 'coding/MODERN_LIMITS.md',
+                     'games/ai-mech/prompts/LOCAL.md',
                      'results/effort.md', 'results/effort.json',
                      'results/chain-h2/matches.jsonl.gz', 'results/chain-h2/players.json',
                      'results/chain-h2/standings.json'})

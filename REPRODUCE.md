@@ -6,7 +6,7 @@
 
 - 想让自己的 AI 写个程序和视频选手打一局（免 Docker），直接看 [首页路线 1](README.md#自己玩让-ai-写程序和视频选手对打)。
 - 想复刻节目的限时倒计时、多模型组队沟通或大样本循环赛，看 [CHALLENGE.md](CHALLENGE.md)。
-- 想还原选手当时使用的编程 CLI 版本与 Docker 环境，看 [coding/README.md](coding/README.md)。
+- 想还原选手当时写程序的环境，先查[联网、子代理和上下文设置](coding/README.md#正式做题时的限制)，再按轮次[构建对应的编程 CLI](coding/README.md#只构建选定的-agent)。这些限制只涉及写代码的阶段，复算成绩不需要配置。
 
 | 本页可以做什么 | 跳转 | 需要什么 |
 |---|---|---|

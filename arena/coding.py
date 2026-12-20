@@ -17,6 +17,7 @@ from arena import ROOT
 
 DATA = ROOT / 'coding'
 GAMES = ('chain', 'escort', 'element', 'dungeon', 'smash', 'mech', 'knockback')
+RUNTIME_NOTE = '镜像不会自动禁用外网搜索或子代理，也不会自动应用赛时的上下文设置。'
 VERSION = r'[0-9]+(?:\.[0-9]+)+(?:[-+][A-Za-z0-9.-]+)?'
 AGY_HELPER = 'ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf'
 # Keep the selected Docker context. No model credentials or implicit --build-arg NAME from the caller.
@@ -155,20 +156,25 @@ def _select(game, player, rid):
         if group.setdefault(key, item) != item:
             group[key] = '同一轮次的配方、版本或构建参数有冲突'
     print('赛段 | 选手 | 轮次 | Agent | CLI 版本 | 请求模型 | 强度 | 开始时间 UTC | 构建状态 | 说明')
+    labels = []
     for r in selected:
         who = r.get('player_name') or r.get('player')
         if r.get('player') and who != r['player']:
             who = f"{who} ({r['player']})"
+        details = (r.get('stage'), who, r.get('model'), r.get('effort'), r.get('started_utc'))
+        labels.append('    ' + ' | '.join(' '.join(str(x or '—').split()) for x in details))
         values = [r.get('stage'), who, *(r.get(k) for k in ('round_id', 'harness', 'version', 'model',
                                                             'effort', 'started_utc'))]
         item = group[r.get('round_id')]
         values.extend(['配方齐全' if isinstance(item, Recipe) else f'不可构建（{item}）', r.get('note')])
         print(' | '.join(str(v) if v is not None and v != '' else '—' for v in values))
-    return group.get(rid)
+    return group.get(rid), labels
 
 
 def _run(args):
-    chosen = _select(args.game, args.player, args.round)
+    chosen, labels = _select(args.game, args.player, args.round)
+    limits = 'MODERN_LIMITS.md' if args.game in ('chain', 'escort', 'element') else 'LEGACY_LIMITS.md'
+    print(f'历史运行条件见 coding/{limits}。{RUNTIME_NOTE}', flush=True)
     if not (args.prepare or args.build):
         return
     if not isinstance(chosen, Recipe):
@@ -181,12 +187,23 @@ def _run(args):
         target = args.prepare
         if os.path.lexists(target):
             raise ValueError(f'目标已存在，请指定新目录 {target}')
+        table = _read(limits).decode('utf-8-sig')
+        if not table.strip():
+            raise ValueError(f'历史运行条件表 coding/{limits} 为空')
         target.mkdir(parents=True)
         chosen.write(target / 'context')
         with (target / 'build-args.json').open('x', encoding='utf-8', newline='\n') as f:
             json.dump(chosen.args, f, ensure_ascii=False, indent=2, sort_keys=True)
             f.write('\n')
-        print(f'已离线导出到 {target.absolute()}。如需构建，请在该目录执行')
+        with (target / 'RUNTIME.md').open('x', encoding='utf-8', newline='\n') as f:
+            f.write(f'# 编程轮次 `{args.round}` 的运行条件\n\n'
+                    f'游戏 `{args.game}`，编程工具 `{chosen.harness}`，CLI 版本 `{chosen.version}`。\n\n'
+                    f'{RUNTIME_NOTE}\n\n'
+                    '在下方条件表中查找工具名，再按游戏、赛段和选手名或编号核对例外。\n\n'
+                    '    赛段 | 选手 | 请求模型 | 推理强度 | 开题时间 UTC\n')
+            f.write('\n'.join(labels))
+            f.write(f'\n\n以下为 `coding/{limits}` 全文。\n\n---\n\n{table}')
+        print(f'已离线导出到 {target.absolute()}。请查看 RUNTIME.md。如需构建，请在该目录执行')
         print(shlex.join([*command, './context']))
     else:
         with tempfile.TemporaryDirectory(prefix='arena-coding-') as tmp:
