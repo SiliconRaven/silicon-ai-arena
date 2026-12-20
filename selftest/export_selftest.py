@@ -1,0 +1,77 @@
+"""Export an already reviewed public commit without reading files from the checkout."""
+import argparse
+import io
+import os
+from pathlib import Path
+import subprocess
+import zipfile
+
+ROOT = Path(__file__).resolve().parents[1]
+GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech')
+TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh', 'export_selftest.py')
+
+
+def git(*args, data=None):
+    return subprocess.check_output(
+        ['git', '--no-replace-objects', *args], cwd=ROOT, input=data,
+        env={**os.environ, 'GIT_NO_LAZY_FETCH': '1'},
+    )
+
+
+def export(revision, output):
+    if output.suffix.lower() != '.zip' or os.path.lexists(output):
+        raise ValueError('Choose a new .zip file. Existing paths will not be overwritten.')
+    commit = git('rev-parse', '--verify', '--end-of-options', revision + '^{commit}').decode().strip()
+    required = {'LICENSE', 'README.md', 'arena/tournament.py', 'games/ai-mech/workspace/my-bot/loadout.json'}
+    required.update('selftest/' + name for name in TOOLS)
+    roots = ['arena/', 'arts/', 'tests/', 'index.html', 'server.py', 'start.cmd']
+    for game in GAMES:
+        base = f'games/ai-{game}/'
+        roots.append(base)
+        required.add(base + 'workspace.zip')
+        required.add(base + 'workspace/my-bot/' + ('squad.json' if game == 'dungeon' else 'bot.cpp'))
+
+    files = {}
+    tree = git('ls-tree', '-rz', commit, '--', *roots, *sorted(required))
+    for entry in tree.rstrip(b'\0').split(b'\0') if tree else ():
+        header, raw = entry.split(b'\t', 1)
+        mode, _, oid = header.split()
+        name = raw.decode('utf-8')
+        parts = name.lower().split('/')
+        if (mode not in (b'100644', b'100755') or '\\' in name or ':' in name
+                or any(p in {'output', 'history', 'history-tools', 'private', '__pycache__'} for p in parts)
+                or (name != 'selftest/.dockerignore' and any(p.startswith('.') for p in parts))):
+            raise ValueError(f'Unexpected file in public tree: {name}')
+        files[name] = (int(mode, 8), oid)
+    if missing := required - files.keys():
+        raise ValueError('Commit lacks the complete selftest or games: ' + ', '.join(sorted(missing)))
+
+    # Read the immutable blobs directly. Fixed ZIP metadata and stored bytes are platform-independent.
+    blobs = io.BytesIO(git('cat-file', '--batch', data=b''.join(oid + b'\n' for _, oid in files.values())))
+    with output.open('xb') as target, zipfile.ZipFile(target, 'w') as archive:
+        archive.comment = commit.encode('ascii')
+        for name, (mode, oid) in files.items():
+            actual, kind, size = blobs.readline().split()
+            content = blobs.read(int(size))
+            if actual != oid or kind != b'blob' or blobs.read(1) != b'\n':
+                raise ValueError(f'Invalid Git object: {name}')
+            item = zipfile.ZipInfo(name)
+            item.create_system = 3
+            item.external_attr = mode << 16
+            archive.writestr(item, content)
+        empty = zipfile.ZipInfo('output/')
+        empty.create_system = 3
+        empty.external_attr = (0o40755 << 16) | 0x10
+        archive.writestr(empty, b'')
+    print(f'{commit} -> {output}')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('output', type=Path)
+    parser.add_argument('--commit', default='HEAD')
+    args = parser.parse_args()
+    try:
+        export(args.commit, args.output)
+    except (OSError, ValueError, subprocess.CalledProcessError) as error:
+        parser.error(str(error))
