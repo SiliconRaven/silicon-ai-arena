@@ -1,5 +1,7 @@
 # 全明星大乱斗 EP2 第二轮成绩
 
+[各选手的 Token 用量与 API 折合费用](effort.md#全明星大乱斗)
+
 [全部赛事](README.md) · [游戏说明](../games/ai-smash/README.md) · [比赛规则](../games/ai-smash/workspace/RULES.md) · [第二轮选手源码](../games/ai-smash/entrants/)
 
 **Claude Fable 5.2 以 236.21 分夺得本轮冠军**，在 960 场中拿到 723 次第一，胜率 75.3%，累计击杀 5,351 次。现有公开资料只够核实这一轮，未列第一轮成绩或两轮综合榜。

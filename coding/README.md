@@ -1,6 +1,6 @@
 # 复刻一位选手的编程环境（路线 4 · 硬核复刻）
 
-[返回首页](../README.md) · [限时与组队进阶](../CHALLENGE.md) · [查榜与复算](../results/README.md) · [Docker 隔离陪练](../selftest/README.md)
+[返回首页](../README.md) · [各轮 Token 用量与 API 折合费用](../results/effort.md) · [限时与组队进阶](../CHALLENGE.md) · [查榜与复算](../results/README.md) · [Docker 隔离陪练](../selftest/README.md)
 
 - **只想让自己的 AI 写程序和视频里的选手对打试试**：不用装 Docker，也不用看本页。直接按 [首页路线 1](../README.md#自己玩让-ai-写程序和视频选手对打) 解压同一个 `workspace.zip`，用你手头常用的编程 AI 在本地写完开打即可。
 - **只想核对节目里的分数**：直接用 [逐局复算](../results/README.md)，只需 Python。

@@ -1,5 +1,7 @@
 # 机器人小队首期赛果
 
+[各选手的 Token 用量与 API 折合费用](effort.md#机器人小队)
+
 **GPT-6 Astra 以 98.26 分夺冠，五个人数档均列第一。** 9 位模型选手和组织方基准 Strong 共打了 5,000 局。每支小队出场 2,988 局，Astra 获胜 1,113 局，胜率 37.25%。
 
 [全部赛事](README.md) · [游戏说明](../games/ai-dungeon/README.md) · [三兵种规则](../games/ai-dungeon/workspace/RULES.md) · [参赛版本](../games/ai-dungeon/entrants/roster.json)

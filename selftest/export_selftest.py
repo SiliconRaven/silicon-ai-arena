@@ -11,7 +11,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech')
 TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
-         'export_selftest.py')
+         'export_selftest.py', 'render_effort.py')
 
 
 def git(*args, data=None):
@@ -30,6 +30,7 @@ def export(revision, output):
     required.update({'AGENTS.md', 'CHALLENGE.md', 'REPRODUCE.md', 'arena/verify_chain.py', 'results/README.md',
                      'arena/verify_results.py', 'arena/play.py', 'arena/coding.py', 'coding/README.md',
                      'coding/VERSIONS.md', 'games/ai-mech/prompts/LOCAL.md',
+                     'results/effort.md', 'results/effort.json',
                      'results/chain-h2/matches.jsonl.gz', 'results/chain-h2/players.json',
                      'results/chain-h2/standings.json'})
     recipes = set()

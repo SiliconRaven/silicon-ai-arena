@@ -1,5 +1,7 @@
 # 元素反应乱斗第一期成绩
 
+[各选手的 Token 用量与 API 折合费用](effort.md#元素反应乱斗)
+
 [全部赛事](README.md) · [第一轮逐局记录](ledgers/element/r1.jsonl.gz) · [第二轮逐局记录](ledgers/element/r2.jsonl.gz) · [Helium 补测](ledgers/element/helium.jsonl.gz) · [选手与榜单对照表](ledgers/element/standings.json)
 
 **GPT-6.3 Astra 两轮均获第一，综合分分别为 194.87 和 189.79。** 12 名正式选手共打了 158,400 局。另有 44,736 局赛后补测，只用于展示 Gemini 4 Helium 的第一轮表现。

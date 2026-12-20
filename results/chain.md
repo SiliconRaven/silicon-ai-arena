@@ -1,5 +1,7 @@
 # AI 链球大战比赛结果
 
+[各选手的 Token 用量与 API 折合费用](effort.md#链球大战) · [番外](effort.md#链球番外) · [跨届挑战](effort.md#跨届挑战)
+
 [全部赛事](README.md) · [游戏说明](../games/ai-chain/README.md) · [计分规则](../games/ai-chain/workspace/RULES.md) · [第一期下半场程序](../games/ai-chain/entrants/roster.json) · [番外程序](../games/ai-chain/entrants-extra/roster.json)
 
 **第一期下半场，GPT-6.3 Astra 在 14,560 场中赢了 13,854 场，胜率 95.15%，八张地图的场均分均列第一。** 上半场，GPT-6.2 Sol 比 GPT-6.2 Astra 多赢了 572 场，却以 204.56 对 209.51 的网页场均分排名第二。

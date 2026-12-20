@@ -1,5 +1,9 @@
 # AI Arena 比赛结果与比分
 
+**[各选手的 Token 用量与 API 折合费用](effort.md)** · [下载汇总数据](effort.json)
+
+费用按写程序的轮次计算，沿用各期制作时的价格和缓存规则。程序打了多少局不会改变这笔费用。不同订阅的实付金额可能相差很大。
+
 [返回项目首页](../README.md) · [本地试玩与对打](../README.md#自己玩让-ai-写程序和视频选手对打) · [限时与组队进阶](../CHALLENGE.md) · [编程 Agent 版本](../coding/README.md) · [豆包 Seed Evolving 开题日期与版本记录](../selftest/SEED_EVOLVING.md)
 
 在完整仓库根目录运行 `python -m arena.verify_results`，只用 Python 3.10+ 就能复算这里的正式成绩。想查某一局，从下面的成绩页找到逐局记录和字段说明，或看[读取示例](../REPRODUCE.md#复算各款游戏的正式榜)。
