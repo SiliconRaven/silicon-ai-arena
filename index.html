@@ -98,8 +98,8 @@ footer { font-size: 12px; color: #7a8996; margin-top: 22px; line-height: 1.6; }
 <form id="form">
 <label class="legend" for="game">游戏</label><select id="game" disabled></select>
 <div class="hint help-links" id="help-links" hidden>
-  <a id="package" download>下载单款游戏练习包</a> · <a id="prompt" target="_blank" rel="noopener">给编程 AI 的本地试玩提示词</a>
-  <p>先用示例和陪练打一局，或选自己的程序目录。想按节目原题限时挑战，再<a id="workspace" download>下载原题工作区</a>。</p>
+  <a id="workspace" download>下载测评工作区 (workspace.zip)</a> · <a id="package" download>下载单游戏离线包</a> · <a id="prompt" target="_blank" rel="noopener">仓内快捷练习提示词</a>
+  <p id="workspace-hint">让自己的 AI 写程序挑战视频选手：下载并解压测评工作区，只把其中的 <code>workspace/</code> 交给 AI，写完将交卷目录填入下方即可（无需 Docker）。</p>
 </div>
 <div id="ffa-fields">
 <div id="mech-fields" hidden>
@@ -336,6 +336,11 @@ function chooseGame() {
   $('dungeon-rules').hidden = !isDungeon;
   $('bot-hint').textContent = isDungeon ? '填写包含 squad.json 和对应 .py 文件的队伍目录。'
     : isMech ? '填写包含 bot.cpp、loadout.json 与头文件的机甲目录。' : '填写含 bot.cpp 的文件夹路径。';
+  $('workspace-hint').textContent = isEscort
+    ? '让自己的 AI 写程序挑战视频战队：解压测评工作区后只把 workspace/ 交给 AI，写完将 workspace/ 填入下方即可（无需 Docker）。'
+    : isMech
+      ? '让自己的 AI 写程序挑战视频原队：解压测评工作区后只把 workspace/round-1/ 交给 AI，在 starter/ 内开发，写完将 starter/submission/ 填入下方即可（无需 Docker）。'
+      : '让自己的 AI 写程序挑战视频选手：解压测评工作区后只把 workspace/ 交给 AI，写完将 workspace/submission/ 填入下方即可（无需 Docker）。';
   if (isChain) {
     $('chain-map').replaceChildren(new Option(`${game.maps.length} 张地图轮换`, 'all'),
       ...game.maps.map(field => new Option(field.name, field.id)));

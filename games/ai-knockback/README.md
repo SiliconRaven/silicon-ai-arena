@@ -2,51 +2,35 @@
 
 4–8 人在逐渐缩小的方形擂台上冲刺、挥锤、投弹，把对手撞下擂台。内置 10 位 EP1 R2 正式赛选手与 3 种本地陪练，HTML 回放内嵌素材，可离线播放。
 
-[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/knockback.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/knockback.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [美术与许可](assets/CREDITS.md)
 
-## 先玩一局
+## 快速跑一局
 
-在含 `arena/` 和 `server.py` 的仓库根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的仓库根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
-```sh
-python -m arena.play knockback
-```
-
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
-
-```sh
-python -m arena.play knockback --prepare ../my-bot
-```
-
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
-
-> 读当前目录的 README.md 和 RULES.md，改进这名选手的 C++17 策略，尽量把对手撞下擂台。保留 `bot.cpp` 入口和 `include/`。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
-
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
-
-```sh
-python -m arena.play knockback --bot ../my-bot
-```
-
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
-
-## 进阶玩法（可选）
-
-只玩一局到这里就好。想按节目原题练习、计时或批量对战，再看下面的说明。原题有独立的提示词和交卷目录。
-
-[测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [美术与许可](assets/CREDITS.md)
+- **网页点选视频选手**：运行 `python server.py`，打开 <http://127.0.0.1:8786/?game=knockback>。
+- **命令行秒跑一局**（示例对阵陪练，结束后双击终端提示的 `0001.html` 看离线回放）：
+  ```sh
+  python -m arena.play knockback
+  ```
 
 ---
 
-## 1. 一句话让你的 AI 写参赛程序
+## 1. 让你的 AI 写参赛程序
 
-1. **只给 AI 看测评包，不要打开整座仓库**：下载并解压本目录的 [`workspace.zip`](workspace.zip)，用你的编程 Agent（Claude Code / Codex / Cursor / Antigravity 等）打开解压后的 **`workspace/`** 文件夹（防止 AI 看到仓库 `entrants/` 里其他选手的源码）。
-2. **直接复制下面这一句话发给 Agent**：
+本游戏**只保留一份原版测评工作区 [`workspace.zip`](workspace.zip)**，与节目测评时发给 Agent 的工作区一致。本地让 AI 写程序并和视频选手对打**无需 Docker**；如需还原节目倒计时或跑万局循环赛，再按需看下面的第 2、3 节；如需复刻当时选手用的编程 CLI 版本，见 [coding/README.md](../../coding/README.md)。
 
-   > 先完整阅读 `PROMPT.md` 和 `RULES.md`，从 `baseline/` 复制到 `submission/` 写出可参赛的 C++17 程序（保留 `bot.cpp` 和 `include/` 头文件）；本次是离线运行，跳过依赖主办方服务的开场白、线上练习和线上交卷步骤，但保留本地编译测试与自对局迭代，完成后告诉我最终提交目录是 `submission/`。
+1. **将工作区解压到仓库外**（二选一，不要把包含 `entrants/` 其他选手源码的整个仓库交给 AI）：
+   - 在仓库根目录一键解压：`python -m arena.play knockback --prepare ../my-knockback`
+   - 或手动下载并解压 [`workspace.zip`](workspace.zip) 到仓库外。
+2. **让编程 AI 只打开解压后的 `workspace/` 目录，发送下面这段话**：
+
+   > 先完整阅读 `PROMPT.md` 和 `RULES.md`，从 `baseline/` 复制到 `submission/` 写出可参赛的 C++17 程序（保留 `bot.cpp` 和 `include/` 头文件）；本次是本地离线运行，跳过依赖主办方服务的开场白、线上练习、线上交卷和 Docker 步骤，但保留本地编译测试与自对局迭代，完成后告诉我最终提交目录是 `submission/`。
 
    - **想按节目一样限时倒计时？** 先按第 2 节启动/修改计时，再把上面那句话末尾改成：「**请按 `python clock.py` 的倒计时推进，在最早交卷时间前不要停，持续测试和迭代优化，接近硬截止前把最强且通过本地验证的版本放入 `submission/`。**」
-3. **拿 AI 写好的程序上场**：交付目录是 **`解压目录/workspace/submission`**（内含 `bot.cpp`）。在仓库根目录启动 `server.py` 打开网页控制台，或直接用下面的命令行开打。
+3. **拿 AI 写好的程序上场**：交卷目录是 **`解压目录/workspace/submission`**（内含 `bot.cpp`）。
+   - 先和陪练打一局验货：`python -m arena.play knockback --bot "../my-knockback/workspace/submission"`
+   - 挑战视频里的正式选手：在仓库根目录运行 `python server.py` 填入该目录，或用下面第 3、4 节命令开打。
 
 ---
 
@@ -106,7 +90,7 @@ py -3 -m arena.tournament --game knockback --bot "我的A=path/to/botA" --bot "�
 
 ## 4. 网页控制台 & 单阵容快速试打
 
-启动控制台（详见[根目录快速开始](../../README.md#快速开始)）后打开 <http://127.0.0.1:8786/?game=knockback>：
+启动控制台（详见[根目录环境准备与网页控制台](../../README.md#本地环境准备与网页控制台)）后打开 <http://127.0.0.1:8786/?game=knockback>：
 
 - 勾选「加入自己的程序」，填入 `解压目录/workspace/submission` 的绝对路径（或直接点「用自己的程序和陪练打」测试内置 `workspace/my-bot`）。
 - 可在「你的小人」里挑选回放形象。
@@ -123,7 +107,7 @@ py -3 -m arena.public_match --game knockback --bot "解压目录/workspace/submi
 # 纯内置选手（4–8 人）
 py -3 -m arena.public_match --game knockback --opponents astra terra opus sonnet --games 2 --seed 1
 
-# 打包不含正式选手源码的独立本地练习包
+# 打包不含正式选手源码的单游戏离线包
 py -3 -m arena.package --game knockback --out output/player-package.zip
 ```
 

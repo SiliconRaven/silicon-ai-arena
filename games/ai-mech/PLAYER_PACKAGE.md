@@ -1,41 +1,43 @@
-# 机甲大战 · 本地练习
+# 机甲大战 · 单游戏离线包
+
+本包只包含机甲大战的本地裁判、陪练、3D 回放台和原版测评工作区 `workspace.zip`（不含其他游戏与节目正式选手；正式选手需在完整的 AI Arena 仓库中加载）。
 
 ## 先玩一局
 
-在含 `arena/` 和 `server.py` 的解压根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的解压根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
 ```sh
 python -m arena.play mech
 ```
 
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
+Windows 可用 `py -3`，Linux / macOS 可用 `python3` 代替 `python`。
+
+## 让你的 AI 写程序（使用原版测评工作区，无需 Docker）
+
+运行下面一行，把包内附带的节目同款原版工作区 `workspace.zip` 解压到包外的新目录（已有同名路径请换名字）：
 
 ```sh
-python -m arena.play mech --prepare ../my-bot
+python -m arena.play mech --prepare ../my-mech
 ```
 
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
+让编程 AI **只打开**新解压出的 `my-mech/workspace/round-1/`，发给它这句话：
 
-> 读当前目录的 README.md 和 RULES.md，用 C++17 改进一台机甲的对战策略。队友占 51 金，自己的 `loadout.json` 最多用 89 金。保留 `bot.cpp` 和 `include/`。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
+> 先完整阅读 `starter/README.md`、`starter/RULES.md`、`starter/game/rules.json` 和 `prompts/astra-deepseek/seat-0/prompt.txt`，在 `starter/` 内工作：从 `starter/baseline/` 复制到 `starter/submission/` 写出可参赛的 C++17 机甲程序与配装（交付 `bot.cpp`、依赖头文件与 `loadout.json`，两机合计 ≤ 140 金）；本次是本地离线运行，跳过需要主办方服务的开场白、队伍邮箱、线上练习、线上交卷、倒计时和 Docker 步骤，用本地裁判测试通过后告诉我最终目录是 `starter/submission/`。
 
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
+写好后在解压根目录试打陪练（带回完整 AI Arena 仓库即可挑战视频里的正式队伍）：
 
 ```sh
-python -m arena.play mech --bot ../my-bot
+python -m arena.play mech --bot ../my-mech/workspace/round-1/starter/submission
 ```
 
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
+## 网页控制台与命令行试打
 
-## 进阶练习（可选）
-
-下面的网页和命令默认使用包内的 `games/ai-mech/workspace/my-bot/`。要用刚写的程序，请改填 `../my-bot` 的完整路径。若让 AI 直接在包内开发，可用 `games/ai-mech/prompts/LOCAL.md`。单局试玩无需解压原题 `workspace.zip`。
-
-同目录的 `PROMPT.md` 是节目原题，保留了选手身份和计时要求。
+在网页控制台或命令行里填入上面的 `../my-mech/workspace/round-1/starter/submission` 即可试打；如果不想另开目录，也可以直接改包内 `games/ai-mech/workspace/my-bot/`（配合 `games/ai-mech/prompts/LOCAL.md` 快捷练习；同目录 `PROMPT.md` 是保留身份与计时要求的节目原题）。
 
 在解压根目录运行 `python server.py`。Windows 可使用 MinGW-w64。
 
 1. 打开 [机甲大战](http://127.0.0.1:8786/?game=mech)，用示例和三名陪练开局，确认编译和回放正常。
-2. 网页可直接填入上面生成的程序目录。若想按节目原题练习，可另行解压 `games/ai-mech/workspace.zip`，按轮次和席位选择 starter 与对应的 prompt.txt。离线时跳过依赖赛务服务的步骤。
+2. 网页「你的程序文件夹」可直接填入上面的 `../my-mech/workspace/round-1/starter/submission` 完整路径（也可使用默认内置的 `games/ai-mech/workspace/my-bot`）。
 3. 将含有 bot.cpp、必要头文件和 loadout.json 的目录填入控制台。两台机甲合计不超过 140 金。只运行你信任的程序。
 
 也可在根目录直接试跑本地示例。

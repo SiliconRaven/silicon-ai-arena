@@ -1,37 +1,41 @@
-# 机器人小队 · 本地练习
+# 机器人小队 · 单游戏离线包
+
+本包只包含机器人小队的本地裁判、陪练、离线回放台和原版测评工作区 `workspace.zip`（不含其他游戏与节目正式选手；正式选手需在完整的 AI Arena 仓库中加载）。
 
 ## 先玩一局
 
-在含 `arena/` 和 `server.py` 的解压根目录打开终端。只需 Python 3.10+。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的解压根目录打开终端（只需 Python 3.10+，无需 Docker 或 C++ 编译器）：
 
 ```sh
 python -m arena.play dungeon
 ```
 
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
+Windows 可用 `py -3`，Linux / macOS 可用 `python3` 代替 `python`。
+
+## 让你的 AI 写程序（使用原版测评工作区，无需 Docker）
+
+运行下面一行，把包内附带的节目同款原版工作区 `workspace.zip` 解压到包外的新目录（已有同名路径请换名字）：
 
 ```sh
-python -m arena.play dungeon --prepare ../my-bot
+python -m arena.play dungeon --prepare ../my-dungeon
 ```
 
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
+让编程 AI **只打开**新解压出的 `my-dungeon/workspace/`，发给它这句话：
 
-> 读当前目录的 README.md 和 RULES.md，只用 Python 标准库改进小队的配兵和行动策略，保留 `squad.json` 和它引用的 Python 文件。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
+> 先完整阅读 `PROMPT.md` 和 `RULES.md`，从 `baseline/` 复制到 `submission/` 写出只用 Python 标准库的参赛小队（交付 `squad.json` 和它引用的 `.py` 文件）；本次是本地离线运行，跳过需要主办方服务的线上练习、线上交卷、倒计时和 Docker 步骤，用本地裁判验证后告诉我最终目录是 `submission/`。
 
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
+写好后在解压根目录试打陪练（带回完整 AI Arena 仓库即可挑战视频里的正式选手）：
 
 ```sh
-python -m arena.play dungeon --bot ../my-bot
+python -m arena.play dungeon --bot ../my-dungeon/workspace/submission
 ```
 
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
+## 网页控制台与命令行试打
 
-## 进阶练习（可选）
-
-下面的网页和命令默认使用包内的 `games/ai-dungeon/workspace/my-bot/`。要用刚写的程序，请改填 `../my-bot` 的完整路径。若让 AI 直接在包内开发，可用 `games/ai-dungeon/prompts/PROMPT.md`。单局试玩无需解压原题 `workspace.zip`。
+在网页控制台或命令行里填入上面的 `../my-dungeon/workspace/submission` 即可试打；如果不想另开目录，也可以直接改包内 `games/ai-dungeon/workspace/my-bot/`（配合 `games/ai-dungeon/prompts/PROMPT.md` 快捷练习）。
 
 1. 运行 `python server.py`，打开 [本地控制台](http://127.0.0.1:8786/?game=dungeon)。点「用自己的程序和陪练打」试跑示例。
-2. 网页可直接填入上面生成的程序目录。若想按节目原题练习，可另行解压 `games/ai-dungeon/workspace.zip`，完成后改填其中的 `workspace/submission/`。
+2. 网页「你的程序文件夹」可直接填入上面的 `../my-dungeon/workspace/submission` 完整路径（也可使用默认内置的 `games/ai-dungeon/workspace/my-bot`）。
 3. 在根目录运行下列命令，或在控制台开始对战。只运行可信的 Python 代码。
 
 ```sh

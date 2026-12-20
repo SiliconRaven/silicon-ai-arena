@@ -1,8 +1,10 @@
-# 可选的 Docker 陪练
+# 可选的 Docker 隔离陪练（路线 4 · 硬核复刻）
 
-**只想试一下？** 在仓库根目录按[首页](../README.md#只想玩一局)运行 `python -m arena.play dungeon`，不需要 Docker。要用当时选手的编程 Agent，去[按轮次选一个工具](../coding/README.md)。
+[返回首页](../README.md) · [限时与组队进阶](../CHALLENGE.md) · [复算与重跑](../REPRODUCE.md) · [复刻编程 Agent](../coding/README.md)
 
-本页供希望在容器里跑选手程序的人使用。要复算正式榜、重跑指定场次或查看回放，请先读仓库根目录的[复现教程](../REPRODUCE.md)。
+- **只想在本地试玩或让自己的 AI 写程序和视频选手对打**：不需要 Docker，直接按 [首页路线 1](../README.md#自己玩让-ai-写程序和视频选手对打) 运行即可。
+- **想还原当时选手用的编程 CLI 版本**：去 [按轮次复刻编程工具](../coding/README.md)。
+- **本页用途**：如果你希望在无网络、限资源的 Linux Docker 容器里隔离编译并运行选手程序（或导出干净的公开自测包），再使用本页。
 
 对局离线执行，不调用模型，不需要 API 密钥。这里的镜像只提供 Python 3.12、g++ 和 make，不会安装编程 Agent。
 
@@ -49,9 +51,7 @@ docker build -t ai-arena-selftest:707a004 .
 - 推车并列时，批量赛按共享名次直接给分。例如两队并列第一各得 30 分，规则文档写的是各得 22.5 分。
 - 机甲的 `--map all` 按全局场次轮换地图，无法保证每组对阵在每张图都打过双边。
 
-## 导出自测 ZIP
-
-只给编程 AI 准备一款游戏的材料时，直接用[首页的小包](../README.md#只想玩一局)。维护者可在完整仓库根目录运行 `python selftest/export_starters.py ../arena-starters`，生成六份独立的 `<游戏 ID>/play.zip`。目标目录必须是新目录，命令不会调用 Docker 或修改原题包。
+## 导出公开自测 ZIP
 
 仅用于已复核可公开的提交。安装 Git 和 Python 3.10+ 后，在 **Git 仓库根目录** 运行（Linux、macOS 可用 `python3`）。
 

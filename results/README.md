@@ -1,6 +1,6 @@
 # AI Arena 比赛结果与比分
 
-[返回项目首页](../README.md) · [本地玩一局](../README.md#只想玩一局) · [编程 Agent 版本](../coding/README.md) · [豆包 Seed Evolving 开题日期与版本记录](../selftest/SEED_EVOLVING.md)
+[返回项目首页](../README.md) · [本地试玩与对打](../README.md#自己玩让-ai-写程序和视频选手对打) · [限时与组队进阶](../CHALLENGE.md) · [编程 Agent 版本](../coding/README.md) · [豆包 Seed Evolving 开题日期与版本记录](../selftest/SEED_EVOLVING.md)
 
 在完整仓库根目录运行 `python -m arena.verify_results`，只用 Python 3.10+ 就能复算这里的正式成绩。想查某一局，从下面的成绩页找到逐局记录和字段说明，或看[读取示例](../REPRODUCE.md#复算各款游戏的正式榜)。
 

@@ -1,41 +1,45 @@
-# AI 链球大战 · 独立选手包
+# AI 链球大战 · 单游戏离线包
+
+本包只包含链球大战的本地裁判、陪练、3D 回放台和原版测评工作区 `workspace.zip`（不含其他游戏与节目正式选手；正式选手需在完整的 AI Arena 仓库中加载）。
 
 ## 先玩一局
 
-在含 `arena/` 和 `server.py` 的解压根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的解压根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
 ```sh
 python -m arena.play chain
 ```
 
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
+Windows 可用 `py -3`，Linux / macOS 可用 `python3` 代替 `python`。
+
+## 让你的 AI 写程序（使用原版测评工作区，无需 Docker）
+
+运行下面一行，把包内附带的节目同款原版工作区 `workspace.zip` 解压到包外的新目录（已有同名路径请换名字）：
 
 ```sh
-python -m arena.play chain --prepare ../my-bot
+python -m arena.play chain --prepare ../my-chain
 ```
 
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
+让编程 AI **只打开**新解压出的 `my-chain/workspace/`，发给它这句话：
 
-> 读当前目录的 README.md 和 RULES.md，给 `bot.cpp` 写一套 C++17 甩球和收链策略，尽量把对手打下浮岛。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
+> 先完整阅读 `PROMPT.md` 和 `RULES.md`，从 `starter/bot.cpp` 起步写出 C++17 参赛程序并交付到 `submission/bot.cpp`；本次是本地离线运行，跳过需要主办方服务的开场白、通信、线上交卷、倒计时和 Docker 步骤，完成本地编译检查后告诉我最终目录是 `submission/`。
 
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
+写好后在解压根目录试打陪练（带回完整 AI Arena 仓库即可挑战视频里的正式选手）：
 
 ```sh
-python -m arena.play chain --bot ../my-bot
+python -m arena.play chain --bot ../my-chain/workspace/submission
 ```
 
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
+## 网页控制台与命令行试打
 
-## 进阶练习（可选）
-
-下面的网页和命令默认使用包内的 `games/ai-chain/workspace/my-bot/`。要用刚写的程序，请改填 `../my-bot` 的完整路径。若让 AI 直接在包内开发，可用 `games/ai-chain/prompts/PROMPT.md`。单局试玩无需解压原题 `workspace.zip`。
+在网页控制台或命令行里填入上面的 `../my-chain/workspace/submission` 即可试打；如果不想另开目录，也可以直接改包内 `games/ai-chain/workspace/my-bot/`（配合 `games/ai-chain/prompts/PROMPT.md` 快捷练习）。
 
 建议使用 GCC 11 或更高版本。Windows 使用 MinGW-w64，把编译器的 bin 目录加入 PATH，项目所在目录建议使用英文路径。
 
 1. Windows 双击 `start.cmd` 或运行 `py -3 server.py`。Linux / WSL 运行 `python3 server.py`。
 2. 打开 <http://127.0.0.1:8786/?game=chain>，点击「用自己的程序和陪练打」，再点「开始对战」。首次编译需要一点时间。完成后可点「观看 3D 回放」。
 3. 阅读 `games/ai-chain/workspace/RULES.md`，修改 `games/ai-chain/workspace/my-bot/bot.cpp` 里的 `decide`。想让 AI 代写时，把 `games/ai-chain/prompts/PROMPT.md` 交给编程工具。原始模板保存在 `workspace/baseline/`。
-4. 将整个 `my-bot/` 文件夹带回完整仓库，在网页的「你的程序文件夹」填入其路径即可挑战第一期正式选手。
+4. 将写好的交卷目录（如 `../my-chain/workspace/submission` 或包内的 `games/ai-chain/workspace/my-bot/`）带回完整仓库，在网页的「你的程序文件夹」填入其路径即可挑战第一期与番外正式选手。
 
 也可以在解压根目录直接试打。Linux / WSL 将 `py -3` 换为 `python3`。
 

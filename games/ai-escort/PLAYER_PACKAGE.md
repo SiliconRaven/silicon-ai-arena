@@ -1,36 +1,38 @@
-# 推车护送（ai-escort）· 本地选手包
+# 推车护送（ai-escort）· 单游戏离线包
+
+本包只包含推车护送的本地裁判、陪练、3D 回放台和原版测评工作区 `workspace.zip`（不含其他游戏与节目正式选手；正式选手需在完整的 AI Arena 仓库中加载）。
 
 ## 先玩一局
 
-在含 `arena/` 和 `server.py` 的解压根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的解压根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
 ```sh
 python -m arena.play escort
 ```
 
-## 交给 AI
+Windows 可用 `py -3`，Linux / macOS 可用 `python3` 代替 `python`。
 
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
+## 让你的 AI 写程序（使用原版测评工作区，无需 Docker）
 
-```sh
-python -m arena.play escort --prepare ../my-bot
-```
-
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
-
-> 读当前目录的 README.md 和 RULES.md，用 C++17 改进 `bot.cpp` 的 `decide_self`。四名弓手共用这个程序，请按席位分工护送和抢电池。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
-
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
+运行下面一行，把包内附带的节目同款原版工作区 `workspace.zip` 解压到包外的新目录（已有同名路径请换名字）：
 
 ```sh
-python -m arena.play escort --bot ../my-bot
+python -m arena.play escort --prepare ../my-escort
 ```
 
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
+让编程 AI **只打开**新解压出的 `my-escort/workspace/`，发给它这句话：
 
-## 进阶练习（可选）
+> 先完整阅读 `PROMPT.md` 和 `RULES.md`，按原题修改工作区根目录的 `bot.cpp` 写出可参赛的 C++17 程序；本次是本地离线运行，跳过需要主办方服务的开场白、队伍邮箱、线上会议、线上交卷、倒计时和 Docker 步骤，用 `bench.cpp` 完成本地编译和压测后告诉我最终目录是当前工作区根目录。
 
-下面的网页和命令默认使用包内的 `games/ai-escort/workspace/my-bot/`。要用刚写的程序，请改填 `../my-bot` 的完整路径。若让 AI 直接在包内开发，可用 `games/ai-escort/prompts/PROMPT.md`。单局试玩无需解压原题 `workspace.zip`。原始队长和队员提示词见 `games/ai-escort/prompts/` 下的 `EP1_ORIGINAL_CAPTAIN.md` 和 `EP1_ORIGINAL_MEMBER.md`。
+写好后在解压根目录试打陪练（带回完整 AI Arena 仓库即可挑战视频里的正式战队）：
+
+```sh
+python -m arena.play escort --bot ../my-escort/workspace
+```
+
+## 网页控制台与命令行试打
+
+在网页控制台或命令行里填入上面的 `../my-escort/workspace` 即可试打；如果不想另开目录，也可以直接改包内 `games/ai-escort/workspace/my-bot/`（配合 `games/ai-escort/prompts/PROMPT.md` 快捷练习；原始队长和队员提示词见同目录 `EP1_ORIGINAL_CAPTAIN.md` 与 `EP1_ORIGINAL_MEMBER.md`）。
 
 ## 启动
 
@@ -71,6 +73,6 @@ g++ -O2 -std=c++17 -fno-fast-math -ffp-contract=off -static -I. -Iworkspace/my-b
 - `games/ai-escort/prompts/`：本地开发提示词与 EP1 原版比赛提示词。
 - `games/ai-escort/replay/`：纯程序化建模的 3D 回放器。
 
-写好后可把整个 `games/ai-escort/workspace/my-bot/` 文件夹带回完整仓库，在 AI Escort 里任意安排到 12 个席位中，与视频里的 12 位正式选手自由组队或对战。
+写好后可把交卷目录（如 `../my-escort/workspace` 或包内的 `games/ai-escort/workspace/my-bot/`）带回完整仓库，在 AI Escort 里任意安排到 12 个席位中，与视频里的 12 位正式选手自由组队或对战。
 
 程序在本机以当前用户权限运行。仅运行你信任的代码。

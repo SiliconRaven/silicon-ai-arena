@@ -1,36 +1,38 @@
-# 全明星大乱斗（ai-smash）· 本地选手包
+# 全明星大乱斗（ai-smash）· 单游戏离线包
+
+本包只包含全明星大乱斗的本地裁判、陪练、离线回放台和原版测评工作区 `workspace.zip`（不含其他游戏与节目正式选手；正式选手需在完整的 AI Arena 仓库中加载）。
 
 ## 先玩一局
 
-在含 `arena/` 和 `server.py` 的解压根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的解压根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
 ```sh
 python -m arena.play smash
 ```
 
-## 交给 AI
+Windows 可用 `py -3`，Linux / macOS 可用 `python3` 代替 `python`。
 
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
+## 让你的 AI 写程序（使用原版测评工作区，无需 Docker）
 
-```sh
-python -m arena.play smash --prepare ../my-bot
-```
-
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
-
-> 读当前目录的 README.md 和 RULES.md，给这名选手写一套 C++17 进攻和回场策略，保留 `bot.cpp` 入口和 `include/`。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
-
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
+运行下面一行，把包内附带的节目同款原版工作区 `workspace.zip` 解压到包外的新目录（已有同名路径请换名字）：
 
 ```sh
-python -m arena.play smash --bot ../my-bot
+python -m arena.play smash --prepare ../my-smash
 ```
 
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
+让编程 AI **只打开**新解压出的 `my-smash/workspace/`，发给它这句话：
 
-## 进阶练习（可选）
+> 先完整阅读 `PROMPT.md` 和 `RULES.md`，从 `baseline/` 复制到 `submission/` 写出可参赛的 C++17 程序（保留 `bot.cpp` 和 `include/` 头文件）；本次是本地离线运行，跳过需要主办方服务的开场白、线上练习、线上交卷、倒计时和 Docker 步骤，完成本地编译测试后告诉我最终目录是 `submission/`。
 
-下面的网页和命令默认使用包内的 `games/ai-smash/workspace/my-bot/`。要用刚写的程序，请改填 `../my-bot` 的完整路径。若让 AI 直接在包内开发，可用 `games/ai-smash/prompts/PROMPT.md`。单局试玩无需解压原题 `workspace.zip`。
+写好后在解压根目录试打陪练（带回完整 AI Arena 仓库即可挑战视频里的正式选手）：
+
+```sh
+python -m arena.play smash --bot ../my-smash/workspace/submission
+```
+
+## 网页控制台与命令行试打
+
+在网页控制台或命令行里填入上面的 `../my-smash/workspace/submission` 即可试打；如果不想另开目录，也可以直接改包内 `games/ai-smash/workspace/my-bot/`（配合 `games/ai-smash/prompts/PROMPT.md` 快捷练习）。
 
 ## 启动
 
@@ -54,6 +56,6 @@ Linux / WSL 将 `py -3` 换成 `python3`。对局汇总、JSON 和离线 HTML �
 - `games/ai-smash/` 包含规则、SDK、裁判、基准示例和回放。
 - `games/ai-smash/workspace/practice/` 包含突击手 `striker`、守卫 `warden` 和游击手 `roamer`。
 
-写好后可把整个 `games/ai-smash/workspace/my-bot/` 文件夹带回完整仓库，在 AI Smash 的「你的程序文件夹」中选择它，再和视频里的正式选手对打。
+写好后可把交卷目录（如 `../my-smash/workspace/submission` 或包内的 `games/ai-smash/workspace/my-bot/`）带回完整仓库，在 AI Smash 的「你的程序文件夹」中选择它，再和视频里的正式选手对打。
 
 程序在本机以当前用户权限运行。仅运行你信任的代码。

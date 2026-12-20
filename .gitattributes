@@ -3,7 +3,7 @@
 results/chain-h2/*.gz binary
 results/ledgers/**/*.gz binary
 coding/recipes/** -text
-games/*/play.zip binary
+games/*/workspace.zip binary
 games/*/entrants/**/*.cpp -text
 games/*/entrants/**/*.hpp -text
 games/*/entrants-extra/**/*.cpp -text

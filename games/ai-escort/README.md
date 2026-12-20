@@ -2,47 +2,40 @@
 
 4v4v4 三队共 12 人迷雾地图滑步弓对战。在战争迷雾中用滑步蓄力弓、燃烧瓶和队长无人机争夺电池与公共充电桩，护送推车冲线。内置 EP1 正式赛 3 支战队共 12 位选手的交卷与 5 档内置陪练，12 个席位可自由混搭，附带纯程序化建模的 3D 回放台。
 
-[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/escort.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/escort.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [开源与说明](assets/CREDITS.md)
 
-## 先玩一局
+## 快速跑一局
 
-在含 `arena/` 和 `server.py` 的仓库根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的仓库根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
-```sh
-python -m arena.play escort
-```
-
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
-
-```sh
-python -m arena.play escort --prepare ../my-bot
-```
-
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
-
-> 读当前目录的 README.md 和 RULES.md，用 C++17 改进 `bot.cpp` 的 `decide_self`。四名弓手共用这个程序，请按席位分工护送和抢电池。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
-
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
-
-```sh
-python -m arena.play escort --bot ../my-bot
-```
-
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
-
-## 进阶玩法（可选）
-
-只玩一局到这里就好。想按节目原题练习、计时或批量对战，再看下面的说明。原题有独立的提示词和交卷目录。
-
-[测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [开源与说明](assets/CREDITS.md)
+- **网页点选视频战队并看 3D 回放**：运行 `python server.py`，打开 <http://127.0.0.1:8786/?game=escort>。
+- **命令行秒跑一局**（示例四席对阵陪练，3D 回放需保持 `python server.py` 运行后按终端地址打开）：
+  ```sh
+  python -m arena.play escort
+  ```
 
 ---
 
-## 1. 一句话让你的 AI 写参赛程序
+## 1. 让你的 AI 写参赛程序
 
-推车护送支持**单人写 1 席**和**4 个模型真正组队联调（带邮件、会议室、共享池与合练）**两种测法：
+本游戏**只保留一份原版测评工作区 [`workspace.zip`](workspace.zip)**，与节目测评时发给 Agent 的工作区一致，支持**单人离线写程序快速试打（最简，无需 Docker）**和**4 个模型真正组队联调（还原节目）**两种方式；如需复刻当时选手用的编程 CLI 版本，见 [coding/README.md](../../coding/README.md)。
 
-### 测法 A：4 个模型组队联调（还原节目，推荐）
+### 方式 A：单人离线写程序，直接和视频选手对打（最简，不开组队服务）
+
+1. **将工作区解压到仓库外**（二选一，不要把包含 `entrants/` 其他选手源码的整个仓库交给 AI）：
+   - 在仓库根目录一键解压：`python -m arena.play escort --prepare ../my-escort`
+   - 或手动下载并解压 [`workspace.zip`](workspace.zip) 到仓库外。
+   - *默认 `PROMPT.md` 是队长席（1 号位，控无人机）；如果想让 AI 写队员席，把下面那句话里的 `PROMPT.md` 换成 `prompts/team-1-slot-1.md`（2–4 号位为 `slot-1` 到 `slot-3`）。*
+2. **让编程 AI 只打开解压后的 `workspace/` 目录，发送下面这段话**：
+
+   > 先完整阅读 `PROMPT.md` 和 `RULES.md`，按原题修改工作区根目录的 `bot.cpp` 写出可参赛的 C++17 程序（可只写单席或按 `slot` 兼容四席）；本次是本地离线运行，跳过依赖主办方服务的开场白、队伍邮箱、线上会议、线上交卷和 Docker 步骤，但请使用 `bench.cpp` 编译并完成本地多图压测迭代，完成后告诉我最终目录是当前工作区根目录。
+
+   - **想按节目一样限时倒计时？** 先按第 2 节初始化本地 `clock.py`，再把上面那句话末尾改成：「**请按 `python clock.py` 的倒计时推进，在最早交卷时间前不要停，持续用 `bench.cpp` 做多图压测并迭代优化，接近硬截止前确保根目录 `bot.cpp` 可编译并处于最强版本。**」
+3. **拿 AI 写好的程序上场**：交卷目录是 **`解压目录/workspace`**（注意推车护送的 `bot.cpp` 在 `workspace/` 根目录，不在 `submission/`）。
+   - 先和陪练打一局验货：`python -m arena.play escort --bot "../my-escort/workspace"`
+   - 挑战视频里的正式战队：在仓库根目录运行 `python server.py` 填入该目录，或用下面第 3、4 节命令开打。
+
+### 方式 B：4 个模型组队联调（还原节目邮件、会议室与共享合练，无需 Docker）
 
 仓库自带本地四人组队协作枢纽 **`arena.team_hub`**，内置队内邮件（`team_mail.py`）、讨论室（`team_meeting.py`）、版本共享池与黑盒合练（`team_practice.py`）、统一倒计时（`clock.py`）和实时网页围观页，**无需手动配任何环境变量**：
 
@@ -65,17 +58,6 @@ py -3 -m arena.team_hub --game escort --prepare output/escort-team --hard-minute
 # 让你的 4 人战队加入 EP1 原班三队（GPT / Gemini / Claude），全组合 × 6 图 × 6 出生位循环赛
 py -3 -m arena.tournament --game escort --bracket ep1 --team "我的四人队=output/escort-team/slot-0,output/escort-team/slot-1,output/escort-team/slot-2,output/escort-team/slot-3" --focus --rounds 1 --workers 4
 ```
-
-### 测法 B：单人离线写 1 席（最简，不开组队服务）
-
-1. **只给 AI 看测评包，不要打开整座仓库**：下载并解压本目录的 [`workspace.zip`](workspace.zip)，用你的编程 Agent 打开解压后的 **`workspace/`** 文件夹（避免 AI 看到 `entrants/` 里其他选手源码）。
-   - *默认 `PROMPT.md` 是队长席（1 号位，控无人机）；如果想让 AI 写队员席，把下面那句话里的 `PROMPT.md` 换成 `prompts/team-1-slot-1.md`（2–4 号位为 `slot-1` 到 `slot-3`）。*
-2. **直接复制下面这一句话发给 Agent**：
-
-   > 先完整阅读 `PROMPT.md` 和 `RULES.md`，按原题修改工作区根目录的 `bot.cpp` 写出可参赛的 C++17 程序（只需负责你自己的席位）；本次是离线运行，跳过依赖主办方服务的开场白、队伍邮箱、线上会议与线上交卷步骤，但请使用 `bench.cpp` 编译并完成本地多图压测迭代，完成后告诉我最终目录是当前工作区根目录。
-
-   - **想按节目一样限时倒计时？** 先按第 2 节初始化本地 `clock.py`，再把上面那句话末尾改成：「**请按 `python clock.py` 的倒计时推进，在最早交卷时间前不要停，持续用 `bench.cpp` 做多图压测并迭代优化，接近硬截止前确保根目录 `bot.cpp` 可编译并处于最强版本。**」
-3. **拿 AI 写好的程序上场**：交付目录是 **`解压目录/workspace`**（注意推车护送的 `bot.cpp` 在 `workspace/` 根目录，不在 `submission/`）。在仓库根目录启动 `server.py` 或用下面命令行开打。
 
 ---
 
@@ -152,7 +134,7 @@ py -3 -m arena.public_match --game escort --bot "解压目录/workspace" --team0
 # EP1 原班三队（6 图轮换）
 py -3 -m arena.public_match --game escort --team0 astra,sol,stepfun,glm --team1 neon,carbon,kimi,deepseek --team2 fable,opus,qwen,minimax --map all --games 2 --seed 1
 
-# 打包不含正式选手源码的独立本地练习包
+# 打包不含正式选手源码的单游戏离线包
 py -3 -m arena.package --game escort --out output/escort-player-package.zip
 ```
 

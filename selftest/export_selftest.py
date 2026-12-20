@@ -11,7 +11,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech')
 TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
-         'export_starters.py', 'export_selftest.py')
+         'export_selftest.py')
 
 
 def git(*args, data=None):
@@ -56,7 +56,6 @@ def export(revision, output):
         base = f'games/ai-{game}/'
         roots.append(base)
         required.add(base + 'workspace.zip')
-        required.add(base + 'play.zip')
         required.add(base + 'workspace/my-bot/' + ('squad.json' if game == 'dungeon' else 'bot.cpp'))
 
     files = {}

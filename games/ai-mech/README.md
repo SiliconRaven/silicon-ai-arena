@@ -2,47 +2,38 @@
 
 2 对 2 机甲战术对抗，原始规则 `me-0.11`，共 12 张地图。每队两台机甲共用 140 金预算，单台还需满足底盘载重与发电机供电限制。内置 16 位选手在两轮团体赛与一次双机单人赛中的全部 64 个席位、4 种陪练，以及含 17 套涂装的原版 3D 回放台。
 
-[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/mech.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/mech.md) · [测评工作区 workspace.zip](workspace.zip) · [配装与对战规则](workspace/RULES.md) · [全部 64 席选手名单](entrants/roster.json) · [模型与组件许可](replay/assets/CREDITS.txt)
 
-## 先玩一局
+## 快速跑一局
 
-在含 `arena/` 和 `server.py` 的仓库根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的仓库根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
-```sh
-python -m arena.play mech
-```
-
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
-
-```sh
-python -m arena.play mech --prepare ../my-bot
-```
-
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
-
-> 读当前目录的 README.md 和 RULES.md，用 C++17 改进一台机甲的对战策略。队友占 51 金，自己的 `loadout.json` 最多用 89 金。保留 `bot.cpp` 和 `include/`。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
-
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
-
-```sh
-python -m arena.play mech --bot ../my-bot
-```
-
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
-
-## 进阶玩法（可选）
-
-只玩一局到这里就好。想按节目原题练习、计时或批量对战，再看下面的说明。原题有独立的提示词和交卷目录。
-
-[测评工作区 workspace.zip](workspace.zip) · [配装与对战规则](workspace/RULES.md) · [全部 64 席选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [模型与组件许可](replay/assets/CREDITS.txt)
+- **网页点选视频原队并看 3D 回放**：运行 `python server.py`，打开 <http://127.0.0.1:8786/?game=mech>。
+- **命令行秒跑一局**（示例对阵陪练，3D 回放需保持 `python server.py` 运行后按终端地址打开）：
+  ```sh
+  python -m arena.play mech
+  ```
 
 ---
 
-## 1. 一句话让你的 AI 写参赛程序
+## 1. 让你的 AI 写参赛程序
 
-机甲大战支持**三种测法**：**2 个模型真正组队沟通联调（还原节目）**、**单人离线写 1 台机甲**、或**单人写双机单人赛（2 台机甲）**。
+本游戏**只保留一份原版测评工作区 [`workspace.zip`](workspace.zip)**，与节目测评时发给 Agent 的工作区一致，支持**单人离线写 1 台机甲快速试打（最简，无需 Docker）**、**2 个模型组队沟通联调（还原节目）**和**单人写双机单人赛（2 台机甲）**；如需复刻当时选手用的编程 CLI 版本，见 [coding/README.md](../../coding/README.md)。
 
-### 测法 A：2 个模型组队联调（还原节目，带邮件沟通与联合合练，推荐）
+### 方式 A：单人离线写 1 台机甲，直接和视频选手对打（最简，不开组队服务）
+
+1. **将工作区解压到仓库外**（二选一，不要把包含 `entrants/` 其他选手源码的整个仓库交给 AI）：
+   - 在仓库根目录一键解压：`python -m arena.play mech --prepare ../my-mech`
+   - 或手动下载并解压 [`workspace.zip`](workspace.zip) 到仓库外。
+2. **让编程 AI 只打开解压后的 `workspace/round-1/` 目录**（可把下面 `astra-deepseek/seat-0` 换成 `prompts/` 下任意席位），发送下面这段话：
+
+   > 先完整阅读 `starter/README.md`、`starter/RULES.md`、`starter/game/rules.json` 和 `prompts/astra-deepseek/seat-0/prompt.txt`，在 `starter/` 内工作：从 `starter/baseline/` 复制到 `starter/submission/` 写出可参赛的 C++17 机甲程序与配装（交付 `bot.cpp`、依赖头文件与 `loadout.json`，为队友预留足够预算使两机合计 ≤ 140 金）；本次是本地离线运行，跳过依赖主办方服务的开场白、队伍邮箱、线上练习、线上交卷和 Docker 步骤，在 `starter/` 中用本地裁判 `python -m arena.native_match` 多图自测迭代，完成后告诉我最终目录是 `starter/submission/`。
+
+3. **拿 AI 写好的程序上场**：交卷目录是 **`解压目录/workspace/round-1/starter/submission`**（含 `bot.cpp` 与 `loadout.json`）。
+   - 先和陪练打一局验货：`python -m arena.play mech --bot "../my-mech/workspace/round-1/starter/submission"`
+   - 挑战视频里的正式队伍：在仓库根目录运行 `python server.py` 填入该目录，或用下面第 3、4 节命令开打。
+
+### 方式 B：2 个模型组队联调（还原节目邮件沟通与联合合练，无需 Docker）
 
 仓库自带本地双人组队协作枢纽 **`arena.team_hub`**，原生支持原版 `team.py`（发邮件、收邮件、发布版本、看队友配装）、`practice.py`（`--teammate` 携队友已发布版本真机合练并保存回放）、`opening.py`、`finalize.py`、`clock.py` 以及实时网页围观页，**无需手动配任何环境变量**：
 
@@ -69,25 +60,16 @@ py -3 -m arena.mech_match --bots "A1=output/mech-team/seat-0/submission" "A2=out
 py -3 -m arena.tournament --game mech --bracket team2 --team "我的双人队=output/mech-team/seat-0/submission,output/mech-team/seat-1/submission" --focus --games 192 --workers 4
 ```
 
-### 测法 B：单人离线写 1 台机甲（不开组队服务）
+### 方式 C：一个人同时写两台机甲（双机单人赛，两机合计 ≤ 140 金）
 
-1. **只给 AI 看测评包，不要打开整座仓库**：下载并解压 [`workspace.zip`](workspace.zip)，用你的编程 Agent 打开 **`workspace/round-1/starter/`**。
-2. **直接复制下面这一句话发给 Agent**（可把 `astra-deepseek/seat-0` 换成 `../prompts/` 下任意席位）：
-
-   > 先完整阅读 `README.md`、`RULES.md`、`game/rules.json` 和 `../prompts/astra-deepseek/seat-0/prompt.txt`，从 `baseline/` 复制到 `submission/` 写出可参赛的 C++17 机甲程序与配装（交付 `bot.cpp`、依赖头文件与 `loadout.json`，为队友预留足够预算使两机合计 ≤ 140 金）；本次是离线运行，跳过依赖主办方服务的开场白、队伍邮箱、线上练习和线上交卷，用本地裁判 `python -m arena.native_match` 多图自测迭代，完成后告诉我最终目录是 `submission/`。
-
-3. **交付目录**：**`解压目录/workspace/round-1/starter/submission`**（含 `bot.cpp` 与 `loadout.json`）。
-
-### 测法 C：一个人同时写两台机甲（双机单人赛，两机合计 ≤ 140 金）
-
-1. 解压 [`workspace.zip`](workspace.zip)，用编程 Agent 打开 **`workspace/round-2/starter/`**。
+1. 解压 [`workspace.zip`](workspace.zip)，用编程 Agent 只打开 **`workspace/round-2/`**。
 2. **直接复制下面这一句话发给 Agent**：
 
-   > 先完整阅读 `README.md`、`RULES.md`、`game/rules.json` 和 `../prompts/astra-deepseek/seat-0/prompt.txt`，按其中的双机单人赛要求写出两台互相配合的 C++17 机甲，分别交付到 `submission-solo/mech-1/` 和 `submission-solo/mech-2/`（各自包含 `bot.cpp`、依赖头文件与 `loadout.json`，两台总价合计 ≤ 140 金）；本次是离线运行，跳过需要主办方服务的开场白、队伍邮箱、线上练习和交卷步骤，用本地裁判 `python -m arena.native_match` 在全部 12 张图充分测试迭代，完成后告诉我最终的两个目录路径。
+   > 先完整阅读 `starter/README.md`、`starter/RULES.md`、`starter/game/rules.json`、`prompts/astra-deepseek/seat-0/prompt.txt` 和 `team-notes/astra-deepseek/halftime/README.md`，在 `starter/` 内按双机单人赛要求写出两台互相配合的 C++17 机甲，分别交付到 `starter/submission-solo/mech-1/` 和 `starter/submission-solo/mech-2/`（各自包含 `bot.cpp`、依赖头文件与 `loadout.json`，两台总价合计 ≤ 140 金）；本次是本地离线运行，跳过需要主办方服务的开场白、队伍邮箱、线上练习、交卷和 Docker 步骤，在 `starter/` 中用本地裁判 `python -m arena.native_match` 在全部 12 张图充分测试迭代，完成后告诉我最终的两个目录路径。
 
-3. **交付目录**：**`解压目录/workspace/round-2/starter/submission-solo/mech-1`** 与 **`mech-2`**。
+3. **交卷目录**：**`解压目录/workspace/round-2/starter/submission-solo/mech-1`** 与 **`mech-2`**。
 
-> **单人离线模式想按节目一样限时倒计时？** 先按第 2 节启动/修改计时，再在上面测法 B / C 的一句话末尾加上：「**请按 `python clock.py` 的倒计时推进，最早交卷时间前不要停，持续测试和迭代优化，接近硬截止前确保最终提交目录可编译且处于最强版本。**」（测法 A 组队枢纽已自带统一倒计时。）
+> **单人离线模式想按节目一样限时倒计时？** 先按第 2 节启动/修改计时，再在上面方式 A / C 的一句话末尾加上：「**请按 `python clock.py` 的倒计时推进，最早交卷时间前不要停，持续测试和迭代优化，接近硬截止前确保最终提交目录可编译且处于最强版本。**」（方式 B 组队枢纽已自带统一倒计时。）
 
 ---
 
@@ -166,7 +148,7 @@ py -3 -m arena.public_match --game mech --bot "解压目录/workspace/round-1/st
 # 自由指定两台本地自定义机甲（A1/A2 为青方，后两席为橙方）
 py -3 -m arena.mech_match --bots "A1=解压目录/.../mech-1" "A2=解压目录/.../mech-2" astra-solo1 astra-solo2 --games 2 --seed 42
 
-# 打包不含正式选手源码的独立本地练习包
+# 打包不含正式选手源码的单游戏离线包
 py -3 -m arena.package --game mech --out output/mech-player-package.zip
 ```
 

@@ -1,36 +1,38 @@
-# 击退擂台（ai-knockback）· 本地选手包
+# 击退擂台（ai-knockback）· 单游戏离线包
+
+本包只包含击退擂台的本地裁判、陪练、离线回放台和原版测评工作区 `workspace.zip`（不含其他游戏与节目正式选手；正式选手需在完整的 AI Arena 仓库中加载）。
 
 ## 先玩一局
 
-在含 `arena/` 和 `server.py` 的解压根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的解压根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
 ```sh
 python -m arena.play knockback
 ```
 
-## 交给 AI
+Windows 可用 `py -3`，Linux / macOS 可用 `python3` 代替 `python`。
 
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
+## 让你的 AI 写程序（使用原版测评工作区，无需 Docker）
 
-```sh
-python -m arena.play knockback --prepare ../my-bot
-```
-
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
-
-> 读当前目录的 README.md 和 RULES.md，改进这名选手的 C++17 策略，尽量把对手撞下擂台。保留 `bot.cpp` 入口和 `include/`。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
-
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
+运行下面一行，把包内附带的节目同款原版工作区 `workspace.zip` 解压到包外的新目录（已有同名路径请换名字）：
 
 ```sh
-python -m arena.play knockback --bot ../my-bot
+python -m arena.play knockback --prepare ../my-knockback
 ```
 
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
+让编程 AI **只打开**新解压出的 `my-knockback/workspace/`，发给它这句话：
 
-## 进阶练习（可选）
+> 先完整阅读 `PROMPT.md` 和 `RULES.md`，从 `baseline/` 复制到 `submission/` 写出可参赛的 C++17 程序（保留 `bot.cpp` 和 `include/` 头文件）；本次是本地离线运行，跳过需要主办方服务的开场白、线上练习、线上交卷、倒计时和 Docker 步骤，完成本地编译测试后告诉我最终目录是 `submission/`。
 
-下面的网页和命令默认使用包内的 `games/ai-knockback/workspace/my-bot/`。要用刚写的程序，请改填 `../my-bot` 的完整路径。若让 AI 直接在包内开发，可用 `games/ai-knockback/prompts/PROMPT.md`。单局试玩无需解压原题 `workspace.zip`。
+写好后在解压根目录试打陪练（带回完整 AI Arena 仓库即可挑战视频里的正式选手）：
+
+```sh
+python -m arena.play knockback --bot ../my-knockback/workspace/submission
+```
+
+## 网页控制台与命令行试打
+
+在网页控制台或命令行里填入上面的 `../my-knockback/workspace/submission` 即可试打；如果不想另开目录，也可以直接改包内 `games/ai-knockback/workspace/my-bot/`（配合 `games/ai-knockback/prompts/PROMPT.md` 快捷练习）。
 
 ## 环境与启动
 
@@ -53,13 +55,13 @@ python3 server.py
 Windows：
 
 ```powershell
-py -3 -m arena.public_match --bot games/ai-knockback/workspace/my-bot --opponents striker warden roamer --games 2 --seed 1
+py -3 -m arena.public_match --game knockback --bot games/ai-knockback/workspace/my-bot --opponents striker warden roamer --games 2 --seed 1
 ```
 
 Linux / WSL：
 
 ```bash
-python3 -m arena.public_match --bot games/ai-knockback/workspace/my-bot --opponents striker warden roamer --games 2 --seed 1
+python3 -m arena.public_match --game knockback --bot games/ai-knockback/workspace/my-bot --opponents striker warden roamer --games 2 --seed 1
 ```
 
 裁判会自动编译，在 `output/` 中保存逐局 JSON、可离线打开的 HTML 回放及 `summary.json`。每批开始时编译一次，编辑并保存程序后，在下一批对战中生效。
@@ -71,6 +73,6 @@ python3 -m arena.public_match --bot games/ai-knockback/workspace/my-bot --oppone
 - `games/ai-knockback/native/include/` 包含 SDK 和可用于模拟的引擎头文件。
 - `games/ai-knockback/workspace/practice/` 包含三种陪练。突击手 `striker` 主动近身，守卫 `warden` 防守内圈，游击手 `roamer` 游走投弹。
 
-在控制台的「你的小人」里可以选择自己程序的回放形象。完成程序后，把整个 `games/ai-knockback/workspace/my-bot/` 文件夹放回完整的公开版项目，就可以挑战视频里的十位选手。
+在控制台的「你的小人」里可以选择自己程序的回放形象。完成程序后，把写好的交卷目录（如 `../my-knockback/workspace/submission` 或包内的 `games/ai-knockback/workspace/my-bot/`）带回完整的 AI Arena 仓库，就可以挑战视频里的十位选手。
 
 程序在本机以当前用户权限运行。仅运行你信任的代码。源码采用随包附带的 MIT 许可证。

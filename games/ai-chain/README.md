@@ -2,52 +2,36 @@
 
 2–4 名选手在八张浮岛地图上混战，甩球、收链、控重心，把对手打落悬崖或压墙秒杀。程序每秒决策 20 次，一局最多 45 秒。内置 EP1 下半场 16 位正式赛选手、番外上下半场的 25 份参赛程序和 4 种陪练，附带 3D 回放台。
 
-[返回主页](../../README.md) · [复算 58,240 局正式成绩](../../REPRODUCE.md#复算链球正式榜) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/chain.md)
+[返回主页](../../README.md) · [复算 58,240 局正式成绩](../../REPRODUCE.md#复算链球正式榜) · [正式比分](../../results/chain.md) · [测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [正式选手](entrants/roster.json) · [番外选手](entrants-extra/roster.json) · [回放与许可](assets/CREDITS.md)
 
-## 先玩一局
+## 快速跑一局
 
-在含 `arena/` 和 `server.py` 的仓库根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+在含 `arena/` 和 `server.py` 的仓库根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
-```sh
-python -m arena.play chain
-```
-
-想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
-
-```sh
-python -m arena.play chain --prepare ../my-bot
-```
-
-让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
-
-> 读当前目录的 README.md 和 RULES.md，给 `bot.cpp` 写一套 C++17 甩球和收链策略，尽量把对手打下浮岛。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
-
-代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
-
-```sh
-python -m arena.play chain --bot ../my-bot
-```
-
-Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
-
-## 进阶玩法（可选）
-
-只玩一局到这里就好。想按节目原题练习、计时或批量对战，再看下面的说明。原题有独立的提示词和交卷目录。
-
-[测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [正式选手](entrants/roster.json) · [番外选手](entrants-extra/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [回放与许可](assets/CREDITS.md)
+- **网页点选视频选手并看 3D 回放**：运行 `python server.py`，打开 <http://127.0.0.1:8786/?game=chain>。
+- **命令行秒跑一局**（示例对阵陪练，3D 回放需保持 `python server.py` 运行后按终端地址打开）：
+  ```sh
+  python -m arena.play chain
+  ```
 
 ---
 
-## 1. 一句话让你的 AI 写参赛程序
+## 1. 让你的 AI 写参赛程序
 
-1. **只给 AI 看测评包，不要打开整座仓库**：下载并解压本目录的 [`workspace.zip`](workspace.zip)，用你的编程 Agent 打开解压后的 **`workspace/`** 文件夹（避免 AI 看到 `entrants/` 里其他选手源码）。
+本游戏**只保留一份原版测评工作区 [`workspace.zip`](workspace.zip)**，与节目测评时发给 Agent 的工作区一致。本地让 AI 写程序并和视频选手对打**无需 Docker**；如需还原节目倒计时或跑万局循环赛，再按需看下面的第 2、3 节；如需复刻当时选手用的编程 CLI 版本，见 [coding/README.md](../../coding/README.md)。
+
+1. **将工作区解压到仓库外**（二选一，不要把包含 `entrants/` 其他选手源码的整个仓库交给 AI）：
+   - 在仓库根目录一键解压：`python -m arena.play chain --prepare ../my-chain`
+   - 或手动下载并解压 [`workspace.zip`](workspace.zip) 到仓库外。
    - *注：包内原版 `bin/bot_sparring` 是 Linux 可执行文件；Windows 用户如果让 AI 本地自测，可直接提示它用 `g++` 编译 `native/referee.cpp` 或等写完后到本仓库控制台试打。*
-2. **直接复制下面这一句话发给 Agent**：
+2. **让编程 AI 只打开解压后的 `workspace/` 目录，发送下面这段话**：
 
-   > 先完整阅读 `PROMPT.md` 和 `RULES.md`，从 `starter/bot.cpp` 起步写出可参赛的 C++17 程序并交付到 `submission/bot.cpp`（连同用到的头文件）；本次是离线运行，跳过依赖主办方服务的开场白、通信和交卷步骤，但请完成本地编译和 8 张地图的测试验证，完成后告诉我最终目录是 `submission/`。
+   > 先完整阅读 `PROMPT.md` 和 `RULES.md`，从 `starter/bot.cpp` 起步写出可参赛的 C++17 程序并交付到 `submission/bot.cpp`（连同用到的头文件）；本次是本地离线运行，跳过依赖主办方服务的开场白、通信、线上交卷和 Docker 步骤，但请完成本地编译和 8 张地图的测试验证，完成后告诉我最终目录是 `submission/`。
 
    - **想按节目一样限时倒计时？** 先按第 2 节确认/修改 `clock.py` 时长，再把上面那句话末尾改成：「**请按 `python clock.py` 的倒计时推进，在最早交卷时间前不要停，持续在 8 张地图上测试和迭代优化，接近硬截止前确保 `submission/bot.cpp` 可编译并处于最强版本。**」
-3. **拿 AI 写好的程序上场**：交付目录是 **`解压目录/workspace/submission`**（内含 `bot.cpp`）。在仓库根目录启动 `server.py` 或用下面命令行开打。
+3. **拿 AI 写好的程序上场**：交卷目录是 **`解压目录/workspace/submission`**（内含 `bot.cpp`）。
+   - 先和陪练打一局验货：`python -m arena.play chain --bot "../my-chain/workspace/submission"`
+   - 挑战视频里的正式选手：在仓库根目录运行 `python server.py` 填入该目录，或用下面第 3、4 节命令开打。
 
 ---
 
@@ -149,7 +133,7 @@ py -3 -m arena.public_match --game chain --opponents astra sol neon opus --map v
 # 番外选手对第一期选手
 py -3 -m arena.public_match --game chain --opponents sol61-extra2 deepseek1214-extra2 astra sol --map volcano_crater --games 1 --seed 42
 
-# 打包独立选手包（仅含陪练）或观众版（含 16 位正式选手和番外选手）
+# 打包单游戏离线包（仅含陪练）或观众版（含 16 位正式选手和番外选手）
 py -3 -m arena.package --game chain --out output/chain-player-package.zip
 py -3 -m arena.package --game chain --with-entrants --out output/chain-audience.zip
 ```
