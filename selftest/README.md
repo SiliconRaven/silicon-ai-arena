@@ -55,6 +55,8 @@ docker build -t ai-arena-selftest:707a004 .
 
 完整包附带[各轮 Token 用量与 API 折合费用](../results/effort.md)和公开汇总数据。在解压后的根目录运行 `python selftest/render_effort.py`，可离线核对表格，无需模型账号。
 
+[评测与分析](../analysis/README.md)也随完整包提供。在根目录执行 `python -m analysis`，核对正式榜、用量和量化报告。这里只读取归档数据，不执行选手代码。
+
 仅用于已复核可公开的提交。安装 Git 和 Python 3.10+ 后，在 **Git 仓库根目录** 运行（Linux、macOS 可用 `python3`）。
 
 ```sh

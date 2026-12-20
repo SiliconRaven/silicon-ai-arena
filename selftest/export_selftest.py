@@ -12,6 +12,10 @@ ROOT = Path(__file__).resolve().parents[1]
 GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech')
 TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
          'export_selftest.py', 'render_effort.py')
+# Only the reviewed reports, their offline checks and anonymous inputs belong in the public ZIP.
+ANALYSIS = ('README.md', 'METHODOLOGY.md', 'STABILITY.md', 'FAILURES.md', 'FAULTS.md', 'REVISIONS.md',
+            '__init__.py', '__main__.py', 'stability.py', 'sensitivity.csv', 'faults.py',
+            'revisions.py', 'revisions.json')
 
 
 def git(*args, data=None):
@@ -27,6 +31,7 @@ def export(revision, output):
     commit = git('rev-parse', '--verify', '--end-of-options', revision + '^{commit}').decode().strip()
     required = {'LICENSE', 'README.md', 'arena/tournament.py', 'games/ai-mech/workspace/my-bot/loadout.json'}
     required.update('selftest/' + name for name in TOOLS)
+    required.update('analysis/' + name for name in ANALYSIS)
     required.update({'AGENTS.md', 'CHALLENGE.md', 'REPRODUCE.md', 'arena/verify_chain.py', 'results/README.md',
                      'arena/verify_results.py', 'arena/play.py', 'arena/coding.py', 'coding/README.md',
                      'coding/VERSIONS.md', 'coding/LEGACY_LIMITS.md', 'coding/MODERN_LIMITS.md',

@@ -4,6 +4,8 @@
 
 我的 [B 站空间](https://space.bilibili.com/3691002512541717)
 
+**想知道榜单能说明什么？** [评测与分析](analysis/README.md)介绍七款游戏如何计分，检查去掉一张地图或一个对手参与的对局会不会改变排名，并用历史练习、交卷代码和逐局记录分析 Agent 的失误。在线阅读即可。
+
 ## 先选一条路线
 
 | 路线 | 你想做什么 | 入口 | 需要什么 |
@@ -131,6 +133,7 @@ python3 server.py
 - [REPRODUCE.md](REPRODUCE.md)：查榜、离线复算 7 款游戏正式成绩、重跑链球历史局与单局命令
 - [CHALLENGE.md](CHALLENGE.md)：限时倒计时、多模型组队枢纽（`team_hub`）与万局循环赛（`tournament`）
 - [results/](results/README.md)：七款游戏正式成绩、逐局 `.jsonl.gz` 数据与统计口径（元素反应乱斗仅收录成绩档案）
+- [analysis/](analysis/README.md) 收录评测方法、排名稳定性、程序故障和编程过程案例，可离线核对量化结果。
 - [coding/](coding/README.md)：按轮次查选手历史编程工具、模型版本与 Docker 构建配方（含 [豆包版本记录](selftest/SEED_EVOLVING.md)）
 - [selftest/](selftest/README.md)：可选的 Docker 隔离陪练与公开自测包导出
 - `games/ai-dungeon/`：机器人小队（首期三兵种裁判、Python 交卷、测评工作区与离线回放）

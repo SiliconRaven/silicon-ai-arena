@@ -2,6 +2,8 @@
 
 **[各选手的 Token 用量与 API 折合费用](effort.md)** · [下载汇总数据](effort.json)
 
+读榜时可以对照[评测方法](../analysis/METHODOLOGY.md)、[地图和对手敏感性](../analysis/STABILITY.md)以及[失败案例](../analysis/FAILURES.md)。这些分析沿用原计分规则，不改变正式排名。
+
 费用按写程序的轮次计算，沿用各期制作时的价格和缓存规则。程序打了多少局不会改变这笔费用。不同订阅的实付金额可能相差很大。
 
 [返回项目首页](../README.md) · [本地试玩与对打](../README.md#自己玩让-ai-写程序和视频选手对打) · [限时与组队进阶](../CHALLENGE.md) · [编程 Agent 版本](../coding/README.md) · [豆包 Seed Evolving 开题日期与版本记录](../selftest/SEED_EVOLVING.md)
