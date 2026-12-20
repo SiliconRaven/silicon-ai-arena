@@ -1,6 +1,6 @@
 # 推车护送 · 赛中故障
 
-[分析首页](../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/escort.md) · [本游戏数据](data/) · [字段说明](../DATA_SCHEMA.md)
+[分析首页](../../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../../results/escort.md) · [本游戏数据](data/) · [字段说明](../../DATA_SCHEMA.md)
 
 ## 信号与回放译文
 
@@ -33,16 +33,16 @@
 |stepfun|7814/7814|3|0|
 |glm|7292/8331|4|0|
 
-[赛中数据](data/faults.json)中 `match_signal` 按场次列出两种状态的变化数和偷电译文数，`player_totals` 记录每席的信号、友军击杀、自杀和死亡数。[正式账本](../../results/ledgers/escort/matches.jsonl.gz)可核对席位、死亡数与队伍成绩。回放译文只在内部存档中核验，公开材料无法独立重提取。
+[赛中数据](data/faults.json)中 `match_signal` 按场次列出两种状态的变化数和偷电译文数，`player_totals` 记录每席的信号、友军击杀、自杀和死亡数。[正式账本](../../../results/ledgers/escort/matches.jsonl.gz)可核对席位、死亡数与队伍成绩。回放译文只在内部存档中核验，公开材料无法独立重提取。
 
 ## 译码与源码
 
 文中标为**内部核查**的操作和计时来自历史存档。公开文件可以核对源码、规则和逐局成绩，无法还原私人操作记录。
 
-[Qwen 的两段编程记录](../../coding/records/escort.json)对应 Qoder 的 `match-1-t2-3-qwen-4-max` 和 `match-1-t2-cont-3-qwen-4-max`。**内部核查**发现，第一段中 Agent 读取规则，两次写入包含状态编码和回放译文的源码，之后还调用了练习工具。两段存档中的 bot.cpp 与公开版逐字节一致。未核实它是否检查过译文。
+[Qwen 的两段编程记录](../../../coding/records/escort.json)对应 Qoder 的 `match-1-t2-3-qwen-4-max` 和 `match-1-t2-cont-3-qwen-4-max`。**内部核查**发现，第一段中 Agent 读取规则，两次写入包含状态编码和回放译文的源码，之后还调用了练习工具。两段存档中的 bot.cpp 与公开版逐字节一致。未核实它是否检查过译文。
 
-[发送代码](../../games/ai-escort/entrants/qwen/bot.cpp#L786-L791)把本车被偷电编码为 1，喘息或生命值不超过 30 编码为 3。[publish](../../games/ai-escort/entrants/qwen/bot.cpp#L407-L423)把状态写入第 22、23 位（从 0 开始）。[回放规则](../../games/ai-escort/workspace/RULES.md#L136)先看完整数值能否精确匹配，再按源码顺序匹配掩码。[偷电译文](../../games/ai-escort/entrants/qwen/bot.cpp#L17-L23)只检查第 22 位，排在状态 3 译文之前。因此二进制 `11` 也能匹配 `01` 的警报。更靠前的电池、充电桩和目标条目也可能先匹配。
+[发送代码](../../../games/ai-escort/entrants/qwen/bot.cpp#L786-L791)把本车被偷电编码为 1，喘息或生命值不超过 30 编码为 3。[publish](../../../games/ai-escort/entrants/qwen/bot.cpp#L407-L423)把状态写入第 22、23 位（从 0 开始）。[回放规则](../../../games/ai-escort/workspace/RULES.md#L136)先看完整数值能否精确匹配，再按源码顺序匹配掩码。[偷电译文](../../../games/ai-escort/entrants/qwen/bot.cpp#L17-L23)只检查第 22 位，排在状态 3 译文之前。因此二进制 `11` 也能匹配 `01` 的警报。更靠前的电池、充电桩和目标条目也可能先匹配。
 
-**内部核查**在[正式局 M01](../../results/ledgers/escort/matches.jsonl.gz)中按冻结阵容定位 Qwen（Claude 队，席位 2）。回放第 544 tick 的消息值为 14393924，右移 22 位得 3，译文却提示偷电。该席本局有 15 条状态 3 的信号记录，其中 12 条译为偷电。这里统计的是消息变化记录，不能当作 12 次独立事件。该队本局第二，获 15 分。
+**内部核查**在[正式局 M01](../../../results/ledgers/escort/matches.jsonl.gz)中按冻结阵容定位 Qwen（Claude 队，席位 2）。回放第 544 tick 的消息值为 14393924，右移 22 位得 3，译文却提示偷电。该席本局有 15 条状态 3 的信号记录，其中 12 条译为偷电。这里统计的是消息变化记录，不能当作 12 次独立事件。该队本局第二，获 15 分。
 
 **证据与测试。** 这是可从源码验证的译码错误。不能据此推断队友收到错误数字、采取错误行动或因此失分。对四种状态分别组合低位字段，按规则匹配译文。若约定优先显示紧急状态，应把状态条目放在普通条目前，并同时检查两位（掩码 12582912）。单改掩码仍可能被低位条目抢先匹配。

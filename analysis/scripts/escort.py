@@ -191,7 +191,7 @@ def fault_section() -> str:
         "",
         "[赛中数据](data/faults.json)中 `match_signal` 按场次列出两种状态的变化数和偷电译文数，"
         "`player_totals` 记录每席的信号、友军击杀、自杀和死亡数。"
-        "[正式账本](../../results/ledgers/escort/matches.jsonl.gz)可核对席位、死亡数与队伍成绩。"
+        "[正式账本](../../../results/ledgers/escort/matches.jsonl.gz)可核对席位、死亡数与队伍成绩。"
         "回放译文只在内部存档中核验，公开材料无法独立重提取。",
     ]
     return "\n".join(lines)
@@ -239,7 +239,7 @@ def practice_section() -> str:
         lines.append(f"|{name}|{' + '.join(changes)}|{pool}|v{p['final_version']}|")
     lines += [
         "",
-        "12 席选定内容均与冻结程序及[编程记录](../../coding/records/escort.json)一致。"
+        "12 席选定内容均与冻结程序及[编程记录](../../../coding/records/escort.json)一致。"
         "Sol 选定 v5，与最后发布的 v8 相同。Step v8 恢复了 v6 的内容。"
         "只按版本号判断是否回退会遗漏这两处重复。",
         "",

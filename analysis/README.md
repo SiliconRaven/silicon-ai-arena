@@ -8,13 +8,13 @@
 
 | 游戏 | 写程序时 | 比赛运行时 | 赛后分析 | 原榜 | 脱敏数据 |
 |---|---|---|---|---|---|
-| 链球大战 | [代码迭代与练习](chain/PRACTICE.md) | [赛中故障](chain/FAULTS.md) | [赛程与成绩](chain/RESULTS.md) | [比分](../results/chain.md) | [数据目录](chain/data/) |
-| 元素反应乱斗 | [代码迭代与练习](element/PRACTICE.md) | [赛中故障](element/FAULTS.md) | [赛程与成绩](element/RESULTS.md) | [比分](../results/element.md) | [数据目录](element/data/) |
-| 机甲大战 | [代码迭代与练习](mech/PRACTICE.md) | [赛中故障](mech/FAULTS.md) | [赛程与成绩](mech/RESULTS.md) | [比分](../results/mech.md) | [数据目录](mech/data/) |
-| 击退擂台 | [代码迭代与练习](knockback/PRACTICE.md) | [赛中故障](knockback/FAULTS.md) | [赛程与成绩](knockback/RESULTS.md) | [比分](../results/knockback.md) | [数据目录](knockback/data/) |
-| 推车护送 | [代码迭代与练习](escort/PRACTICE.md) | [赛中故障](escort/FAULTS.md) | [赛程与成绩](escort/RESULTS.md) | [比分](../results/escort.md) | [数据目录](escort/data/) |
-| 机器人小队 | [代码迭代与练习](dungeon/PRACTICE.md) | [赛中故障](dungeon/FAULTS.md) | [赛程与成绩](dungeon/RESULTS.md) | [比分](../results/dungeon.md) | [数据目录](dungeon/data/) |
-| 全明星大乱斗 | [代码迭代与练习](smash/PRACTICE.md) | [赛中故障](smash/FAULTS.md) | [赛程与成绩](smash/RESULTS.md) | [比分](../results/smash.md) | [数据目录](smash/data/) |
+| 链球大战 | [代码迭代与练习](game/chain/PRACTICE.md) | [赛中故障](game/chain/FAULTS.md) | [赛程与成绩](game/chain/RESULTS.md) | [比分](../results/chain.md) | [数据目录](game/chain/data/) |
+| 元素反应乱斗 | [代码迭代与练习](game/element/PRACTICE.md) | [赛中故障](game/element/FAULTS.md) | [赛程与成绩](game/element/RESULTS.md) | [比分](../results/element.md) | [数据目录](game/element/data/) |
+| 机甲大战 | [代码迭代与练习](game/mech/PRACTICE.md) | [赛中故障](game/mech/FAULTS.md) | [赛程与成绩](game/mech/RESULTS.md) | [比分](../results/mech.md) | [数据目录](game/mech/data/) |
+| 击退擂台 | [代码迭代与练习](game/knockback/PRACTICE.md) | [赛中故障](game/knockback/FAULTS.md) | [赛程与成绩](game/knockback/RESULTS.md) | [比分](../results/knockback.md) | [数据目录](game/knockback/data/) |
+| 推车护送 | [代码迭代与练习](game/escort/PRACTICE.md) | [赛中故障](game/escort/FAULTS.md) | [赛程与成绩](game/escort/RESULTS.md) | [比分](../results/escort.md) | [数据目录](game/escort/data/) |
+| 机器人小队 | [代码迭代与练习](game/dungeon/PRACTICE.md) | [赛中故障](game/dungeon/FAULTS.md) | [赛程与成绩](game/dungeon/RESULTS.md) | [比分](../results/dungeon.md) | [数据目录](game/dungeon/data/) |
+| 全明星大乱斗 | [代码迭代与练习](game/smash/PRACTICE.md) | [赛中故障](game/smash/FAULTS.md) | [赛程与成绩](game/smash/RESULTS.md) | [比分](../results/smash.md) | [数据目录](game/smash/data/) |
 
 ## 改代码有多少次提分？
 
@@ -24,11 +24,11 @@
 
 | 游戏 | 有对照的任务 | 改版数 | 改版升 / 平 / 降 | 改版等权分差 | 任务升 / 平 / 降 | 任务等权分差 |
 |---|---:|---:|---:|---:|---:|---:|
-| [链球大战](chain/PRACTICE.md) | 28 / 57 | 213 | 121 / 11 / 81 | +0.0627 | 21 / 0 / 7 | +0.0644 |
-| [元素反应乱斗](element/PRACTICE.md) | 24 / 24 | 189 | 101 / 21 / 67 | +5.7371 | 19 / 0 / 5 | +8.2564 |
-| [机甲大战](mech/PRACTICE.md) | 25 / 32 | 100 | 44 / 28 / 28 | +1.0809 | 17 / 2 / 6 | +1.1437 |
-| [机甲中装备未变](mech/PRACTICE.md) | 22 / 32 | 82 | 33 / 26 / 23 | +0.9590 | 13 / 3 / 6 | +0.8013 |
-| [击退擂台](knockback/PRACTICE.md) | 12 / 20 | 73 | 35 / 11 / 27 | +1.3238 | 8 / 0 / 4 | +2.1899 |
+| [链球大战](game/chain/PRACTICE.md) | 28 / 57 | 213 | 121 / 11 / 81 | +0.0627 | 21 / 0 / 7 | +0.0644 |
+| [元素反应乱斗](game/element/PRACTICE.md) | 24 / 24 | 189 | 101 / 21 / 67 | +5.7371 | 19 / 0 / 5 | +8.2564 |
+| [机甲大战](game/mech/PRACTICE.md) | 25 / 32 | 100 | 44 / 28 / 28 | +1.0809 | 17 / 2 / 6 | +1.1437 |
+| [机甲中装备未变](game/mech/PRACTICE.md) | 22 / 32 | 82 | 33 / 26 / 23 | +0.9590 | 13 / 3 / 6 | +0.8013 |
+| [击退擂台](game/knockback/PRACTICE.md) | 12 / 20 | 73 | 35 / 11 / 27 | +1.3238 | 8 / 0 / 4 | +2.1899 |
 
 <!-- /practice-summary -->
 
@@ -50,17 +50,17 @@
 
 **先确认自己的源文件有变化，再找两版都打过的相同开局。** 同一张地图、相同随机种子、相同座位和出生安排、相同队伍分配是基本条件。还要核对其他席位的程序指纹（用来确认对手和队友用的是同一版程序），以及存档里的引擎、规则和时间限制。对手名字相同但换了程序，这一对就不计入表格。
 
-- **链球大战、元素反应乱斗**　在同一次编程启动内比较相邻两次成功练习，跳过无结果的请求。两批里的每一局都要配得上。链球番外上半场有 62 次改版缺对手程序指纹，单列在[链球练习明细](chain/PRACTICE.md)中。元素另有 5 次 Helium 增补，单列在[元素练习明细](element/PRACTICE.md)中。
+- **链球大战、元素反应乱斗**　在同一次编程启动内比较相邻两次成功练习，跳过无结果的请求。两批里的每一局都要配得上。链球番外上半场有 62 次改版缺对手程序指纹，单列在[链球练习明细](game/chain/PRACTICE.md)中。元素另有 5 次 Helium 增补，单列在[元素练习明细](game/element/PRACTICE.md)中。
 - **机甲大战、击退擂台**　按版本首次练习的时间排序，比较相邻的不同版本。仅取双方都测过的条件，要求其他席位的程序和装备相同、前一场已结束。每版在同一条件下只取首次，己方执行文件和装备均未变的场对剔除。例如两版各打 10 局，只有 3 局能配上，就只用那 3 对算这一次改版。
 - **机甲的两行有重叠。** 179 次有对照的改版里，有 79 次未检出源文件变化，未计入上表。改过源码的 100 次中，18 次也换了自己的装备。想看装备保持不变的结果，读其中的 82 次。这一行不能再加到 100 次上。
 
-[推车护送](escort/PRACTICE.md)的团队套测缺少逐局种子，[机器人小队](dungeon/PRACTICE.md)的多数版本缺固定对手和座次，[全明星大乱斗](smash/PRACTICE.md)缺首轮可核实交卷和连续版本。这三款保留能确认的练习、交卷和版本轨迹，不填入上表。
+[推车护送](game/escort/PRACTICE.md)的团队套测缺少逐局种子，[机器人小队](game/dungeon/PRACTICE.md)的多数版本缺固定对手和座次，[全明星大乱斗](game/smash/PRACTICE.md)缺首轮可核实交卷和连续版本。这三款保留能确认的练习、交卷和版本轨迹，不填入上表。
 
 选手会自行选择练习内容，相邻改版也可能共用中间版本。即使配对条件相同，程序内部随机性和运行负载仍可能改变结果。统计仅描述已留存的对照。
 
 ## 旧存档的重复记录怎么算
 
-[链球](chain/PRACTICE.md)与[元素](element/PRACTICE.md)分别列出早期样本和正式轮次的交集。[机器人小队](dungeon/PRACTICE.md)另找到 234 个版本、1,774 次练习出场。机甲、击退旧索引的 1,324 和 3,593 条引用按局号去重后分别为 1,116 和 1,736 局，已全部包含在本次复盘的 3,893 和 2,768 局中。交集根据本地存档核对。
+[链球](game/chain/PRACTICE.md)与[元素](game/element/PRACTICE.md)分别列出早期样本和正式轮次的交集。[机器人小队](game/dungeon/PRACTICE.md)另找到 234 个版本、1,774 次练习出场。机甲、击退旧索引的 1,324 和 3,593 条引用按局号去重后分别为 1,116 和 1,736 局，已全部包含在本次复盘的 3,893 和 2,768 局中。交集根据本地存档核对。
 
 ## 多赢 572 局，为什么还是第二？
 
@@ -93,4 +93,4 @@ python -m analysis
 
 正式赛去重后有 **335,728 局**，另有 44,736 局 Helium 补测。[编程用量](../results/effort.md)有 **176 份**按选手和轮次归并的记录。[编程工具统计](METHODOLOGY.md#编程期工具异常与续跑)按客户端启动计，包含续跑，覆盖五款游戏的 178 次启动。这些分母不能互换。
 
-正式成绩、换位和排名变化可以从公开逐局数据重算。历史练习、逐回合故障和工具结果使用脱敏后的数据，公开脚本可以核对覆盖、加总和报告，无法从头重做私有日志提取或验证人工归纳的案例。
+正式成绩、换位和排名变化可以从公开逐局数据重算。历史练习、逐回合故障和工具结果保留了公开选手代号和赛事编号，详见[脱敏范围](DATA_SCHEMA.md#脱敏范围)。公开脚本可以核对覆盖、加总和报告，无法从头重做私有日志提取或验证人工归纳的案例。

@@ -21,7 +21,7 @@ class ToolFailureTests(unittest.TestCase):
         self.assertIn(audit.render(self.rows, self.following),
                       (audit.HERE / "METHODOLOGY.md").read_text(encoding="utf-8"))
         for game in (*audit.GAMES, "dungeon", "smash"):
-            page = (audit.HERE / game / "PRACTICE.md").read_text(encoding="utf-8")
+            page = (audit.HERE / "game" / game / "PRACTICE.md").read_text(encoding="utf-8")
             self.assertIn(audit.game_section(game), page)
 
     def test_missing_or_duplicate(self):

@@ -24,7 +24,7 @@ class RevisionTests(unittest.TestCase):
             self.assertEqual([counts[key, i] for i in (1, 0, -1)], expected)
         self.assertEqual(counts["place", 1, -1], 6)
         self.assertEqual(counts["place", -1, 1], 4)
-        self.assertIn(revisions.report(self.data).strip(), (unified.HERE / "chain/PRACTICE.md").read_text(encoding="utf8"))
+        self.assertIn(revisions.report(self.data).strip(), (unified.HERE / "game" / "chain/PRACTICE.md").read_text(encoding="utf8"))
 
     def test_place_can_differ_from_rank_points(self):
         counts = revisions.summarize({

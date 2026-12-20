@@ -1,4 +1,4 @@
-"""Audit anonymized version and practice counts without running entrants."""
+"""Audit published version and practice counts without running entrants."""
 import argparse
 import json
 import subprocess
@@ -128,8 +128,8 @@ def practice_sections() -> dict[str, str]:
     rows = [
             "9 人共 133 个版本。按相邻版本的文件逐行比较，首次出现的版本不计增删。"
             "改动含配置和最终未选用的尝试，同一行反复修改会反复计数。"
-            "提取时核验了所有版本清单内的文件散列，9 份交卷均与[公开名单](../../games/ai-dungeon/entrants/roster.json)一致。", "",
-            "|选手|交卷 / 版本数|累计增 / 删行|服务 / 本地出场|第一 / 末位|时间线批 / 局|结束记录|[综合分](../../results/dungeon.md)|",
+            "提取时核验了所有版本清单内的文件散列，9 份交卷均与[公开名单](../../../games/ai-dungeon/entrants/roster.json)一致。", "",
+            "|选手|交卷 / 版本数|累计增 / 删行|服务 / 本地出场|第一 / 末位|时间线批 / 局|结束记录|[综合分](../../../results/dungeon.md)|",
             "|---|---:|---:|---:|---:|---:|---|---:|"]
     for k, t in teams.items():
         vs, bs = t["versions"], t["batches"]
@@ -168,10 +168,10 @@ def practice_sections() -> dict[str, str]:
     dungeon = "\n".join(rows)
     second = board["rounds"]["r2"]
     rows = [
-             "已查两轮用量、控制器的旧赛及正式赛交卷与赛程记录、历史文件索引中的开发工作区、Linux 运行存档及公开版。设备测试与演示历史无法对应到两轮选手，已排除。两轮各 11 席。[用量表](../../results/effort.md#全明星大乱斗)按第一轮 60 分钟、第二轮 40 分钟记录。"
+             "已查两轮用量、控制器的旧赛及正式赛交卷与赛程记录、历史文件索引中的开发工作区、Linux 运行存档及公开版。设备测试与演示历史无法对应到两轮选手，已排除。两轮各 11 席。[用量表](../../../results/effort.md#全明星大乱斗)按第一轮 60 分钟、第二轮 40 分钟记录。"
              "金额为 API 折合美元估值，≥ 表示下限。第一轮只找到用量与总行数，未找到能核实的交卷、练习或赛果。"
              "第二轮有最终交卷及结束状态，缺少连续的中间版本。", "",
-             "|选手|行数 1 → 2|净变化|分钟 1 → 2|美元 1 → 2|第二轮结束记录|[第二轮名次](../../results/smash.md)|",
+             "|选手|行数 1 → 2|净变化|分钟 1 → 2|美元 1 → 2|第二轮结束记录|[第二轮名次](../../../results/smash.md)|",
              "|---|---:|---:|---:|---:|---|---:|"]
     for row in second["standings"]:
         k = row["player"]

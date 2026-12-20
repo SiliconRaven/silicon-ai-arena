@@ -9,7 +9,7 @@ class PracticeModernTests(unittest.TestCase):
     def test_public_archive(self):
         sections = pm.sections()
         for slug in ("chain", "element"):
-            page = (unified.HERE / slug / "PRACTICE.md").read_text(encoding="utf8")
+            page = (unified.HERE / "game" / slug / "PRACTICE.md").read_text(encoding="utf8")
             self.assertIn(sections[unified.GAMES[slug]].strip(), page)
         report = "\n".join(sections.values())
         for expected in ("811/174 | 637/599", "1220/673 | 547/542",

@@ -1,4 +1,4 @@
-"""Audit Chain Arena public outcomes against anonymized timeout aggregates."""
+"""Audit Chain Arena public outcomes against published timeout aggregates."""
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 
@@ -162,7 +162,7 @@ def render():
 |---|---|---:|---:|---:|---:|---:|""", *people, f"""
 ## 证据范围
 
-- 提取时逐局比对[公开账本](../../results/chain.md)的所有字段，将原始事件按座位计数。类型和分箱来自七榜全部原始赛果。另核对其中 {totals['verified_replay_count']} 局保存的异常回放，种子与结算事件一致。回放样本仅覆盖第一期和跨届挑战。
+- 提取时逐局比对[公开账本](../../../results/chain.md)的所有字段，将原始事件按座位计数。类型和分箱来自七榜全部原始赛果。另核对其中 {totals['verified_replay_count']} 局保存的异常回放，种子与结算事件一致。回放样本仅覆盖第一期和跨届挑战。
 - 公开账本能复算异常次数、席位、地图和胜负。[脱敏汇总](data/faults.json)保留类型、回合和耗时分箱及回放核对数。公开文件只能检查分箱合计与账本的一致性，无法独立复核原始事件、回放、计时精度或源码根因。
 """])
 

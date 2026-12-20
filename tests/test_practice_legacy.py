@@ -12,7 +12,7 @@ class PracticeLegacyTests(unittest.TestCase):
         sections = practice.sections(self.data)
         for game, expected in (("mech", (179, 994)), ("knockback", (73, 299))):
             body = sections[practice.GAMES[game]]
-            report = (practice.HERE / game / "PRACTICE.md").read_text(encoding="utf8")
+            report = (practice.HERE / "game" / game / "PRACTICE.md").read_text(encoding="utf8")
             self.assertIn(body[body.index("## 练习覆盖与改版结果"):body.index("### 数据复核")], report)
             rows = self.data[game]["rows"]
             self.assertEqual(len(rows), len({(r["stage"], r["player"]) for r in rows}))

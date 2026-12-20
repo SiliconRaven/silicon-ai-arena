@@ -122,7 +122,7 @@ def game_section(game):
     if len(rows) != len(closed):
         lines[-1] += (f"未正常退出或显式结束的 {len(rows)-len(closed)} 次中，"
                       f"{recovered} 次在同一任务内另有后续启动正常退出或显式结束。")
-    lines += ["", "后续同类操作成功不保证修复了同一缺陷。详见[逐次启动数据](data/tools.json)和[编程工具统计方法](../METHODOLOGY.md#编程期工具异常与续跑)。"]
+    lines += ["", "后续同类操作成功不保证修复了同一缺陷。详见[逐次启动数据](data/tools.json)和[编程工具统计方法](../../METHODOLOGY.md#编程期工具异常与续跑)。"]
     return "\n".join(lines)
 
 

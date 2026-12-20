@@ -9,7 +9,7 @@ class ExtraPracticeTests(unittest.TestCase):
     def test_public_reconciliation(self):
         sections = ep.sections()
         for slug in ("chain", "element"):
-            page = (unified.HERE / slug / "PRACTICE.md").read_text(encoding="utf8")
+            page = (unified.HERE / "game" / slug / "PRACTICE.md").read_text(encoding="utf8")
             self.assertIn(sections[unified.GAMES[slug]].strip(), page)
         text = "\n".join(sections.values())
         for token in ("47/8/28", "25/2/15", "27/2/17", "2/5/1", "7/0/4",

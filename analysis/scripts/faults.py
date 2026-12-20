@@ -107,7 +107,7 @@ def chain_lines():
         yield metric.line(name, {pid for pid in programs.values() if pid in public})
     if repeats != {"extra12-h1": 6720, "extra12-h2": 4032}:
         raise ValueError(repeats)
-    yield (f"\n按榜展示时保留各榜原局。按[正式复算规则](../../arena/ledger_chain.py)核对番外的半场、"
+    yield (f"\n按榜展示时保留各榜原局。按[正式复算规则](../../../arena/ledger_chain.py)核对番外的半场、"
            "局号和按座位排列的程序 ID，再比对整行。十二人上、下半场分别复用十人赛 6,720、4,032 局。"
            "下半场更换了 MiniMax 程序，只看局号会误删。"
            f"**去重后共 {unique.games:,} 局，{unique.hit:,} 局有异常，"
@@ -176,7 +176,7 @@ def paired_section(game, replay):
              "没有逐座位结算，无法分配到选手。表内只计最终有效局。") if game == "knockback" else ""
     return "\n".join([
         "## 计分账本", "",
-        f"[逐局账本](../../results/{game}.md)记录 F（`faults`，故障）和 E（`program_errors`，程序错误）。"
+        f"[逐局账本](../../../results/{game}.md)记录 F（`faults`，故障）和 E（`program_errors`，程序错误）。"
         "同一席位可两项均为正，仅凭账本无法判定事件是否重复。", "",
         METRICS + "按本轮 `standings.json` 的选手 ID 和版本同时匹配 `games/ai-*/entrants/roster.json`。" + extra, "",
         HEADER, *paired_lines(game), "", replay,
@@ -189,8 +189,8 @@ def sections() -> dict[str, str]:
     chain = "\n".join([
         "## 七榜异常计数", "",
         "链球番外十人上半场的 130 次异常中，128 次来自同一份交卷。"
-        "[七榜账本](../../results/chain.md)逐席给出 `faults` 次数，类型来自历史赛果。", "",
-        METRICS + "用 `team_idx` 查 `program_id`，第一期下半场查 [players.json](../../results/chain-h2/players.json)"
+        "[七榜账本](../../../results/chain.md)逐席给出 `faults` 次数，类型来自历史赛果。", "",
+        METRICS + "用 `team_idx` 查 `program_id`，第一期下半场查 [players.json](../../../results/chain-h2/players.json)"
         " 的 `id`，再核对正式与番外名册。第一期上半场没有公开程序 ID。", "",
         HEADER, *chain_lines(), "", chain_faults.render().strip(),
     ])
@@ -219,7 +219,7 @@ def reports() -> dict[Path, str]:
         if note:
             bodies[title] += "\n\n" + note
     return {
-        HERE / slug / "FAULTS.md": (
+        HERE / "game" / slug / "FAULTS.md": (
             f"{report_header(slug, 'FAULTS')}\n\n"
             f"{bodies[title].strip()}\n"
         ) for slug, title in GAMES.items()

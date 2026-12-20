@@ -1,6 +1,6 @@
 # 机甲大战 · 赛中故障
 
-[分析首页](../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/mech.md) · [本游戏数据](data/) · [字段说明](../DATA_SCHEMA.md)
+[分析首页](../../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../../results/mech.md) · [本游戏数据](data/) · [字段说明](../../DATA_SCHEMA.md)
 
 ## 计分回放
 

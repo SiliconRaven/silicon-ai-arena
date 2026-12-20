@@ -14,7 +14,7 @@ class EscortAnalysisTest(unittest.TestCase):
             with self.subTest(report=report):
                 self.assertTrue(body.strip())
                 self.assertNotRegex(body, r"(?m)^#{1,2} ")
-                self.assertIn(body, (escort.HERE / "escort" / report).read_text(encoding="utf8"))
+                self.assertIn(body, (escort.HERE / "game" / "escort" / report).read_text(encoding="utf8"))
 
     def test_missing_game(self):
         self.data["match_signal"].pop("M02")

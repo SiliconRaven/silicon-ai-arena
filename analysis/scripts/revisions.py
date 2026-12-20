@@ -1,4 +1,4 @@
-"""Audit anonymous paired practice results. All score deltas use 1/10000 units."""
+"""Audit paired practice results by competition run. All score deltas use 1/10000 units."""
 from collections import Counter
 
 from .extra_practice import archive, pair_key, sample_pairs
@@ -99,7 +99,7 @@ def report(data):
 
 ### 击杀奖励能改变结论
 
-按[计分规则](../../games/ai-chain/workspace/RULES.md)，原生分等于名次分加每次击杀 0.5 分。这里用引擎分值，未乘 100。完赛名次还可能用生命等打破平局，和计分时按并列折算的名次分要分开看。
+按[计分规则](../../../games/ai-chain/workspace/RULES.md)，原生分等于名次分加每次击杀 0.5 分。这里用引擎分值，未乘 100。完赛名次还可能用生命等打破平局，和计分时按并列折算的名次分要分开看。
 
 - 逐局有 {c["place",1,-1]} 组原生分升、完赛名次变差，{c["place",-1,1]} 组相反。换成名次分比较，两类分别有 {c["rank",1,-1]} 和 {c["rank",-1,1]} 组。例如多一次击杀，名次分降 0.3334，原生分仍升 0.1666。
 - 按修改看，排除任一分差落在下述容差内的情况，{c["opposite",1]} 次原生均分升而名次均分降，{c["opposite",-1]} 次相反。例如一次 8 局修改多杀 3 人，名次分合计少 0.6668，原生分合计仍多 0.8332。

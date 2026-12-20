@@ -1,10 +1,10 @@
 # 全明星大乱斗 · 赛中故障
 
-[分析首页](../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/smash.md) · [本游戏数据](data/) · [字段说明](../DATA_SCHEMA.md)
+[分析首页](../../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../../results/smash.md) · [本游戏数据](data/) · [字段说明](../../DATA_SCHEMA.md)
 
 ## 计分账本
 
-[逐局账本](../../results/smash.md)记录 F（`faults`，故障）和 E（`program_errors`，程序错误）。同一席位可两项均为正，仅凭账本无法判定事件是否重复。
+[逐局账本](../../../results/smash.md)记录 F（`faults`，故障）和 E（`program_errors`，程序错误）。同一席位可两项均为正，仅凭账本无法判定事件是否重复。
 
 每份程序每局出场记一席。次数为字段值之和，受影响席与涉及局分别按席、局去重。人数按本榜统计。并列最大时展示最先遇到的一例，座位从 0 开始，× 后为次数。关联栏只计通过公开名册找到对应 `bot.cpp` 的受影响席，无法证明赛时二进制一致。按本轮 `standings.json` 的选手 ID 和版本同时匹配 `games/ai-*/entrants/roster.json`。
 

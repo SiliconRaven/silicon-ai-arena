@@ -88,7 +88,7 @@ def section(game, title, score, precision, pair):
                       f"{delta:+.{precision}f} | {a['rank']} | {b['rank']} | {rise:+d} | {' / '.join(digests)} |")
     note = "请求型号字段发生变化的有 " + "、".join(changes) + "。" if changes else ""
     return f"""
-### [{title}](../../results/{game}.md)
+### [{title}](../../../results/{game}.md)
 
 每位选手或每队前后分别出场 {sizes[0]} 和 {sizes[1]} 局。{note}
 
@@ -123,7 +123,7 @@ def sections():
 
 按前一轮名次列出全部参赛者。分差为后分减前分，名次提升为前名次减后名次。正数均表示改善。
 
-[交卷记录](../../coding/records/)按赛段和选手关联。比较 `submission_sha256`，同表示记录摘要相同，异表示不同，缺表示至少一侧无摘要。即使注释变化也可能改变摘要，不能据此判断策略变化幅度。
+[交卷记录](../../../coding/records/)按赛段和选手关联。比较 `submission_sha256`，同表示记录摘要相同，异表示不同，缺表示至少一侧无摘要。即使注释变化也可能改变摘要，不能据此判断策略变化幅度。
 
 两轮的赛程、对手程序和编程请求型号都可能变化，滚动型号也可能指向不同快照。分差描述赛果变化，无法单独归因于修改代码。
 """

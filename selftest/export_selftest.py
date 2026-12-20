@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech')
 TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
          'export_selftest.py', 'render_effort.py')
-# Only the reviewed reports, their offline checks and anonymous inputs belong in the public ZIP.
+# The reviewed analysis inputs retain public competition IDs for offline checks.
 ANALYSIS_GAMES = (*GAMES, 'element')
 ANALYSIS_DATA = {
     'practice': ANALYSIS_GAMES,
@@ -28,9 +28,9 @@ ANALYSIS_SCRIPTS = ('chain_faults', 'replay_faults', 'element_faults', 'tool_fai
                     'outcomes', 'rotation', 'rounds', 'stability', 'datasets')
 ANALYSIS = (
     'README.md', 'METHODOLOGY.md', 'DATA_SCHEMA.md', '__init__.py', '__main__.py',
-    *(f'{game}/data/{name}.json' for name, games in ANALYSIS_DATA.items() for game in games),
+    *(f'game/{game}/data/{name}.json' for name, games in ANALYSIS_DATA.items() for game in games),
     *(f'scripts/{name}.py' for name in ANALYSIS_SCRIPTS),
-    *(f'{game}/{page}.md' for game in ANALYSIS_GAMES for page in ('PRACTICE', 'FAULTS', 'RESULTS')),
+    *(f'game/{game}/{page}.md' for game in ANALYSIS_GAMES for page in ('PRACTICE', 'FAULTS', 'RESULTS')),
 )
 
 

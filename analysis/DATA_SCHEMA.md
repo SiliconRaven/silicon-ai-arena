@@ -1,20 +1,20 @@
 # 七款游戏的数据清单与字段说明
 
-[分析首页](README.md) · [评测方法](METHODOLOGY.md) · [数据清单](#数据清单) · [公共字段](#公共字段) · [复算示例](#复算示例) · [改版记录](#改版记录) · [按游戏查字段](#按游戏查字段) · [赛中故障](#赛中故障) · [工具与续跑](#工具与续跑) · [排名敏感性](#排名敏感性)
+[分析首页](README.md) · [评测方法](METHODOLOGY.md) · [数据清单](#数据清单) · [脱敏范围](#脱敏范围) · [公共字段](#公共字段) · [复算示例](#复算示例) · [改版记录](#改版记录) · [按游戏查字段](#按游戏查字段) · [赛中故障](#赛中故障) · [工具与续跑](#工具与续跑) · [排名敏感性](#排名敏感性)
 
 ## 数据清单
 
-每款游戏的文件在 `analysis/<游戏目录名>/data/`，例如 `analysis/chain/data/`。点击数字打开 JSON。**数字是 `records` 里的记录数**，一条可能是一次启动、一个任务、一个赛段或一次剔除。横线表示没有单独发布这类数据。不能把不同列相加，也不能把缺档算作零次失败。
+每款游戏的文件在 `analysis/game/<游戏目录名>/data/`，例如 `analysis/game/chain/data/`。点击数字打开 JSON。**数字是 `records` 里的记录数**，一条可能是一次启动、一个任务、一个赛段或一次剔除。横线表示没有单独发布这类数据。不能把不同列相加，也不能把缺档算作零次失败。
 
 | 游戏 | 编程与练习 | 代码改版 | 赛中故障 | 工具与续跑 | 排名敏感性 | 旧档与引用 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [链球大战](chain/data/) | [62](chain/data/practice.json) | [213](chain/data/revisions.json) | [7](chain/data/faults.json) | [62](chain/data/tools.json) | [134](chain/data/sensitivity.json) | [118](chain/data/archive.json) |
-| [元素反应乱斗](element/data/) | [41](element/data/practice.json) | [194](element/data/revisions.json) | [5](element/data/faults.json) | [41](element/data/tools.json) | [34](element/data/sensitivity.json) | [132](element/data/archive.json) |
-| [机甲大战](mech/data/) | [33](mech/data/practice.json) | [269](mech/data/revisions.json) | [67](mech/data/faults.json) | [34](mech/data/tools.json) | [84](mech/data/sensitivity.json) | — |
-| [击退擂台](knockback/data/) | [21](knockback/data/practice.json) | [156](knockback/data/revisions.json) | [22](knockback/data/faults.json) | [25](knockback/data/tools.json) | [967](knockback/data/sensitivity.json) | — |
-| [推车护送](escort/data/) | [33](escort/data/practice.json) | — | [375](escort/data/faults.json) | [16](escort/data/tools.json) | [6](escort/data/sensitivity.json) | — |
-| [机器人小队](dungeon/data/) | [21](dungeon/data/practice.json) | — | [26](dungeon/data/faults.json) | — | [896](dungeon/data/sensitivity.json) | [16](dungeon/data/archive.json) |
-| [全明星大乱斗](smash/data/) | [12](smash/data/practice.json) | — | [12](smash/data/faults.json) | — | [230](smash/data/sensitivity.json) | — |
+| [链球大战](game/chain/data/) | [62](game/chain/data/practice.json) | [213](game/chain/data/revisions.json) | [7](game/chain/data/faults.json) | [62](game/chain/data/tools.json) | [134](game/chain/data/sensitivity.json) | [118](game/chain/data/archive.json) |
+| [元素反应乱斗](game/element/data/) | [41](game/element/data/practice.json) | [194](game/element/data/revisions.json) | [5](game/element/data/faults.json) | [41](game/element/data/tools.json) | [34](game/element/data/sensitivity.json) | [132](game/element/data/archive.json) |
+| [机甲大战](game/mech/data/) | [33](game/mech/data/practice.json) | [269](game/mech/data/revisions.json) | [67](game/mech/data/faults.json) | [34](game/mech/data/tools.json) | [84](game/mech/data/sensitivity.json) | — |
+| [击退擂台](game/knockback/data/) | [21](game/knockback/data/practice.json) | [156](game/knockback/data/revisions.json) | [22](game/knockback/data/faults.json) | [25](game/knockback/data/tools.json) | [967](game/knockback/data/sensitivity.json) | — |
+| [推车护送](game/escort/data/) | [33](game/escort/data/practice.json) | — | [375](game/escort/data/faults.json) | [16](game/escort/data/tools.json) | [6](game/escort/data/sensitivity.json) | — |
+| [机器人小队](game/dungeon/data/) | [21](game/dungeon/data/practice.json) | — | [26](game/dungeon/data/faults.json) | — | [896](game/dungeon/data/sensitivity.json) | [16](game/dungeon/data/archive.json) |
+| [全明星大乱斗](game/smash/data/) | [12](game/smash/data/practice.json) | — | [12](game/smash/data/faults.json) | — | [230](game/smash/data/sensitivity.json) | — |
 
 | 文件名 | 要查的问题 | 复核命令 |
 | --- | --- | --- |
@@ -27,11 +27,19 @@
 
 所有命令都从完整仓库或公开包根目录执行，使用 Python 3.10+ 标准库。运行 `python -m analysis.datasets` 可检查文件格式、记录类型和计数并打印上表的记录数，运行 `python -m analysis` 可依次核对数据、正式榜单、用量和报告。两者都只读，不需要 Docker、编程客户端或 API 密钥。
 
-[正式赛逐局账本](../results/ledgers/)和[编程索引](../coding/records/)仍是独立来源。七份 `sensitivity.json` 可从账本重建。其他文件保存经筛选的存档数据或汇总，公开脚本可以核对归属、计数和表格。原始对话、命令、工作目录及完整回放没有随这些文件发布，无法仅凭公开包重新提取程序指纹、检查每次工具调用或重做所有历史配对。
+## 脱敏范围
+
+**公开资料仍能关联到参赛模型。** 为了核对同一名选手的练习、改版和成绩，数据保留了比赛中的选手代号、编程任务和启动编号。正式参赛记录可以对照[编程索引](../coding/records/)和[正式赛逐局账本](../results/ledgers/)。`run_id` 表示赛事启动编号，不能用来恢复编程客户端的私人会话。
+
+独立旧档使用本次整理时分配的 `archive-chain-*`、`archive-element-*` 和 `dungeon-archive-*` 编号。它们只在各自游戏的补充档中有效。旧档中的选手代号和模型简称沿用当时的记录，无法据此确认具体后端版本或推断正式参赛身份。
+
+分析数据不收录账号凭据、私人会话标识、本机路径、原始对话、工具命令或完整回放。推车护送的会议、邮件和互评只保留计数。工具异常保留分类和后续结果，个案报告会概述核查到的操作。
+
+七份 `sensitivity.json` 可从账本重建。其他文件保存经筛选的存档数据或汇总，公开脚本可以核对归属、计数和表格。只用公开包无法重新提取程序指纹、检查每次工具调用或重做所有历史配对。
 
 ## 公共字段
 
-文件采用 UTF-8 JSON，字段名用小写字母和下划线。下面是[链球改版文件](chain/data/revisions.json)中第一条记录的完整示例，文件中其余记录省略。
+文件采用 UTF-8 JSON，字段名用小写字母和下划线。下面是[链球改版文件](game/chain/data/revisions.json)中第一条记录的完整示例，文件中其余记录省略。
 
 ```json
 {
@@ -115,7 +123,7 @@ print(counts["up"], counts["flat"], counts["down"])
 | 机甲大战 | 269 | 179 | 100 | 90 次无配对，另有 79 次未检出源码变化。100 次中有 82 次装备也没变。 |
 | 击退擂台 | 156 | 73 | 73 | 83 次无配对。 |
 
-其余三款保留了不同层次的证据。[推车护送](escort/PRACTICE.md)有共享版本和合练阵容，[机器人小队](dungeon/PRACTICE.md)有版本时间线和换座样本，[全明星大乱斗](smash/PRACTICE.md)有编程结束状态和旧赛排除记录。现有材料不足以生成同口径的改版表。
+其余三款保留了不同层次的证据。[推车护送](game/escort/PRACTICE.md)有共享版本和合练阵容，[机器人小队](game/dungeon/PRACTICE.md)有版本时间线和换座样本，[全明星大乱斗](game/smash/PRACTICE.md)有编程结束状态和旧赛排除记录。现有材料不足以生成同口径的改版表。
 
 ## 按游戏查字段
 
@@ -144,7 +152,7 @@ print(counts["up"], counts["flat"], counts["down"])
 | `before_version_id`、`after_version_id` | 前后源码版本编号。 |
 | `source_changed`、`loadout_changed` | 源码变化为 `true`，独立装备改动为 `false`。 |
 | `matched_games`、`score_delta_sum`、`score_delta_mean`、`direction` | 配对局数、后减前的原生分差总和、平均分差、方向 up / flat / down。每局先按万分之一分换算为整数，按整数总差定方向。总和用原生分，均差取 8 位小数。 |
-| `archive.json` 的 `archive_run` | 独立早期启动。匿名 `run_id` 仅在本游戏档案内有效，未关联参赛清单，`task_id`、`stage`、`player_id` 均为 `null`。练习批次同上，逐局只有 `score`、`rank`、`fault_count`（故障条数，0 表示未见）。 |
+| `archive.json` 的 `archive_run` | 独立早期启动。`run_id` 使用补充档编号，未关联参赛清单，`task_id`、`stage`、`player_id` 均为 `null`。练习批次同上，逐局只有 `score`、`rank`、`fault_count`（故障条数，0 表示未见）。 |
 | `archive.json` 的 `sample_pair` | 历史样本的引用。按 `sample` 选数据源，再用 `run_id` 和前后练习编号取数。引用不增加练习数。 |
 | `sample` | `chain_first` 首届 98 对，`pi` 番外重建 18 对，`formal` 元素第一轮 83 对，均引用参赛档。仅 `cup` 引用元素早期独立轮的 42 对。 |
 | `archive.json` 的 `historical_coverage` | 链球首届 98 对历史样本的覆盖统计。`player_count` 为选手数，`practice_count` 为不同练习数，`replay_count` 为按内容去重的回放数。前两项由引用重算，回放去重依赖原始档案。 |

@@ -1,4 +1,4 @@
-"""Audit the anonymized practice aggregates and render their Chinese report."""
+"""Audit the published practice aggregates and render their Chinese report."""
 import json
 from collections import Counter
 from statistics import mean, median

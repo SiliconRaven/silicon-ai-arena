@@ -1,10 +1,10 @@
 # 击退擂台 · 赛中故障
 
-[分析首页](../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/knockback.md) · [本游戏数据](data/) · [字段说明](../DATA_SCHEMA.md)
+[分析首页](../../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../../results/knockback.md) · [本游戏数据](data/) · [字段说明](../../DATA_SCHEMA.md)
 
 ## 计分账本
 
-[逐局账本](../../results/knockback.md)记录 F（`faults`，故障）和 E（`program_errors`，程序错误）。同一席位可两项均为正，仅凭账本无法判定事件是否重复。
+[逐局账本](../../../results/knockback.md)记录 F（`faults`，故障）和 E（`program_errors`，程序错误）。同一席位可两项均为正，仅凭账本无法判定事件是否重复。
 
 每份程序每局出场记一席。次数为字段值之和，受影响席与涉及局分别按席、局去重。人数按本榜统计。并列最大时展示最先遇到的一例，座位从 0 开始，× 后为次数。关联栏只计通过公开名册找到对应 `bot.cpp` 的受影响席，无法证明赛时二进制一致。按本轮 `standings.json` 的选手 ID 和版本同时匹配 `games/ai-*/entrants/roster.json`。击退 R1 与公开 R2 版本不同。`previous_attempt` 只描述上一次尝试，没有逐座位结算，无法分配到选手。表内只计最终有效局。
 
@@ -83,11 +83,11 @@ Kimi 两轮各出场 1,668 席，F 从 47 次升至 57 次。只有它一席出�
 
 ### 裁判按时收到回复，策略却已超时
 
-Kimi K3.1 Pro 用 Kimi Code 参加[两轮编程](../../coding/records/knockback.json)，轮次依次为 `ep1-kimi-k3.1-pro`、`ep1-kimi-k3.1-pro-next`。**内部核查**发现第一轮的一次编辑加入了候选动作模拟和 48 ms 检查。第二轮多次编辑、编译并发起练习，交卷仍保留这一检查。第二轮存档的 bot.cpp 与[公开文件](../../games/ai-knockback/entrants/kimi/bot.cpp#L375-L470)逐字节一致。未核实练习时是否遇到了同类超时。
+Kimi K3.1 Pro 用 Kimi Code 参加[两轮编程](../../../coding/records/knockback.json)，轮次依次为 `ep1-kimi-k3.1-pro`、`ep1-kimi-k3.1-pro-next`。**内部核查**发现第一轮的一次编辑加入了候选动作模拟和 48 ms 检查。第二轮多次编辑、编译并发起练习，交卷仍保留这一检查。第二轮存档的 bot.cpp 与[公开文件](../../../games/ai-knockback/entrants/kimi/bot.cpp#L375-L470)逐字节一致。未核实练习时是否遇到了同类超时。
 
-[规则](../../games/ai-knockback/rules.json)给普通回合 100 ms，策略程序分得 80%。[监督程序](../../games/ai-knockback/native/step_supervisor.cpp#L112-L144)等候工作进程回复后还要解析、校验，两个阶段都检查同一截止时间。超过份额后，监督程序仍可能及时把错误交给裁判。
+[规则](../../../games/ai-knockback/rules.json)给普通回合 100 ms，策略程序分得 80%。[监督程序](../../../games/ai-knockback/native/step_supervisor.cpp#L112-L144)等候工作进程回复后还要解析、校验，两个阶段都检查同一截止时间。超过份额后，监督程序仍可能及时把错误交给裁判。
 
-**内部核查**按轮次、局号和席位检查了[第一轮](../../results/ledgers/knockback/r1.jsonl.gz)及[第二轮](../../results/ledgers/knockback/r2.jsonl.gz)该选手全部有程序错误的局。第一轮 20 次中，18 次等候回复超限，2 次校验时超限。第二轮 6 次均为等候回复超限。26 次外层回复均按时。下表的毫秒数是监督程序记录的经过时间，包含自身处理，不能当作算法耗用的 CPU 时间。
+**内部核查**按轮次、局号和席位检查了[第一轮](../../../results/ledgers/knockback/r1.jsonl.gz)及[第二轮](../../../results/ledgers/knockback/r2.jsonl.gz)该选手全部有程序错误的局。第一轮 20 次中，18 次等候回复超限，2 次校验时超限。第二轮 6 次均为等候回复超限。26 次外层回复均按时。下表的毫秒数是监督程序记录的经过时间，包含自身处理，不能当作算法耗用的 CPU 时间。
 
 | 轮次和局号 | 回合与阶段（内部核查） | 经过时间 | 公开结果（名次、原始分） | faults / program_errors |
 |---|---|---:|---|---|
@@ -97,7 +97,7 @@ Kimi K3.1 Pro 用 Kimi Code 参加[两轮编程](../../coding/records/knockback.
 
 后两局同种子、同阵容、座位轮换，两局都有错误，一局仍夺冠。无法据此估算错误损失了多少分。
 
-**归因边界。** 超过内部份额有直接记录。代码能说明 48 ms 为何无法保证按时交付。[choose](../../games/ai-knockback/entrants/kimi/bot.cpp#L375-L385) 在生成保底动作后才开始计时，首次评估不受检查限制，此后只在候选之间检查时间，[rollout](../../games/ai-knockback/entrants/kimi/bot.cpp#L349-L373) 一次最多模拟四或五回合，内部没有查时。没有分段计时，无法把超限具体归于模拟、进程调度或其他开销，也不能把两轮错误局减少归功于一次改动。
+**归因边界。** 超过内部份额有直接记录。代码能说明 48 ms 为何无法保证按时交付。[choose](../../../games/ai-knockback/entrants/kimi/bot.cpp#L375-L385) 在生成保底动作后才开始计时，首次评估不受检查限制，此后只在候选之间检查时间，[rollout](../../../games/ai-knockback/entrants/kimi/bot.cpp#L349-L373) 一次最多模拟四或五回合，内部没有查时。没有分段计时，无法把超限具体归于模拟、进程调度或其他开销，也不能把两轮错误局减少归功于一次改动。
 
 **建议测试。** 分别记录生成保底动作、单次模拟、序列化和监督校验耗时。测试时让最后一次模拟跨过预算，验证能提前返回已有合法动作。单独检查外层按时率会漏掉表中三例。
 
@@ -105,7 +105,7 @@ Kimi K3.1 Pro 用 Kimi Code 参加[两轮编程](../../coding/records/knockback.
 
 **内部核查**发现第一轮加入模拟的编辑也加入了末步权重，第二轮交卷仍有这段逻辑。以第二轮 `4p-050-01-1` 为检查场景，公开结果为 Kimi 第一、两次击杀，历史回放在第 135 回合仅剩该席存活。无法从回放知道程序评估过哪些备选动作。
 
-[引擎](../../games/ai-knockback/entrants/kimi/include/engine.hpp#L552)在只剩一名存活者时置结束标志。[stateValue 和 rollout](../../games/ai-knockback/entrants/kimi/bot.cpp#L305-L373) 对存活者每个累计击杀计 1,800，只有模拟走到计划最后一步才给状态值完整权重，其他步给 0.08。提前获胜会直接结束循环。
+[引擎](../../../games/ai-knockback/entrants/kimi/include/engine.hpp#L552)在只剩一名存活者时置结束标志。[stateValue 和 rollout](../../../games/ai-knockback/entrants/kimi/bot.cpp#L305-L373) 对存活者每个累计击杀计 1,800，只有模拟走到计划最后一步才给状态值完整权重，其他步给 0.08。提前获胜会直接结束循环。
 
 取四步模拟，只看新增一次击杀的贡献。第一步击杀最后一名对手并结束，只贡献 144。若到第四步才击杀最后一名对手，这一项贡献 1,800。两条路径的实际击杀数相同。其他状态项和命中奖励仍可能改变总排序。
 
@@ -113,6 +113,6 @@ Kimi K3.1 Pro 用 Kimi Code 参加[两轮编程](../../coding/records/knockback.
 
 ### 补赛记录不能归到某个 Agent
 
-[击退擂台第二轮](../../results/ledgers/knockback/r2.jsonl.gz) `4p-027-01-1` 的上次尝试标为 failed。有效局四席的两类错误都为零，Kimi 第四、0 分。即使同一份交卷在其他局出现过超时，这一行也无法证明首次失败由它引起。[赛务说明](../../results/knockback.md)只把补完后的结果计分。
+[击退擂台第二轮](../../../results/ledgers/knockback/r2.jsonl.gz) `4p-027-01-1` 的上次尝试标为 failed。有效局四席的两类错误都为零，Kimi 第四、0 分。即使同一份交卷在其他局出现过超时，这一行也无法证明首次失败由它引起。[赛务说明](../../../results/knockback.md)只把补完后的结果计分。
 
 **建议测试。** 以这行为固定样例，验证统计程序只计一局，保留上次尝试状态，不给任何席位追加程序错误。要进一步归因需有对应尝试的裁判与进程记录。

@@ -87,7 +87,7 @@ def table():
                                   ("knockback", "击退擂台", False)):
         groups = by_task(game, load_records(game, "revisions"), fixed_kit)
         used, total, edits, signs, delta, grouped_signs, grouped_delta = describe(groups)
-        link = f"{game}/PRACTICE.md"
+        link = f"game/{game}/PRACTICE.md"
         lines.append(f"| [{label}]({link}) | {used} / {total} | {edits} | {signs} | {float(delta):+.4f} "
                      f"| {grouped_signs} | {float(grouped_delta):+.4f} |")
     return "\n".join(lines)

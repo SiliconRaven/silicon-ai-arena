@@ -9,6 +9,26 @@ from analysis import GAMES, HERE, datasets, overview
 from selftest.export_selftest import ANALYSIS
 
 
+# A new text field needs review before publication, including strings inside lists.
+PUBLIC_TEXT_FIELDS = set("""
+    game dataset record_type stage stage_id team player_id player_name task_id run_id run_ids
+    archive_id match_id match_id_prefix harness end_reason status reason sample score_field
+    package opponent_role direction down_causes board dimension excluded first second
+    positive_after_candidate positive_after_last_candidate zero_exit_after_candidate
+""".split())
+
+
+def text_fields(value, field=None):
+    if isinstance(value, dict):
+        for key, child in value.items():
+            yield from text_fields(child, key)
+    elif isinstance(value, list):
+        for child in value:
+            yield from text_fields(child, field)
+    elif isinstance(value, str):
+        yield field, value
+
+
 def collect_types(value, types):
     if isinstance(value, dict):
         for key, child in value.items():
@@ -48,7 +68,7 @@ class DatasetTests(unittest.TestCase):
     def test_public_inventory_fields_and_types(self):
         dictionary = (HERE / "DATA_SCHEMA.md").read_text(encoding="utf-8")
         names = set(re.findall(r"`([a-z0-9_]+)`", dictionary))
-        links = re.findall(r"\[(\d+)\]\((\w+/data/\w+\.json)\)", dictionary)
+        links = re.findall(r"\[(\d+)\]\((game/\w+/data/\w+\.json)\)", dictionary)
         inventory, types = {}, defaultdict(set)
         for dataset, games in datasets.DATASETS.items():
             for game, expected_types in games.items():
@@ -65,6 +85,30 @@ class DatasetTests(unittest.TestCase):
         self.assertCountEqual(links, [(str(size), path) for path, size in inventory.items()])
         self.assertEqual(set(inventory), {name for name in ANALYSIS if name.endswith(".json")})
         self.assertFalse(any(name.startswith("data/") for name in ANALYSIS))
+
+    def test_public_text_and_run_identifiers(self):
+        for game in GAMES:
+            index = json.loads((HERE.parent / "coding" / "records" / f"{game}.json").read_bytes())
+            tasks = {r["coding_round_ids"][0] for r in index}
+            runs = {run for r in index for run in r["coding_round_ids"]}
+            for name, games in datasets.DATASETS.items():
+                if game not in games:
+                    continue
+                for i, row in enumerate(datasets.load_records(game, name)):
+                    for field, value in text_fields(row):
+                        # Do not echo a potentially private value in a failed test.
+                        context = f"Review {game}/{name} record {i}, field {field}"
+                        self.assertTrue(field in PUBLIC_TEXT_FIELDS, context)
+                        self.assertFalse(re.search(r"[\\/:@\r\n]", value), context)
+                        if field == "task_id":
+                            self.assertTrue(value in tasks, context)
+                        elif field == "archive_id":
+                            self.assertTrue(game == "dungeon" and name == "archive" and
+                                            re.fullmatch(r"dungeon-archive-\d{2}", value), context)
+                        elif field in ("run_id", "run_ids"):
+                            alias = (name == "archive" and game in ("chain", "element")
+                                     and re.fullmatch(rf"archive-{game}-\d{{2}}", value))
+                            self.assertTrue(value in runs or alias, context)
 
     def test_example_and_revision_filters(self):
         dictionary = (HERE / "DATA_SCHEMA.md").read_text(encoding="utf-8")

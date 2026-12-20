@@ -41,7 +41,7 @@ KEY = re.compile(r"[a-z][a-z0-9]*(?:_[a-z0-9]+)*")
 def data_path(game, dataset):
     if game not in DATASETS.get(dataset, ()):
         raise ValueError(f"Unknown analysis dataset: {game}/{dataset}")
-    return HERE / game / "data" / f"{dataset}.json"
+    return HERE / "game" / game / "data" / f"{dataset}.json"
 
 
 def _object(pairs):

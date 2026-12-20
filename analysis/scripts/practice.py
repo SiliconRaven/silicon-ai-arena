@@ -53,13 +53,13 @@ def main():
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
     for slug, text in render().items():
-        report = HERE / slug / "PRACTICE.md"
+        report = HERE / "game" / slug / "PRACTICE.md"
         if args.write:
             report.parent.mkdir(exist_ok=True)
             report.write_text(text, encoding="utf8", newline="\n")
         if report.read_text(encoding="utf8") != text:
-            raise SystemExit(f"{slug}/PRACTICE.md differs from recomputed results")
-        print(f"{slug}/PRACTICE.md OK")
+            raise SystemExit(f"game/{slug}/PRACTICE.md differs from recomputed results")
+        print(f"game/{slug}/PRACTICE.md OK")
 
 
 if __name__ == "__main__":

@@ -13,8 +13,8 @@ PAGES = {"PRACTICE": "代码迭代与练习", "FAULTS": "赛中故障", "RESULTS
 
 
 def report_header(game, page):
-    links = ["[分析首页](../README.md)"]
+    links = ["[分析首页](../../README.md)"]
     links.extend(f"[{label}]({name}.md)" for name, label in PAGES.items() if name != page)
-    links.append(f"[正式比分](../../results/{game}.md)")
-    links.extend(("[本游戏数据](data/)", "[字段说明](../DATA_SCHEMA.md)"))
+    links.append(f"[正式比分](../../../results/{game}.md)")
+    links.extend(("[本游戏数据](data/)", "[字段说明](../../DATA_SCHEMA.md)"))
     return f"# {GAMES[game]} · {PAGES[page]}\n\n" + " · ".join(links)

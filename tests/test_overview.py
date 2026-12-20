@@ -44,16 +44,16 @@ class AnalysisIndexTests(unittest.TestCase):
     def test_find_the_same_three_reports_for_every_game(self):
         games = ("chain", "element", "mech", "knockback", "escort", "dungeon", "smash")
         pages = ("PRACTICE.md", "FAULTS.md", "RESULTS.md")
-        expected = {f"{g}/{p}" for g in games for p in pages}
+        expected = {f"game/{g}/{p}" for g in games for p in pages}
         self.assertEqual({name for name in ANALYSIS if name.endswith(".md")},
                          expected | {"README.md", "METHODOLOGY.md", "DATA_SCHEMA.md"})
         for game in games:
             for page in pages:
-                body = (overview.HERE / game / page).read_text(encoding="utf-8")
+                body = (overview.HERE / "game" / game / page).read_text(encoding="utf-8")
                 links = set(re.findall(r"\]\(([^)#]+\.md)(?:#[^)]*)?\)", body))
                 self.assertTrue(set(pages) - {page} <= links, f"{game}/{page}")
-                self.assertIn("../README.md", links)
-                self.assertIn("../DATA_SCHEMA.md", links)
+                self.assertIn("../../README.md", links)
+                self.assertIn("../../DATA_SCHEMA.md", links)
                 self.assertIn("](data/)", body)
 
     def test_table_explains_every_column_and_pairing_rules(self):

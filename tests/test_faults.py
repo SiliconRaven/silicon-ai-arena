@@ -40,8 +40,8 @@ class FaultTests(unittest.TestCase):
                 self.assertEqual(path.name, "FAULTS.md")
                 self.assertEqual(text, path.read_text(encoding="utf-8"))
                 self.assertIn("[赛程与成绩](RESULTS.md)", text)
-                self.assertIn(f"[正式比分](../../results/{path.parent.name}.md)", text)
-                self.assertNotIn("(../CASES.md)", text)
+                self.assertIn(f"[正式比分](../../../results/{path.parent.name}.md)", text)
+                self.assertNotIn("(../../CASES.md)", text)
 
     def test_overlap_and_previous_attempts(self):
         report = "\n".join(paired_lines("knockback"))

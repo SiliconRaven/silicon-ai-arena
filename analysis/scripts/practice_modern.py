@@ -1,4 +1,4 @@
-"""Audit anonymized practice batches using only the public checkout."""
+"""Audit practice batches linked to public competition run IDs."""
 import json
 from collections import Counter
 from fractions import Fraction

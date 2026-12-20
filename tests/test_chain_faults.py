@@ -25,4 +25,4 @@ class ChainFaultTests(unittest.TestCase):
     def test_report(self):
         text = cf.render()
         self.assertIn("15/1,638", text)
-        self.assertIn(text.strip(), (HERE / "chain/FAULTS.md").read_text(encoding="utf-8"))
+        self.assertIn(text.strip(), (HERE / "game" / "chain/FAULTS.md").read_text(encoding="utf-8"))
