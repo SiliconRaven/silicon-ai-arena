@@ -71,7 +71,8 @@ class Handler(BaseHTTPRequestHandler):
                 if not source.is_file():
                     return self.respond(404, {'error': '此版本未附测评工作区'})
                 return self.respond(200, source.read_bytes(), 'application/zip')
-            return self.respond(200, (game.root / 'prompts/PROMPT.md').read_bytes(), 'text/plain; charset=utf-8')
+            prompt = 'LOCAL.md' if game.mode == 'team_mech' else 'PROMPT.md'
+            return self.respond(200, (game.root / 'prompts' / prompt).read_bytes(), 'text/plain; charset=utf-8')
         if self.path == '/api/games':
             return self.respond(200, [game.options() for game in public_match.GAMES.values()])
         if self.path == '/api/roster':

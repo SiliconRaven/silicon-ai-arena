@@ -1,0 +1,571 @@
+{
+  "game": "dungeon",
+  "rules": "v0.11",
+  "schedule_seed": 147639254731210,
+  "players": {
+    "astra": "GPT-6 Astra",
+    "sol": "GPT-6.1 Sol",
+    "argon": "Gemini 4 Argon",
+    "baseline": "组织方基准 · Strong",
+    "opus": "Claude Opus 5.5",
+    "kimi": "Kimi K3.1 Pro",
+    "deepseek": "DeepSeek Flash",
+    "qwen": "Qwen3.8-Max",
+    "glm": "GLM-5.3",
+    "minimax": "MiniMax-M3.1-Flash"
+  },
+  "table": [
+    {
+      "rank": 1,
+      "player": "astra",
+      "games": 2988,
+      "wins": 1113,
+      "rank_score": 72.78,
+      "kill_score": 25.48,
+      "score": 98.26
+    },
+    {
+      "rank": 2,
+      "player": "sol",
+      "games": 2988,
+      "wins": 907,
+      "rank_score": 69.24,
+      "kill_score": 22.97,
+      "score": 92.22
+    },
+    {
+      "rank": 3,
+      "player": "argon",
+      "games": 2988,
+      "wins": 1033,
+      "rank_score": 66.84,
+      "kill_score": 22.75,
+      "score": 89.59
+    },
+    {
+      "rank": 4,
+      "player": "baseline",
+      "games": 2988,
+      "wins": 758,
+      "rank_score": 61.03,
+      "kill_score": 18.81,
+      "score": 79.84
+    },
+    {
+      "rank": 5,
+      "player": "opus",
+      "games": 2988,
+      "wins": 516,
+      "rank_score": 55.12,
+      "kill_score": 15.44,
+      "score": 70.55
+    },
+    {
+      "rank": 6,
+      "player": "kimi",
+      "games": 2988,
+      "wins": 183,
+      "rank_score": 42.15,
+      "kill_score": 11.3,
+      "score": 53.45
+    },
+    {
+      "rank": 7,
+      "player": "deepseek",
+      "games": 2988,
+      "wins": 186,
+      "rank_score": 35.27,
+      "kill_score": 14.94,
+      "score": 50.21
+    },
+    {
+      "rank": 8,
+      "player": "qwen",
+      "games": 2988,
+      "wins": 104,
+      "rank_score": 37.71,
+      "kill_score": 8.37,
+      "score": 46.08
+    },
+    {
+      "rank": 9,
+      "player": "glm",
+      "games": 2988,
+      "wins": 102,
+      "rank_score": 33.9,
+      "kill_score": 9.23,
+      "score": 43.13
+    },
+    {
+      "rank": 10,
+      "player": "minimax",
+      "games": 2988,
+      "wins": 98,
+      "rank_score": 25.95,
+      "kill_score": 5.03,
+      "score": 30.99
+    }
+  ],
+  "by_size": {
+    "2": [
+      {
+        "rank": 1,
+        "player": "astra",
+        "games": 200,
+        "wins": 162,
+        "rank_score": 81,
+        "kill_score": 23.49,
+        "score": 104.49
+      },
+      {
+        "rank": 2,
+        "player": "sol",
+        "games": 200,
+        "wins": 147,
+        "rank_score": 73.5,
+        "kill_score": 21.21,
+        "score": 94.71
+      },
+      {
+        "rank": 3,
+        "player": "argon",
+        "games": 200,
+        "wins": 137,
+        "rank_score": 68.5,
+        "kill_score": 23.12,
+        "score": 91.62
+      },
+      {
+        "rank": 4,
+        "player": "baseline",
+        "games": 200,
+        "wins": 128,
+        "rank_score": 64,
+        "kill_score": 20.76,
+        "score": 84.76
+      },
+      {
+        "rank": 5,
+        "player": "opus",
+        "games": 200,
+        "wins": 112,
+        "rank_score": 56,
+        "kill_score": 17.61,
+        "score": 73.61
+      },
+      {
+        "rank": 6,
+        "player": "deepseek",
+        "games": 200,
+        "wins": 92,
+        "rank_score": 46,
+        "kill_score": 18.14,
+        "score": 64.14
+      },
+      {
+        "rank": 7,
+        "player": "kimi",
+        "games": 200,
+        "wins": 67,
+        "rank_score": 33.5,
+        "kill_score": 13.1,
+        "score": 46.6
+      },
+      {
+        "rank": 8,
+        "player": "glm",
+        "games": 200,
+        "wins": 61,
+        "rank_score": 30.5,
+        "kill_score": 9.63,
+        "score": 40.13
+      },
+      {
+        "rank": 9,
+        "player": "qwen",
+        "games": 200,
+        "wins": 51,
+        "rank_score": 25.5,
+        "kill_score": 8.76,
+        "score": 34.26
+      },
+      {
+        "rank": 10,
+        "player": "minimax",
+        "games": 200,
+        "wins": 43,
+        "rank_score": 21.5,
+        "kill_score": 6.31,
+        "score": 27.81
+      }
+    ],
+    "4": [
+      {
+        "rank": 1,
+        "player": "astra",
+        "games": 408,
+        "wins": 213,
+        "rank_score": 73.2,
+        "kill_score": 25.76,
+        "score": 98.96
+      },
+      {
+        "rank": 2,
+        "player": "sol",
+        "games": 408,
+        "wins": 213,
+        "rank_score": 73.12,
+        "kill_score": 24.08,
+        "score": 97.21
+      },
+      {
+        "rank": 3,
+        "player": "argon",
+        "games": 408,
+        "wins": 192,
+        "rank_score": 69.28,
+        "kill_score": 22.92,
+        "score": 92.2
+      },
+      {
+        "rank": 4,
+        "player": "baseline",
+        "games": 408,
+        "wins": 142,
+        "rank_score": 58.82,
+        "kill_score": 18.42,
+        "score": 77.25
+      },
+      {
+        "rank": 5,
+        "player": "opus",
+        "games": 408,
+        "wins": 118,
+        "rank_score": 55.07,
+        "kill_score": 15.15,
+        "score": 70.22
+      },
+      {
+        "rank": 6,
+        "player": "kimi",
+        "games": 408,
+        "wins": 46,
+        "rank_score": 41.58,
+        "kill_score": 12.35,
+        "score": 53.93
+      },
+      {
+        "rank": 7,
+        "player": "qwen",
+        "games": 408,
+        "wins": 24,
+        "rank_score": 39.3,
+        "kill_score": 9.09,
+        "score": 48.39
+      },
+      {
+        "rank": 8,
+        "player": "deepseek",
+        "games": 408,
+        "wins": 32,
+        "rank_score": 31.45,
+        "kill_score": 14.33,
+        "score": 45.78
+      },
+      {
+        "rank": 9,
+        "player": "glm",
+        "games": 408,
+        "wins": 16,
+        "rank_score": 31.86,
+        "kill_score": 10.29,
+        "score": 42.15
+      },
+      {
+        "rank": 10,
+        "player": "minimax",
+        "games": 408,
+        "wins": 24,
+        "rank_score": 26.31,
+        "kill_score": 5.77,
+        "score": 32.08
+      }
+    ],
+    "6": [
+      {
+        "rank": 1,
+        "player": "astra",
+        "games": 612,
+        "wins": 234,
+        "rank_score": 69.9,
+        "kill_score": 25.61,
+        "score": 95.51
+      },
+      {
+        "rank": 2,
+        "player": "sol",
+        "games": 612,
+        "wins": 201,
+        "rank_score": 67.94,
+        "kill_score": 23.89,
+        "score": 91.84
+      },
+      {
+        "rank": 3,
+        "player": "argon",
+        "games": 612,
+        "wins": 227,
+        "rank_score": 67.65,
+        "kill_score": 23.48,
+        "score": 91.12
+      },
+      {
+        "rank": 4,
+        "player": "baseline",
+        "games": 612,
+        "wins": 169,
+        "rank_score": 60.69,
+        "kill_score": 18,
+        "score": 78.69
+      },
+      {
+        "rank": 5,
+        "player": "opus",
+        "games": 612,
+        "wins": 99,
+        "rank_score": 54.8,
+        "kill_score": 15.48,
+        "score": 70.29
+      },
+      {
+        "rank": 6,
+        "player": "kimi",
+        "games": 612,
+        "wins": 25,
+        "rank_score": 44.28,
+        "kill_score": 10.47,
+        "score": 54.75
+      },
+      {
+        "rank": 7,
+        "player": "qwen",
+        "games": 612,
+        "wins": 10,
+        "rank_score": 40.23,
+        "kill_score": 8.54,
+        "score": 48.77
+      },
+      {
+        "rank": 8,
+        "player": "deepseek",
+        "games": 612,
+        "wins": 29,
+        "rank_score": 33.24,
+        "kill_score": 14.04,
+        "score": 47.27
+      },
+      {
+        "rank": 9,
+        "player": "glm",
+        "games": 612,
+        "wins": 8,
+        "rank_score": 34.61,
+        "kill_score": 8.91,
+        "score": 43.52
+      },
+      {
+        "rank": 10,
+        "player": "minimax",
+        "games": 612,
+        "wins": 18,
+        "rank_score": 26.67,
+        "kill_score": 4.81,
+        "score": 31.47
+      }
+    ],
+    "8": [
+      {
+        "rank": 1,
+        "player": "astra",
+        "games": 768,
+        "wins": 241,
+        "rank_score": 70.55,
+        "kill_score": 26.39,
+        "score": 96.95
+      },
+      {
+        "rank": 2,
+        "player": "sol",
+        "games": 768,
+        "wins": 189,
+        "rank_score": 65.94,
+        "kill_score": 23.27,
+        "score": 89.21
+      },
+      {
+        "rank": 3,
+        "player": "argon",
+        "games": 768,
+        "wins": 214,
+        "rank_score": 63.88,
+        "kill_score": 21.74,
+        "score": 85.61
+      },
+      {
+        "rank": 4,
+        "player": "baseline",
+        "games": 768,
+        "wins": 153,
+        "rank_score": 61.18,
+        "kill_score": 18.51,
+        "score": 79.69
+      },
+      {
+        "rank": 5,
+        "player": "opus",
+        "games": 768,
+        "wins": 92,
+        "rank_score": 54.35,
+        "kill_score": 14.56,
+        "score": 68.92
+      },
+      {
+        "rank": 6,
+        "player": "kimi",
+        "games": 768,
+        "wins": 26,
+        "rank_score": 46.71,
+        "kill_score": 11.11,
+        "score": 57.82
+      },
+      {
+        "rank": 7,
+        "player": "qwen",
+        "games": 768,
+        "wins": 11,
+        "rank_score": 41.89,
+        "kill_score": 8.02,
+        "score": 49.91
+      },
+      {
+        "rank": 8,
+        "player": "glm",
+        "games": 768,
+        "wins": 9,
+        "rank_score": 36.44,
+        "kill_score": 9.05,
+        "score": 45.49
+      },
+      {
+        "rank": 9,
+        "player": "deepseek",
+        "games": 768,
+        "wins": 15,
+        "rank_score": 31.57,
+        "kill_score": 13.56,
+        "score": 45.12
+      },
+      {
+        "rank": 10,
+        "player": "minimax",
+        "games": 768,
+        "wins": 10,
+        "rank_score": 27.49,
+        "kill_score": 4.45,
+        "score": 31.95
+      }
+    ],
+    "10": [
+      {
+        "rank": 1,
+        "player": "astra",
+        "games": 1000,
+        "wins": 263,
+        "rank_score": 69.26,
+        "kill_score": 26.14,
+        "score": 95.4
+      },
+      {
+        "rank": 2,
+        "player": "sol",
+        "games": 1000,
+        "wins": 157,
+        "rank_score": 65.71,
+        "kill_score": 22.41,
+        "score": 88.12
+      },
+      {
+        "rank": 3,
+        "player": "argon",
+        "games": 1000,
+        "wins": 263,
+        "rank_score": 64.9,
+        "kill_score": 22.48,
+        "score": 87.38
+      },
+      {
+        "rank": 4,
+        "player": "baseline",
+        "games": 1000,
+        "wins": 166,
+        "rank_score": 60.46,
+        "kill_score": 18.37,
+        "score": 78.83
+      },
+      {
+        "rank": 5,
+        "player": "opus",
+        "games": 1000,
+        "wins": 95,
+        "rank_score": 55.36,
+        "kill_score": 14.38,
+        "score": 69.73
+      },
+      {
+        "rank": 6,
+        "player": "kimi",
+        "games": 1000,
+        "wins": 19,
+        "rank_score": 44.68,
+        "kill_score": 9.47,
+        "score": 54.15
+      },
+      {
+        "rank": 7,
+        "player": "qwen",
+        "games": 1000,
+        "wins": 8,
+        "rank_score": 41.64,
+        "kill_score": 7.44,
+        "score": 49.09
+      },
+      {
+        "rank": 8,
+        "player": "deepseek",
+        "games": 1000,
+        "wins": 18,
+        "rank_score": 34.11,
+        "kill_score": 14.64,
+        "score": 48.75
+      },
+      {
+        "rank": 9,
+        "player": "glm",
+        "games": 1000,
+        "wins": 8,
+        "rank_score": 36.09,
+        "kill_score": 8.29,
+        "score": 44.38
+      },
+      {
+        "rank": 10,
+        "player": "minimax",
+        "games": 1000,
+        "wins": 3,
+        "rank_score": 27.8,
+        "kill_score": 3.83,
+        "score": 31.63
+      }
+    ]
+  }
+}

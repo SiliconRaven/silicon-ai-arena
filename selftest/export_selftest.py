@@ -1,14 +1,17 @@
 """Export an already reviewed public commit without reading files from the checkout."""
 import argparse
 import io
+import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech')
-TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh', 'export_selftest.py')
+TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
+         'export_starters.py', 'export_selftest.py')
 
 
 def git(*args, data=None):
@@ -24,15 +27,36 @@ def export(revision, output):
     commit = git('rev-parse', '--verify', '--end-of-options', revision + '^{commit}').decode().strip()
     required = {'LICENSE', 'README.md', 'arena/tournament.py', 'games/ai-mech/workspace/my-bot/loadout.json'}
     required.update('selftest/' + name for name in TOOLS)
-    required.update({'REPRODUCE.md', 'arena/verify_chain.py', 'results/README.md',
+    required.update({'AGENTS.md', 'CHALLENGE.md', 'REPRODUCE.md', 'arena/verify_chain.py', 'results/README.md',
+                     'arena/verify_results.py', 'arena/play.py', 'arena/coding.py', 'coding/README.md',
+                     'coding/VERSIONS.md', 'games/ai-mech/prompts/LOCAL.md',
                      'results/chain-h2/matches.jsonl.gz', 'results/chain-h2/players.json',
                      'results/chain-h2/standings.json'})
+    recipes = set()
+    for game, stages in {
+        'chain': ('ep1-h1', 'extra10-h1', 'extra10-h2', 'extra12-h1', 'extra12-h2', 'challenge'),
+        'element': ('r1', 'r2', 'helium'), 'knockback': ('r1', 'r2'), 'smash': ('r2',),
+        'mech': ('team1', 'team2', 'solo'), 'dungeon': ('matches',), 'escort': ('matches',),
+    }.items():
+        base = f'results/ledgers/{game}/'
+        record = f'coding/records/{game}.json'
+        required.update({f'arena/ledger_{game}.py', record, f'results/{game}.md',
+                         base + ('index.json' if game == 'chain' else 'standings.json')})
+        required.update(base + stage + '.jsonl.gz' for stage in stages)
+        for row in json.loads(git('cat-file', 'blob', f'{commit}:{record}')):
+            if row.get('recipe'):
+                recipes.add(row['recipe'])
+                recipes.update(row.get('build_context', {}).values())
+    for name in recipes:
+        if not re.fullmatch(r'recipes/(legacy|modern)/[0-9a-f]{64}\.(Dockerfile|py)', name):
+            raise ValueError(f'Unexpected recipe path: {name}')
+        required.add('coding/' + name)
     roots = ['arena/', 'arts/', 'tests/', 'index.html', 'server.py', 'start.cmd']
     for game in GAMES:
-        required.add(f'results/{game}.md')
         base = f'games/ai-{game}/'
         roots.append(base)
         required.add(base + 'workspace.zip')
+        required.add(base + 'play.zip')
         required.add(base + 'workspace/my-bot/' + ('squad.json' if game == 'dungeon' else 'bot.cpp'))
 
     files = {}

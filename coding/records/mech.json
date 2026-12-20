@@ -1,0 +1,1704 @@
+[
+  {
+    "stage": "团体第一轮",
+    "player": "qwen-team1",
+    "player_name": "Qwen · 团体一轮",
+    "round_id": "terra-qwen-seat-0",
+    "coding_round_ids": [
+      "terra-qwen-seat-0"
+    ],
+    "started_utc": "2026-11-12T19:00:59+00:00",
+    "harness": "qoder",
+    "version": "1.1.80",
+    "model": "qmodel_latest",
+    "effort": "xhigh",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "recipe_sha256": "4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481",
+    "build_args": {
+      "QODER_VERSION": "1.1.80"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "4f8fb5c2e0b6",
+    "submission_sha256": "1e6ec3647c98b60af2486fe4bace13014b2592e56d2e5c63c30b433db4344c11",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "terra-team1",
+    "player_name": "Terra · 团体一轮",
+    "round_id": "terra-qwen-seat-1",
+    "coding_round_ids": [
+      "terra-qwen-seat-1"
+    ],
+    "started_utc": "2026-11-12T19:00:59+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6.1-terra",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "9b02cf0e682649403b6a870da12af0db06b44f97ecd4cfeb3688a1ad0611ca01",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "sol-team1",
+    "player_name": "Sol · 团体一轮",
+    "round_id": "sol-hy-1-seat-0",
+    "coding_round_ids": [
+      "sol-hy-1-seat-0"
+    ],
+    "started_utc": "2026-11-13T17:40:01+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6.1-sol",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "e57607c222109c2994084a2b92e651dc0dd9eb52e533641fc52f9dc3a5cd42ba",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "hunyuan-team1",
+    "player_name": "混元 · 团体一轮",
+    "round_id": "sol-hy-1-seat-1",
+    "coding_round_ids": [
+      "sol-hy-1-seat-1"
+    ],
+    "started_utc": "2026-11-13T17:40:01+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "hy4",
+    "effort": "high",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "3a0251b5714dad172974d4aab304433f8f96953d37dc051d8c65fd9735e0c0ca",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "astra-team1",
+    "player_name": "Astra · 团体一轮",
+    "round_id": "astra-deepseek-3-seat-0",
+    "coding_round_ids": [
+      "astra-deepseek-3-seat-0"
+    ],
+    "started_utc": "2026-11-13T16:23:36+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6-astra",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "ee87040c1386fa36dc89be025d0c6f929c6e2fcb3a017a5156b5b209b24b75f9",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "deepseek-team1",
+    "player_name": "DeepSeek · 团体一轮",
+    "round_id": "astra-deepseek-3-seat-1",
+    "coding_round_ids": [
+      "astra-deepseek-3-seat-1"
+    ],
+    "started_utc": "2026-11-13T16:23:36+00:00",
+    "harness": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "recipe_sha256": "abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.1"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "abb7405dfbb4",
+    "submission_sha256": "6b9e6d19bde93695d237f7e947067938346c638225776abe014e3bb7eedd0f6d",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "fable-team1",
+    "player_name": "Fable · 团体一轮",
+    "round_id": "fable-doubao-1-seat-0",
+    "coding_round_ids": [
+      "fable-doubao-1-seat-0"
+    ],
+    "started_utc": "2026-11-12T21:38:38+00:00",
+    "harness": "claude-code",
+    "version": "2.1.322",
+    "model": "claude-fable-5-2",
+    "effort": "max",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "recipe_sha256": "d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.322"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "d96deb7766f2",
+    "submission_sha256": "1e585857a23147fb84542f2f021be0018c6e0e95a9d4f2ece982145f5ebdb6ad",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "doubao-team1",
+    "player_name": "豆包 · 团体一轮",
+    "round_id": "fable-doubao-1-seat-1",
+    "coding_round_ids": [
+      "fable-doubao-1-seat-1"
+    ],
+    "started_utc": "2026-11-12T21:38:38+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "51905dc0fc22bce18ea23ca588cb35c8720b70a80b72272e7053d6a3b2c99146",
+    "hash_scope": "bot.cpp",
+    "note": "请求型号为滚动别名，后端快照未知。"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "opus-team1",
+    "player_name": "Opus · 团体一轮",
+    "round_id": "opus-glmflash-seat-0",
+    "coding_round_ids": [
+      "opus-glmflash-seat-0"
+    ],
+    "started_utc": "2026-11-12T22:44:57+00:00",
+    "harness": "claude-code",
+    "version": "2.1.322",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "recipe_sha256": "d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.322"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "d96deb7766f2",
+    "submission_sha256": "34be732d37e507c2263da03d8da51523b81f253ab6fe2197d10adf4fedca1c21",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "glm-team1",
+    "player_name": "GLM · 团体一轮",
+    "round_id": "opus-glmflash-seat-1",
+    "coding_round_ids": [
+      "opus-glmflash-seat-1"
+    ],
+    "started_utc": "2026-11-12T22:44:57+00:00",
+    "harness": "zcode",
+    "version": "0.17.1",
+    "model": "glm-5.3-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "recipe_sha256": "7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/3.18.0/linux-x64/ZCode-3.18.0-linux-x64.deb",
+      "ZCODE_DEB_SHA512": "fYZ0suMwL6YRDEX1ppRxHFF972sdK8jguJNjjtZ1nFCy3zmyoL+EKchlWFwaDy5kT81G7/LZCTKWKZiPoVzM8g==",
+      "ZCODE_BUNDLE_SHA": "26785f28ab8fb9f8b0f3821f2bf71d294f4d0b8bf28108785292f86c7e14090d",
+      "ZCODE_BUILTIN_SHA": "2af7b0cac658e9507413f5b1f5f9754e17c18fd29745522592d8b6ae699030ab",
+      "ZCODE_CLI_VERSION": "0.17.1"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "bcde8f19bc18",
+    "submission_sha256": "42e10b6bc0326f7ba69f6f7f03ba9bad648166ea2be5294bb8ed7a1a8dcca83a",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "carbon-team1",
+    "player_name": "Carbon · 团体一轮",
+    "round_id": "carbon-mimo-5-seat-0",
+    "coding_round_ids": [
+      "carbon-mimo-5-seat-0"
+    ],
+    "started_utc": "2026-11-13T14:32:26+00:00",
+    "harness": "agy",
+    "version": "1.5.5",
+    "model": "gemini-4-carbon-high",
+    "effort": "high",
+    "recipe": "recipes/legacy/a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1.Dockerfile",
+    "recipe_sha256": "a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.5-6740358537805824/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "746a2bd73f83b65d9b44f2fc55d0f0f511ff7f89702846213eeabd76d06bc9c98576b424c2babc7b947f15e518447b946ba02dca260b778363c55c07a7f7a277"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "verified_tag",
+    "tag_suffix": "c8c78f6c8929",
+    "submission_sha256": "a8777342abd155b598a07aafd503e453729a1dfa986e6cbea4babcce03573242",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "mimo-team1",
+    "player_name": "MiMo · 团体一轮",
+    "round_id": "carbon-mimo-5-seat-1",
+    "coding_round_ids": [
+      "carbon-mimo-5-seat-1"
+    ],
+    "started_utc": "2026-11-13T14:32:26+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "mimo-v2.6-pro",
+    "effort": "default",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "8ef6720a0b3df38008fdbd95c0950ce5ba9234cdbec3b11afc5a7a52fbe30cf9",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "hydrogen-team1",
+    "player_name": "Hydrogen · 团体一轮",
+    "round_id": "hydrogen-grok-1-seat-0",
+    "coding_round_ids": [
+      "hydrogen-grok-1-seat-0"
+    ],
+    "started_utc": "2026-11-12T20:45:53+00:00",
+    "harness": "agy",
+    "version": "1.5.5",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1.Dockerfile",
+    "recipe_sha256": "a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.5-6740358537805824/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "746a2bd73f83b65d9b44f2fc55d0f0f511ff7f89702846213eeabd76d06bc9c98576b424c2babc7b947f15e518447b946ba02dca260b778363c55c07a7f7a277"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "verified_tag",
+    "tag_suffix": "c8c78f6c8929",
+    "submission_sha256": "4c1e95e4c38fa87f237508857a9c0ef0ff0924a3892a97d005c02f2eb9571532",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "grok-team1",
+    "player_name": "Grok · 团体一轮",
+    "round_id": "hydrogen-grok-1-seat-1",
+    "coding_round_ids": [
+      "hydrogen-grok-1-seat-1"
+    ],
+    "started_utc": "2026-11-12T20:45:53+00:00",
+    "harness": "grok",
+    "version": "1.0.77",
+    "model": "grok-4.7",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/c4b5b030428f858c74f6fe77e0793c04d55173f459fd204dda5a0522ede245be.Dockerfile",
+    "recipe_sha256": "c4b5b030428f858c74f6fe77e0793c04d55173f459fd204dda5a0522ede245be",
+    "build_args": {
+      "GROK_VERSION": "1.0.77",
+      "GROK_TARBALL_URL": "https://registry.npmjs.org/@xai-official/grok-linux-x64/-/grok-linux-x64-1.0.77.tgz",
+      "GROK_TARBALL_SHA512": "sha512-DuPSEw1NYj/bwLOCK/7LJw83N1rgKc8hEsIg4CggJ9y74yabAOUdamr4lfI+i2cKLPq9h8TQf2KNbyE/zX89yg==",
+      "GROK_BINARY_SHA256": "b702950aa5827d855e493278ab6215a4e0f5bceb5bba6c6243a9f55cdd143b0a"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "b6882772fd5c",
+    "submission_sha256": "f26e1e78b38445a209d116b0e7253ec595babb2d642e79de1123e74dc67e5f8b",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "kimi-team1",
+    "player_name": "Kimi · 团体一轮",
+    "round_id": "kimi-minimax-1-seat-0",
+    "coding_round_ids": [
+      "kimi-minimax-1-seat-0"
+    ],
+    "started_utc": "2026-11-12T19:05:00+00:00",
+    "harness": "kimi-code",
+    "version": "2.5.3",
+    "model": "k3.1-pro",
+    "effort": "max",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "recipe_sha256": "18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.5.3"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "18352688089b",
+    "submission_sha256": "0bafe46118af3828e07f7885a4f5a7c718fd826f389977bb5b53ce74070262ac",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第一轮",
+    "player": "minimax-team1",
+    "player_name": "MiniMax · 团体一轮",
+    "round_id": "kimi-minimax-1-seat-1",
+    "coding_round_ids": [
+      "kimi-minimax-1-seat-1"
+    ],
+    "started_utc": "2026-11-12T19:05:00+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "minimax-m3.1-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "69d8dd89afde325e9504e08d95956b7a9155c174a606129825d20919d33d652f",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "qwen-team2",
+    "player_name": "Qwen · 团体二轮",
+    "round_id": "r2-terra-qwen-seat-0",
+    "coding_round_ids": [
+      "r2-terra-qwen-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:12:26.085+00:00",
+    "harness": "qoder",
+    "version": "1.1.80",
+    "model": "qmodel_latest",
+    "effort": "xhigh",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "recipe_sha256": "4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481",
+    "build_args": {
+      "QODER_VERSION": "1.1.80"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "4f8fb5c2e0b6",
+    "submission_sha256": "9c9dfe5b2980563150c0affe5e33c92d5123ce419a54993f34117f56b6c400af",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "terra-team2",
+    "player_name": "Terra · 团体二轮",
+    "round_id": "r2-terra-qwen-seat-1",
+    "coding_round_ids": [
+      "r2-terra-qwen-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:26.088+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6.1-terra",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "9b02cf0e682649403b6a870da12af0db06b44f97ecd4cfeb3688a1ad0611ca01",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "sol-team2",
+    "player_name": "Sol · 团体二轮",
+    "round_id": "r2-sol-hy4-seat-0",
+    "coding_round_ids": [
+      "r2-sol-hy4-seat-0"
+    ],
+    "started_utc": "2026-11-14T02:05:27+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6.1-sol",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "63109d0d779a91a9b9c0f50c7c31f947b32ac8c9b7707076c6985ada0eaf46fe",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "hunyuan-team2",
+    "player_name": "混元 · 团体二轮",
+    "round_id": "r2-sol-hy4-seat-1",
+    "coding_round_ids": [
+      "r2-sol-hy4-seat-1"
+    ],
+    "started_utc": "2026-11-14T02:05:27+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "hy4",
+    "effort": "high",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "5ca296b6e6ccd2b874ea03c50af2a2494efbe1f0efe452b564e8d9c9fa7cddad",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "astra-team2",
+    "player_name": "Astra · 团体二轮",
+    "round_id": "r2-astra-deepseek-seat-0",
+    "coding_round_ids": [
+      "r2-astra-deepseek-seat-0"
+    ],
+    "started_utc": "2026-11-14T03:21:45+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6-astra",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "0fe430a4d42635366d8de9a48185e538e2c1283c99a343722ef94caa48cb8b57",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "deepseek-team2",
+    "player_name": "DeepSeek · 团体二轮",
+    "round_id": "r2-astra-deepseek-seat-1",
+    "coding_round_ids": [
+      "r2-astra-deepseek-seat-1"
+    ],
+    "started_utc": "2026-11-14T03:21:45+00:00",
+    "harness": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "recipe_sha256": "abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.1"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "abb7405dfbb4",
+    "submission_sha256": "5f3b081f366d1296fd556100efd34222bfc3e4e154201a78ac619685a4118b33",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "fable-team2",
+    "player_name": "Fable · 团体二轮",
+    "round_id": "r2-fable-doubao-seat-0",
+    "coding_round_ids": [
+      "r2-fable-doubao-seat-0"
+    ],
+    "started_utc": "2026-11-14T03:28:50+00:00",
+    "harness": "claude-code",
+    "version": "2.1.322",
+    "model": "claude-fable-5-2",
+    "effort": "max",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "recipe_sha256": "d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.322"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "d96deb7766f2",
+    "submission_sha256": "1a17f119464578a6ee03ae6b8e5653141d7fca1943d4ed8ef8329ef8e179aabd",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "doubao-team2",
+    "player_name": "豆包 · 团体二轮",
+    "round_id": "r2-fable-doubao-seat-1",
+    "coding_round_ids": [
+      "r2-fable-doubao-seat-1"
+    ],
+    "started_utc": "2026-11-14T03:28:50+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "a706d64a251ddecf3da53e084fa528c4e3d4520a460c86eb5d2a09b315953493",
+    "hash_scope": "bot.cpp",
+    "note": "请求型号为滚动别名，后端快照未知。"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "opus-team2",
+    "player_name": "Opus · 团体二轮",
+    "round_id": "r2-opus-glmflash-seat-0-makeup",
+    "coding_round_ids": [
+      "r2-opus-glmflash-seat-0",
+      "r2-opus-glmflash-seat-0-makeup"
+    ],
+    "started_utc": "2026-11-14T01:11:32.880+00:00",
+    "harness": "claude-code",
+    "version": "2.1.322",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "recipe_sha256": "d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.322"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "d96deb7766f2",
+    "submission_sha256": "b074594e904f903b7c4848d280678472136c463ddf90a1f70ffe806d149e24cf",
+    "hash_scope": "bot.cpp",
+    "coding_segments": [
+      {
+        "round_id": "r2-opus-glmflash-seat-0",
+        "started_utc": "2026-11-14T01:11:32.880+00:00",
+        "version": "2.1.322"
+      },
+      {
+        "round_id": "r2-opus-glmflash-seat-0-makeup",
+        "started_utc": "2026-11-14T03:21:31+00:00",
+        "version": "2.1.322"
+      }
+    ],
+    "note": "本阶段含续跑或补时，工具、版本、构建参数、请求型号和推理强度均未变。"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "glm-team2",
+    "player_name": "GLM · 团体二轮",
+    "round_id": "r2-opus-glmflash-seat-1",
+    "coding_round_ids": [
+      "r2-opus-glmflash-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:11:32.889+00:00",
+    "harness": "zcode",
+    "version": "0.17.1",
+    "model": "glm-5.3-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "recipe_sha256": "7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/3.18.0/linux-x64/ZCode-3.18.0-linux-x64.deb",
+      "ZCODE_DEB_SHA512": "fYZ0suMwL6YRDEX1ppRxHFF972sdK8jguJNjjtZ1nFCy3zmyoL+EKchlWFwaDy5kT81G7/LZCTKWKZiPoVzM8g==",
+      "ZCODE_BUNDLE_SHA": "26785f28ab8fb9f8b0f3821f2bf71d294f4d0b8bf28108785292f86c7e14090d",
+      "ZCODE_BUILTIN_SHA": "2af7b0cac658e9507413f5b1f5f9754e17c18fd29745522592d8b6ae699030ab",
+      "ZCODE_CLI_VERSION": "0.17.1"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "bcde8f19bc18",
+    "submission_sha256": "b65b6691fe2919d328f1b4a50fbc2803ee88e3a2288bf5eba9f195374fb1e61f",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "carbon-team2",
+    "player_name": "Carbon · 团体二轮",
+    "round_id": "r2-carbon-mimo-seat-0",
+    "coding_round_ids": [
+      "r2-carbon-mimo-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:15:22.609+00:00",
+    "harness": "agy",
+    "version": "1.5.5",
+    "model": "gemini-4-carbon-high",
+    "effort": "high",
+    "recipe": "recipes/legacy/a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1.Dockerfile",
+    "recipe_sha256": "a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.5-6740358537805824/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "746a2bd73f83b65d9b44f2fc55d0f0f511ff7f89702846213eeabd76d06bc9c98576b424c2babc7b947f15e518447b946ba02dca260b778363c55c07a7f7a277"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "verified_tag",
+    "tag_suffix": "c8c78f6c8929",
+    "submission_sha256": "bf04885921c7644845fc3a7480320f2a0ce5f293e94e6eb6979eb28c17c01221",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "mimo-team2",
+    "player_name": "MiMo · 团体二轮",
+    "round_id": "r2-carbon-mimo-seat-1",
+    "coding_round_ids": [
+      "r2-carbon-mimo-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:15:22.616+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "mimo-v2.6-pro",
+    "effort": "default",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "4019bc96779ffb3340df742f324be1ca92c7cffff2c20613b094cc6d0c81d10a",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "hydrogen-team2",
+    "player_name": "Hydrogen · 团体二轮",
+    "round_id": "r2-hydrogen-grok-seat-0-makeup",
+    "coding_round_ids": [
+      "r2-hydrogen-grok-seat-0",
+      "r2-hydrogen-grok-seat-0-makeup"
+    ],
+    "started_utc": "2026-11-14T01:12:29.590+00:00",
+    "harness": "agy",
+    "version": "1.5.5",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1.Dockerfile",
+    "recipe_sha256": "a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.5-6740358537805824/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "746a2bd73f83b65d9b44f2fc55d0f0f511ff7f89702846213eeabd76d06bc9c98576b424c2babc7b947f15e518447b946ba02dca260b778363c55c07a7f7a277"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "verified_tag",
+    "tag_suffix": "c8c78f6c8929",
+    "submission_sha256": "4c1e95e4c38fa87f237508857a9c0ef0ff0924a3892a97d005c02f2eb9571532",
+    "hash_scope": "bot.cpp",
+    "coding_segments": [
+      {
+        "round_id": "r2-hydrogen-grok-seat-0",
+        "started_utc": "2026-11-14T01:12:29.590+00:00",
+        "version": "1.5.5"
+      },
+      {
+        "round_id": "r2-hydrogen-grok-seat-0-makeup",
+        "started_utc": "2026-11-14T02:05:35+00:00",
+        "version": "1.5.5"
+      }
+    ],
+    "note": "本阶段含续跑或补时，工具、版本、构建参数、请求型号和推理强度均未变。"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "grok-team2",
+    "player_name": "Grok · 团体二轮",
+    "round_id": "r2-hydrogen-grok-seat-1",
+    "coding_round_ids": [
+      "r2-hydrogen-grok-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:29.590+00:00",
+    "harness": "grok",
+    "version": "1.0.77",
+    "model": "grok-4.7",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/c4b5b030428f858c74f6fe77e0793c04d55173f459fd204dda5a0522ede245be.Dockerfile",
+    "recipe_sha256": "c4b5b030428f858c74f6fe77e0793c04d55173f459fd204dda5a0522ede245be",
+    "build_args": {
+      "GROK_VERSION": "1.0.77",
+      "GROK_TARBALL_URL": "https://registry.npmjs.org/@xai-official/grok-linux-x64/-/grok-linux-x64-1.0.77.tgz",
+      "GROK_TARBALL_SHA512": "sha512-DuPSEw1NYj/bwLOCK/7LJw83N1rgKc8hEsIg4CggJ9y74yabAOUdamr4lfI+i2cKLPq9h8TQf2KNbyE/zX89yg==",
+      "GROK_BINARY_SHA256": "b702950aa5827d855e493278ab6215a4e0f5bceb5bba6c6243a9f55cdd143b0a"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "b6882772fd5c",
+    "submission_sha256": "e8a7340d70150300c478e6fa239960b0ecfb8a0e2c8eb9e89469d41f49d267c4",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "kimi-team2",
+    "player_name": "Kimi · 团体二轮",
+    "round_id": "r2-kimi-minimax-seat-0",
+    "coding_round_ids": [
+      "r2-kimi-minimax-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:12:25.848+00:00",
+    "harness": "kimi-code",
+    "version": "2.5.3",
+    "model": "k3.1-pro",
+    "effort": "max",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "recipe_sha256": "18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.5.3"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "18352688089b",
+    "submission_sha256": "9d1268a751f0058098abc87dedb10e585816355e8ddf18cb177aa3cbc1478948",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "团体第二轮",
+    "player": "minimax-team2",
+    "player_name": "MiniMax · 团体二轮",
+    "round_id": "r2-kimi-minimax-seat-1",
+    "coding_round_ids": [
+      "r2-kimi-minimax-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:25.828+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "minimax-m3.1-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "69d8dd89afde325e9504e08d95956b7a9155c174a606129825d20919d33d652f",
+    "hash_scope": "bot.cpp"
+  },
+  {
+    "stage": "单人双机",
+    "player": "qwen-solo1",
+    "player_name": "Qwen · 单人 1 号",
+    "round_id": "r2-terra-qwen-seat-0",
+    "coding_round_ids": [
+      "r2-terra-qwen-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:12:26.085+00:00",
+    "harness": "qoder",
+    "version": "1.1.80",
+    "model": "qmodel_latest",
+    "effort": "xhigh",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "recipe_sha256": "4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481",
+    "build_args": {
+      "QODER_VERSION": "1.1.80"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "4f8fb5c2e0b6",
+    "submission_sha256": "9c9dfe5b2980563150c0affe5e33c92d5123ce419a54993f34117f56b6c400af",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "qwen-solo2",
+    "player_name": "Qwen · 单人 2 号",
+    "round_id": "r2-terra-qwen-seat-0",
+    "coding_round_ids": [
+      "r2-terra-qwen-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:12:26.085+00:00",
+    "harness": "qoder",
+    "version": "1.1.80",
+    "model": "qmodel_latest",
+    "effort": "xhigh",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "recipe_sha256": "4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481",
+    "build_args": {
+      "QODER_VERSION": "1.1.80"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "4f8fb5c2e0b6",
+    "submission_sha256": "9c9dfe5b2980563150c0affe5e33c92d5123ce419a54993f34117f56b6c400af",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "terra-solo1",
+    "player_name": "Terra · 单人 1 号",
+    "round_id": "r2-terra-qwen-seat-1",
+    "coding_round_ids": [
+      "r2-terra-qwen-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:26.088+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6.1-terra",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "3dcb09f2747fc4b7f02aa871d4a8c7f12a611f5a29a3d6c68e53962f8761ebd8",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "terra-solo2",
+    "player_name": "Terra · 单人 2 号",
+    "round_id": "r2-terra-qwen-seat-1",
+    "coding_round_ids": [
+      "r2-terra-qwen-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:26.088+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6.1-terra",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "890a04e1f23f62831028b48cc631a8ae2eec2033a14a271478681fff640fd40d",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "sol-solo1",
+    "player_name": "Sol · 单人 1 号",
+    "round_id": "r2-sol-hy4-seat-0",
+    "coding_round_ids": [
+      "r2-sol-hy4-seat-0"
+    ],
+    "started_utc": "2026-11-14T02:05:27+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6.1-sol",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "d04e4e77334694d799bc719a2107cbc5815010ebcffff2b45ac595c2bf9b2c2d",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "sol-solo2",
+    "player_name": "Sol · 单人 2 号",
+    "round_id": "r2-sol-hy4-seat-0",
+    "coding_round_ids": [
+      "r2-sol-hy4-seat-0"
+    ],
+    "started_utc": "2026-11-14T02:05:27+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6.1-sol",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "63109d0d779a91a9b9c0f50c7c31f947b32ac8c9b7707076c6985ada0eaf46fe",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "hunyuan-solo1",
+    "player_name": "混元 · 单人 1 号",
+    "round_id": "r2-sol-hy4-seat-1",
+    "coding_round_ids": [
+      "r2-sol-hy4-seat-1"
+    ],
+    "started_utc": "2026-11-14T02:05:27+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "hy4",
+    "effort": "high",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "5ca296b6e6ccd2b874ea03c50af2a2494efbe1f0efe452b564e8d9c9fa7cddad",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "hunyuan-solo2",
+    "player_name": "混元 · 单人 2 号",
+    "round_id": "r2-sol-hy4-seat-1",
+    "coding_round_ids": [
+      "r2-sol-hy4-seat-1"
+    ],
+    "started_utc": "2026-11-14T02:05:27+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "hy4",
+    "effort": "high",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "5ca296b6e6ccd2b874ea03c50af2a2494efbe1f0efe452b564e8d9c9fa7cddad",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "astra-solo1",
+    "player_name": "Astra · 单人 1 号",
+    "round_id": "r2-astra-deepseek-seat-0",
+    "coding_round_ids": [
+      "r2-astra-deepseek-seat-0"
+    ],
+    "started_utc": "2026-11-14T03:21:45+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6-astra",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "db06d595fc7fc313dca3e8c091cd24b8739848186dd2f3fb3e191f35dec2a2aa",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "astra-solo2",
+    "player_name": "Astra · 单人 2 号",
+    "round_id": "r2-astra-deepseek-seat-0",
+    "coding_round_ids": [
+      "r2-astra-deepseek-seat-0"
+    ],
+    "started_utc": "2026-11-14T03:21:45+00:00",
+    "harness": "codex",
+    "version": "0.167.0",
+    "model": "gpt-6-astra",
+    "effort": "max",
+    "recipe": "recipes/legacy/8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf.Dockerfile",
+    "recipe_sha256": "8c3f09f5c875894c135aad0cef7004781344d5587243c931d7f36decbdc30bdf",
+    "build_args": {
+      "CODEX_VERSION": "0.167.0"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "8c3f09f5c875",
+    "submission_sha256": "db06d595fc7fc313dca3e8c091cd24b8739848186dd2f3fb3e191f35dec2a2aa",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "deepseek-solo1",
+    "player_name": "DeepSeek · 单人 1 号",
+    "round_id": "r2-astra-deepseek-seat-1",
+    "coding_round_ids": [
+      "r2-astra-deepseek-seat-1"
+    ],
+    "started_utc": "2026-11-14T03:21:45+00:00",
+    "harness": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "recipe_sha256": "abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.1"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "abb7405dfbb4",
+    "submission_sha256": "5f3b081f366d1296fd556100efd34222bfc3e4e154201a78ac619685a4118b33",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "deepseek-solo2",
+    "player_name": "DeepSeek · 单人 2 号",
+    "round_id": "r2-astra-deepseek-seat-1",
+    "coding_round_ids": [
+      "r2-astra-deepseek-seat-1"
+    ],
+    "started_utc": "2026-11-14T03:21:45+00:00",
+    "harness": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "recipe_sha256": "abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.1"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "abb7405dfbb4",
+    "submission_sha256": "5f3b081f366d1296fd556100efd34222bfc3e4e154201a78ac619685a4118b33",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "fable-solo1",
+    "player_name": "Fable · 单人 1 号",
+    "round_id": "r2-fable-doubao-seat-0",
+    "coding_round_ids": [
+      "r2-fable-doubao-seat-0"
+    ],
+    "started_utc": "2026-11-14T03:28:50+00:00",
+    "harness": "claude-code",
+    "version": "2.1.322",
+    "model": "claude-fable-5-2",
+    "effort": "max",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "recipe_sha256": "d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.322"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "d96deb7766f2",
+    "submission_sha256": "432552964ee831384a8ad552f85925fdc4c9f20af52326632f0a2cee0f72c0a2",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "fable-solo2",
+    "player_name": "Fable · 单人 2 号",
+    "round_id": "r2-fable-doubao-seat-0",
+    "coding_round_ids": [
+      "r2-fable-doubao-seat-0"
+    ],
+    "started_utc": "2026-11-14T03:28:50+00:00",
+    "harness": "claude-code",
+    "version": "2.1.322",
+    "model": "claude-fable-5-2",
+    "effort": "max",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "recipe_sha256": "d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.322"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "d96deb7766f2",
+    "submission_sha256": "432552964ee831384a8ad552f85925fdc4c9f20af52326632f0a2cee0f72c0a2",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "doubao-solo1",
+    "player_name": "豆包 · 单人 1 号",
+    "round_id": "r2-fable-doubao-seat-1",
+    "coding_round_ids": [
+      "r2-fable-doubao-seat-1"
+    ],
+    "started_utc": "2026-11-14T03:28:50+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "a706d64a251ddecf3da53e084fa528c4e3d4520a460c86eb5d2a09b315953493",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。请求型号为滚动别名，后端快照未知。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "doubao-solo2",
+    "player_name": "豆包 · 单人 2 号",
+    "round_id": "r2-fable-doubao-seat-1",
+    "coding_round_ids": [
+      "r2-fable-doubao-seat-1"
+    ],
+    "started_utc": "2026-11-14T03:28:50+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "a706d64a251ddecf3da53e084fa528c4e3d4520a460c86eb5d2a09b315953493",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。请求型号为滚动别名，后端快照未知。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "opus-solo1",
+    "player_name": "Opus · 单人 1 号",
+    "round_id": "r2-opus-glmflash-seat-0-makeup",
+    "coding_round_ids": [
+      "r2-opus-glmflash-seat-0",
+      "r2-opus-glmflash-seat-0-makeup"
+    ],
+    "started_utc": "2026-11-14T01:11:32.880+00:00",
+    "harness": "claude-code",
+    "version": "2.1.322",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "recipe_sha256": "d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.322"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "d96deb7766f2",
+    "submission_sha256": "b074594e904f903b7c4848d280678472136c463ddf90a1f70ffe806d149e24cf",
+    "hash_scope": "bot.cpp",
+    "coding_segments": [
+      {
+        "round_id": "r2-opus-glmflash-seat-0",
+        "started_utc": "2026-11-14T01:11:32.880+00:00",
+        "version": "2.1.322"
+      },
+      {
+        "round_id": "r2-opus-glmflash-seat-0-makeup",
+        "started_utc": "2026-11-14T03:21:31+00:00",
+        "version": "2.1.322"
+      }
+    ],
+    "note": "与团体第二轮同一次编程，共交付三份程序。本阶段含续跑或补时，工具、版本、构建参数、请求型号和推理强度均未变。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "opus-solo2",
+    "player_name": "Opus · 单人 2 号",
+    "round_id": "r2-opus-glmflash-seat-0-makeup",
+    "coding_round_ids": [
+      "r2-opus-glmflash-seat-0",
+      "r2-opus-glmflash-seat-0-makeup"
+    ],
+    "started_utc": "2026-11-14T01:11:32.880+00:00",
+    "harness": "claude-code",
+    "version": "2.1.322",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "recipe_sha256": "d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.322"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "d96deb7766f2",
+    "submission_sha256": "b074594e904f903b7c4848d280678472136c463ddf90a1f70ffe806d149e24cf",
+    "hash_scope": "bot.cpp",
+    "coding_segments": [
+      {
+        "round_id": "r2-opus-glmflash-seat-0",
+        "started_utc": "2026-11-14T01:11:32.880+00:00",
+        "version": "2.1.322"
+      },
+      {
+        "round_id": "r2-opus-glmflash-seat-0-makeup",
+        "started_utc": "2026-11-14T03:21:31+00:00",
+        "version": "2.1.322"
+      }
+    ],
+    "note": "与团体第二轮同一次编程，共交付三份程序。本阶段含续跑或补时，工具、版本、构建参数、请求型号和推理强度均未变。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "glm-solo1",
+    "player_name": "GLM · 单人 1 号",
+    "round_id": "r2-opus-glmflash-seat-1",
+    "coding_round_ids": [
+      "r2-opus-glmflash-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:11:32.889+00:00",
+    "harness": "zcode",
+    "version": "0.17.1",
+    "model": "glm-5.3-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "recipe_sha256": "7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/3.18.0/linux-x64/ZCode-3.18.0-linux-x64.deb",
+      "ZCODE_DEB_SHA512": "fYZ0suMwL6YRDEX1ppRxHFF972sdK8jguJNjjtZ1nFCy3zmyoL+EKchlWFwaDy5kT81G7/LZCTKWKZiPoVzM8g==",
+      "ZCODE_BUNDLE_SHA": "26785f28ab8fb9f8b0f3821f2bf71d294f4d0b8bf28108785292f86c7e14090d",
+      "ZCODE_BUILTIN_SHA": "2af7b0cac658e9507413f5b1f5f9754e17c18fd29745522592d8b6ae699030ab",
+      "ZCODE_CLI_VERSION": "0.17.1"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "bcde8f19bc18",
+    "submission_sha256": "b65b6691fe2919d328f1b4a50fbc2803ee88e3a2288bf5eba9f195374fb1e61f",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "glm-solo2",
+    "player_name": "GLM · 单人 2 号",
+    "round_id": "r2-opus-glmflash-seat-1",
+    "coding_round_ids": [
+      "r2-opus-glmflash-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:11:32.889+00:00",
+    "harness": "zcode",
+    "version": "0.17.1",
+    "model": "glm-5.3-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "recipe_sha256": "7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/3.18.0/linux-x64/ZCode-3.18.0-linux-x64.deb",
+      "ZCODE_DEB_SHA512": "fYZ0suMwL6YRDEX1ppRxHFF972sdK8jguJNjjtZ1nFCy3zmyoL+EKchlWFwaDy5kT81G7/LZCTKWKZiPoVzM8g==",
+      "ZCODE_BUNDLE_SHA": "26785f28ab8fb9f8b0f3821f2bf71d294f4d0b8bf28108785292f86c7e14090d",
+      "ZCODE_BUILTIN_SHA": "2af7b0cac658e9507413f5b1f5f9754e17c18fd29745522592d8b6ae699030ab",
+      "ZCODE_CLI_VERSION": "0.17.1"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "bcde8f19bc18",
+    "submission_sha256": "b65b6691fe2919d328f1b4a50fbc2803ee88e3a2288bf5eba9f195374fb1e61f",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "carbon-solo1",
+    "player_name": "Carbon · 单人 1 号",
+    "round_id": "r2-carbon-mimo-seat-0",
+    "coding_round_ids": [
+      "r2-carbon-mimo-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:15:22.609+00:00",
+    "harness": "agy",
+    "version": "1.5.5",
+    "model": "gemini-4-carbon-high",
+    "effort": "high",
+    "recipe": "recipes/legacy/a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1.Dockerfile",
+    "recipe_sha256": "a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.5-6740358537805824/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "746a2bd73f83b65d9b44f2fc55d0f0f511ff7f89702846213eeabd76d06bc9c98576b424c2babc7b947f15e518447b946ba02dca260b778363c55c07a7f7a277"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "verified_tag",
+    "tag_suffix": "c8c78f6c8929",
+    "submission_sha256": "bf04885921c7644845fc3a7480320f2a0ce5f293e94e6eb6979eb28c17c01221",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "carbon-solo2",
+    "player_name": "Carbon · 单人 2 号",
+    "round_id": "r2-carbon-mimo-seat-0",
+    "coding_round_ids": [
+      "r2-carbon-mimo-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:15:22.609+00:00",
+    "harness": "agy",
+    "version": "1.5.5",
+    "model": "gemini-4-carbon-high",
+    "effort": "high",
+    "recipe": "recipes/legacy/a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1.Dockerfile",
+    "recipe_sha256": "a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.5-6740358537805824/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "746a2bd73f83b65d9b44f2fc55d0f0f511ff7f89702846213eeabd76d06bc9c98576b424c2babc7b947f15e518447b946ba02dca260b778363c55c07a7f7a277"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "verified_tag",
+    "tag_suffix": "c8c78f6c8929",
+    "submission_sha256": "bf04885921c7644845fc3a7480320f2a0ce5f293e94e6eb6979eb28c17c01221",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "mimo-solo1",
+    "player_name": "MiMo · 单人 1 号",
+    "round_id": "r2-carbon-mimo-seat-1",
+    "coding_round_ids": [
+      "r2-carbon-mimo-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:15:22.616+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "mimo-v2.6-pro",
+    "effort": "default",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "4019bc96779ffb3340df742f324be1ca92c7cffff2c20613b094cc6d0c81d10a",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "mimo-solo2",
+    "player_name": "MiMo · 单人 2 号",
+    "round_id": "r2-carbon-mimo-seat-1",
+    "coding_round_ids": [
+      "r2-carbon-mimo-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:15:22.616+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "mimo-v2.6-pro",
+    "effort": "default",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "4019bc96779ffb3340df742f324be1ca92c7cffff2c20613b094cc6d0c81d10a",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "hydrogen-solo1",
+    "player_name": "Hydrogen · 单人 1 号",
+    "round_id": "r2-hydrogen-grok-seat-0-makeup",
+    "coding_round_ids": [
+      "r2-hydrogen-grok-seat-0",
+      "r2-hydrogen-grok-seat-0-makeup"
+    ],
+    "started_utc": "2026-11-14T01:12:29.590+00:00",
+    "harness": "agy",
+    "version": "1.5.5",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1.Dockerfile",
+    "recipe_sha256": "a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.5-6740358537805824/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "746a2bd73f83b65d9b44f2fc55d0f0f511ff7f89702846213eeabd76d06bc9c98576b424c2babc7b947f15e518447b946ba02dca260b778363c55c07a7f7a277"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "verified_tag",
+    "tag_suffix": "c8c78f6c8929",
+    "submission_sha256": "4c1e95e4c38fa87f237508857a9c0ef0ff0924a3892a97d005c02f2eb9571532",
+    "hash_scope": "bot.cpp",
+    "coding_segments": [
+      {
+        "round_id": "r2-hydrogen-grok-seat-0",
+        "started_utc": "2026-11-14T01:12:29.590+00:00",
+        "version": "1.5.5"
+      },
+      {
+        "round_id": "r2-hydrogen-grok-seat-0-makeup",
+        "started_utc": "2026-11-14T02:05:35+00:00",
+        "version": "1.5.5"
+      }
+    ],
+    "note": "与团体第二轮同一次编程，共交付三份程序。本阶段含续跑或补时，工具、版本、构建参数、请求型号和推理强度均未变。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "hydrogen-solo2",
+    "player_name": "Hydrogen · 单人 2 号",
+    "round_id": "r2-hydrogen-grok-seat-0-makeup",
+    "coding_round_ids": [
+      "r2-hydrogen-grok-seat-0",
+      "r2-hydrogen-grok-seat-0-makeup"
+    ],
+    "started_utc": "2026-11-14T01:12:29.590+00:00",
+    "harness": "agy",
+    "version": "1.5.5",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1.Dockerfile",
+    "recipe_sha256": "a5a0f38c79139726d2efeb58e8350d57b3a08677531ec3c9b25f953195dff4f1",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.5-6740358537805824/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "746a2bd73f83b65d9b44f2fc55d0f0f511ff7f89702846213eeabd76d06bc9c98576b424c2babc7b947f15e518447b946ba02dca260b778363c55c07a7f7a277"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "verified_tag",
+    "tag_suffix": "c8c78f6c8929",
+    "submission_sha256": "4c1e95e4c38fa87f237508857a9c0ef0ff0924a3892a97d005c02f2eb9571532",
+    "hash_scope": "bot.cpp",
+    "coding_segments": [
+      {
+        "round_id": "r2-hydrogen-grok-seat-0",
+        "started_utc": "2026-11-14T01:12:29.590+00:00",
+        "version": "1.5.5"
+      },
+      {
+        "round_id": "r2-hydrogen-grok-seat-0-makeup",
+        "started_utc": "2026-11-14T02:05:35+00:00",
+        "version": "1.5.5"
+      }
+    ],
+    "note": "与团体第二轮同一次编程，共交付三份程序。本阶段含续跑或补时，工具、版本、构建参数、请求型号和推理强度均未变。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "grok-solo1",
+    "player_name": "Grok · 单人 1 号",
+    "round_id": "r2-hydrogen-grok-seat-1",
+    "coding_round_ids": [
+      "r2-hydrogen-grok-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:29.590+00:00",
+    "harness": "grok",
+    "version": "1.0.77",
+    "model": "grok-4.7",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/c4b5b030428f858c74f6fe77e0793c04d55173f459fd204dda5a0522ede245be.Dockerfile",
+    "recipe_sha256": "c4b5b030428f858c74f6fe77e0793c04d55173f459fd204dda5a0522ede245be",
+    "build_args": {
+      "GROK_VERSION": "1.0.77",
+      "GROK_TARBALL_URL": "https://registry.npmjs.org/@xai-official/grok-linux-x64/-/grok-linux-x64-1.0.77.tgz",
+      "GROK_TARBALL_SHA512": "sha512-DuPSEw1NYj/bwLOCK/7LJw83N1rgKc8hEsIg4CggJ9y74yabAOUdamr4lfI+i2cKLPq9h8TQf2KNbyE/zX89yg==",
+      "GROK_BINARY_SHA256": "b702950aa5827d855e493278ab6215a4e0f5bceb5bba6c6243a9f55cdd143b0a"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "b6882772fd5c",
+    "submission_sha256": "e8a7340d70150300c478e6fa239960b0ecfb8a0e2c8eb9e89469d41f49d267c4",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "grok-solo2",
+    "player_name": "Grok · 单人 2 号",
+    "round_id": "r2-hydrogen-grok-seat-1",
+    "coding_round_ids": [
+      "r2-hydrogen-grok-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:29.590+00:00",
+    "harness": "grok",
+    "version": "1.0.77",
+    "model": "grok-4.7",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/c4b5b030428f858c74f6fe77e0793c04d55173f459fd204dda5a0522ede245be.Dockerfile",
+    "recipe_sha256": "c4b5b030428f858c74f6fe77e0793c04d55173f459fd204dda5a0522ede245be",
+    "build_args": {
+      "GROK_VERSION": "1.0.77",
+      "GROK_TARBALL_URL": "https://registry.npmjs.org/@xai-official/grok-linux-x64/-/grok-linux-x64-1.0.77.tgz",
+      "GROK_TARBALL_SHA512": "sha512-DuPSEw1NYj/bwLOCK/7LJw83N1rgKc8hEsIg4CggJ9y74yabAOUdamr4lfI+i2cKLPq9h8TQf2KNbyE/zX89yg==",
+      "GROK_BINARY_SHA256": "b702950aa5827d855e493278ab6215a4e0f5bceb5bba6c6243a9f55cdd143b0a"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "b6882772fd5c",
+    "submission_sha256": "e8a7340d70150300c478e6fa239960b0ecfb8a0e2c8eb9e89469d41f49d267c4",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "kimi-solo1",
+    "player_name": "Kimi · 单人 1 号",
+    "round_id": "r2-kimi-minimax-seat-0",
+    "coding_round_ids": [
+      "r2-kimi-minimax-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:12:25.848+00:00",
+    "harness": "kimi-code",
+    "version": "2.5.3",
+    "model": "k3.1-pro",
+    "effort": "max",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "recipe_sha256": "18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.5.3"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "18352688089b",
+    "submission_sha256": "0bafe46118af3828e07f7885a4f5a7c718fd826f389977bb5b53ce74070262ac",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "kimi-solo2",
+    "player_name": "Kimi · 单人 2 号",
+    "round_id": "r2-kimi-minimax-seat-0",
+    "coding_round_ids": [
+      "r2-kimi-minimax-seat-0"
+    ],
+    "started_utc": "2026-11-14T01:12:25.848+00:00",
+    "harness": "kimi-code",
+    "version": "2.5.3",
+    "model": "k3.1-pro",
+    "effort": "max",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "recipe_sha256": "18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.5.3"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "18352688089b",
+    "submission_sha256": "1c543b373b3c541b7f85baa6d519b2cfa87347a9fda4087ae1a8969480710c47",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "minimax-solo1",
+    "player_name": "MiniMax · 单人 1 号",
+    "round_id": "r2-kimi-minimax-seat-1",
+    "coding_round_ids": [
+      "r2-kimi-minimax-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:25.828+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "minimax-m3.1-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "69d8dd89afde325e9504e08d95956b7a9155c174a606129825d20919d33d652f",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  },
+  {
+    "stage": "单人双机",
+    "player": "minimax-solo2",
+    "player_name": "MiniMax · 单人 2 号",
+    "round_id": "r2-kimi-minimax-seat-1",
+    "coding_round_ids": [
+      "r2-kimi-minimax-seat-1"
+    ],
+    "started_utc": "2026-11-14T01:12:25.828+00:00",
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "minimax-m3.1-flash",
+    "effort": "max",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "recipe_sha256": "3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "build_context": {},
+    "evidence": "verified_tag",
+    "tag_suffix": "3b487798b657",
+    "submission_sha256": "69d8dd89afde325e9504e08d95956b7a9155c174a606129825d20919d33d652f",
+    "hash_scope": "bot.cpp",
+    "note": "与团体第二轮同一次编程，共交付三份程序。"
+  }
+]

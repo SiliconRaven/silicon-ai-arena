@@ -1,8 +1,10 @@
-# AI Arena 公开版自测
+# 可选的 Docker 陪练
 
-这里用示例程序或你自己的交卷和陪练打一局。要复算正式榜、重跑指定场次或查看回放，请先读仓库根目录的[复现教程](../REPRODUCE.md)。
+**只想试一下？** 在仓库根目录按[首页](../README.md#只想玩一局)运行 `python -m arena.play dungeon`，不需要 Docker。要用当时选手的编程 Agent，去[按轮次选一个工具](../coding/README.md)。
 
-对局离线执行，不调用模型，不需要 API 密钥。镜像提供 Python 3.12、g++ 和 make。
+本页供希望在容器里跑选手程序的人使用。要复算正式榜、重跑指定场次或查看回放，请先读仓库根目录的[复现教程](../REPRODUCE.md)。
+
+对局离线执行，不调用模型，不需要 API 密钥。这里的镜像只提供 Python 3.12、g++ 和 make，不会安装编程 Agent。
 
 ## 准备一次
 
@@ -49,10 +51,12 @@ docker build -t ai-arena-selftest:707a004 .
 
 ## 导出自测 ZIP
 
+只给编程 AI 准备一款游戏的材料时，直接用[首页的小包](../README.md#只想玩一局)。维护者可在完整仓库根目录运行 `python selftest/export_starters.py ../arena-starters`，生成六份独立的 `<游戏 ID>/play.zip`。目标目录必须是新目录，命令不会调用 Docker 或修改原题包。
+
 仅用于已复核可公开的提交。安装 Git 和 Python 3.10+ 后，在 **Git 仓库根目录** 运行（Linux、macOS 可用 `python3`）。
 
 ```sh
 python selftest/export_selftest.py ../AI-Arena-selftest.zip
 ```
 
-默认导出 `HEAD`，可在末尾加 `--commit 提交号`。只读取指定提交中的公开源码、自测工具和[正式成绩表](../results/README.md)，不读取本地改动、未跟踪文件或比赛输出。ZIP 内附空 `output/`，不含 Git 历史或 Docker 镜像。指定提交缺少自测文件、成绩表或输出文件已存在时会报错。脚本无法替你审查已提交文件的内容，分享前请确认源码和素材许可范围。
+默认导出 `HEAD`，可在末尾加 `--commit 提交号`。只读取指定提交中的公开源码、自测工具、编程环境配方和[正式成绩及逐局数据](../results/README.md)，不读取本地改动、未跟踪文件或比赛输出。ZIP 内附空 `output/`，不含 Git 历史或 Docker 镜像。指定提交缺少自测文件、成绩表或输出文件已存在时会报错。脚本无法替你审查已提交文件的内容，分享前请确认源码和素材许可范围。

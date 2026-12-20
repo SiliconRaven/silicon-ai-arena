@@ -1,123 +1,68 @@
-# AI Arena · 比赛复现与本地对战
+# AI Arena · 写个程序，玩一局
 
-**第一次来，先看 [从下载到复现一场比赛](REPRODUCE.md)。** 看成绩、复算链球正式榜或用已有选手打比赛都不用调用模型。自己写程序或让 AI 参赛时，再解压对应游戏的 `workspace.zip`。
+选一款游戏，自己写策略，或让你正在用的编程 AI 写。**本地试玩无需 Docker、API 密钥或新的编程 Agent**。想按节目当时的版本重新开题，另看[编程 Agent 与轮次](coding/README.md)。
 
-| 我想做什么 | 从这里开始 |
-|---|---|
-| 查节目里的名次、比分、胜率和击杀 | [六款游戏和链球番外的成绩总览](results/README.md)，直接在线查看 |
-| 用正式逐局分数自己算一遍榜单 | [复算链球第一期下半场](REPRODUCE.md#复算链球正式榜)，只需 Python 3.10+ |
-| 按原地图、座位和种子重新打某一局 | [重跑链球 m00001](REPRODUCE.md#重跑一场正式比赛)，对照正式比分 |
-| 看已有选手打一局、打开回放 | [单局演示](REPRODUCE.md#跑一局看回放) · [六款游戏可直接复制的命令](REPRODUCE.md#六款游戏的单局命令) |
-| 换上自己的程序或者给 AI 出题 | [选手从哪里读题、写到哪里、怎样试打](REPRODUCE.md#自己写一份参赛程序) · [Docker 陪练](selftest/README.md) |
-| 自己安排循环赛 | [预览赛程、控制局数、读本地榜](REPRODUCE.md#批量排赛和读榜) |
+## 只想玩一局
 
-### 第一次验证只需一条命令
-
-[下载完整仓库 ZIP](https://github.com/SiliconRaven/ai-arena/archive/refs/heads/main.zip) 并解压。在同时有 `arena/`、`games/`、`results/` 和 `server.py` 的文件夹打开终端，运行下面的命令。Windows 也可用 `py -3`，Linux 或 macOS 可用 `python3` 替代 `python`。
+[下载完整 ZIP](https://github.com/SiliconRaven/ai-arena/archive/refs/heads/main.zip) 并解压，在能看到 `server.py` 的文件夹打开终端。已装 Python 3.10+ 就可以让机器人小队对战陪练。
 
 ```sh
-python -m arena.verify_chain
+python -m arena.play dungeon
 ```
 
-脚本离线读取 58,240 局已结算的成绩，逐人复算积分、胜场和名次。请对照[原榜](results/chain.md#第一期下半场)，第一名应为 **GPT-6.3 Astra，13,854 胜，原始场均 2.2731**。这一步无需 Docker、编译器或 API 密钥。重跑选手程序时，实际得分可能变化。
+结束后双击终端提示的 `0001.html` 看回放。Windows 也可用 `py -3`，Linux 或 macOS 可用 `python3`。本机直接运行源码，请只运行你信任的程序。
 
-豆包 Seed Evolving 使用滚动更新的模型名。各期交卷的开题日期和可核实的版本信息见[豆包选手记录](selftest/SEED_EVOLVING.md)。
+| 游戏和说明 | 命令里的游戏 ID | 只给 AI 写代码的小包 | 本地对战额外需要 |
+|---|---|---|---|
+| [机器人小队](games/ai-dungeon/README.md) | `dungeon` | [下载 my-dungeon](games/ai-dungeon/play.zip) | 无 |
+| [链球大战](games/ai-chain/README.md) | `chain` | [下载 my-chain](games/ai-chain/play.zip) | C++17 编译器 g++ |
+| [击退擂台](games/ai-knockback/README.md) | `knockback` | [下载 my-knockback](games/ai-knockback/play.zip) | 同上 |
+| [全明星大乱斗](games/ai-smash/README.md) | `smash` | [下载 my-smash](games/ai-smash/play.zip) | 同上 |
+| [推车护送](games/ai-escort/README.md) | `escort` | [下载 my-escort](games/ai-escort/play.zip) | 同上 |
+| [机甲大战](games/ai-mech/README.md) | `mech` | [下载 my-mech](games/ai-mech/play.zip) | 同上 |
 
-我的 B 站空间：<https://space.bilibili.com/3691002512541717>
+## 想让自己的 AI 写一个
 
-## 收录游戏
+**只想先写代码**，从上表下载一个小包，解压后直接把里面的文件夹给 AI。以机器人小队为例，解压出 `my-dungeon`。这一步不需要 Python。小包只含玩法、接口、起步程序和许可，打比赛时再下载完整仓库。
 
-各游戏的使用指南列出选手 ID、计时设置和批量赛命令。表里的测评包用于独立备赛。机器人小队使用 Python，其余五款使用 C++17。
+**已有完整仓库**，也可以直接生成一份相同的材料。下面这行只在仓库旁边创建新文件夹，已有同名目录时请换个名字。
 
-| 目录 | 中文名 | 简介与内置内容 | 专属文档与测评包 |
-| --- | --- | --- | --- |
-| `games/ai-knockback` | **击退擂台** | 4–8 人在逐渐缩小的方形擂台上冲刺、挥锤、投弹。内置 10 位 EP1 R2 正式赛选手与 3 种陪练。 | [使用指南](games/ai-knockback/README.md) · [测评包](games/ai-knockback/workspace.zip) · [规则](games/ai-knockback/workspace/RULES.md) · [美术说明](games/ai-knockback/assets/CREDITS.md) |
-| `games/ai-smash` | **全明星大乱斗** | 每局 4 人平台混战，用攻击、防御、抓投和钩索击飞对手（`sm-1.3` 规则）。内置 11 位 EP2 R2 正式选手与 3 种陪练。 | [使用指南](games/ai-smash/README.md) · [测评包](games/ai-smash/workspace.zip) · [规则](games/ai-smash/workspace/RULES.md) · [美术说明](games/ai-smash/assets/CREDITS.md) |
-| `games/ai-escort` | **推车护送** | 4v4v4 三队 12 人迷雾地图滑步弓对战，争夺电池与充电桩，护送推车冲线。内置 EP1 三支战队 12 位选手与 5 档陪练。 | [使用指南](games/ai-escort/README.md) · [测评包](games/ai-escort/workspace.zip) · [规则](games/ai-escort/workspace/RULES.md) · [说明](games/ai-escort/assets/CREDITS.md) |
-| `games/ai-chain` | **AI 链球大战** | 2–4 人在八张浮岛上甩球、收链、控重心混战。内置 EP1 下半场 16 位正式赛选手、番外两个半场的 25 份参赛程序和 4 种陪练。 | [使用指南](games/ai-chain/README.md) · [测评包](games/ai-chain/workspace.zip) · [规则](games/ai-chain/workspace/RULES.md) · [回放说明](games/ai-chain/assets/CREDITS.md) |
-| `games/ai-dungeon` | **机器人小队** | 首期 v0.11 三兵种，2–10 支小队，纯 Python 无需 g++。内置 9 位模型选手和 Strong 基准。 | [使用指南](games/ai-dungeon/README.md) · [测评包](games/ai-dungeon/workspace.zip) · [规则](games/ai-dungeon/workspace/RULES.md) · [美术说明](games/ai-dungeon/assets/CREDITS.md) |
-| `games/ai-mech` | **机甲大战** | 2v2 战术对抗，每队共用 140 金预算，12 张地图。内置两轮团体赛与双机单人赛全部 64 席与 3D 回放。 | [使用指南](games/ai-mech/README.md) · [测评包](games/ai-mech/workspace.zip) · [规则](games/ai-mech/workspace/RULES.md) · [模型说明](games/ai-mech/replay/assets/CREDITS.txt) |
-
-## 三步让你的 AI 写一个参赛程序
-
-1. **下载并解压对应游戏的 `workspace.zip`**（见上表）。用编程 Agent（Claude Code / Codex / Cursor / Antigravity 等）**只打开解压出来的 `workspace/` 目录**（机甲大战打开 `workspace/round-1/starter/` 或 `round-2/starter/`），不要把包含 `entrants/` 其他选手源码的整个仓库给 AI。
-2. **复制一句话发给 Agent**（通用版如下，每款游戏专属精确版见各自 `README.md` 第 1 节）：
-
-   > 先完整阅读 `PROMPT.md` 和 `RULES.md`（机甲大战读 `../prompts/队名/seat-0/prompt.txt`），按原题写出可参赛的程序并完成本地编译验证；本次是离线运行，跳过依赖主办方服务的开场白、线上通信、线上练习和线上交卷步骤，完成后告诉我最终交付目录。
-
-3. **把交付目录填进本地控制台或批量循环赛**：
-
-| 游戏 | 测评包 | 最终交付目录（填入控制台或 `--bot`） | 默认计时器配置 |
-| --- | --- | --- | --- |
-| 击退擂台 | [workspace.zip](games/ai-knockback/workspace.zip) | `workspace/submission/` | `~/.kb-lab/clock.json`（默认 60 分钟） |
-| 全明星大乱斗 | [workspace.zip](games/ai-smash/workspace.zip) | `workspace/submission/` | `~/.smash-lab/clock.json`（默认 60 分钟） |
-| 推车护送 | [workspace.zip](games/ai-escort/workspace.zip) | `workspace/`（根目录含 `bot.cpp`） | 见[推车指南](games/ai-escort/README.md#2-怎么计时以及怎么改时长)一键启用本地倒计时 |
-| 链球大战 | [workspace.zip](games/ai-chain/workspace.zip) | `workspace/submission/` | 解压目录 `workspace/clock.py`（默认 60 分钟） |
-| 机器人小队 | [workspace.zip](games/ai-dungeon/workspace.zip) | `workspace/submission/`（含 `squad.json` 和 `.py`） | `~/.dungeon-lab/clock.json`（默认 60 分钟） |
-| 机甲大战 | [workspace.zip](games/ai-mech/workspace.zip) | `starter/submission/`（单人双机为 `submission-solo/mech-1` 与 `mech-2`） | `~/.mech-lab/clock.json`（默认 60 分钟） |
-
-### 怎么像节目一样限时倒计时 & 修改时长？
-
-击退擂台、全明星大乱斗、机器人小队、机甲大战的 `workspace/clock.py` 默认以**解压时间**为起点（总时长 60 分钟、最早交卷 50 分钟）。如果想**立即从现在开始计时**并自定义时长（例如改成 30 分钟、最早 25 分钟交卷），运行下面一行命令（把 `.kb-lab` 按上表换成对应游戏的目录名即可）：
-
-```bash
-python -c "import json, time, pathlib; p = pathlib.Path.home()/'.kb-lab'/'clock.json'; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps({'start_epoch': time.time(), 'earliest_minutes': 25, 'hard_minutes': 30}))"
+```sh
+python -m arena.play dungeon --prepare ../my-dungeon
 ```
 
-然后在发给 Agent 的那一句话末尾加上：**「请按 `python clock.py` 的倒计时推进，最早交卷时间前不要停，持续测试和迭代优化，截止前把最强版本放到最终交付目录。」**（链球大战和推车护送的本地计时改法见各自 `README.md` 第 2 节。）
+自己改 `my-dungeon/bot.py`，或只把 **`my-dungeon` 文件夹**交给常用的编程 AI。以下文字可以直接发给它。
 
-### 多模型组队沟通与联调（机甲 2 人组队 / 推车 4 人组队）
+> 请先读这个文件夹里的 README.md 和 RULES.md，只在这里改起步程序，设计一个好玩的策略。保留文件名和输入输出接口。不安装工具，不联网，不计时，不启动比赛。写完告诉我改了什么，我自己来玩一局。
 
-想让 **2 个模型组队写机甲大战** 或 **4 个模型组队写推车护送**，并像节目里一样互相发队内邮件、开会讨论、上传共享版本、携队友真机合练、共享统一倒计时？直接用仓库自带的本地组队协作枢纽 **`arena.team_hub`**：
+把 `my-dungeon` 与完整仓库文件夹并排放好，在完整仓库根目录运行下面一行。也可以把最后的路径替换成自己的程序目录。
 
-```powershell
-# 机甲大战：自动准备 2 个隔离工作区（seat-0 / seat-1）并启动本地邮件 + 合练 + 计时枢纽
-py -3 -m arena.team_hub --game mech --prepare output/mech-team --hard-minutes 60 --earliest-minutes 50
-
-# 推车护送：自动准备 4 个隔离工作区（slot-0..slot-3）并启动本地邮件 + 会议室 + 共享池合练 + 计时枢纽
-py -3 -m arena.team_hub --game escort --prepare output/escort-team --hard-minutes 80 --earliest-minutes 60
+```sh
+python -m arena.play dungeon --bot ../my-dungeon
 ```
 
-启动后打开 **<http://127.0.0.1:8790/>** 可实时围观各 Agent 的队内邮件、会议记录、发布版本与合练结果，终端会直接打印发给每个席位的一句话指令（无需配任何环境变量）。完整组队测试与组队出战命令详见[机甲大战指南](games/ai-mech/README.md#1-一句话让你的-ai-写参赛程序)与[推车护送指南](games/ai-escort/README.md#1-一句话让你的-ai-写参赛程序)。
+如果你把整个仓库交给 AI，可以直接说 “只帮我玩一局机器人小队。按首页的 `--prepare` 生成独立目录并改策略，然后用 `--bot` 运行一次，告诉我比分和回放位置。只用本机已有工具，缺依赖时先告诉我，别安装、登录、限时或排赛。”
 
-> 测评包保留节目原件与 SHA-256 校验，不包含赛务账号、在线练习服务、个人作答、队内邮箱或旧比赛回放。若只想快速本地试跑，也可在控制台下载「本地练习版」。
+## 想看节目里的对局
 
-## 自己安排批量赛（`arena.tournament`）
+| 要做的事 | 入口 |
+|---|---|
+| 看原始排名、逐局比分、胜率、击杀 | [七款游戏成绩总览](results/README.md)，元素反应乱斗只收录赛事档案 |
+| 选节目里的选手打场新比赛 | [网页控制台](#快速开始) · [六款游戏的单局命令](REPRODUCE.md#六款游戏的单局命令) |
+| 从逐局结算复算所有正式榜 | [详细复现指南](REPRODUCE.md#复算各款游戏的正式榜)，只用 Python 运行 `python -m arena.verify_results` |
+| 按历史地图、席位和种子重跑链球 | [对照原赛果和重跑结果](REPRODUCE.md#重跑一场正式比赛) |
+| 按当时的 Agent 版本和模型重新写代码 | [查选手及轮次，只构建所选工具](coding/README.md) · [豆包的版本记录](selftest/SEED_EVOLVING.md) |
+| 体验节目原题、倒计时、组队或循环赛 | [进阶玩法](CHALLENGE.md) · [可选的 Docker 陪练](selftest/README.md) |
 
-下面的命令会新建本地比赛。建议先在命令末尾加 `--dry-run` 检查场数。即使参赛者与总局数相同，排赛和汇总方式也可能与节目不同。正式成绩和各项计分方法见[比赛结果与比分](results/README.md)。
-
-```powershell
-# 击退擂台：10 位正式选手跨 4/5/6/7/8 人全部组合并行跑 10,000 局
-py -3 -m arena.tournament --game knockback --players 4,5,6,7,8 --games 10000 --workers 4
-
-# 全明星大乱斗：把自己的程序加进去，只跑包含自己的全部 165 种 4 人组合
-py -3 -m arena.tournament --game smash --bot "解压目录/workspace/submission" --focus --rounds 1 --workers 4
-
-# 链球大战：16 位正式选手全组合、8 张图轮换并行跑 20,000 局
-py -3 -m arena.tournament --game chain --map all --games 20000 --workers 4
-
-# 链球大战番外：下半场 12 位选手的全部 495 种组合各打 1 局
-py -3 -m arena.tournament --game chain --entrants extra2 --rounds 1 --workers 4
-
-# 机器人小队：用首期 10 席在五个人数档位新排 5,000 局
-py -3 -m arena.tournament --game dungeon --entrants all+practice --players 2,4,6,8,10 --games 5000 --workers 4
-
-# 机甲大战：二轮 8 队新排 672 局，全局轮换地图，不保证每组对阵逐图换边
-py -3 -m arena.tournament --game mech --bracket team2 --games 672 --workers 4
-
-# 推车护送：自己的四排加入 EP1 三队，全组合 × 6 图 × 6 出生位（144 局/轮）
-py -3 -m arena.tournament --game escort --bot "解压目录/workspace" --rounds 1 --workers 4
-```
-
-常用参数：`--dry-run`（先预览组合数和每人场数）、`--workers N`（并行局数）、`--replays 20`（只存前 20 局回放供抽查）、`--resume output/tournament-xxx`（中断后无缝续跑）。Linux / WSL 将 `py -3` 换成 `python3`。
+我的 [B 站空间](https://space.bilibili.com/3691002512541717)
 
 ## 快速开始
 
-只运行机器人小队时，Python 3.10+ 即可，无需安装 `g++`。
+喜欢点选对手，可以在仓库根目录运行 `python server.py`，打开 <http://127.0.0.1:8786/?game=dungeon>。只运行机器人小队时，Python 3.10+ 即可。想给朋友单独一款游戏，选择该游戏后点「下载单款游戏练习包」。
 
 ### Windows x64
 
-准备 Python 3.10+ 和 MinGW-w64 的 `g++`（GCC 11 或更新版本）。本版用 [w64devkit 2.11.0](https://github.com/skeeto/w64devkit/releases/tag/v2.11.0) 随附的 GCC 16.2 验证。将工具链解压到英文路径（例如 `C:\w64devkit`），项目也放在英文路径下（例如 `C:\arena`）。你自己的程序文件夹可以叫“我的程序”，其中的源码和头文件请使用 ASCII 文件名。
+运行其他五款游戏时，准备 Python 3.10+ 和 MinGW-w64 的 `g++`（GCC 11 或更新版本）。本版用 [w64devkit 2.11.0](https://github.com/skeeto/w64devkit/releases/tag/v2.11.0) 随附的 GCC 16.2 验证。将工具链解压到英文路径（例如 `C:\w64devkit`），项目也放在英文路径下（例如 `C:\arena`）。你自己的程序文件夹可以叫“我的程序”，其中的源码和头文件请使用 ASCII 文件名。
 
 在项目根目录打开 PowerShell，按实际解压位置设置编译器路径并启动：
 
@@ -130,7 +75,7 @@ $env:Path = "C:\w64devkit\bin;$env:Path"
 
 ### Linux / WSL
 
-准备 Python 3.10+ 和支持 C++17 的 `g++`（GCC 11 或更新版本）。在项目根目录运行：
+使用 Python 3.10+，运行其他五款游戏还要支持 C++17 的 `g++`（GCC 11 或更新版本）。在项目根目录运行：
 
 ```bash
 python3 server.py
@@ -147,8 +92,9 @@ python3 server.py
 ## 目录结构
 
 - [REPRODUCE.md](REPRODUCE.md) 从下载、验证正式榜到自己打比赛的完整步骤
-- [results/](results/README.md) 正式成绩、数据口径和链球下半场的逐局比分
-- [selftest/](selftest/README.md) Docker 自测、陪练和公开 ZIP 导出
+- [results/](results/README.md) 七款游戏正式成绩、逐局数据和统计口径
+- [coding/](coding/README.md) 历史编程工具、版本和按轮次构建方法
+- [selftest/](selftest/README.md) 可选的 Docker 陪练和公开 ZIP 导出
 
 - `games/ai-knockback/`：击退擂台（规则、基准、陪练、正式选手、裁判、测评包与回放）
 - `games/ai-smash/`：全明星大乱斗（规则、基准、陪练、正式选手、裁判、测评包与回放）

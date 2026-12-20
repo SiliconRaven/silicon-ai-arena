@@ -11,10 +11,10 @@ import zipfile
 from arena import ROOT, public_match, replay
 
 SHARED_FILES = (
-    "LICENSE", "start.cmd", "server.py", "index.html",
+    "LICENSE", "AGENTS.md", "start.cmd", "server.py", "index.html",
     "arena/__init__.py", "arena/native_match.py", "arena/escort_match.py", "arena/chain_match.py",
     "arena/public_match.py", "arena/replay.py", "arena/package.py", "arena/mech_match.py",
-    "arena/tournament.py", "arena/team_hub.py", "arena/dungeon_replay.py",
+    "arena/tournament.py", "arena/team_hub.py", "arena/dungeon_replay.py", "arena/play.py",
 )
 GAME_FILES = (
     "workspace/RULES.md", "prompts/PROMPT.md", "PLAYER_PACKAGE.md", "rules.json",
@@ -51,7 +51,7 @@ def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str
             names.extend(["game/rules.json", "loader.py", "runner.py", "assets/CREDITS.md",
                           *(f"game/{name}.py" for name in ("__init__", "engine", "mapgen", "sight", "zone"))])
         else:
-            names.extend(["rules.json", "replay/native-panels.css", "replay/native3d.js", "replay/replay.js",
+            names.extend(["rules.json", "prompts/LOCAL.md", "replay/native-panels.css", "replay/native3d.js", "replay/replay.js",
                           "replay/assets/CREDITS.txt", "replay/assets/mech/mech_parts.glb", "replay/assets/mech/skins.json",
                           "replay/vendor/BufferGeometryUtils.js", "replay/vendor/GLTFLoader.js", "replay/vendor/LICENSE"])
             names.extend(p.relative_to(game.root).as_posix() for p in (game.root / "native").rglob("*")

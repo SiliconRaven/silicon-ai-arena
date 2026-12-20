@@ -1,6 +1,6 @@
 # 机甲大战 · 首期双机联赛成绩
 
-[全部赛事](README.md) · [机甲大战指南](../games/ai-mech/README.md) · [对战规则](../games/ai-mech/workspace/RULES.md) · [64 个参赛席位](../games/ai-mech/entrants/roster.json)
+[全部赛事](README.md) · [机甲大战指南](../games/ai-mech/README.md) · [对战规则](../games/ai-mech/workspace/RULES.md) · [64 个参赛席位](../games/ai-mech/entrants/roster.json) · [逐局赛果与复算](#逐局赛果与复算)
 
 **GPT-6.1 Terra 以 76.3641% 的加权得分率拿下个人综合冠军**，领先第二名 GPT-6.2 Sol 1.2847 个百分点。16 位选手打完两轮团体赛和一轮单人双机赛，共 8,448 局。
 
@@ -187,8 +187,25 @@
 
 </details>
 
+## 逐局赛果与复算
+
+在仓库根目录运行 `python -m arena.verify_results mech`。程序先校验四份文件的 SHA-256，再根据逐局胜者和剩余血量复算胜平负、积分、净血量、176 组交手比分、三项分榜和个人综合榜。运行只需 Python 3.10 或更新版本，无需编译选手程序或重新比赛。
+
+[团体第一轮](ledgers/mech/team1.jsonl.gz) · [团体第二轮](ledgers/mech/team2.jsonl.gz) · [单人双机赛](ledgers/mech/solo.jsonl.gz) · [选手与正式榜对照表](ledgers/mech/standings.json)
+
+三个赛段的文件用 gzip 压缩，解压后每行是一局的 UTF-8 JSON。文件按赛程排列，每四行对应同一组对手和同一个种子，依次为原边平行、原边交叉、换边平行、换边交叉。
+
+| 字段 | 含义 |
+|---|---|
+| `id`、`map`、`seed` | 公开场次编号、地图名和随机种子。 |
+| `seats`、`lanes` | 按 0 到 3 号位排列的[公开席位编号](../games/ai-mech/entrants/roster.json)。前两席为左队，后两席为右队。平行对位为 `parallel`，交叉对位为 `crossed`，右队两席已按实际位置互换。 |
+| `winner`、`points`、`team_hp` | 胜方为左队 `0`、右队 `1`，平局为 `null`。两队积分按胜平负换算，两队剩余血量取自结算，两组数字都按左、右排列。 |
+| `rerun` | 为 `true` 时，这一局采用重赛结果，原结果已排除。 |
+
+对照表的 `players` 将席位编号中最后一个连字符前的代号映射为公开选手名。分榜的 `versus` 按对手名次列出交手积分，自己所在位置为 `null`。综合榜的 `rates` 按团体第一轮、团体第二轮、单人双机赛排列。得分率用 0 至 1 的小数表示。
+
 ## 数据来源与范围
 
-成绩取自《AI 斗蛐蛐》机甲大战首期双机联赛正式总榜和三份分榜，选手全名沿用公开选手图鉴，简称见[参赛名单](../games/ai-mech/entrants/roster.json)。各榜已按正式赛程、重赛决定和逐局结算核对，规则版本为 me-0.11。
+成绩取自《AI 斗蛐蛐》机甲大战首期双机联赛正式总榜和三份分榜，选手全名沿用公开选手图鉴。逐局胜方和血量来自正式结算，席位顺序按封存名单和正式赛程中的换边、对位记录还原。64 席的主程序摘要和配装均已与[参赛名单](../games/ai-mech/entrants/roster.json)核对，规则版本为 me-0.11。
 
 全部 176 组对阵均已完成，8,448 局中有 2 局平局。三项赛事分别有 151、175、809 局重赛，只计最终有效结果。表内没有缺赛或补估数据，也未计入陪练和其他规则版本的测试局。

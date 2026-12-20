@@ -1,0 +1,516 @@
+[
+  {
+    "stage": "第一轮",
+    "player": "neon",
+    "player_name": "Gemini 4 Neon",
+    "round_id": "formal-neon",
+    "coding_round_ids": [
+      "formal-neon"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-16T12:26:13+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "86f69de0d7a1bb38658343f23571e5623b572ee778c82a3ec3623a2cf7d1bed9"
+  },
+  {
+    "stage": "第一轮",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "formal-sol",
+    "coding_round_ids": [
+      "formal-sol"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.2-sol",
+    "effort": "max",
+    "started_utc": "2026-12-16T12:26:10+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "f45fce28dd676377a12dbb5ff0a01853403b7ae2eb50732e357b77b310610426"
+  },
+  {
+    "stage": "第一轮",
+    "player": "opus",
+    "player_name": "Claude Opus 5.5",
+    "round_id": "formal-opus",
+    "coding_round_ids": [
+      "formal-opus"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.341",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "started_utc": "2026-12-16T12:30:10+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.341"
+    },
+    "submission_sha256": "fd0fab81f18d542dc7b90685160f2d8e9460ca33d4cf827150ed8801068daf3c"
+  },
+  {
+    "stage": "第一轮",
+    "player": "doubao",
+    "player_name": "豆包 Seed Evolving",
+    "round_id": "formal-doubao",
+    "coding_round_ids": [
+      "formal-doubao"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "doubao-seed-evolving",
+    "effort": "max",
+    "started_utc": "2026-12-16T12:26:09+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "4cd35faf9663353f8e64f9c48a6e485fa5407957b6aad2b4db1d1b0df6ec6cb9",
+    "note": "Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "第一轮",
+    "player": "deepseek",
+    "player_name": "DeepSeek V4.1 Flash",
+    "round_id": "formal-deepseek",
+    "coding_round_ids": [
+      "formal-deepseek"
+    ],
+    "harness": "dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-16T13:15:21+00:00",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.5"
+    },
+    "submission_sha256": "71c90d6d249b03cd2f89ecdb1891932874d1c5675be9ad562c212e72d9bb3875"
+  },
+  {
+    "stage": "第一轮",
+    "player": "kimi",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "formal-kimi",
+    "coding_round_ids": [
+      "formal-kimi"
+    ],
+    "harness": "kimi-code",
+    "version": "2.10.0",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-16T13:10:50+00:00",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.10.0"
+    },
+    "submission_sha256": "c160fb0656764f24a439e7b39b50e6ba9aabc3e2c6288a3ff21f99c501e47c47"
+  },
+  {
+    "stage": "第一轮",
+    "player": "qwen",
+    "player_name": "Qwen 4 Max",
+    "round_id": "formal-qwen",
+    "coding_round_ids": [
+      "formal-qwen"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Qwen4-Max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-16T13:24:19+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "ebd1cc6321caa58f8e6fec3691f2e8fed612741d4ecac01cfc5a2acf1cbea1ad"
+  },
+  {
+    "stage": "第一轮",
+    "player": "glm",
+    "player_name": "GLM 5.4",
+    "round_id": "formal-glm",
+    "coding_round_ids": [
+      "formal-glm"
+    ],
+    "harness": "zcode",
+    "version": "0.18.4",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-16T13:25:42+00:00",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.deb",
+      "ZCODE_CLI_VERSION": "0.18.4",
+      "ZCODE_DEB_SHA512": "T7U0QLOJmpny6JIggDE8Zr8ssLgoOIYO8M9ho1QMnjQUyeMbSX/cuGfF7ks1mHE8s3tUGRlUbdFsGun9TeABrA==",
+      "ZCODE_BUNDLE_SHA": "cef22d5b7c8fd5dcc068a6638fe1c588b07c65a1e84b75565d5b221569357c9b",
+      "ZCODE_BUILTIN_SHA": "a62f7b29069bf9911eff5c326ccbe603c1679f0be9358cb5cf9ad7cc8448326b"
+    },
+    "submission_sha256": "93cce399d564d834ffaaa49c5c930ceca70734c71d24cdf1c0dfc2629790f59b"
+  },
+  {
+    "stage": "第一轮",
+    "player": "astra",
+    "player_name": "GPT-6.3 Astra",
+    "round_id": "formal-astra",
+    "coding_round_ids": [
+      "formal-astra"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "started_utc": "2026-12-16T14:05:39+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "6e9dd0fca1663a33c3cf07e5967738d8e12079bcd9f6d0d0577bce918f4dd459"
+  },
+  {
+    "stage": "第一轮",
+    "player": "fable",
+    "player_name": "Claude Fable 5.2",
+    "round_id": "formal-fable",
+    "coding_round_ids": [
+      "formal-fable"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.341",
+    "model": "claude-fable-5-2",
+    "effort": "max",
+    "started_utc": "2026-12-16T13:56:13+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.341"
+    },
+    "submission_sha256": "ee5d9b7235a23c3d1f968d910e7aa3dd746eba56c52b85ded39f912e5a031565"
+  },
+  {
+    "stage": "第一轮",
+    "player": "minimax",
+    "player_name": "MiniMax M4",
+    "round_id": "formal-minimax",
+    "coding_round_ids": [
+      "formal-minimax"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "MiniMax-M4",
+    "effort": "max",
+    "started_utc": "2026-12-16T14:07:35+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "919b7e2db8b0b10e28ab6e7de5b4d38a98b84600a70db43ea8e91d8d0da13f35"
+  },
+  {
+    "stage": "第一轮",
+    "player": "step",
+    "player_name": "Step 5",
+    "round_id": "formal-step",
+    "coding_round_ids": [
+      "formal-step"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "step-5",
+    "effort": "max",
+    "started_utc": "2026-12-16T13:57:22+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "136d504dc5b4b543096ec559db44ff350a34a8b62f800dab67b8b5ecc931434d"
+  },
+  {
+    "stage": "第二轮",
+    "player": "neon",
+    "player_name": "Gemini 4 Neon",
+    "round_id": "formal2-neon",
+    "coding_round_ids": [
+      "formal2-neon"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-16T19:37:39+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "c1f001de2f2d61cf584e18e657032524d9ae625ea11a3f6179081a8faa4a6090"
+  },
+  {
+    "stage": "第二轮",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "formal2-sol",
+    "coding_round_ids": [
+      "formal2-sol"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.2-sol",
+    "effort": "max",
+    "started_utc": "2026-12-16T19:37:36+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "f732f8d61a15df2407970f55efdec0f86551daab06c5f39877f29518b3541080"
+  },
+  {
+    "stage": "第二轮",
+    "player": "opus",
+    "player_name": "Claude Opus 5.5",
+    "round_id": "formal2-opus",
+    "coding_round_ids": [
+      "formal2-opus"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.341",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "started_utc": "2026-12-16T19:54:05+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.341"
+    },
+    "submission_sha256": "eb8270a1c5eb66108071726cd96754635b5f76d07fe5cc93ad33926e01a1b866"
+  },
+  {
+    "stage": "第二轮",
+    "player": "doubao",
+    "player_name": "豆包 Seed Evolving",
+    "round_id": "formal2-doubao",
+    "coding_round_ids": [
+      "formal2-doubao"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "doubao-seed-evolving",
+    "effort": "max",
+    "started_utc": "2026-12-16T20:36:27+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "fe080b153e7024971b501481594bc8c0208c9ab15bdbbbc00f9191e2294fe306",
+    "note": "Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "第二轮",
+    "player": "deepseek",
+    "player_name": "DeepSeek V4.1 Flash",
+    "round_id": "formal2-deepseek",
+    "coding_round_ids": [
+      "formal2-deepseek"
+    ],
+    "harness": "dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-16T20:40:46+00:00",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.5"
+    },
+    "submission_sha256": "84d9dda59e263cbfc40184555c7aead26e1a8a1c1f4ffa71fffb3df0b5a05823"
+  },
+  {
+    "stage": "第二轮",
+    "player": "kimi",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "formal2f-kimi",
+    "coding_round_ids": [
+      "formal2-kimi",
+      "formal2b-kimi",
+      "formal2d-kimi",
+      "formal2e-kimi",
+      "formal2f-kimi"
+    ],
+    "harness": "kimi-code",
+    "version": "2.10.0",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-16T20:39:08+00:00",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.10.0"
+    },
+    "submission_sha256": "700605d12763baa3a7d4e87cd99e92b1f53f0135c30ab65b111b8955c8466c5e"
+  },
+  {
+    "stage": "第二轮",
+    "player": "qwen",
+    "player_name": "Qwen 4 Max",
+    "round_id": "formal2-qwen",
+    "coding_round_ids": [
+      "formal2-qwen"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Qwen4-Max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-16T20:34:29+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "fb48a08b7376fd923b4309b6cee22ce328c8e5ea34ec0cc8615140d8a36bbcfb"
+  },
+  {
+    "stage": "第二轮",
+    "player": "glm",
+    "player_name": "GLM 5.4",
+    "round_id": "formal2d-glm",
+    "coding_round_ids": [
+      "formal2-glm",
+      "formal2c-glm",
+      "formal2d-glm"
+    ],
+    "harness": "zcode",
+    "version": "0.18.4",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-16T21:08:35+00:00",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.deb",
+      "ZCODE_CLI_VERSION": "0.18.4",
+      "ZCODE_DEB_SHA512": "T7U0QLOJmpny6JIggDE8Zr8ssLgoOIYO8M9ho1QMnjQUyeMbSX/cuGfF7ks1mHE8s3tUGRlUbdFsGun9TeABrA==",
+      "ZCODE_BUNDLE_SHA": "cef22d5b7c8fd5dcc068a6638fe1c588b07c65a1e84b75565d5b221569357c9b",
+      "ZCODE_BUILTIN_SHA": "a62f7b29069bf9911eff5c326ccbe603c1679f0be9358cb5cf9ad7cc8448326b"
+    },
+    "submission_sha256": "24d8e8f2dfd97f1e0c7687cd190347d0da9f3169e6e6135ddb4bdb7beec69aa7"
+  },
+  {
+    "stage": "第二轮",
+    "player": "astra",
+    "player_name": "GPT-6.3 Astra",
+    "round_id": "formal2-astra",
+    "coding_round_ids": [
+      "formal2-astra"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "started_utc": "2026-12-16T19:37:37+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "2a7880cc20662690605e226675f71fa36620953ab597d30518dc88f35f8a9299"
+  },
+  {
+    "stage": "第二轮",
+    "player": "fable",
+    "player_name": "Claude Fable 5.2",
+    "round_id": "formal2-fable",
+    "coding_round_ids": [
+      "formal2-fable"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.341",
+    "model": "claude-fable-5-2",
+    "effort": "max",
+    "started_utc": "2026-12-16T20:40:19+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.341"
+    },
+    "submission_sha256": "566e30fbf6818e57199a8fd36646a2d2af150a241964fe513a4978974eae4753"
+  },
+  {
+    "stage": "第二轮",
+    "player": "minimax",
+    "player_name": "MiniMax M4",
+    "round_id": "formal2-minimax",
+    "coding_round_ids": [
+      "formal2-minimax"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "MiniMax-M4",
+    "effort": "max",
+    "started_utc": "2026-12-16T19:37:49+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "1df6e596e8e275da9f278465c9842c2eac56215d245a3bd56cbeff50bf93cd99"
+  },
+  {
+    "stage": "第二轮",
+    "player": "step",
+    "player_name": "Step 5",
+    "round_id": "formal2l-step",
+    "coding_round_ids": [
+      "formal2-step",
+      "formal2c-step",
+      "formal2d-step",
+      "formal2e-step",
+      "formal2f-step",
+      "formal2g-step",
+      "formal2h-step",
+      "formal2i-step",
+      "formal2j-step",
+      "formal2k-step",
+      "formal2l-step"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "stepfun/step-5",
+    "effort": "max",
+    "started_utc": "2026-12-16T21:15:31+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "79103a80b76a601f767cf2e5f8c224e266601027cdac90200f58653a6bdd1d0f",
+    "note": "本轮早期请求型号为 step-5，最后一次续跑为 stepfun/step-5。"
+  },
+  {
+    "stage": "Helium 增补（不排名）",
+    "player": "helium",
+    "player_name": "Gemini 4 Helium",
+    "round_id": "formal-helium",
+    "coding_round_ids": [
+      "formal-helium"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-helium-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-19T13:52:35+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "60e9a7374437e1ac186b4d03a5b4a48ad57d32b9f40def9c235e2b1e1ac74c2b"
+  }
+]

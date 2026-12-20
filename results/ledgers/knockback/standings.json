@@ -1,0 +1,1142 @@
+{
+  "game": "knockback",
+  "rules": "kb-0.12",
+  "kill_weight": 1,
+  "bt_anchor": "deepseek",
+  "players": {
+    "astra": "GPT-6 Astra",
+    "terra": "GPT-6.1 Terra",
+    "opus": "Claude Opus 5.5",
+    "gemini": "Gemini 4 Argon",
+    "kimi": "Kimi K3.1 Pro",
+    "glm": "GLM 5.3",
+    "sonnet": "Claude Sonnet 5.5",
+    "deepseek": "DeepSeek Flash",
+    "doubao": "Doubao Seed Evolving",
+    "qwen": "Qwen 3.8 Max"
+  },
+  "rounds": {
+    "r1": {
+      "matches": 3000,
+      "sha256": "6b075a50445e2a12940c5518d70159468a3ce93b9c1bd31ecec214a0581b038b",
+      "previous_attempts": {
+        "failed": 0,
+        "abandoned": 0
+      },
+      "standings": [
+        {
+          "player": "astra",
+          "version": "v18",
+          "rank": 1,
+          "score": 99.83901828847485,
+          "score_interval": [
+            98.03156304243264,
+            101.7249417249418
+          ],
+          "rank_component": 79.2159103979756,
+          "kill_component": 20.623107890499185,
+          "games": 1668,
+          "wins": 938,
+          "kills": 2823,
+          "mean_rank": 2.106115107913669,
+          "raw_total": 34773,
+          "fault_games": 3,
+          "error_games": 0,
+          "bt_rank": 1,
+          "bt_rating": 312.85722945048514,
+          "bt_interval": [
+            296.6634904648673,
+            331.80891996201086
+          ],
+          "by_size": {
+            "4": {
+              "rank": 1,
+              "score": 104.54106280193227,
+              "games": 552,
+              "wins": 405,
+              "kills": 838,
+              "mean_rank": 1.4710144927536233
+            },
+            "6": {
+              "rank": 1,
+              "score": 98.71111111111111,
+              "games": 540,
+              "wins": 289,
+              "kills": 942,
+              "mean_rank": 2.111111111111111
+            },
+            "8": {
+              "rank": 1,
+              "score": 96.26488095238118,
+              "games": 576,
+              "wins": 244,
+              "kills": 1043,
+              "mean_rank": 2.7100694444444446
+            }
+          }
+        },
+        {
+          "player": "terra",
+          "version": "v21",
+          "rank": 2,
+          "score": 84.71369143470595,
+          "score_interval": [
+            82.90487378965643,
+            86.72872899509184
+          ],
+          "rank_component": 70.21236868338319,
+          "kill_component": 14.501322751322762,
+          "games": 1668,
+          "wins": 560,
+          "kills": 1987,
+          "mean_rank": 2.5431654676258995,
+          "raw_total": 25684,
+          "fault_games": 4,
+          "error_games": 1,
+          "bt_rank": 2,
+          "bt_rating": 236.4694977853734,
+          "bt_interval": [
+            220.53845665810803,
+            253.99105753367166
+          ],
+          "by_size": {
+            "4": {
+              "rank": 2,
+              "score": 88.1159420289855,
+              "games": 552,
+              "wins": 255,
+              "kills": 598,
+              "mean_rank": 1.789855072463768
+            },
+            "6": {
+              "rank": 2,
+              "score": 83.70370370370371,
+              "games": 540,
+              "wins": 166,
+              "kills": 630,
+              "mean_rank": 2.5148148148148146
+            },
+            "8": {
+              "rank": 2,
+              "score": 82.32142857142864,
+              "games": 576,
+              "wins": 139,
+              "kills": 759,
+              "mean_rank": 3.2916666666666665
+            }
+          }
+        },
+        {
+          "player": "opus",
+          "version": "v11",
+          "rank": 3,
+          "score": 77.48810674028066,
+          "score_interval": [
+            75.63778380550536,
+            79.37499691106335
+          ],
+          "rank_component": 64.12399355877619,
+          "kill_component": 13.364113181504505,
+          "games": 1668,
+          "wins": 454,
+          "kills": 1838,
+          "mean_rank": 2.8075539568345325,
+          "raw_total": 23753,
+          "fault_games": 1,
+          "error_games": 0,
+          "bt_rank": 3,
+          "bt_rating": 190.59493024422056,
+          "bt_interval": [
+            174.14652508954623,
+            208.0915145365653
+          ],
+          "by_size": {
+            "4": {
+              "rank": 3,
+              "score": 76.28019323671496,
+              "games": 552,
+              "wins": 197,
+              "kills": 493,
+              "mean_rank": 2.068840579710145
+            },
+            "6": {
+              "rank": 3,
+              "score": 78.08888888888889,
+              "games": 540,
+              "wins": 142,
+              "kills": 629,
+              "mean_rank": 2.7944444444444443
+            },
+            "8": {
+              "rank": 3,
+              "score": 78.09523809523812,
+              "games": 576,
+              "wins": 115,
+              "kills": 716,
+              "mean_rank": 3.5277777777777777
+            }
+          }
+        },
+        {
+          "player": "gemini",
+          "version": "v8",
+          "rank": 4,
+          "score": 70.45409477800779,
+          "score_interval": [
+            68.43155124652436,
+            72.46323352573353
+          ],
+          "rank_component": 58.28496664366233,
+          "kill_component": 12.169128134345534,
+          "games": 1668,
+          "wins": 304,
+          "kills": 1665,
+          "mean_rank": 3.1300959232613907,
+          "raw_total": 21485,
+          "fault_games": 3,
+          "error_games": 0,
+          "bt_rank": 4,
+          "bt_rating": 148.22561246369892,
+          "bt_interval": [
+            132.11444969372147,
+            162.93813182651851
+          ],
+          "by_size": {
+            "4": {
+              "rank": 4,
+              "score": 72.1376811594202,
+              "games": 552,
+              "wins": 139,
+              "kills": 509,
+              "mean_rank": 2.204710144927536
+            },
+            "6": {
+              "rank": 4,
+              "score": 71.46666666666667,
+              "games": 540,
+              "wins": 92,
+              "kills": 536,
+              "mean_rank": 3.022222222222222
+            },
+            "8": {
+              "rank": 4,
+              "score": 67.75793650793649,
+              "games": 576,
+              "wins": 73,
+              "kills": 620,
+              "mean_rank": 4.118055555555555
+            }
+          }
+        },
+        {
+          "player": "kimi",
+          "version": "v8",
+          "rank": 5,
+          "score": 60.96555574725863,
+          "score_interval": [
+            59.17895680748145,
+            62.928051523639716
+          ],
+          "rank_component": 51.29193025841577,
+          "kill_component": 9.673625488842886,
+          "games": 1668,
+          "wins": 227,
+          "kills": 1318,
+          "mean_rank": 3.47242206235012,
+          "raw_total": 17444,
+          "fault_games": 44,
+          "error_games": 20,
+          "bt_rank": 5,
+          "bt_rating": 99.19412804813688,
+          "bt_interval": [
+            85.34036131445838,
+            116.83662700058665
+          ],
+          "by_size": {
+            "4": {
+              "rank": 5,
+              "score": 62.789855072463766,
+              "games": 552,
+              "wins": 127,
+              "kills": 417,
+              "mean_rank": 2.4184782608695654
+            },
+            "6": {
+              "rank": 5,
+              "score": 61.629629629629626,
+              "games": 540,
+              "wins": 69,
+              "kills": 450,
+              "mean_rank": 3.4185185185185185
+            },
+            "8": {
+              "rank": 5,
+              "score": 58.47718253968248,
+              "games": 576,
+              "wins": 31,
+              "kills": 451,
+              "mean_rank": 4.532986111111111
+            }
+          }
+        },
+        {
+          "player": "glm",
+          "version": "v15",
+          "rank": 6,
+          "score": 53.303362472202984,
+          "score_interval": [
+            51.391989865774995,
+            55.469606500859676
+          ],
+          "rank_component": 47.26044781841883,
+          "kill_component": 6.042914653784222,
+          "games": 1668,
+          "wins": 254,
+          "kills": 830,
+          "mean_rank": 3.6103117505995206,
+          "raw_total": 12334,
+          "fault_games": 4,
+          "error_games": 0,
+          "bt_rank": 6,
+          "bt_rating": 71.71117739149399,
+          "bt_interval": [
+            54.94348918695961,
+            88.74833425597882
+          ],
+          "by_size": {
+            "4": {
+              "rank": 6,
+              "score": 50.16908212560378,
+              "games": 552,
+              "wins": 110,
+              "kills": 242,
+              "mean_rank": 2.670289855072464
+            },
+            "6": {
+              "rank": 6,
+              "score": 53.01481481481481,
+              "games": 540,
+              "wins": 79,
+              "kills": 259,
+              "mean_rank": 3.637037037037037
+            },
+            "8": {
+              "rank": 6,
+              "score": 56.72619047619036,
+              "games": 576,
+              "wins": 65,
+              "kills": 329,
+              "mean_rank": 4.486111111111111
+            }
+          }
+        },
+        {
+          "player": "deepseek",
+          "version": "v19",
+          "rank": 7,
+          "score": 43.259397285484205,
+          "score_interval": [
+            41.38442755451886,
+            45.56824293062292
+          ],
+          "rank_component": 37.20939728548424,
+          "kill_component": 6.050000000000003,
+          "games": 1668,
+          "wins": 106,
+          "kills": 827,
+          "mean_rank": 4.14748201438849,
+          "raw_total": 11408,
+          "fault_games": 8,
+          "error_games": 1,
+          "bt_rank": 8,
+          "bt_rating": 0.0,
+          "bt_interval": [
+            0.0,
+            0.0
+          ],
+          "by_size": {
+            "4": {
+              "rank": 7,
+              "score": 43.97342995169079,
+              "games": 552,
+              "wins": 54,
+              "kills": 253,
+              "mean_rank": 2.864130434782609
+            },
+            "6": {
+              "rank": 8,
+              "score": 40.84444444444444,
+              "games": 540,
+              "wins": 21,
+              "kills": 273,
+              "mean_rank": 4.261111111111111
+            },
+            "8": {
+              "rank": 7,
+              "score": 44.960317460317384,
+              "games": 576,
+              "wins": 31,
+              "kills": 301,
+              "mean_rank": 5.270833333333333
+            }
+          }
+        },
+        {
+          "player": "sonnet",
+          "version": "v16",
+          "rank": 8,
+          "score": 42.042042404723524,
+          "score_interval": [
+            40.30993476031066,
+            43.90860683875192
+          ],
+          "rank_component": 37.462723334100126,
+          "kill_component": 4.579319070623418,
+          "games": 1668,
+          "wins": 120,
+          "kills": 624,
+          "mean_rank": 4.151079136690647,
+          "raw_total": 9372,
+          "fault_games": 4,
+          "error_games": 1,
+          "bt_rank": 7,
+          "bt_rating": 2.6254298327711103,
+          "bt_interval": [
+            -15.360846964197782,
+            16.57548198618743
+          ],
+          "by_size": {
+            "4": {
+              "rank": 8,
+              "score": 42.560386473429915,
+              "games": 552,
+              "wins": 72,
+              "kills": 202,
+              "mean_rank": 2.869565217391304
+            },
+            "6": {
+              "rank": 7,
+              "score": 42.385185185185186,
+              "games": 540,
+              "wins": 31,
+              "kills": 204,
+              "mean_rank": 4.107407407407408
+            },
+            "8": {
+              "rank": 8,
+              "score": 41.18055555555546,
+              "games": 576,
+              "wins": 17,
+              "kills": 218,
+              "mean_rank": 5.420138888888889
+            }
+          }
+        },
+        {
+          "player": "doubao",
+          "version": "v19",
+          "rank": 9,
+          "score": 34.415032397822245,
+          "score_interval": [
+            32.88541842673242,
+            35.83356785002047
+          ],
+          "rank_component": 32.12120907139022,
+          "kill_component": 2.293823326432021,
+          "games": 1668,
+          "wins": 29,
+          "kills": 317,
+          "mean_rank": 4.324940047961631,
+          "raw_total": 6012,
+          "fault_games": 2,
+          "error_games": 0,
+          "bt_rank": 9,
+          "bt_rating": -37.14560682747119,
+          "bt_interval": [
+            -52.354106701079395,
+            -20.20626074313009
+          ],
+          "by_size": {
+            "4": {
+              "rank": 9,
+              "score": 27.04106280193239,
+              "games": 552,
+              "wins": 14,
+              "kills": 82,
+              "mean_rank": 3.2481884057971016
+            },
+            "6": {
+              "rank": 9,
+              "score": 35.851851851851855,
+              "games": 540,
+              "wins": 10,
+              "kills": 100,
+              "mean_rank": 4.318518518518519
+            },
+            "8": {
+              "rank": 9,
+              "score": 40.35218253968248,
+              "games": 576,
+              "wins": 5,
+              "kills": 135,
+              "mean_rank": 5.362847222222222
+            }
+          }
+        },
+        {
+          "player": "qwen",
+          "version": "v7",
+          "rank": 10,
+          "score": 24.330487500958526,
+          "score_interval": [
+            23.031290773104,
+            25.75505050505052
+          ],
+          "rank_component": 22.81705294839354,
+          "kill_component": 1.5134345525649884,
+          "games": 1668,
+          "wins": 8,
+          "kills": 209,
+          "mean_rank": 4.850719424460432,
+          "raw_total": 4055,
+          "fault_games": 2,
+          "error_games": 0,
+          "bt_rank": 10,
+          "bt_rating": -112.56144637458242,
+          "bt_interval": [
+            -129.83715987580564,
+            -95.45491144292953
+          ],
+          "by_size": {
+            "4": {
+              "rank": 10,
+              "score": 21.54589371980678,
+              "games": 552,
+              "wins": 7,
+              "kills": 57,
+              "mean_rank": 3.3949275362318843
+            },
+            "6": {
+              "rank": 10,
+              "score": 25.081481481481482,
+              "games": 540,
+              "wins": 1,
+              "kills": 62,
+              "mean_rank": 4.814814814814815
+            },
+            "8": {
+              "rank": 10,
+              "score": 26.364087301587315,
+              "games": 576,
+              "wins": 0,
+              "kills": 90,
+              "mean_rank": 6.279513888888889
+            }
+          }
+        }
+      ]
+    },
+    "r2": {
+      "matches": 3000,
+      "sha256": "0130c60d8d36c9e062298ed70d0658f4813a4c887cfb2504bbe1f1ecced281d1",
+      "previous_attempts": {
+        "failed": 149,
+        "abandoned": 3
+      },
+      "standings": [
+        {
+          "player": "astra",
+          "version": "v23",
+          "rank": 1,
+          "score": 97.63664021164023,
+          "score_interval": [
+            95.4139979578576,
+            99.64860426929393
+          ],
+          "rank_component": 77.14944214400732,
+          "kill_component": 20.487198067632846,
+          "games": 1668,
+          "wins": 856,
+          "kills": 2807,
+          "mean_rank": 2.1948441247002397,
+          "raw_total": 34465,
+          "fault_games": 7,
+          "error_games": 0,
+          "bt_rank": 1,
+          "bt_rating": 293.2063056259254,
+          "bt_interval": [
+            272.61000370642745,
+            311.4978770704536
+          ],
+          "by_size": {
+            "4": {
+              "rank": 1,
+              "score": 99.72222222222216,
+              "games": 552,
+              "wins": 360,
+              "kills": 811,
+              "mean_rank": 1.5960144927536233
+            },
+            "6": {
+              "rank": 1,
+              "score": 98.73333333333333,
+              "games": 540,
+              "wins": 272,
+              "kills": 953,
+              "mean_rank": 2.1222222222222222
+            },
+            "8": {
+              "rank": 1,
+              "score": 94.45436507936522,
+              "games": 576,
+              "wins": 224,
+              "kills": 1043,
+              "mean_rank": 2.8368055555555554
+            }
+          }
+        },
+        {
+          "player": "terra",
+          "version": "v42",
+          "rank": 2,
+          "score": 82.65664251207728,
+          "score_interval": [
+            80.55969315179838,
+            84.44964742095753
+          ],
+          "rank_component": 68.72978490913273,
+          "kill_component": 13.926857602944573,
+          "games": 1668,
+          "wins": 470,
+          "kills": 1907,
+          "mean_rank": 2.5839328537170263,
+          "raw_total": 24816,
+          "fault_games": 7,
+          "error_games": 0,
+          "bt_rank": 2,
+          "bt_rating": 224.89191786893502,
+          "bt_interval": [
+            208.23283306612,
+            239.77519034327355
+          ],
+          "by_size": {
+            "4": {
+              "rank": 2,
+              "score": 83.20048309178732,
+              "games": 552,
+              "wins": 215,
+              "kills": 567,
+              "mean_rank": 1.914855072463768
+            },
+            "6": {
+              "rank": 2,
+              "score": 82.75555555555556,
+              "games": 540,
+              "wins": 135,
+              "kills": 629,
+              "mean_rank": 2.561111111111111
+            },
+            "8": {
+              "rank": 2,
+              "score": 82.01388888888899,
+              "games": 576,
+              "wins": 120,
+              "kills": 711,
+              "mean_rank": 3.2465277777777777
+            }
+          }
+        },
+        {
+          "player": "opus",
+          "version": "v18",
+          "rank": 3,
+          "score": 76.46199294532632,
+          "score_interval": [
+            74.31405122655123,
+            78.86960242901118
+          ],
+          "rank_component": 63.15978452572654,
+          "kill_component": 13.302208419599737,
+          "games": 1668,
+          "wins": 456,
+          "kills": 1825,
+          "mean_rank": 2.8609112709832134,
+          "raw_total": 23534,
+          "fault_games": 6,
+          "error_games": 0,
+          "bt_rank": 3,
+          "bt_rating": 183.9314793689457,
+          "bt_interval": [
+            168.42592621154714,
+            198.42710929595066
+          ],
+          "by_size": {
+            "4": {
+              "rank": 3,
+              "score": 78.0555555555556,
+              "games": 552,
+              "wins": 216,
+              "kills": 539,
+              "mean_rank": 2.0489130434782608
+            },
+            "6": {
+              "rank": 4,
+              "score": 73.65185185185184,
+              "games": 540,
+              "wins": 131,
+              "kills": 576,
+              "mean_rank": 2.9574074074074073
+            },
+            "8": {
+              "rank": 3,
+              "score": 77.67857142857149,
+              "games": 576,
+              "wins": 109,
+              "kills": 710,
+              "mean_rank": 3.548611111111111
+            }
+          }
+        },
+        {
+          "player": "gemini",
+          "version": "v15",
+          "rank": 4,
+          "score": 75.85349091327352,
+          "score_interval": [
+            73.7355583238017,
+            78.09467873577462
+          ],
+          "rank_component": 62.51877731769034,
+          "kill_component": 13.334713595583176,
+          "games": 1668,
+          "wins": 539,
+          "kills": 1826,
+          "mean_rank": 2.9130695443645083,
+          "raw_total": 23457,
+          "fault_games": 7,
+          "error_games": 0,
+          "bt_rank": 4,
+          "bt_rating": 179.6952201015046,
+          "bt_interval": [
+            162.52255353136843,
+            196.83150972856797
+          ],
+          "by_size": {
+            "4": {
+              "rank": 4,
+              "score": 77.98309178743956,
+              "games": 552,
+              "wins": 232,
+              "kills": 541,
+              "mean_rank": 2.052536231884058
+            },
+            "6": {
+              "rank": 3,
+              "score": 75.22222222222223,
+              "games": 540,
+              "wins": 164,
+              "kills": 605,
+              "mean_rank": 2.911111111111111
+            },
+            "8": {
+              "rank": 4,
+              "score": 74.35515873015876,
+              "games": 576,
+              "wins": 143,
+              "kills": 680,
+              "mean_rank": 3.7395833333333335
+            }
+          }
+        },
+        {
+          "player": "kimi",
+          "version": "v15",
+          "rank": 5,
+          "score": 57.219801970707756,
+          "score_interval": [
+            55.27202482236803,
+            59.269824955071606
+          ],
+          "rank_component": 48.71387834521895,
+          "kill_component": 8.50592362548885,
+          "games": 1668,
+          "wins": 189,
+          "kills": 1165,
+          "mean_rank": 3.5887290167865706,
+          "raw_total": 15720,
+          "fault_games": 43,
+          "error_games": 6,
+          "bt_rank": 5,
+          "bt_rating": 83.22796565874853,
+          "bt_interval": [
+            67.49926059884713,
+            99.43976770637826
+          ],
+          "by_size": {
+            "4": {
+              "rank": 5,
+              "score": 57.524154589372046,
+              "games": 552,
+              "wins": 87,
+              "kills": 339,
+              "mean_rank": 2.5199275362318843
+            },
+            "6": {
+              "rank": 5,
+              "score": 57.592592592592595,
+              "games": 540,
+              "wins": 57,
+              "kills": 395,
+              "mean_rank": 3.5592592592592593
+            },
+            "8": {
+              "rank": 5,
+              "score": 56.542658730158635,
+              "games": 576,
+              "wins": 45,
+              "kills": 431,
+              "mean_rank": 4.640625
+            }
+          }
+        },
+        {
+          "player": "glm",
+          "version": "v26",
+          "rank": 6,
+          "score": 49.67204681389459,
+          "score_interval": [
+            47.85947786221965,
+            52.13293249959912
+          ],
+          "rank_component": 44.27304750402573,
+          "kill_component": 5.398999309868874,
+          "games": 1668,
+          "wins": 210,
+          "kills": 736,
+          "mean_rank": 3.7985611510791366,
+          "raw_total": 11080,
+          "fault_games": 8,
+          "error_games": 0,
+          "bt_rank": 6,
+          "bt_rating": 52.496464391124775,
+          "bt_interval": [
+            35.75892552442533,
+            69.16957064650006
+          ],
+          "by_size": {
+            "4": {
+              "rank": 6,
+              "score": 49.50483091787433,
+              "games": 552,
+              "wins": 110,
+              "kills": 242,
+              "mean_rank": 2.6902173913043477
+            },
+            "6": {
+              "rank": 6,
+              "score": 50.022222222222226,
+              "games": 540,
+              "wins": 64,
+              "kills": 231,
+              "mean_rank": 3.7555555555555555
+            },
+            "8": {
+              "rank": 6,
+              "score": 49.489087301587205,
+              "games": 576,
+              "wins": 36,
+              "kills": 263,
+              "mean_rank": 4.901041666666667
+            }
+          }
+        },
+        {
+          "player": "sonnet",
+          "version": "v24",
+          "rank": 7,
+          "score": 45.44061421670113,
+          "score_interval": [
+            43.13490368433154,
+            47.245086720032795
+          ],
+          "rank_component": 40.16350356567746,
+          "kill_component": 5.277110651023696,
+          "games": 1668,
+          "wins": 151,
+          "kills": 717,
+          "mean_rank": 4.032374100719425,
+          "raw_total": 10500,
+          "fault_games": 4,
+          "error_games": 0,
+          "bt_rank": 7,
+          "bt_rating": 24.721285865491375,
+          "bt_interval": [
+            9.364562953430413,
+            37.965797063176
+          ],
+          "by_size": {
+            "4": {
+              "rank": 7,
+              "score": 48.14009661835744,
+              "games": 552,
+              "wins": 93,
+              "kills": 238,
+              "mean_rank": 2.7282608695652173
+            },
+            "6": {
+              "rank": 7,
+              "score": 44.51111111111111,
+              "games": 540,
+              "wins": 39,
+              "kills": 243,
+              "mean_rank": 4.044444444444444
+            },
+            "8": {
+              "rank": 7,
+              "score": 43.67063492063482,
+              "games": 576,
+              "wins": 19,
+              "kills": 236,
+              "mean_rank": 5.270833333333333
+            }
+          }
+        },
+        {
+          "player": "deepseek",
+          "version": "v21",
+          "rank": 8,
+          "score": 41.95030480791348,
+          "score_interval": [
+            40.23424693513757,
+            43.94812137303143
+          ],
+          "rank_component": 36.67210144927535,
+          "kill_component": 5.27820335863814,
+          "games": 1668,
+          "wins": 99,
+          "kills": 722,
+          "mean_rank": 4.178657074340528,
+          "raw_total": 10306,
+          "fault_games": 17,
+          "error_games": 0,
+          "bt_rank": 8,
+          "bt_rating": 0.0,
+          "bt_interval": [
+            0.0,
+            0.0
+          ],
+          "by_size": {
+            "4": {
+              "rank": 8,
+              "score": 40.59178743961354,
+              "games": 552,
+              "wins": 51,
+              "kills": 213,
+              "mean_rank": 2.9365942028985508
+            },
+            "6": {
+              "rank": 8,
+              "score": 43.62222222222222,
+              "games": 540,
+              "wins": 29,
+              "kills": 248,
+              "mean_rank": 4.094444444444444
+            },
+            "8": {
+              "rank": 8,
+              "score": 41.636904761904695,
+              "games": 576,
+              "wins": 19,
+              "kills": 261,
+              "mean_rank": 5.447916666666667
+            }
+          }
+        },
+        {
+          "player": "doubao",
+          "version": "v27",
+          "rank": 9,
+          "score": 35.177555402193065,
+          "score_interval": [
+            33.73352460441662,
+            36.61066121982302
+          ],
+          "rank_component": 32.71534008128211,
+          "kill_component": 2.4622153209109707,
+          "games": 1668,
+          "wins": 18,
+          "kills": 341,
+          "mean_rank": 4.315347721822542,
+          "raw_total": 6268,
+          "fault_games": 4,
+          "error_games": 0,
+          "bt_rank": 9,
+          "bt_rating": -28.794732585443995,
+          "bt_interval": [
+            -42.971212310744264,
+            -14.669898914268874
+          ],
+          "by_size": {
+            "4": {
+              "rank": 9,
+              "score": 29.879227053140134,
+              "games": 552,
+              "wins": 10,
+              "kills": 97,
+              "mean_rank": 3.1739130434782608
+            },
+            "6": {
+              "rank": 9,
+              "score": 35.2962962962963,
+              "games": 540,
+              "wins": 5,
+              "kills": 85,
+              "mean_rank": 4.32962962962963
+            },
+            "8": {
+              "rank": 9,
+              "score": 40.357142857142755,
+              "games": 576,
+              "wins": 3,
+              "kills": 159,
+              "mean_rank": 5.395833333333333
+            }
+          }
+        },
+        {
+          "player": "qwen",
+          "version": "v12",
+          "rank": 10,
+          "score": 27.89770339697876,
+          "score_interval": [
+            26.517382677708763,
+            29.275828304153418
+          ],
+          "rank_component": 25.90434015796336,
+          "kill_component": 1.993363239015413,
+          "games": 1668,
+          "wins": 12,
+          "kills": 274,
+          "mean_rank": 4.677458033573141,
+          "raw_total": 4994,
+          "fault_games": 4,
+          "error_games": 0,
+          "bt_rank": 10,
+          "bt_rating": -81.86939895731243,
+          "bt_interval": [
+            -97.9201427715798,
+            -66.06430310447668
+          ],
+          "by_size": {
+            "4": {
+              "rank": 10,
+              "score": 23.925120772946865,
+              "games": 552,
+              "wins": 6,
+              "kills": 78,
+              "mean_rank": 3.338768115942029
+            },
+            "6": {
+              "rank": 10,
+              "score": 28.637037037037036,
+              "games": 540,
+              "wins": 4,
+              "kills": 87,
+              "mean_rank": 4.6648148148148145
+            },
+            "8": {
+              "rank": 10,
+              "score": 31.130952380952376,
+              "games": 576,
+              "wins": 2,
+              "kills": 109,
+              "mean_rank": 5.972222222222222
+            }
+          }
+        }
+      ]
+    }
+  },
+  "combined": [
+    {
+      "player": "astra",
+      "rank": 1,
+      "score": 98.74,
+      "games": 3336,
+      "wins": 1794,
+      "kills": 5630
+    },
+    {
+      "player": "terra",
+      "rank": 2,
+      "score": 83.69,
+      "games": 3336,
+      "wins": 1030,
+      "kills": 3894
+    },
+    {
+      "player": "opus",
+      "rank": 3,
+      "score": 76.98,
+      "games": 3336,
+      "wins": 910,
+      "kills": 3663
+    },
+    {
+      "player": "gemini",
+      "rank": 4,
+      "score": 73.15,
+      "games": 3336,
+      "wins": 843,
+      "kills": 3491
+    },
+    {
+      "player": "kimi",
+      "rank": 5,
+      "score": 59.09,
+      "games": 3336,
+      "wins": 416,
+      "kills": 2483
+    },
+    {
+      "player": "glm",
+      "rank": 6,
+      "score": 51.49,
+      "games": 3336,
+      "wins": 464,
+      "kills": 1566
+    },
+    {
+      "player": "sonnet",
+      "rank": 7,
+      "score": 43.74,
+      "games": 3336,
+      "wins": 271,
+      "kills": 1341
+    },
+    {
+      "player": "deepseek",
+      "rank": 8,
+      "score": 42.6,
+      "games": 3336,
+      "wins": 205,
+      "kills": 1549
+    },
+    {
+      "player": "doubao",
+      "rank": 9,
+      "score": 34.8,
+      "games": 3336,
+      "wins": 47,
+      "kills": 658
+    },
+    {
+      "player": "qwen",
+      "rank": 10,
+      "score": 26.11,
+      "games": 3336,
+      "wins": 20,
+      "kills": 483
+    }
+  ]
+}

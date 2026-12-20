@@ -1,0 +1,247 @@
+[
+  {
+    "stage": "第一期",
+    "player": "fable",
+    "player_name": "Fable",
+    "round_id": "match-1-t2-cont-1-fable-5-2",
+    "coding_round_ids": [
+      "match-1-t2-1-fable-5-2",
+      "match-1-t2-cont-1-fable-5-2"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.333",
+    "model": "claude-fable-5-2",
+    "effort": "xhigh",
+    "started_utc": "2026-12-04T22:58:58+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.333"
+    },
+    "submission_sha256": "144a82f27628e4cf825169c27cd5a0c24b98e3ebcae7b63c42cf323d52e40fb2"
+  },
+  {
+    "stage": "第一期",
+    "player": "opus",
+    "player_name": "Opus",
+    "round_id": "match-1-t2-cont-2-opus-5-5",
+    "coding_round_ids": [
+      "match-1-t2-2-opus-5-5",
+      "match-1-t2-cont-2-opus-5-5"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.333",
+    "model": "claude-opus-5-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-04T22:58:58+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.333"
+    },
+    "submission_sha256": "89ef410f8bc06b8581bbbfc783466206519a8ea50591f66509e815cdfb1d2262"
+  },
+  {
+    "stage": "第一期",
+    "player": "qwen",
+    "player_name": "Qwen",
+    "round_id": "match-1-t2-cont-3-qwen-4-max",
+    "coding_round_ids": [
+      "match-1-t2-3-qwen-4-max",
+      "match-1-t2-cont-3-qwen-4-max"
+    ],
+    "harness": "qoder",
+    "version": "1.1.102",
+    "model": "Qwen4-Max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-04T22:58:58+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.102"
+    },
+    "submission_sha256": "285bbbb55743021cca266e63fe6114606dbd5f38e7362ef2496a640f18b6f919"
+  },
+  {
+    "stage": "第一期",
+    "player": "minimax",
+    "player_name": "MiniMax",
+    "round_id": "match-1-t2-cont-4-minimax-m4",
+    "coding_round_ids": [
+      "match-1-t2-4-minimax-m4",
+      "match-1-t2-cont-4-minimax-m4"
+    ],
+    "harness": "qoder",
+    "version": "1.1.102",
+    "model": "MiniMax-M4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-04T22:58:58+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.102"
+    },
+    "submission_sha256": "62f8bd41a1bcc590ee1e8248bde2aa4da692791268b9ba53dc347aa342e20fa6"
+  },
+  {
+    "stage": "第一期",
+    "player": "neon",
+    "player_name": "Neon",
+    "round_id": "match-1-t3-1-gemini-4-neon",
+    "coding_round_ids": [
+      "match-1-t3-1-gemini-4-neon"
+    ],
+    "harness": "agy",
+    "version": "1.5.20",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-05T11:42:12+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "18f3e9fde2aa605762b1b0950915fa6675ec19c2fbc207119ef20b1e8ff02ff6a85e5c7b90e3db44004127dc32bd0b5da717284624d339b7c559a143a30f2f4c"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "fe511cb3c58e43df9bebad26a66b2edfaeb837b72100b62e87f8e4c804b5f8ec",
+    "note": "本轮缺少独立的 run.json 清单，版本已用做题记录和环境记录交叉核对。"
+  },
+  {
+    "stage": "第一期",
+    "player": "carbon",
+    "player_name": "Carbon",
+    "round_id": "match-1-t3-2-gemini-4-carbon",
+    "coding_round_ids": [
+      "match-1-t3-2-gemini-4-carbon"
+    ],
+    "harness": "agy",
+    "version": "1.5.20",
+    "model": "gemini-4-carbon-high",
+    "effort": "high",
+    "started_utc": "2026-12-05T11:42:12+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "18f3e9fde2aa605762b1b0950915fa6675ec19c2fbc207119ef20b1e8ff02ff6a85e5c7b90e3db44004127dc32bd0b5da717284624d339b7c559a143a30f2f4c"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "89331e9ed615454ae3ddf81b2d627887b0a9efeab3a9617e7eac8cfb632423e5"
+  },
+  {
+    "stage": "第一期",
+    "player": "kimi",
+    "player_name": "Kimi",
+    "round_id": "match-1-t3-3-kimi-k3-1-pro",
+    "coding_round_ids": [
+      "match-1-t3-3-kimi-k3-1-pro"
+    ],
+    "harness": "kimi-code",
+    "version": "2.8.1",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-05T11:42:12+00:00",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.8.1"
+    },
+    "submission_sha256": "0ce59b378bac7c0cda27fda608ee000c5771bb6488e07689e10fd747784f1960"
+  },
+  {
+    "stage": "第一期",
+    "player": "deepseek",
+    "player_name": "DeepSeek",
+    "round_id": "match-1-t3-4-deepseek-v4-1-flash",
+    "coding_round_ids": [
+      "match-1-t3-4-deepseek-v4-1-flash"
+    ],
+    "harness": "dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-05T11:42:12+00:00",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.5"
+    },
+    "submission_sha256": "d02db6b353d5f8123b5a0fa242130d00536f46d9ae91a2865239e39e952b1dc1"
+  },
+  {
+    "stage": "第一期",
+    "player": "astra",
+    "player_name": "Astra",
+    "round_id": "match-1-t1-1-gpt-6-2-astra",
+    "coding_round_ids": [
+      "match-1-t1-1-gpt-6-2-astra"
+    ],
+    "harness": "codex",
+    "version": "0.172.0",
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "started_utc": "2026-12-04T21:16:41+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.172.0"
+    },
+    "submission_sha256": "06a82fffbdc4db7fa15e3ffd1e133e8eb9e35b7d9d83c80b78938b94002b4494"
+  },
+  {
+    "stage": "第一期",
+    "player": "sol",
+    "player_name": "Sol",
+    "round_id": "match-1-t1-2-gpt-6-2-sol",
+    "coding_round_ids": [
+      "match-1-t1-2-gpt-6-2-sol"
+    ],
+    "harness": "codex",
+    "version": "0.172.0",
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-04T21:16:41+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.172.0"
+    },
+    "submission_sha256": "684986e629da55b5929e72d44d03321c5c3a1b0cd9fbdc9e5edd7a50a4403b0e"
+  },
+  {
+    "stage": "第一期",
+    "player": "stepfun",
+    "player_name": "Step",
+    "round_id": "match-1-t1-3-step-5-max",
+    "coding_round_ids": [
+      "match-1-t1-3-step-5-max"
+    ],
+    "harness": "qoder",
+    "version": "1.1.102",
+    "model": "Step-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-04T21:16:41+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.102"
+    },
+    "submission_sha256": "538dfb034688ff73cbdf50ff8bda629edcfbddc999e26544442a6fd6eab8e716"
+  },
+  {
+    "stage": "第一期",
+    "player": "glm",
+    "player_name": "GLM",
+    "round_id": "match-1-t1-4-glm-5-4",
+    "coding_round_ids": [
+      "match-1-t1-4-glm-5-4"
+    ],
+    "harness": "zcode",
+    "version": "0.18.3",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-04T21:16:41+00:00",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/4.1.2/linux-x64/ZCode-4.1.2-linux-x64.deb",
+      "ZCODE_CLI_VERSION": "0.18.3",
+      "ZCODE_DEB_SHA512": "N7vbD4HidomwcZ7BEFFbJ72JlPfl8Hp9K2R6pyibr3wDzomTv8rhjQe7b+97eU67S8Rvhd2dlAiG9GogAeMGFw==",
+      "ZCODE_BUNDLE_SHA": "4d21a0e0fce9d961c80de5f11045cf56d7ccc890aae76f513f3437901e284b1d",
+      "ZCODE_BUILTIN_SHA": "e90b82150aa1ae544285beeb036b9c31bba3f8e4db2b681544d8ee3f4a99b52d"
+    },
+    "submission_sha256": "51c0a7c21486e7e51dcc9eb6291b624ac960d76708c7041c661e1bf914d62a4f"
+  }
+]

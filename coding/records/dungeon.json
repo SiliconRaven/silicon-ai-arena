@@ -1,0 +1,230 @@
+[
+  {
+    "stage": "正式赛",
+    "player": "astra",
+    "player_name": "GPT-6 Astra",
+    "round_id": "gpt-test-v3",
+    "coding_round_ids": [
+      "gpt-test-v3"
+    ],
+    "started_utc": "2026-10-23T10:17:28+00:00",
+    "harness": "codex",
+    "version": "0.163.0",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "recipe": "recipes/legacy/2a7b6f12aad4ab6c0f45c66d25542e1a866a97d4d64879b2c78c0f0f74787c5f.Dockerfile",
+    "recipe_sha256": "2a7b6f12aad4ab6c0f45c66d25542e1a866a97d4d64879b2c78c0f0f74787c5f",
+    "build_args": {
+      "CODEX_VERSION": "0.163.0"
+    },
+    "build_context": {},
+    "evidence": "recorded_commit",
+    "submission_sha256": "8790593f66171d524804881aa0f1242515ab58452f825650349a5dfda6d7ad33",
+    "hash_scope": "program",
+    "submission_version": "v21",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  },
+  {
+    "stage": "正式赛",
+    "player": "sol",
+    "player_name": "GPT-6.1 Sol",
+    "round_id": "sol-6-1-v3-test",
+    "coding_round_ids": [
+      "sol-6-1-v3-test"
+    ],
+    "started_utc": "2026-10-23T19:34:47+00:00",
+    "harness": "codex",
+    "version": "0.164.0",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "recipe": "recipes/legacy/2a7b6f12aad4ab6c0f45c66d25542e1a866a97d4d64879b2c78c0f0f74787c5f.Dockerfile",
+    "recipe_sha256": "2a7b6f12aad4ab6c0f45c66d25542e1a866a97d4d64879b2c78c0f0f74787c5f",
+    "build_args": {
+      "CODEX_VERSION": "0.164.0"
+    },
+    "build_context": {},
+    "evidence": "recorded_commit",
+    "submission_sha256": "cceec6d386b732ef0c738269e22edb3e9e74dd8d85a8ca68083abf63c0a0db54",
+    "hash_scope": "program",
+    "submission_version": "v15",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  },
+  {
+    "stage": "正式赛",
+    "player": "argon",
+    "player_name": "Gemini 4 Argon",
+    "round_id": "gemini-argon-test-v3-2",
+    "coding_round_ids": [
+      "gemini-argon-test-v3-2"
+    ],
+    "started_utc": "2026-10-23T19:31:57+00:00",
+    "harness": "agy",
+    "version": "1.4.6",
+    "model": "gemini-4-argon-high",
+    "effort": "high",
+    "recipe": "recipes/legacy/adcfaa1453d2e438447244cd3231e3e98bf837bc7fe9f20d6c87260e35902070.Dockerfile",
+    "recipe_sha256": "adcfaa1453d2e438447244cd3231e3e98bf837bc7fe9f20d6c87260e35902070",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.4.6-4884751325200384/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "4e1244b8b8c1280552f59c1b24b76a9245db9c80032aec6db28fb86033d6088abc30a90dad432d2b246c28fdd87d82abb48727d5ff88ba1d5d4ec76b33348e7d"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "evidence": "recorded_commit",
+    "submission_sha256": "44b55cd5a5c69a9b0f6887b8b99d2e22ea94c72f4f70f1860e4417324eaecd59",
+    "hash_scope": "program",
+    "submission_version": "v6",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  },
+  {
+    "stage": "正式赛",
+    "player": "opus",
+    "player_name": "Claude Opus 5.5",
+    "round_id": "claude-test-v3",
+    "coding_round_ids": [
+      "claude-test-v3"
+    ],
+    "started_utc": "2026-10-23T10:19:43+00:00",
+    "harness": "claude-code",
+    "version": "2.1.308",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "recipe": "recipes/legacy/cf1628e8d2af80a4f061217862a7c2ef125b97be50c27e8f68442deee77b0c6b.Dockerfile",
+    "recipe_sha256": "cf1628e8d2af80a4f061217862a7c2ef125b97be50c27e8f68442deee77b0c6b",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.308"
+    },
+    "build_context": {},
+    "evidence": "recorded_commit",
+    "submission_sha256": "ac520f20a8aa67a6760df07351ac313594d15aa8a5e022d02fa5ea90369add99",
+    "hash_scope": "program",
+    "submission_version": "v7",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  },
+  {
+    "stage": "正式赛",
+    "player": "kimi",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "kimi-k3-1-test-v3",
+    "coding_round_ids": [
+      "kimi-k3-1-test-v3"
+    ],
+    "started_utc": "2026-10-23T19:28:52+00:00",
+    "harness": "kimi-code",
+    "version": "2.3.1",
+    "model": "k3.1-pro",
+    "effort": "max",
+    "recipe": "recipes/legacy/4366f385df1212396189855fcd8c6f51bc4d441bd86c836dc68a584010b190eb.Dockerfile",
+    "recipe_sha256": "4366f385df1212396189855fcd8c6f51bc4d441bd86c836dc68a584010b190eb",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.3.1"
+    },
+    "build_context": {},
+    "evidence": "recorded_commit",
+    "submission_sha256": "757047ec5132fd765c901646e70b33a560ae52d244c383acd54c36f5ffa97107",
+    "hash_scope": "program",
+    "submission_version": "v18",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  },
+  {
+    "stage": "正式赛",
+    "player": "deepseek",
+    "player_name": "DeepSeek Flash",
+    "round_id": "deepseek-test-v3",
+    "coding_round_ids": [
+      "deepseek-test-v3"
+    ],
+    "started_utc": "2026-10-23T10:18:21+00:00",
+    "harness": "dsh",
+    "version": "0.2.1-rc.2",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "recipe": "recipes/legacy/4d9a747594c901e392ff4e6c78364d5f9297d2ed295a2cc3da63e10327e4f9fd.Dockerfile",
+    "recipe_sha256": "4d9a747594c901e392ff4e6c78364d5f9297d2ed295a2cc3da63e10327e4f9fd",
+    "build_args": {
+      "DSH_VERSION": "0.2.1-rc.2"
+    },
+    "build_context": {},
+    "evidence": "recorded_commit",
+    "submission_sha256": "4c822802703a800004b56f90babb045088fbbe2473d4e7f6812d777f083c1392",
+    "hash_scope": "program",
+    "submission_version": "v8",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  },
+  {
+    "stage": "正式赛",
+    "player": "qwen",
+    "player_name": "Qwen3.8-Max",
+    "round_id": "qwen-max-test-v3",
+    "coding_round_ids": [
+      "qwen-max-test-v3"
+    ],
+    "started_utc": "2026-10-23T16:18:42+00:00",
+    "harness": "qoder",
+    "version": "1.1.77",
+    "model": "qmodel_38max",
+    "effort": "xhigh",
+    "recipe": "recipes/legacy/22d470e14975054c3aca306c5dc91d145a38ba5ae342dd6d94d47b67c5a6bd8a.Dockerfile",
+    "recipe_sha256": "22d470e14975054c3aca306c5dc91d145a38ba5ae342dd6d94d47b67c5a6bd8a",
+    "build_args": {
+      "QODER_VERSION": "1.1.77"
+    },
+    "build_context": {},
+    "evidence": "recorded_commit",
+    "submission_sha256": "9aaa11d41248505f0e5f67ec24ed1f400f1449dea900de682171109332babc85",
+    "hash_scope": "program",
+    "submission_version": "v12",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  },
+  {
+    "stage": "正式赛",
+    "player": "glm",
+    "player_name": "GLM-5.3",
+    "round_id": "glm-qoder-v3-test",
+    "coding_round_ids": [
+      "glm-qoder-v3-test"
+    ],
+    "started_utc": "2026-10-23T17:30:55+00:00",
+    "harness": "qoder",
+    "version": "1.1.77",
+    "model": "gmodel",
+    "effort": "max",
+    "recipe": "recipes/legacy/22d470e14975054c3aca306c5dc91d145a38ba5ae342dd6d94d47b67c5a6bd8a.Dockerfile",
+    "recipe_sha256": "22d470e14975054c3aca306c5dc91d145a38ba5ae342dd6d94d47b67c5a6bd8a",
+    "build_args": {
+      "QODER_VERSION": "1.1.77"
+    },
+    "build_context": {},
+    "evidence": "recorded_commit",
+    "submission_sha256": "3e3f8e4de4cc04612c0fa1f3d3f4449411aeb8d8c4a58d1756179694b79b8c09",
+    "hash_scope": "program",
+    "submission_version": "v20",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  },
+  {
+    "stage": "正式赛",
+    "player": "minimax",
+    "player_name": "MiniMax-M3.1-Flash",
+    "round_id": "minimax-m31-qoder-v3",
+    "coding_round_ids": [
+      "minimax-m31-qoder-v3"
+    ],
+    "started_utc": "2026-10-23T19:46:25+00:00",
+    "harness": "qoder",
+    "version": "1.1.78",
+    "model": "mmodel",
+    "effort": "max",
+    "recipe": "recipes/legacy/22d470e14975054c3aca306c5dc91d145a38ba5ae342dd6d94d47b67c5a6bd8a.Dockerfile",
+    "recipe_sha256": "22d470e14975054c3aca306c5dc91d145a38ba5ae342dd6d94d47b67c5a6bd8a",
+    "build_args": {
+      "QODER_VERSION": "1.1.78"
+    },
+    "build_context": {},
+    "evidence": "recorded_commit",
+    "submission_sha256": "5901e7de57d0510cdac1ae2137ea094bc8372edb4ff140aab6d120030ae54fc3",
+    "hash_scope": "program",
+    "submission_version": "v19",
+    "note": "已核对正式交卷与编程记录。配方取自所记提交，基础镜像标签可更新，缺少赛时镜像指纹。"
+  }
+]

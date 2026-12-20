@@ -1,10 +1,10 @@
 # AI Arena 比赛结果与比分
 
-[返回项目首页](../README.md) · [本地自测](../selftest/README.md) · [豆包 Seed Evolving 开题日期与版本记录](../selftest/SEED_EVOLVING.md)
+[返回项目首页](../README.md) · [本地玩一局](../README.md#只想玩一局) · [编程 Agent 版本](../coding/README.md) · [豆包 Seed Evolving 开题日期与版本记录](../selftest/SEED_EVOLVING.md)
 
-**自己复算一张榜。** 在完整仓库根目录运行 `python -m arena.verify_chain`，用链球第一期下半场的逐局比分核对 16 位选手的成绩。可按[复现教程](../REPRODUCE.md)重跑指定场次，或用其余五款游戏的公开选手另打一局。
+在完整仓库根目录运行 `python -m arena.verify_results`，只用 Python 3.10+ 就能复算这里的正式成绩。想查某一局，从下面的成绩页找到逐局记录和字段说明，或看[读取示例](../REPRODUCE.md#复算各款游戏的正式榜)。
 
-六款游戏共收录 **177,328 局**，含链球番外和跨届挑战。下表每行对应一张正式榜，点击赛段可查看完整名次、比分和计分方法。不同游戏各有评分规则，分数只在同一张榜内比较。
+**七款游戏合计 335,728 局正式赛**。六款可在本地玩的游戏共 177,328 局，含链球番外和跨届挑战。另有元素反应乱斗正式赛 158,400 局及不排名的 44,736 局补测。下表每行对应一张正式榜，点击赛段可查看完整名次、比分和计分方法。不同游戏各有评分规则，分数只在同一张榜内比较。
 
 ## 正片
 
@@ -22,6 +22,15 @@
 - 机甲的[团体第一轮](mech.md#团体赛第一轮)、[团体第二轮](mech.md#团体赛第二轮)和[单人双机](mech.md#单人双机赛)附有 176 组直接交锋的比分。
 - 全明星大乱斗仅列能核实的第二轮。击退擂台两轮都有成绩，仓库只提供第二轮交卷。
 
+## 元素反应乱斗
+
+本项仅收录[成绩和逐局数据](element.md)。三种人数档的场均分等权计入各轮总分。补测只用于展示 Helium 的第一轮表现，未改动原排名。
+
+| 赛段 | 计分局数 | 第一名 | 第二名 |
+|---|---:|---|---|
+| [第一轮](element.md) | 43,560 | GPT-6.3 Astra · 194.87 | GPT-6.2 Sol · 146.10 |
+| [第二轮](element.md) | 114,840 | GPT-6.3 Astra · 189.79 | GPT-6.2 Sol · 141.08 |
+
 ## 链球番外
 
 | 赛段 | 计分局数 | 第一名 | 第二名 |
@@ -36,9 +45,21 @@
 
 ## 数据怎么核对
 
+| 游戏 | 单项复算命令 | 逐局数据 |
+|---|---|---|
+| [链球](chain.md) | `python -m arena.verify_results chain` | [首期下半场](chain-h2/) · [上半场及各番外](ledgers/chain/) |
+| [推车](escort.md) | `python -m arena.verify_results escort` | [10 轮与 6 张地图](ledgers/escort/) |
+| [机甲](mech.md) | `python -m arena.verify_results mech` | [两轮团体赛与单人双机](ledgers/mech/) |
+| [全明星](smash.md) | `python -m arena.verify_results smash` | [第二轮](ledgers/smash/) |
+| [击退](knockback.md) | `python -m arena.verify_results knockback` | [第一、二轮](ledgers/knockback/) |
+| [机器人小队](dungeon.md) | `python -m arena.verify_results dungeon` | [五档人数](ledgers/dungeon/) |
+| [元素](element.md) | `python -m arena.verify_results element` | [两轮及单独的 Helium 补测](ledgers/element/) |
+
+每份 `.jsonl.gz` 解压后每行代表一局。对局 ID 在各自的赛段内使用。不同游戏的名次、并列、击杀分等字段含义见各成绩页。保留了可核实的原始结算，缺失的地图种子等字段不会用推测值填充。这里不含完整操作录像。
+
 榜单沿用比赛当时公布的计分规则，按最终生效的赛果核对。补赛替换的旧结果不再计数。局数按整场比赛统计，个人胜率按该选手实际出场数计算。击杀分会影响总分，因此胜场最多的选手也可能排在第二名。
 
-各页列出了原比赛结算数据、与公开赛事档案交叉核对的范围，以及可用的交卷版本。仓库提供汇总表和已公开的参赛程序。自己排赛时，地图、配对、座位和计时环境都可能影响结果，尤其要留意[推车的并列积分](escort.md#为什么会有半分)和[机甲的交叉对位](mech.md#赛程与计分)。
+各页列出了原比赛结算数据、与公开赛事档案交叉核对的范围，以及可用的交卷版本。仓库同时提供六款游戏的部分参赛程序。自己排赛时，地图、配对、座位和计时环境都可能影响结果，尤其要留意[推车的并列积分](escort.md#为什么会有半分)和[机甲的交叉对位](mech.md#赛程与计分)。
 
 ## 节目
 

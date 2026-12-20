@@ -1,0 +1,1116 @@
+{
+  "rules_version": "me-0.11",
+  "players": {
+    "astra": "GPT-6 Astra",
+    "carbon": "Gemini 4 Carbon",
+    "deepseek": "DeepSeek V4.1 Flash 1017",
+    "doubao": "豆包 Seed Evolving",
+    "fable": "Claude Fable 5.2",
+    "glm": "GLM-5.3 Flash",
+    "grok": "Grok 4.7",
+    "hunyuan": "混元 HY4",
+    "hydrogen": "Gemini 4 Hydrogen",
+    "kimi": "Kimi K3.1 Pro",
+    "mimo": "MiMo v2.6 Pro",
+    "minimax": "MiniMax M3.1 Flash",
+    "opus": "Claude Opus 5.5",
+    "qwen": "Qwen 4 Max Preview",
+    "sol": "GPT-6.2 Sol",
+    "terra": "GPT-6.1 Terra"
+  },
+  "maps": [
+    "cross",
+    "pillars",
+    "corridor",
+    "diamond",
+    "gates",
+    "islands",
+    "corners",
+    "ring",
+    "lanes",
+    "bunker",
+    "open",
+    "grid"
+  ],
+  "stages": {
+    "team1": {
+      "games": 1344,
+      "reruns": 151,
+      "weight": 1,
+      "table": [
+        {
+          "rank": 1,
+          "seats": [
+            "qwen-team1",
+            "terra-team1"
+          ],
+          "games": 336,
+          "wins": 280,
+          "draws": 0,
+          "losses": 56,
+          "points": 2800,
+          "rate": 0.833333,
+          "hp_diff": 110667.7,
+          "versus": [
+            null,
+            390,
+            480,
+            450,
+            320,
+            360,
+            340,
+            460
+          ]
+        },
+        {
+          "rank": 2,
+          "seats": [
+            "opus-team1",
+            "glm-team1"
+          ],
+          "games": 336,
+          "wins": 221,
+          "draws": 0,
+          "losses": 115,
+          "points": 2210,
+          "rate": 0.657738,
+          "hp_diff": 55831.3,
+          "versus": [
+            90,
+            null,
+            200,
+            200,
+            380,
+            400,
+            460,
+            480
+          ]
+        },
+        {
+          "rank": 3,
+          "seats": [
+            "fable-team1",
+            "doubao-team1"
+          ],
+          "games": 336,
+          "wins": 204,
+          "draws": 0,
+          "losses": 132,
+          "points": 2040,
+          "rate": 0.607143,
+          "hp_diff": 33498.75,
+          "versus": [
+            0,
+            280,
+            null,
+            320,
+            340,
+            220,
+            400,
+            480
+          ]
+        },
+        {
+          "rank": 4,
+          "seats": [
+            "sol-team1",
+            "hunyuan-team1"
+          ],
+          "games": 336,
+          "wins": 183,
+          "draws": 0,
+          "losses": 153,
+          "points": 1830,
+          "rate": 0.544643,
+          "hp_diff": 6934.25,
+          "versus": [
+            30,
+            280,
+            160,
+            null,
+            300,
+            390,
+            240,
+            430
+          ]
+        },
+        {
+          "rank": 5,
+          "seats": [
+            "carbon-team1",
+            "mimo-team1"
+          ],
+          "games": 336,
+          "wins": 156,
+          "draws": 0,
+          "losses": 180,
+          "points": 1560,
+          "rate": 0.464286,
+          "hp_diff": 17551.6,
+          "versus": [
+            160,
+            100,
+            140,
+            180,
+            null,
+            340,
+            170,
+            470
+          ]
+        },
+        {
+          "rank": 6,
+          "seats": [
+            "astra-team1",
+            "deepseek-team1"
+          ],
+          "games": 336,
+          "wins": 150,
+          "draws": 0,
+          "losses": 186,
+          "points": 1500,
+          "rate": 0.446429,
+          "hp_diff": -2471.7,
+          "versus": [
+            120,
+            80,
+            260,
+            90,
+            140,
+            null,
+            340,
+            470
+          ]
+        },
+        {
+          "rank": 7,
+          "seats": [
+            "hydrogen-team1",
+            "grok-team1"
+          ],
+          "games": 336,
+          "wins": 140,
+          "draws": 0,
+          "losses": 196,
+          "points": 1400,
+          "rate": 0.416667,
+          "hp_diff": -2588.7,
+          "versus": [
+            140,
+            20,
+            80,
+            240,
+            310,
+            140,
+            null,
+            470
+          ]
+        },
+        {
+          "rank": 8,
+          "seats": [
+            "kimi-team1",
+            "minimax-team1"
+          ],
+          "games": 336,
+          "wins": 10,
+          "draws": 0,
+          "losses": 326,
+          "points": 100,
+          "rate": 0.029762,
+          "hp_diff": -219423.2,
+          "versus": [
+            20,
+            0,
+            0,
+            50,
+            10,
+            10,
+            10,
+            null
+          ]
+        }
+      ]
+    },
+    "team2": {
+      "games": 1344,
+      "reruns": 175,
+      "weight": 1,
+      "table": [
+        {
+          "rank": 1,
+          "seats": [
+            "hydrogen-team2",
+            "grok-team2"
+          ],
+          "games": 336,
+          "wins": 260,
+          "draws": 0,
+          "losses": 76,
+          "points": 2600,
+          "rate": 0.77381,
+          "hp_diff": 115454.6,
+          "versus": [
+            null,
+            240,
+            260,
+            370,
+            450,
+            360,
+            440,
+            480
+          ]
+        },
+        {
+          "rank": 2,
+          "seats": [
+            "sol-team2",
+            "hunyuan-team2"
+          ],
+          "games": 336,
+          "wins": 239,
+          "draws": 0,
+          "losses": 97,
+          "points": 2390,
+          "rate": 0.71131,
+          "hp_diff": 52631.8,
+          "versus": [
+            240,
+            null,
+            250,
+            350,
+            290,
+            370,
+            420,
+            470
+          ]
+        },
+        {
+          "rank": 3,
+          "seats": [
+            "qwen-team2",
+            "terra-team2"
+          ],
+          "games": 336,
+          "wins": 233,
+          "draws": 0,
+          "losses": 103,
+          "points": 2330,
+          "rate": 0.693452,
+          "hp_diff": 62102.0,
+          "versus": [
+            220,
+            230,
+            null,
+            260,
+            440,
+            390,
+            370,
+            420
+          ]
+        },
+        {
+          "rank": 4,
+          "seats": [
+            "carbon-team2",
+            "mimo-team2"
+          ],
+          "games": 336,
+          "wins": 194,
+          "draws": 0,
+          "losses": 142,
+          "points": 1940,
+          "rate": 0.577381,
+          "hp_diff": 28216.0,
+          "versus": [
+            110,
+            130,
+            220,
+            null,
+            350,
+            380,
+            300,
+            450
+          ]
+        },
+        {
+          "rank": 5,
+          "seats": [
+            "astra-team2",
+            "deepseek-team2"
+          ],
+          "games": 336,
+          "wins": 144,
+          "draws": 0,
+          "losses": 192,
+          "points": 1440,
+          "rate": 0.428571,
+          "hp_diff": -20411.4,
+          "versus": [
+            30,
+            190,
+            40,
+            130,
+            null,
+            290,
+            360,
+            400
+          ]
+        },
+        {
+          "rank": 6,
+          "seats": [
+            "fable-team2",
+            "doubao-team2"
+          ],
+          "games": 336,
+          "wins": 122,
+          "draws": 1,
+          "losses": 213,
+          "points": 1225,
+          "rate": 0.364583,
+          "hp_diff": -35913.4,
+          "versus": [
+            120,
+            110,
+            90,
+            100,
+            190,
+            null,
+            245,
+            370
+          ]
+        },
+        {
+          "rank": 7,
+          "seats": [
+            "opus-team2",
+            "glm-team2"
+          ],
+          "games": 336,
+          "wins": 98,
+          "draws": 1,
+          "losses": 237,
+          "points": 985,
+          "rate": 0.293155,
+          "hp_diff": -77033.6,
+          "versus": [
+            40,
+            60,
+            110,
+            180,
+            120,
+            235,
+            null,
+            240
+          ]
+        },
+        {
+          "rank": 8,
+          "seats": [
+            "kimi-team2",
+            "minimax-team2"
+          ],
+          "games": 336,
+          "wins": 53,
+          "draws": 0,
+          "losses": 283,
+          "points": 530,
+          "rate": 0.157738,
+          "hp_diff": -125046.0,
+          "versus": [
+            0,
+            10,
+            60,
+            30,
+            80,
+            110,
+            240,
+            null
+          ]
+        }
+      ]
+    },
+    "solo": {
+      "games": 5760,
+      "reruns": 809,
+      "weight": 2,
+      "table": [
+        {
+          "rank": 1,
+          "seats": [
+            "carbon-solo1",
+            "carbon-solo2"
+          ],
+          "games": 720,
+          "wins": 675,
+          "draws": 0,
+          "losses": 45,
+          "points": 6750,
+          "rate": 0.9375,
+          "hp_diff": 409829.4,
+          "versus": [
+            null,
+            330,
+            300,
+            470,
+            400,
+            480,
+            480,
+            460,
+            480,
+            470,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480
+          ]
+        },
+        {
+          "rank": 2,
+          "seats": [
+            "hydrogen-solo1",
+            "hydrogen-solo2"
+          ],
+          "games": 720,
+          "wins": 639,
+          "draws": 0,
+          "losses": 81,
+          "points": 6390,
+          "rate": 0.8875,
+          "hp_diff": 377617.8,
+          "versus": [
+            150,
+            null,
+            230,
+            370,
+            400,
+            470,
+            480,
+            450,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480
+          ]
+        },
+        {
+          "rank": 3,
+          "seats": [
+            "sol-solo1",
+            "sol-solo2"
+          ],
+          "games": 720,
+          "wins": 629,
+          "draws": 0,
+          "losses": 91,
+          "points": 6290,
+          "rate": 0.873611,
+          "hp_diff": 305102.0,
+          "versus": [
+            180,
+            250,
+            null,
+            330,
+            340,
+            390,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480
+          ]
+        },
+        {
+          "rank": 4,
+          "seats": [
+            "terra-solo1",
+            "terra-solo2"
+          ],
+          "games": 720,
+          "wins": 550,
+          "draws": 0,
+          "losses": 170,
+          "points": 5500,
+          "rate": 0.763889,
+          "hp_diff": 251447.6,
+          "versus": [
+            10,
+            110,
+            150,
+            null,
+            320,
+            290,
+            440,
+            350,
+            470,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480
+          ]
+        },
+        {
+          "rank": 5,
+          "seats": [
+            "fable-solo1",
+            "fable-solo2"
+          ],
+          "games": 720,
+          "wins": 499,
+          "draws": 0,
+          "losses": 221,
+          "points": 4990,
+          "rate": 0.693056,
+          "hp_diff": 202798.8,
+          "versus": [
+            80,
+            80,
+            140,
+            160,
+            null,
+            200,
+            240,
+            390,
+            370,
+            460,
+            480,
+            470,
+            480,
+            480,
+            480,
+            480
+          ]
+        },
+        {
+          "rank": 6,
+          "seats": [
+            "astra-solo1",
+            "astra-solo2"
+          ],
+          "games": 720,
+          "wins": 471,
+          "draws": 0,
+          "losses": 249,
+          "points": 4710,
+          "rate": 0.654167,
+          "hp_diff": 113022.0,
+          "versus": [
+            0,
+            10,
+            90,
+            190,
+            280,
+            null,
+            190,
+            200,
+            450,
+            420,
+            480,
+            480,
+            480,
+            480,
+            480,
+            480
+          ]
+        },
+        {
+          "rank": 7,
+          "seats": [
+            "opus-solo1",
+            "opus-solo2"
+          ],
+          "games": 720,
+          "wins": 436,
+          "draws": 0,
+          "losses": 284,
+          "points": 4360,
+          "rate": 0.605556,
+          "hp_diff": 63719.8,
+          "versus": [
+            0,
+            0,
+            0,
+            40,
+            240,
+            290,
+            null,
+            190,
+            420,
+            370,
+            410,
+            480,
+            480,
+            480,
+            480,
+            480
+          ]
+        },
+        {
+          "rank": 8,
+          "seats": [
+            "qwen-solo1",
+            "qwen-solo2"
+          ],
+          "games": 720,
+          "wins": 396,
+          "draws": 0,
+          "losses": 324,
+          "points": 3960,
+          "rate": 0.55,
+          "hp_diff": 40274.6,
+          "versus": [
+            20,
+            30,
+            0,
+            130,
+            90,
+            280,
+            290,
+            null,
+            480,
+            270,
+            230,
+            390,
+            370,
+            450,
+            480,
+            450
+          ]
+        },
+        {
+          "rank": 9,
+          "seats": [
+            "deepseek-solo1",
+            "deepseek-solo2"
+          ],
+          "games": 720,
+          "wins": 327,
+          "draws": 0,
+          "losses": 393,
+          "points": 3270,
+          "rate": 0.454167,
+          "hp_diff": -41208.8,
+          "versus": [
+            0,
+            0,
+            0,
+            10,
+            110,
+            30,
+            60,
+            0,
+            null,
+            360,
+            320,
+            480,
+            480,
+            470,
+            480,
+            470
+          ]
+        },
+        {
+          "rank": 10,
+          "seats": [
+            "kimi-solo1",
+            "kimi-solo2"
+          ],
+          "games": 720,
+          "wins": 311,
+          "draws": 0,
+          "losses": 409,
+          "points": 3110,
+          "rate": 0.431944,
+          "hp_diff": -67978.6,
+          "versus": [
+            10,
+            0,
+            0,
+            0,
+            20,
+            60,
+            110,
+            210,
+            120,
+            null,
+            390,
+            380,
+            470,
+            420,
+            460,
+            460
+          ]
+        },
+        {
+          "rank": 11,
+          "seats": [
+            "hunyuan-solo1",
+            "hunyuan-solo2"
+          ],
+          "games": 720,
+          "wins": 231,
+          "draws": 1,
+          "losses": 488,
+          "points": 2315,
+          "rate": 0.321528,
+          "hp_diff": -138739.8,
+          "versus": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            70,
+            250,
+            160,
+            90,
+            null,
+            115,
+            400,
+            340,
+            410,
+            480
+          ]
+        },
+        {
+          "rank": 12,
+          "seats": [
+            "grok-solo1",
+            "grok-solo2"
+          ],
+          "games": 720,
+          "wins": 211,
+          "draws": 1,
+          "losses": 508,
+          "points": 2115,
+          "rate": 0.29375,
+          "hp_diff": -171112.8,
+          "versus": [
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            90,
+            0,
+            100,
+            365,
+            null,
+            220,
+            380,
+            470,
+            480
+          ]
+        },
+        {
+          "rank": 13,
+          "seats": [
+            "mimo-solo1",
+            "mimo-solo2"
+          ],
+          "games": 720,
+          "wins": 185,
+          "draws": 0,
+          "losses": 535,
+          "points": 1850,
+          "rate": 0.256944,
+          "hp_diff": -218378.6,
+          "versus": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            110,
+            0,
+            10,
+            80,
+            260,
+            null,
+            450,
+            460,
+            480
+          ]
+        },
+        {
+          "rank": 14,
+          "seats": [
+            "doubao-solo1",
+            "doubao-solo2"
+          ],
+          "games": 720,
+          "wins": 115,
+          "draws": 0,
+          "losses": 605,
+          "points": 1150,
+          "rate": 0.159722,
+          "hp_diff": -298341.8,
+          "versus": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            10,
+            60,
+            140,
+            100,
+            30,
+            null,
+            360,
+            420
+          ]
+        },
+        {
+          "rank": 15,
+          "seats": [
+            "minimax-solo1",
+            "minimax-solo2"
+          ],
+          "games": 720,
+          "wins": 45,
+          "draws": 0,
+          "losses": 675,
+          "points": 450,
+          "rate": 0.0625,
+          "hp_diff": -404833.6,
+          "versus": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            70,
+            10,
+            20,
+            120,
+            null,
+            210
+          ]
+        },
+        {
+          "rank": 16,
+          "seats": [
+            "glm-solo1",
+            "glm-solo2"
+          ],
+          "games": 720,
+          "wins": 39,
+          "draws": 0,
+          "losses": 681,
+          "points": 390,
+          "rate": 0.054167,
+          "hp_diff": -423218.0,
+          "versus": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            10,
+            20,
+            0,
+            0,
+            0,
+            60,
+            270,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  "overall": [
+    {
+      "rank": 1,
+      "player": "terra",
+      "rates": [
+        0.833333,
+        0.693452,
+        0.763889
+      ],
+      "weighted_rate": 0.763641
+    },
+    {
+      "rank": 2,
+      "player": "sol",
+      "rates": [
+        0.544643,
+        0.71131,
+        0.873611
+      ],
+      "weighted_rate": 0.750794
+    },
+    {
+      "rank": 3,
+      "player": "hydrogen",
+      "rates": [
+        0.416667,
+        0.77381,
+        0.8875
+      ],
+      "weighted_rate": 0.741369
+    },
+    {
+      "rank": 4,
+      "player": "carbon",
+      "rates": [
+        0.464286,
+        0.577381,
+        0.9375
+      ],
+      "weighted_rate": 0.729167
+    },
+    {
+      "rank": 5,
+      "player": "qwen",
+      "rates": [
+        0.833333,
+        0.693452,
+        0.55
+      ],
+      "weighted_rate": 0.656696
+    },
+    {
+      "rank": 6,
+      "player": "fable",
+      "rates": [
+        0.607143,
+        0.364583,
+        0.693056
+      ],
+      "weighted_rate": 0.58946
+    },
+    {
+      "rank": 7,
+      "player": "astra",
+      "rates": [
+        0.446429,
+        0.428571,
+        0.654167
+      ],
+      "weighted_rate": 0.545834
+    },
+    {
+      "rank": 8,
+      "player": "opus",
+      "rates": [
+        0.657738,
+        0.293155,
+        0.605556
+      ],
+      "weighted_rate": 0.540501
+    },
+    {
+      "rank": 9,
+      "player": "hunyuan",
+      "rates": [
+        0.544643,
+        0.71131,
+        0.321528
+      ],
+      "weighted_rate": 0.474752
+    },
+    {
+      "rank": 10,
+      "player": "deepseek",
+      "rates": [
+        0.446429,
+        0.428571,
+        0.454167
+      ],
+      "weighted_rate": 0.445833
+    },
+    {
+      "rank": 11,
+      "player": "grok",
+      "rates": [
+        0.416667,
+        0.77381,
+        0.29375
+      ],
+      "weighted_rate": 0.444494
+    },
+    {
+      "rank": 12,
+      "player": "mimo",
+      "rates": [
+        0.464286,
+        0.577381,
+        0.256944
+      ],
+      "weighted_rate": 0.388889
+    },
+    {
+      "rank": 13,
+      "player": "doubao",
+      "rates": [
+        0.607143,
+        0.364583,
+        0.159722
+      ],
+      "weighted_rate": 0.322792
+    },
+    {
+      "rank": 14,
+      "player": "glm",
+      "rates": [
+        0.657738,
+        0.293155,
+        0.054167
+      ],
+      "weighted_rate": 0.264807
+    },
+    {
+      "rank": 15,
+      "player": "kimi",
+      "rates": [
+        0.029762,
+        0.157738,
+        0.431944
+      ],
+      "weighted_rate": 0.262847
+    },
+    {
+      "rank": 16,
+      "player": "minimax",
+      "rates": [
+        0.029762,
+        0.157738,
+        0.0625
+      ],
+      "weighted_rate": 0.078125
+    }
+  ]
+}

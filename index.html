@@ -98,8 +98,8 @@ footer { font-size: 12px; color: #7a8996; margin-top: 22px; line-height: 1.6; }
 <form id="form">
 <label class="legend" for="game">游戏</label><select id="game" disabled></select>
 <div class="hint help-links" id="help-links" hidden>
-  <a id="workspace" download>下载测评工作区与提示词</a> · <a id="package" download>本地练习版</a>
-  <p>解压测评包，按 README.md 用编程 AI 打开 workspace，完成后在下方选择程序所在文件夹。只想先在本机试跑，可用<a id="prompt" target="_blank" rel="noopener">本地练习提示词</a>。</p>
+  <a id="package" download>下载单款游戏练习包</a> · <a id="prompt" target="_blank" rel="noopener">给编程 AI 的本地试玩提示词</a>
+  <p>先用示例和陪练打一局，或选自己的程序目录。想按节目原题限时挑战，再<a id="workspace" download>下载原题工作区</a>。</p>
 </div>
 <div id="ffa-fields">
 <div id="mech-fields" hidden>
@@ -136,7 +136,7 @@ footer { font-size: 12px; color: #7a8996; margin-top: 22px; line-height: 1.6; }
   <div id="escort-presets" class="presets"></div>
   <div id="escort-teams" class="escort-teams"></div>
 </div>
-<div class="controls"><div><label class="legend" for="games">对战场数</label><input id="games" type="number" min="1" max="100000" step="1" value="2" required></div><div><label class="legend" for="seed">起始种子</label><input id="seed" type="number" min="0" max="2147483647" step="1" value="1" required></div></div><p class="hint">每局种子依次加 1。场数越多，等待时间越长。</p><button id="start" type="submit" disabled>开始对战 →</button></form><footer>程序直接在本机编译和运行，能够访问本机资源。请只运行你信任的代码。</footer></section>
+<div class="controls"><div><label class="legend" for="games">对战场数</label><input id="games" type="number" min="1" max="100000" step="1" value="1" required></div><div><label class="legend" for="seed">起始种子</label><input id="seed" type="number" min="0" max="2147483647" step="1" value="1" required></div></div><p class="hint">每局种子依次加 1。场数越多，等待时间越长。</p><button id="start" type="submit" disabled>开始对战 →</button></form><footer>程序直接在本机编译和运行，能够访问本机资源。请只运行你信任的代码。</footer></section>
 <section class="panel"><div class="head"><h2>比赛结果</h2><span class="badge" id="state">等待开始</span></div><div id="results"><div class="empty">选好程序和对手，开始第一场对战。<br>比分汇总和每局回放会出现在这里。</div></div></section>
 </main>
 <script>

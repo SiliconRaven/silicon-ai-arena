@@ -4,6 +4,36 @@
 
 [返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/mech.md)
 
+## 先玩一局
+
+在含 `arena/` 和 `server.py` 的仓库根目录打开终端。需要 Python 3.10+ 和支持 C++17 的 g++。示例直接和陪练打一局，无需 Docker 或模型账号。
+
+```sh
+python -m arena.play mech
+```
+
+想让自己的 AI 写策略？下面这行只在上一级创建游戏材料。若 `../my-bot` 已存在，请在这行和最后一行换用同一个新目录名。
+
+```sh
+python -m arena.play mech --prepare ../my-bot
+```
+
+让编程 AI 只打开新生成的 `my-bot/`，发给它这句话。
+
+> 读当前目录的 README.md 和 RULES.md，用 C++17 改进一台机甲的对战策略。队友占 51 金，自己的 `loadout.json` 最多用 89 金。保留 `bot.cpp` 和 `include/`。只改这个目录，写好就停。我来试打，请勿安装软件、计时、跑比赛或交卷。
+
+代码会以你的权限在本机运行。检查后回到原终端，只需这一行就能试打。
+
+```sh
+python -m arena.play mech --bot ../my-bot
+```
+
+Windows 可用 `py -3`，Linux 可用 `python3` 代替 `python`。
+
+## 进阶玩法（可选）
+
+只玩一局到这里就好。想按节目原题练习、计时或批量对战，再看下面的说明。原题有独立的提示词和交卷目录。
+
 [测评工作区 workspace.zip](workspace.zip) · [配装与对战规则](workspace/RULES.md) · [全部 64 席选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [模型与组件许可](replay/assets/CREDITS.txt)
 
 ---

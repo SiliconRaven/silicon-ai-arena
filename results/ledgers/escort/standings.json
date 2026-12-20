@@ -1,0 +1,559 @@
+{
+  "game": "escort",
+  "maps": {
+    "vortex": "星旋回廊",
+    "orbit": "星环枢纽",
+    "hive": "蜂巢花园",
+    "prism": "棱镜温室",
+    "clover": "三叶迷园",
+    "bastion": "星芒堡垒"
+  },
+  "players": {
+    "astra": "Astra",
+    "sol": "Sol",
+    "stepfun": "Step",
+    "glm": "GLM",
+    "neon": "Neon",
+    "carbon": "Carbon",
+    "kimi": "Kimi",
+    "deepseek": "DeepSeek",
+    "fable": "Fable",
+    "opus": "Opus",
+    "qwen": "Qwen",
+    "minimax": "MiniMax"
+  },
+  "teams": {
+    "GPT": [
+      "astra",
+      "sol",
+      "stepfun",
+      "glm"
+    ],
+    "Gemini": [
+      "neon",
+      "carbon",
+      "kimi",
+      "deepseek"
+    ],
+    "Claude": [
+      "fable",
+      "opus",
+      "qwen",
+      "minimax"
+    ]
+  },
+  "table": [
+    {
+      "rank": 1,
+      "team": "GPT",
+      "games": 360,
+      "wins": 296,
+      "seconds": 52,
+      "thirds": 12,
+      "points": 9660,
+      "avg_progress": 97.24
+    },
+    {
+      "rank": 2,
+      "team": "Gemini",
+      "games": 360,
+      "wins": 47,
+      "seconds": 137,
+      "thirds": 176,
+      "points": 3457.5,
+      "avg_progress": 70.6
+    },
+    {
+      "rank": 3,
+      "team": "Claude",
+      "games": 360,
+      "wins": 17,
+      "seconds": 172,
+      "thirds": 171,
+      "points": 3082.5,
+      "avg_progress": 70.45
+    }
+  ],
+  "by_map": {
+    "vortex": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "games": 60,
+        "wins": 49,
+        "seconds": 10,
+        "thirds": 1,
+        "points": 1620,
+        "avg_progress": 96.32
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "games": 60,
+        "wins": 9,
+        "seconds": 19,
+        "thirds": 32,
+        "points": 555,
+        "avg_progress": 68.19
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "games": 60,
+        "wins": 2,
+        "seconds": 31,
+        "thirds": 27,
+        "points": 525,
+        "avg_progress": 68.85
+      }
+    ],
+    "orbit": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "games": 60,
+        "wins": 49,
+        "seconds": 10,
+        "thirds": 1,
+        "points": 1620,
+        "avg_progress": 97.85
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "games": 60,
+        "wins": 9,
+        "seconds": 23,
+        "thirds": 28,
+        "points": 615,
+        "avg_progress": 73.22
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "games": 60,
+        "wins": 2,
+        "seconds": 27,
+        "thirds": 31,
+        "points": 465,
+        "avg_progress": 69.1
+      }
+    ],
+    "hive": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "games": 60,
+        "wins": 48,
+        "seconds": 9,
+        "thirds": 3,
+        "points": 1575,
+        "avg_progress": 97.58
+      },
+      {
+        "rank": 2,
+        "team": "Claude",
+        "games": 60,
+        "wins": 6,
+        "seconds": 34,
+        "thirds": 20,
+        "points": 690,
+        "avg_progress": 72.18
+      },
+      {
+        "rank": 3,
+        "team": "Gemini",
+        "games": 60,
+        "wins": 6,
+        "seconds": 17,
+        "thirds": 37,
+        "points": 435,
+        "avg_progress": 61.69
+      }
+    ],
+    "prism": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "games": 60,
+        "wins": 43,
+        "seconds": 13,
+        "thirds": 4,
+        "points": 1485,
+        "avg_progress": 94.63
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "games": 60,
+        "wins": 15,
+        "seconds": 24,
+        "thirds": 21,
+        "points": 810,
+        "avg_progress": 77.15
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "games": 60,
+        "wins": 2,
+        "seconds": 23,
+        "thirds": 35,
+        "points": 405,
+        "avg_progress": 69.43
+      }
+    ],
+    "clover": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "games": 60,
+        "wins": 54,
+        "seconds": 3,
+        "thirds": 3,
+        "points": 1665,
+        "avg_progress": 98.92
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "games": 60,
+        "wins": 3,
+        "seconds": 29,
+        "thirds": 28,
+        "points": 525,
+        "avg_progress": 71.54
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "games": 60,
+        "wins": 3,
+        "seconds": 28,
+        "thirds": 29,
+        "points": 510,
+        "avg_progress": 72.24
+      }
+    ],
+    "bastion": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "games": 60,
+        "wins": 53,
+        "seconds": 7,
+        "thirds": 0,
+        "points": 1695,
+        "avg_progress": 98.14
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "games": 60,
+        "wins": 5,
+        "seconds": 25,
+        "thirds": 30,
+        "points": 517.5,
+        "avg_progress": 71.77
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "games": 60,
+        "wins": 2,
+        "seconds": 29,
+        "thirds": 29,
+        "points": 487.5,
+        "avg_progress": 70.92
+      }
+    ]
+  },
+  "by_round": {
+    "1": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 975,
+        "wins": 31
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "points": 375,
+        "wins": 4
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "points": 270,
+        "wins": 1
+      }
+    ],
+    "2": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 945,
+        "wins": 28
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "points": 390,
+        "wins": 8
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "points": 285,
+        "wins": 0
+      }
+    ],
+    "3": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 945,
+        "wins": 28
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "points": 345,
+        "wins": 4
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "points": 330,
+        "wins": 4
+      }
+    ],
+    "4": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 1005,
+        "wins": 32
+      },
+      {
+        "rank": 2,
+        "team": "Claude",
+        "points": 345,
+        "wins": 2
+      },
+      {
+        "rank": 3,
+        "team": "Gemini",
+        "points": 270,
+        "wins": 2
+      }
+    ],
+    "5": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 1035,
+        "wins": 33
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "points": 300,
+        "wins": 2
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "points": 285,
+        "wins": 1
+      }
+    ],
+    "6": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 975,
+        "wins": 30
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "points": 330,
+        "wins": 5
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "points": 315,
+        "wins": 1
+      }
+    ],
+    "7": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 990,
+        "wins": 31
+      },
+      {
+        "rank": 2,
+        "team": "Claude",
+        "points": 337.5,
+        "wins": 3
+      },
+      {
+        "rank": 3,
+        "team": "Gemini",
+        "points": 292.5,
+        "wins": 2
+      }
+    ],
+    "8": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 960,
+        "wins": 29
+      },
+      {
+        "rank": 2,
+        "team": "Claude",
+        "points": 375,
+        "wins": 3
+      },
+      {
+        "rank": 3,
+        "team": "Gemini",
+        "points": 285,
+        "wins": 4
+      }
+    ],
+    "9": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 930,
+        "wins": 28
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "points": 480,
+        "wins": 8
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "points": 210,
+        "wins": 0
+      }
+    ],
+    "10": [
+      {
+        "rank": 1,
+        "team": "GPT",
+        "points": 900,
+        "wins": 26
+      },
+      {
+        "rank": 2,
+        "team": "Gemini",
+        "points": 390,
+        "wins": 8
+      },
+      {
+        "rank": 3,
+        "team": "Claude",
+        "points": 330,
+        "wins": 2
+      }
+    ]
+  },
+  "player_stats": {
+    "fable": {
+      "kills": 2186,
+      "assists": 170,
+      "deaths": 1189,
+      "steals": 195,
+      "avg_damage": 585.4
+    },
+    "opus": {
+      "kills": 1064,
+      "assists": 305,
+      "deaths": 1545,
+      "steals": 96,
+      "avg_damage": 351.1
+    },
+    "qwen": {
+      "kills": 868,
+      "assists": 468,
+      "deaths": 1265,
+      "steals": 67,
+      "avg_damage": 357.1
+    },
+    "minimax": {
+      "kills": 869,
+      "assists": 247,
+      "deaths": 645,
+      "steals": 32,
+      "avg_damage": 291.8
+    },
+    "neon": {
+      "kills": 1536,
+      "assists": 446,
+      "deaths": 1357,
+      "steals": 16,
+      "avg_damage": 489.4
+    },
+    "carbon": {
+      "kills": 1719,
+      "assists": 221,
+      "deaths": 2102,
+      "steals": 520,
+      "avg_damage": 484.9
+    },
+    "kimi": {
+      "kills": 959,
+      "assists": 802,
+      "deaths": 1210,
+      "steals": 77,
+      "avg_damage": 435.1
+    },
+    "deepseek": {
+      "kills": 863,
+      "assists": 367,
+      "deaths": 606,
+      "steals": 24,
+      "avg_damage": 287.2
+    },
+    "astra": {
+      "kills": 1446,
+      "assists": 770,
+      "deaths": 1374,
+      "steals": 301,
+      "avg_damage": 596.2
+    },
+    "sol": {
+      "kills": 1680,
+      "assists": 741,
+      "deaths": 1335,
+      "steals": 194,
+      "avg_damage": 616.1
+    },
+    "stepfun": {
+      "kills": 1932,
+      "assists": 378,
+      "deaths": 2115,
+      "steals": 98,
+      "avg_damage": 539.7
+    },
+    "glm": {
+      "kills": 1051,
+      "assists": 559,
+      "deaths": 1470,
+      "steals": 64,
+      "avg_damage": 388
+    }
+  }
+}

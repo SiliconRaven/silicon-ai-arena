@@ -1,14 +1,15 @@
 # 比赛复现指南
 
-第一次来，先[下载完整仓库](#下载完整仓库)，在根目录运行 `python -m arena.verify_chain`。只装 Python 就能核对链球第一期下半场的 **58,240 局**。想先看一局，跳到[跑一局看回放](#跑一局看回放)，机器人小队也只需要 Python。
+只想玩一局，直接看[首页试玩](README.md#只想玩一局)。想让自己的 AI 写策略，只给它[起步程序目录](README.md#想让自己的-ai-写一个)就够了。这两种玩法都不用 Docker、赛务工具或模型 API。
 
 | 我想做什么 | 从哪里开始 | 能得到什么 |
 |---|---|---|
-| 查节目里的名次和分数 | [六款游戏正式成绩](results/README.md) | 直接在 GitHub 查榜，无需下载 |
-| 检查链球总榜怎么算出来的 | [复算链球正式榜](#复算链球正式榜) | 按已记录的逐局结算重新求和、排名、核对 |
+| 查节目里的名次和分数 | [七款游戏正式成绩](results/README.md) | 直接在 GitHub 查榜，无需下载 |
+| 核对逐局得分与排名 | [复算各款游戏的正式榜](#复算各款游戏的正式榜) | 按已记录的逐局结算重新求和、排名、核对 |
 | 看同一场比赛再打一次会怎样 | [重跑一场正式比赛](#重跑一场正式比赛) | 用公开程序、原席位、地图和种子重新执行，比较两次比分 |
 | 指定选手，自己安排一场新比赛 | [看回放](#跑一局看回放) · [六款单局命令](#六款游戏的单局命令) · [批量排赛](#批量排赛和读榜) | 本机新赛果，不计入正式榜 |
-| 亲自参赛，或让编程 Agent 写程序 | [从测评包开始](#自己写一份参赛程序) · [常见问题](#常见问题) | 自己的交卷目录和练习赛结果 |
+| 用当时的编程 Agent 重新开题 | [选一位选手和一轮](coding/README.md) | 查看编程工具、版本、请求的模型和可用的构建材料 |
+| 按节目原题挑战 | [从测评包开始](#自己写一份参赛程序) · [常见问题](#常见问题) | 自己的交卷目录和练习赛结果 |
 
 查榜、复算和运行已有选手都**不调用模型，不需要 API 密钥**。只有自行使用付费编程 Agent 时才可能产生模型费用。
 
@@ -35,13 +36,37 @@ python -c "from pathlib import Path; print(Path('server.py').is_file() and Path(
 
 Windows 如只有 `py -3`，或 Linux、WSL 如只有 `python3`，请把后续本机命令开头的 `python` 换成相应命令。Docker 命令里的 `python` 保持原样。
 
+## 复算各款游戏的正式榜
+
+在根目录运行第一行核对全部七款游戏。只想核对一项，用第二行，把 `escort` 换成 `chain`、`mech`、`knockback`、`smash`、`dungeon` 或 `element` 都可以。
+
+```sh
+python -m arena.verify_results
+python -m arena.verify_results escort
+```
+
+脚本离线读取[逐局数据](results/README.md#数据怎么核对)，校验文件，按当时的计分规则复算。它不会编译或运行选手程序，也不需要第三方 Python 包。全量运行结束时应看到以下两行。
+
+```text
+逐局复算通过。去重后计入排名 335,728 局。
+另核对 Helium 增补 44,736 局，不计入正式排名。
+```
+
+想查单局，可从各成绩页下载 `.jsonl.gz`。解压后每行都是一局的 JSON。以推车为例，用下面的命令读取第一场，再按[推车字段说明](results/escort.md)查各队分数。
+
+```sh
+python -c "import gzip,json; f=gzip.open('results/ledgers/escort/matches.jsonl.gz','rt',encoding='utf-8'); print(json.dumps(json.loads(next(f)),ensure_ascii=False,indent=2)); f.close()"
+```
+
+这些文件只保留结算和能核实的赛程字段。复算验证的是已有对局如何汇总成榜单。想重新执行程序，往下看链球示例。想重新生成策略，请看[按轮次复刻编程环境](coding/README.md)。
+
 ## 复算链球正式榜
 
 ```sh
 python -m arena.verify_chain
 ```
 
-这一步在本地校验 [下半场数据](results/chain-h2/) 和 16 份公开选手源码，再从逐局结算复算榜单。无需网络、Docker、C++ 编译器，也不会执行选手代码。
+这条链球专用命令还会在本地校验 [下半场数据](results/chain-h2/) 和 16 份公开选手源码，再从逐局结算复算榜单。无需网络、Docker、C++ 编译器，也不会执行选手代码。
 
 1. 检查终端是否报告 **58,240 场、16 人的复算结果与正式榜一致**。
 2. 打开 [链球第一期下半场正式榜](results/chain.md#第一期下半场)，对照第一名 GPT-6.3 Astra。它出场 14,560 局，胜 13,854 局，原始总分 33,096.1764，场均 2.2731。网页场均用原始场均乘 100，显示为 **227.31**。
@@ -58,12 +83,17 @@ g++ --version
 python -m arena.verify_chain --match m00001
 ```
 
-**用 Docker 跑同一场**，安装 Docker 并切到 Linux 容器，在干净的公开仓库根目录运行下面两行。第一行首次构建需要联网，第二行禁用容器网络，只读挂载仓库。容器内的程序可以读取仓库里的所有文件，请勿放入密钥或私人资料。
+<details>
+<summary>可选，已装 Docker 时在 Linux 容器里跑同一场</summary>
+
+在干净的公开仓库根目录运行下面两行。第一行首次构建需要联网，第二行禁用容器网络，只读挂载仓库。容器内的程序可以读取仓库里的所有文件，请勿放入密钥或私人资料。
 
 ```sh
 docker build -t ai-arena-selftest:707a004 ./selftest
 docker run --rm --pull=never --network=none --cap-drop=ALL --security-opt=no-new-privileges --read-only --tmpfs /tmp:rw,exec,nosuid,nodev,size=1g --cpus=2 --memory=3g --pids-limit=256 --mount "type=bind,src=$PWD,dst=/arena,readonly" ai-arena-selftest:707a004 python -m arena.verify_chain --match m00001
 ```
+
+</details>
 
 `--match` 先复算，再编译并重跑指定场次。可用编号从 `m00000` 到 `m58239`。以 `m00001` 为例，先核对地图「草原小村」(`meadow_village`) 和种子 `20000`，再按席位读分。下表是验证本教程时的一次实测。
 
@@ -179,6 +209,8 @@ python -m arena.tournament --game chain --entrants astra sol neon opus --players
 **把局数改成 58,240 也不能还原原赛程。** 正式赛对每种四人组合，在每张地图上用同一种子轮换四个席位。批量工具会重新排座、按场次轮图和递增种子。核对正式榜请用[复算命令](#复算链球正式榜)。
 
 ## 自己写一份参赛程序
+
+日常玩一局，按[首页的三步](README.md#想让自己的-ai-写一个)操作即可。以下是体验**节目原题**的进阶流程。想指定当时的 Agent，可先[查清选手版本](coding/README.md)。
 
 以链球为例。仓库里的 `games/ai-chain/workspace/` 是控制台自带的示例和规则目录，**请不要在这里交卷**。备赛要用旁边的 [workspace.zip](games/ai-chain/workspace.zip)。这是首期上半场的开题包，和下半场的正式参赛源码用途不同。
 

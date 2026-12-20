@@ -1,0 +1,1674 @@
+[
+  {
+    "stage": "第一期上半场",
+    "player": "astra",
+    "player_name": "GPT-6.2 Astra",
+    "round_id": "cup1-astra",
+    "coding_round_ids": [
+      "cup1-astra"
+    ],
+    "harness": "codex",
+    "version": "0.172.0",
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "started_utc": "2026-12-10T22:09:51+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.172.0"
+    },
+    "submission_sha256": "8a7de17c636d0449e1b739ebc591e9b717194971993d884f7f443f2c50259b7e"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "cup1-sol",
+    "coding_round_ids": [
+      "cup1-sol"
+    ],
+    "harness": "codex",
+    "version": "0.172.0",
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-10T22:10:01+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.172.0"
+    },
+    "submission_sha256": "1905ca127094fe0246036204712a94579f9115cad2a9545b47601148b18c269b"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "neon",
+    "player_name": "Gemini 4 Neon",
+    "round_id": "cup1-neon",
+    "coding_round_ids": [
+      "cup1-neon"
+    ],
+    "harness": "agy",
+    "version": "1.5.20",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-10T16:14:18+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "18f3e9fde2aa605762b1b0950915fa6675ec19c2fbc207119ef20b1e8ff02ff6a85e5c7b90e3db44004127dc32bd0b5da717284624d339b7c559a143a30f2f4c"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "f3dae01923d649fae42bcaa41a59c79a0c5e666acbafc73cbe936cf6c8e88d20"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "opus",
+    "player_name": "Claude Opus 5.5",
+    "round_id": "cup1-opus",
+    "coding_round_ids": [
+      "cup1-opus"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.333",
+    "model": "claude-opus-5-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-10T21:07:08+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.333"
+    },
+    "submission_sha256": "6e975a5690947912510db8a42490dee0a06f08c8deb4656b6dc161022e58eeed"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "fable",
+    "player_name": "Claude Fable 5.2",
+    "round_id": "cup1-fable",
+    "coding_round_ids": [
+      "cup1-fable"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.333",
+    "model": "claude-fable-5-2",
+    "effort": "xhigh",
+    "started_utc": "2026-12-10T16:22:36+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.333"
+    },
+    "submission_sha256": "7bb3157409304881f4711b1712a58f96b3ec8d43a7aed1d4c6fe51ada92ee68c"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "carbon",
+    "player_name": "Gemini 4 Carbon",
+    "round_id": "cup1-carbon",
+    "coding_round_ids": [
+      "cup1-carbon"
+    ],
+    "harness": "agy",
+    "version": "1.5.20",
+    "model": "gemini-4-carbon-high",
+    "effort": "high",
+    "started_utc": "2026-12-10T16:56:41+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "18f3e9fde2aa605762b1b0950915fa6675ec19c2fbc207119ef20b1e8ff02ff6a85e5c7b90e3db44004127dc32bd0b5da717284624d339b7c559a143a30f2f4c"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "0e24f0e934e6314a51ddb023358757884143f9776a18c65556a0e95a312f38f1"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "step",
+    "player_name": "Step-5",
+    "round_id": "cup1-step",
+    "coding_round_ids": [
+      "cup1-step"
+    ],
+    "harness": "qoder",
+    "version": "1.1.102",
+    "model": "Step-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-10T18:56:14+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.102"
+    },
+    "submission_sha256": "184d64fb9f4bb336dae65f37cebe82259bae6ef48962e022a1d6402560a260a8"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "minimax",
+    "player_name": "MiniMax M4",
+    "round_id": "cup1-minimax",
+    "coding_round_ids": [
+      "cup1-minimax"
+    ],
+    "harness": "qoder",
+    "version": "1.1.102",
+    "model": "MiniMax-M4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-10T18:56:23+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.102"
+    },
+    "submission_sha256": "efad0f827af93e9836d93b2f5d54fe8c887368034a87447cc0d0d8b745451b59"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "muse",
+    "player_name": "Muse Ember 1.1",
+    "round_id": "cup1-muse",
+    "coding_round_ids": [
+      "cup1-muse"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "muse-ember-1.1-free",
+    "effort": "max",
+    "started_utc": "2026-12-10T21:13:21+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "f648e8f97199a5b841066b6cfaef9ee3892eee0d397cb2ca8ee06bb293408ae9"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "kimi",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "cup1-kimi-c2",
+    "coding_round_ids": [
+      "cup1-kimi",
+      "cup1-kimi-c2"
+    ],
+    "harness": "kimi-code",
+    "version": "2.8.1",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-10T16:14:13+00:00",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.8.1"
+    },
+    "submission_sha256": "49809580f8631cd58490a939f8639b9ae5d8b13e2f04dbf7e0f85984a8fca659"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "glm",
+    "player_name": "GLM 5.4",
+    "round_id": "cup1-glm-r2",
+    "coding_round_ids": [
+      "cup1-glm-r2"
+    ],
+    "harness": "zcode",
+    "version": "0.18.3",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-10T23:19:42+00:00",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/4.1.2/linux-x64/ZCode-4.1.2-linux-x64.deb",
+      "ZCODE_CLI_VERSION": "0.18.3",
+      "ZCODE_DEB_SHA512": "N7vbD4HidomwcZ7BEFFbJ72JlPfl8Hp9K2R6pyibr3wDzomTv8rhjQe7b+97eU67S8Rvhd2dlAiG9GogAeMGFw==",
+      "ZCODE_BUNDLE_SHA": "4d21a0e0fce9d961c80de5f11045cf56d7ccc890aae76f513f3437901e284b1d",
+      "ZCODE_BUILTIN_SHA": "e90b82150aa1ae544285beeb036b9c31bba3f8e4db2b681544d8ee3f4a99b52d"
+    },
+    "submission_sha256": "3686e616255f6a9ed87cd4c26e130eb1e52067cb25f49df65413e0127e1bc4e9"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "deepseek",
+    "player_name": "DeepSeek Flash",
+    "round_id": "cup1-dsh-c2",
+    "coding_round_ids": [
+      "cup1-dsh",
+      "cup1-dsh-c2"
+    ],
+    "harness": "dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-10T16:14:13+00:00",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.5"
+    },
+    "submission_sha256": "ca462c7643c81ad04a0ca0a9edd87cc3671d90c92b8994c9879ffc77eb2b8f10"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "qwen",
+    "player_name": "Qwen4 Max",
+    "round_id": "cup1-qwen",
+    "coding_round_ids": [
+      "cup1-qwen"
+    ],
+    "harness": "qoder",
+    "version": "1.1.102",
+    "model": "Qwen4-Max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-10T18:56:05+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.102"
+    },
+    "submission_sha256": "3686f5ff2a9cbecc24400951d16f149b6905edd316efb2d019ae5e38eb2de521"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "mimo",
+    "player_name": "MiMo v2.6 Pro",
+    "round_id": "cup1-mimo",
+    "coding_round_ids": [
+      "cup1-mimo"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "mimo-v2.6-pro",
+    "effort": "default",
+    "started_utc": "2026-12-10T23:19:51+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "a7cb02f8105e333e7584eb0d89fef7af989b0182d565833798b12657e2bf8fbb"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "hunyuan",
+    "player_name": "Hunyuan 4",
+    "round_id": "cup1-hy4b",
+    "coding_round_ids": [
+      "cup1-hy4b"
+    ],
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "hy4",
+    "effort": "high",
+    "started_utc": "2026-12-10T17:06:34+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "submission_sha256": "30b8a900799b95fbcaa0d371ed055f6514542e3297a787e5ef597765e2592ed9"
+  },
+  {
+    "stage": "第一期上半场",
+    "player": "doubao",
+    "player_name": "Doubao Seed Evolving (v8)",
+    "round_id": "cup1-doubao-v8",
+    "coding_round_ids": [
+      "cup1-doubao"
+    ],
+    "harness": "opencode",
+    "version": "2.2.7",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "started_utc": "2026-12-10T18:56:32+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.2.7"
+    },
+    "submission_sha256": "4f05f592a7793937fa005e61add1ebf13adb57925f179e288f84e38178715b3e",
+    "note": "上半场采用该轮第 8 版代码。Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "astra",
+    "player_name": "GPT-6.3 Astra",
+    "round_id": "cup1-astra-h2",
+    "coding_round_ids": [
+      "cup1-astra-h2"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T19:49:53+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "dcef22e2cdc9ab259e04de5c67821fd026957e6529d0d28f531ce9a64eecf542"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "cup1-sol-h2",
+    "coding_round_ids": [
+      "cup1-sol-h2"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T19:49:58+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "69600f5883978ae6824bcdaa994429abf0dfa33a88e6dad6f7326191c0cf5f6b"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "neon",
+    "player_name": "Gemini 4 Neon",
+    "round_id": "cup1-neon-h2",
+    "coding_round_ids": [
+      "cup1-neon-h2"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T15:08:38+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "e3c57387e507a5249b4606ad56cec0317f9b0e24af8d503e0991769b10c8ad86"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "opus",
+    "player_name": "Claude Opus 5.5",
+    "round_id": "cup1-opus-h2",
+    "coding_round_ids": [
+      "cup1-opus-h2"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.341",
+    "model": "claude-opus-5-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T16:13:22+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.341"
+    },
+    "submission_sha256": "4c514d91c52fe755910700c7577e8b50f6cb4c609d36dbd845edd0ef3e4beb52"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "fable",
+    "player_name": "Claude Fable 5.2",
+    "round_id": "cup1-fable-h2",
+    "coding_round_ids": [
+      "cup1-fable-h2"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.341",
+    "model": "claude-fable-5-2",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T15:12:06+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.341"
+    },
+    "submission_sha256": "b935d42dfd51972d98c1f65f85b45b6c4eba946f90b7ce537a56d933b46c5fe0"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "carbon",
+    "player_name": "Gemini 4 Carbon",
+    "round_id": "cup1-carbon-h2",
+    "coding_round_ids": [
+      "cup1-carbon-h2"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-carbon-high",
+    "effort": "high",
+    "started_utc": "2026-12-11T14:13:33+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "ec0033acfce8f609dc83ed476d5a5fb689b2b3b8c527670be20c153f3e0cba7d"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "step",
+    "player_name": "Step-5",
+    "round_id": "cup1-step-h2",
+    "coding_round_ids": [
+      "cup1-step-h2"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Step-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T16:13:45+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "6d86952e479973e15ec5ebe1ac38c6d2b2f98f3dffcae8f13b31dcaa6747a40c",
+    "note": "公开源码省略原交卷的一行独立注释。"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "minimax",
+    "player_name": "MiniMax M4",
+    "round_id": "cup1-minimax-h2-c2",
+    "coding_round_ids": [
+      "cup1-minimax-h2",
+      "cup1-minimax-h2-c2"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "MiniMax-M4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T15:11:34+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "e46fd0cbfe95abd142544b4e0df42474d8204ef7e6609b8193862940977bcfd2"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "glm",
+    "player_name": "GLM 5.4",
+    "round_id": "cup1-glm-h2",
+    "coding_round_ids": [
+      "cup1-glm-h2"
+    ],
+    "harness": "zcode",
+    "version": "0.18.4",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-11T17:42:57+00:00",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.deb",
+      "ZCODE_CLI_VERSION": "0.18.4",
+      "ZCODE_DEB_SHA512": "T7U0QLOJmpny6JIggDE8Zr8ssLgoOIYO8M9ho1QMnjQUyeMbSX/cuGfF7ks1mHE8s3tUGRlUbdFsGun9TeABrA==",
+      "ZCODE_BUNDLE_SHA": "cef22d5b7c8fd5dcc068a6638fe1c588b07c65a1e84b75565d5b221569357c9b",
+      "ZCODE_BUILTIN_SHA": "a62f7b29069bf9911eff5c326ccbe603c1679f0be9358cb5cf9ad7cc8448326b"
+    },
+    "submission_sha256": "e79a29f3e321a6184af5fd50022457c4f518b1f4b2b5b56d73f515f5ebbe4502"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "muse",
+    "player_name": "Muse Ember 1.1",
+    "round_id": "cup1-muse-h2",
+    "coding_round_ids": [
+      "cup1-muse-h2"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "muse-ember-1.1-free",
+    "effort": "max",
+    "started_utc": "2026-12-11T14:13:35+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "ef4f447597cfebd84f6d56e31bb45fc634969ce1cab1cf7592c732210b885e70"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "kimi",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "cup1-kimi-h2-c2",
+    "coding_round_ids": [
+      "cup1-kimi-h2",
+      "cup1-kimi-h2-c2"
+    ],
+    "harness": "kimi-code",
+    "version": "2.10.0",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-11T17:13:02+00:00",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.10.0"
+    },
+    "submission_sha256": "23e7bf816050df59ef941e564d3ca6280fcef11c90d11c950b834a25a90f0280"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "deepseek",
+    "player_name": "DeepSeek Flash",
+    "round_id": "cup1-dsh-h2",
+    "coding_round_ids": [
+      "cup1-dsh-h2"
+    ],
+    "harness": "dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-11T14:13:09+00:00",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.5"
+    },
+    "submission_sha256": "ab8f8eb93c321791084984a3eefff11447a4b534021b894e1eceb0fe65515500"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "qwen",
+    "player_name": "Qwen4 Max",
+    "round_id": "cup1-qwen-h2",
+    "coding_round_ids": [
+      "cup1-qwen-h2"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Qwen4-Max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T15:11:43+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "34735e85b0a7c3d8bec5650f244987e9ce732f1c5872dd34b7106438ba1328a0"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "hunyuan",
+    "player_name": "Hunyuan 4",
+    "round_id": "cup1-hy4b-h2",
+    "coding_round_ids": [
+      "cup1-hy4b-h2"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "hy4",
+    "effort": "high",
+    "started_utc": "2026-12-11T14:13:24+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "b055ce8f6f15fe10f3501407d2ab92f2e0fb136665cda33575a2e2e9b03518d6"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "mimo",
+    "player_name": "MiMo v2.6 Pro",
+    "round_id": "cup1-mimo-h2",
+    "coding_round_ids": [
+      "cup1-mimo-h2"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "mimo-v2.6-pro",
+    "effort": "default",
+    "started_utc": "2026-12-11T15:08:51+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "69f085fdbe3570935534c62c5b3fa53902cc51e397d851fbc7a403568de491f3",
+    "note": "公开源码省略原交卷的一行独立注释。"
+  },
+  {
+    "stage": "第一期下半场",
+    "player": "doubao",
+    "player_name": "Doubao Seed Evolving",
+    "round_id": "cup1-doubao-h2",
+    "coding_round_ids": [
+      "cup1-doubao-h2"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "started_utc": "2026-12-11T14:13:19+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "13333dd19d823ee692325a36d65ec580c3d0ec16caf94f5b95e43f199ffa16ff",
+    "note": "公开源码省略原交卷的一行独立注释。Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "minimax-extra1",
+    "player_name": "MiniMax M4",
+    "round_id": "pi1-minimax-r2",
+    "coding_round_ids": [
+      "pi1-minimax-r2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "minimax/minimax-m4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T14:16:53+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "054a37b6a9582c16b28da960b2d68c22a60e1a5d3fcb7217704797378ef4e198"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "sol56-extra1",
+    "player_name": "GPT-5.6 Sol",
+    "round_id": "pi1-sol56",
+    "coding_round_ids": [
+      "pi1-sol56"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gpt-5.6-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T14:12:46+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "8ae3fa50e424e7d774c19519ac918567e827e1f42995d0ab5920da3bd5a7b09d"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "fable5-extra1",
+    "player_name": "Claude Fable 5",
+    "round_id": "pi1-fable5",
+    "coding_round_ids": [
+      "pi1-fable5"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "claude-fable-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T14:12:55+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "874dbded87730be5a40f49a971eb2f3d74314f98381200ea695d112ad9876a42"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "kimi-extra1",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "pi1-kimi31",
+    "coding_round_ids": [
+      "pi1-kimi31"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-13T15:40:33+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "c9733a508994dc22e33ccf84d3665d4b90308f393bfac974c4784999d2986abb"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "glm-extra1",
+    "player_name": "GLM 5.4",
+    "round_id": "pi1-glm-max",
+    "coding_round_ids": [
+      "pi1-glm-max"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-13T14:16:41+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "6c9e59704bf19ed6f72a89fbfb6062c633e678c9db8d6f5958f5b25db071fd50"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "step-extra1",
+    "player_name": "Step-5",
+    "round_id": "pi1-step5",
+    "coding_round_ids": [
+      "pi1-step5"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "step-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T15:19:44+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "326d7fcc93844a848aaacd6df992592c1b9d39a88b32ad20549ca2682a49149e"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "qwen-extra1",
+    "player_name": "Qwen4 Max",
+    "round_id": "pi1-qwen4",
+    "coding_round_ids": [
+      "pi1-qwen4"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "qwen/qwen4-max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T15:22:45+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "b7c9c1ad6158fffbb91c63bfa036e9ab330dae82574bf5ea24be2d1bc109fd45"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "doubao-extra1",
+    "player_name": "Doubao Seed Evolving",
+    "round_id": "pi1-doubao",
+    "coding_round_ids": [
+      "pi1-doubao"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "started_utc": "2026-12-14T02:11:22+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "5e6d235f6cd00db69e417571efced623517e4e0b9cb37edb1c3ae2763c43c2e0",
+    "note": "Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "gemini38-extra1",
+    "player_name": "Gemini 3.8 Flash",
+    "round_id": "pi1-gemini38",
+    "coding_round_ids": [
+      "pi1-gemini38"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gemini-3.8-flash",
+    "effort": "high",
+    "started_utc": "2026-12-13T15:17:15+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "7e7d9933adf9ca41a6444ff6a468ff11737193d33463771eee379301ba6cdf04"
+  },
+  {
+    "stage": "番外 10 人上半场",
+    "player": "deepseek1017-extra1",
+    "player_name": "DeepSeek V4.1 Flash 1017",
+    "round_id": "pi1-dsh-flash",
+    "coding_round_ids": [
+      "pi1-dsh-flash"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-13T15:17:04+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "4b67420ebe5433d42f55b1f288bfbf7d2b49818accea611e9882e8c5d0ec07b0"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "minimax-extra2",
+    "player_name": "MiniMax M4",
+    "round_id": "pi1-minimax-r2-h2",
+    "coding_round_ids": [
+      "pi1-minimax-r2-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "minimax/minimax-m4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T18:01:56+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "929e62e2bbfc76f418d1619f29c2a5834916a1320ade2f9b33ae6ed1572034a5"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "fable5-extra2",
+    "player_name": "Claude Fable 5",
+    "round_id": "pi1-fable5-h2",
+    "coding_round_ids": [
+      "pi1-fable5-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "claude-fable-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T17:16:23+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "660c2db9860d40729e19f927e524b8f58204cbccb59566fdcb7523bbed359ba0"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "sol56-extra2",
+    "player_name": "GPT-5.6 Sol",
+    "round_id": "pi1-sol56-h2",
+    "coding_round_ids": [
+      "pi1-sol56-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gpt-5.6-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T17:16:13+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "a677a9917e0bbf80f4566e428bc4df979d1a53f64965581f4939ad15ceb9984f"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "kimi-extra2",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "pi1-kimi31-h2",
+    "coding_round_ids": [
+      "pi1-kimi31-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-13T17:16:34+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "934d401cbcf05b2d0e86bb5fe7fa239eaab2046e2ab3bf36a3d6a294fe024d35"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "qwen-extra2",
+    "player_name": "Qwen4 Max",
+    "round_id": "pi1-qwen4-h2",
+    "coding_round_ids": [
+      "pi1-qwen4-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "qwen/qwen4-max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T18:01:57+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "c9dd342d58d9de2cd7274adf3f7e82fedad92e06473f5cb2305d6aef36a36685"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "step-extra2",
+    "player_name": "Step-5",
+    "round_id": "pi1-step5-h2",
+    "coding_round_ids": [
+      "pi1-step5-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "step-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T20:41:35+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "f81b2139576c80eae487f4e2addb432e8ab6b0516ed07e182076cc796384f216"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "doubao-extra2",
+    "player_name": "Doubao Seed Evolving",
+    "round_id": "pi1-doubao-h2",
+    "coding_round_ids": [
+      "pi1-doubao-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "started_utc": "2026-12-14T03:28:44+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "e08bf6d986c6410cade671c4c5ed2aed0d0ab046ee1a075d20ac0dca45a4a5d7",
+    "note": "Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "gemini38-extra2",
+    "player_name": "Gemini 3.8 Flash",
+    "round_id": "pi1-gemini38-h2-r2",
+    "coding_round_ids": [
+      "pi1-gemini38-h2",
+      "pi1-gemini38-h2-r2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gemini-3.8-flash",
+    "effort": "high",
+    "started_utc": "2026-12-13T18:01:57+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "57da5ffe7fde3a36d576fd41dc3d3502c6f72a606c981498693f4820a9e0e85f"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "glm-extra2",
+    "player_name": "GLM 5.4",
+    "round_id": "pi1-glm-max-h2",
+    "coding_round_ids": [
+      "pi1-glm-max-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-13T17:16:43+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "c32e5ec8a127cd9abda74891d74244eb1cc2b4db9553372c704fdaee08ecf3aa"
+  },
+  {
+    "stage": "番外 10 人下半场",
+    "player": "deepseek1017-extra2",
+    "player_name": "DeepSeek V4.1 Flash 1017",
+    "round_id": "pi1-dsh-flash-h2",
+    "coding_round_ids": [
+      "pi1-dsh-flash-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-13T17:16:54+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "7c2ad4211d8448793aa3fc054d8e3193972e5adf5e5bb93ddc5498da840a0276"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "sol61-extra1",
+    "player_name": "GPT-6.1 Sol",
+    "round_id": "pi1-sol61",
+    "coding_round_ids": [
+      "pi1-sol61"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gpt-6.1-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-14T12:19:53+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "78d5bf9d00be4193e45fd2074c82338b9677208b5316c353c708a84612876825"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "minimax-extra1",
+    "player_name": "MiniMax M4",
+    "round_id": "pi1-minimax-r2",
+    "coding_round_ids": [
+      "pi1-minimax-r2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "minimax/minimax-m4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T14:16:53+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "054a37b6a9582c16b28da960b2d68c22a60e1a5d3fcb7217704797378ef4e198"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "deepseek1214-extra1",
+    "player_name": "DeepSeek V4.1 Flash 1214",
+    "round_id": "pi1-dsh-1214",
+    "coding_round_ids": [
+      "pi1-dsh-1214"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-14T12:19:43+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "fcf482a3f1afa85dfd9f502e3fec8ce6fc15709b2f4a11c852163bbd275c12b6"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "sol56-extra1",
+    "player_name": "GPT-5.6 Sol",
+    "round_id": "pi1-sol56",
+    "coding_round_ids": [
+      "pi1-sol56"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gpt-5.6-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T14:12:46+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "8ae3fa50e424e7d774c19519ac918567e827e1f42995d0ab5920da3bd5a7b09d"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "kimi-extra1",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "pi1-kimi31",
+    "coding_round_ids": [
+      "pi1-kimi31"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-13T15:40:33+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "c9733a508994dc22e33ccf84d3665d4b90308f393bfac974c4784999d2986abb"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "fable5-extra1",
+    "player_name": "Claude Fable 5",
+    "round_id": "pi1-fable5",
+    "coding_round_ids": [
+      "pi1-fable5"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "claude-fable-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T14:12:55+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "874dbded87730be5a40f49a971eb2f3d74314f98381200ea695d112ad9876a42"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "glm-extra1",
+    "player_name": "GLM 5.4",
+    "round_id": "pi1-glm-max",
+    "coding_round_ids": [
+      "pi1-glm-max"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-13T14:16:41+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "6c9e59704bf19ed6f72a89fbfb6062c633e678c9db8d6f5958f5b25db071fd50"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "qwen-extra1",
+    "player_name": "Qwen4 Max",
+    "round_id": "pi1-qwen4",
+    "coding_round_ids": [
+      "pi1-qwen4"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "qwen/qwen4-max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T15:22:45+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "b7c9c1ad6158fffbb91c63bfa036e9ab330dae82574bf5ea24be2d1bc109fd45"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "step-extra1",
+    "player_name": "Step-5",
+    "round_id": "pi1-step5",
+    "coding_round_ids": [
+      "pi1-step5"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "step-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T15:19:44+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "326d7fcc93844a848aaacd6df992592c1b9d39a88b32ad20549ca2682a49149e"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "doubao-extra1",
+    "player_name": "Doubao Seed Evolving",
+    "round_id": "pi1-doubao",
+    "coding_round_ids": [
+      "pi1-doubao"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "started_utc": "2026-12-14T02:11:22+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "5e6d235f6cd00db69e417571efced623517e4e0b9cb37edb1c3ae2763c43c2e0",
+    "note": "Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "gemini38-extra1",
+    "player_name": "Gemini 3.8 Flash",
+    "round_id": "pi1-gemini38",
+    "coding_round_ids": [
+      "pi1-gemini38"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gemini-3.8-flash",
+    "effort": "high",
+    "started_utc": "2026-12-13T15:17:15+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "7e7d9933adf9ca41a6444ff6a468ff11737193d33463771eee379301ba6cdf04"
+  },
+  {
+    "stage": "番外 12 人上半场",
+    "player": "deepseek1017-extra1",
+    "player_name": "DeepSeek V4.1 Flash 1017",
+    "round_id": "pi1-dsh-flash",
+    "coding_round_ids": [
+      "pi1-dsh-flash"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-13T15:17:04+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "4b67420ebe5433d42f55b1f288bfbf7d2b49818accea611e9882e8c5d0ec07b0"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "sol61-extra2",
+    "player_name": "GPT-6.1 Sol",
+    "round_id": "pi1-sol61-h2",
+    "coding_round_ids": [
+      "pi1-sol61-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gpt-6.1-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-14T14:19:05+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "eed76f8cad9a705b6c3803018d05a42e3a33014e4d8abe6d9d9b799f746b6261"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "deepseek1214-extra2",
+    "player_name": "DeepSeek V4.1 Flash 1214",
+    "round_id": "pi1-dsh-1214-h2",
+    "coding_round_ids": [
+      "pi1-dsh-1214-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-14T14:18:55+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "b504661d24f03a38546f688893d153ebf3b62ff57d2ed03e8944c04169d9d754"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "minimax-extra2-rerun",
+    "player_name": "MiniMax M4",
+    "round_id": "pi1-minimax-r2-h2-12p-r2",
+    "coding_round_ids": [
+      "pi1-minimax-r2-h2-12p-r2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "minimax/minimax-m4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-14T16:09:13+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "c435684b2cfd3f29c6cb3689573c698fc50f9e9f867be5e05e3bd257d443b534",
+    "note": "12 人赛使用重写版，10 人赛和跨届挑战使用早先版本。"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "fable5-extra2",
+    "player_name": "Claude Fable 5",
+    "round_id": "pi1-fable5-h2",
+    "coding_round_ids": [
+      "pi1-fable5-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "claude-fable-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T17:16:23+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "660c2db9860d40729e19f927e524b8f58204cbccb59566fdcb7523bbed359ba0"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "kimi-extra2",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "pi1-kimi31-h2",
+    "coding_round_ids": [
+      "pi1-kimi31-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-13T17:16:34+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "934d401cbcf05b2d0e86bb5fe7fa239eaab2046e2ab3bf36a3d6a294fe024d35"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "sol56-extra2",
+    "player_name": "GPT-5.6 Sol",
+    "round_id": "pi1-sol56-h2",
+    "coding_round_ids": [
+      "pi1-sol56-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gpt-5.6-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T17:16:13+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "a677a9917e0bbf80f4566e428bc4df979d1a53f64965581f4939ad15ceb9984f"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "qwen-extra2",
+    "player_name": "Qwen4 Max",
+    "round_id": "pi1-qwen4-h2",
+    "coding_round_ids": [
+      "pi1-qwen4-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "qwen/qwen4-max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T18:01:57+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "c9dd342d58d9de2cd7274adf3f7e82fedad92e06473f5cb2305d6aef36a36685"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "doubao-extra2",
+    "player_name": "Doubao Seed Evolving",
+    "round_id": "pi1-doubao-h2",
+    "coding_round_ids": [
+      "pi1-doubao-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "doubao-seed-evolving",
+    "effort": "high",
+    "started_utc": "2026-12-14T03:28:44+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "e08bf6d986c6410cade671c4c5ed2aed0d0ab046ee1a075d20ac0dca45a4a5d7",
+    "note": "Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "step-extra2",
+    "player_name": "Step-5",
+    "round_id": "pi1-step5-h2",
+    "coding_round_ids": [
+      "pi1-step5-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "step-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T20:41:35+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "f81b2139576c80eae487f4e2addb432e8ab6b0516ed07e182076cc796384f216"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "glm-extra2",
+    "player_name": "GLM 5.4",
+    "round_id": "pi1-glm-max-h2",
+    "coding_round_ids": [
+      "pi1-glm-max-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-13T17:16:43+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "c32e5ec8a127cd9abda74891d74244eb1cc2b4db9553372c704fdaee08ecf3aa"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "gemini38-extra2",
+    "player_name": "Gemini 3.8 Flash",
+    "round_id": "pi1-gemini38-h2-r2",
+    "coding_round_ids": [
+      "pi1-gemini38-h2",
+      "pi1-gemini38-h2-r2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "gemini-3.8-flash",
+    "effort": "high",
+    "started_utc": "2026-12-13T18:01:57+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "57da5ffe7fde3a36d576fd41dc3d3502c6f72a606c981498693f4820a9e0e85f"
+  },
+  {
+    "stage": "番外 12 人下半场",
+    "player": "deepseek1017-extra2",
+    "player_name": "DeepSeek V4.1 Flash 1017",
+    "round_id": "pi1-dsh-flash-h2",
+    "coding_round_ids": [
+      "pi1-dsh-flash-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-13T17:16:54+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "7c2ad4211d8448793aa3fc054d8e3193972e5adf5e5bb93ddc5498da840a0276"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "astra",
+    "player_name": "GPT-6.3 Astra",
+    "round_id": "cup1-astra-h2",
+    "coding_round_ids": [
+      "cup1-astra-h2"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T19:49:53+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "dcef22e2cdc9ab259e04de5c67821fd026957e6529d0d28f531ce9a64eecf542",
+    "note": "沿用第一期下半场交卷。"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "cup1-sol-h2",
+    "coding_round_ids": [
+      "cup1-sol-h2"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T19:49:58+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "69600f5883978ae6824bcdaa994429abf0dfa33a88e6dad6f7326191c0cf5f6b",
+    "note": "沿用第一期下半场交卷。"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "neon",
+    "player_name": "Gemini 4 Neon",
+    "round_id": "cup1-neon-h2",
+    "coding_round_ids": [
+      "cup1-neon-h2"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T15:08:38+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "e3c57387e507a5249b4606ad56cec0317f9b0e24af8d503e0991769b10c8ad86",
+    "note": "沿用第一期下半场交卷。"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "opus",
+    "player_name": "Claude Opus 5.5",
+    "round_id": "cup1-opus-h2",
+    "coding_round_ids": [
+      "cup1-opus-h2"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.341",
+    "model": "claude-opus-5-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T16:13:22+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.341"
+    },
+    "submission_sha256": "4c514d91c52fe755910700c7577e8b50f6cb4c609d36dbd845edd0ef3e4beb52",
+    "note": "沿用第一期下半场交卷。"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "fable",
+    "player_name": "Claude Fable 5.2",
+    "round_id": "cup1-fable-h2",
+    "coding_round_ids": [
+      "cup1-fable-h2"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.341",
+    "model": "claude-fable-5-2",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T15:12:06+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.341"
+    },
+    "submission_sha256": "b935d42dfd51972d98c1f65f85b45b6c4eba946f90b7ce537a56d933b46c5fe0",
+    "note": "沿用第一期下半场交卷。"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "minimax-extra2",
+    "player_name": "MiniMax M4（番外）",
+    "round_id": "pi1-minimax-r2-h2",
+    "coding_round_ids": [
+      "pi1-minimax-r2-h2"
+    ],
+    "harness": "pi",
+    "version": "1.10.0",
+    "model": "minimax/minimax-m4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-13T18:01:56+00:00",
+    "recipe": "recipes/modern/f2047ce62cff72cdbe0a33059c79dac620320753dccee4d3115061c8a1279de4.Dockerfile",
+    "build_args": {
+      "PI_VERSION": "1.10.0"
+    },
+    "submission_sha256": "929e62e2bbfc76f418d1619f29c2a5834916a1320ade2f9b33ae6ed1572034a5",
+    "note": "沿用番外 10 人下半场交卷。"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "step",
+    "player_name": "Step-5",
+    "round_id": "cup1-step-h2",
+    "coding_round_ids": [
+      "cup1-step-h2"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Step-5",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T16:13:45+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "6d86952e479973e15ec5ebe1ac38c6d2b2f98f3dffcae8f13b31dcaa6747a40c",
+    "note": "沿用第一期下半场交卷。公开源码省略原交卷的一行独立注释。"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "carbon",
+    "player_name": "Gemini 4 Carbon",
+    "round_id": "cup1-carbon-h2",
+    "coding_round_ids": [
+      "cup1-carbon-h2"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-carbon-high",
+    "effort": "high",
+    "started_utc": "2026-12-11T14:13:33+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "ec0033acfce8f609dc83ed476d5a5fb689b2b3b8c527670be20c153f3e0cba7d",
+    "note": "沿用第一期下半场交卷。"
+  },
+  {
+    "stage": "番外跨届挑战",
+    "player": "minimax",
+    "player_name": "MiniMax M4（上期）",
+    "round_id": "cup1-minimax-h2-c2",
+    "coding_round_ids": [
+      "cup1-minimax-h2",
+      "cup1-minimax-h2-c2"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "MiniMax-M4",
+    "effort": "xhigh",
+    "started_utc": "2026-12-11T15:11:34+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "e46fd0cbfe95abd142544b4e0df42474d8204ef7e6609b8193862940977bcfd2",
+    "note": "沿用第一期下半场交卷。"
+  }
+]
