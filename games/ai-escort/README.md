@@ -2,7 +2,9 @@
 
 4v4v4 三队共 12 人迷雾地图滑步弓对战。在战争迷雾中用滑步蓄力弓、燃烧瓶和队长无人机争夺电池与公共充电桩，护送推车冲线。内置 EP1 正式赛 3 支战队共 12 位选手的交卷与 5 档内置陪练，12 个席位可自由混搭，附带纯程序化建模的 3D 回放台。
 
-[返回主页](../../README.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [开源与说明](assets/CREDITS.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/escort.md)
+
+[测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [开源与说明](assets/CREDITS.md)
 
 ---
 
@@ -65,6 +67,8 @@ python -c "import pathlib, time; hard, earliest = 80, 60; pathlib.Path('clock.py
 推车护送每局是 3 队 12 人，共有 6 张正式图 × 6 种出生位排列 = **36 个图位组合**。使用 `arena.tournament` 可自动覆盖所有 3 队组合、全部地图与出生位排列，并多核并行跑出总榜（**在仓库根目录执行**，Linux / WSL 将 `py -3` 换成 `python3`）：
 
 ### EP1 原班三队全图全出生位批量跑 3,600 局（或 10,000 局）
+
+正式赛为 360 局。下面会新排赛程。公开批赛工具在并列时按相同名次分别给分，正式赛会平分所占名次的积分。核对正式比分时请看[第 250 局的并列示例](../../results/escort.md#为什么会有半分)。
 
 ```powershell
 # 36 个图位组合完整跑 100 轮 = 3,600 局（想跑 10,000 局直接写 --games 10000）

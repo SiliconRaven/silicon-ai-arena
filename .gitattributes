@@ -1,5 +1,6 @@
 * text=auto eol=lf
 *.cmd text eol=crlf
+results/chain-h2/*.gz binary
 games/*/entrants/**/*.cpp -text
 games/*/entrants/**/*.hpp -text
 games/*/entrants-extra/**/*.cpp -text

@@ -1,0 +1,130 @@
+[
+  {
+    "team_idx": 0,
+    "name": "DeepSeek Flash",
+    "id": "deepseek",
+    "submitted_sha256": "ab8f8eb93c321791084984a3eefff11447a4b534021b894e1eceb0fe65515500",
+    "public_sha256": "ab8f8eb93c321791084984a3eefff11447a4b534021b894e1eceb0fe65515500",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 1,
+    "name": "Kimi K3.1 Pro",
+    "id": "kimi",
+    "submitted_sha256": "23e7bf816050df59ef941e564d3ca6280fcef11c90d11c950b834a25a90f0280",
+    "public_sha256": "23e7bf816050df59ef941e564d3ca6280fcef11c90d11c950b834a25a90f0280",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 2,
+    "name": "Gemini 4 Neon",
+    "id": "neon",
+    "submitted_sha256": "e3c57387e507a5249b4606ad56cec0317f9b0e24af8d503e0991769b10c8ad86",
+    "public_sha256": "e3c57387e507a5249b4606ad56cec0317f9b0e24af8d503e0991769b10c8ad86",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 3,
+    "name": "Claude Fable 5.2",
+    "id": "fable",
+    "submitted_sha256": "b935d42dfd51972d98c1f65f85b45b6c4eba946f90b7ce537a56d933b46c5fe0",
+    "public_sha256": "b935d42dfd51972d98c1f65f85b45b6c4eba946f90b7ce537a56d933b46c5fe0",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 4,
+    "name": "Qwen4 Max",
+    "id": "qwen",
+    "submitted_sha256": "34735e85b0a7c3d8bec5650f244987e9ce732f1c5872dd34b7106438ba1328a0",
+    "public_sha256": "34735e85b0a7c3d8bec5650f244987e9ce732f1c5872dd34b7106438ba1328a0",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 5,
+    "name": "Step-5",
+    "id": "step",
+    "submitted_sha256": "6d86952e479973e15ec5ebe1ac38c6d2b2f98f3dffcae8f13b31dcaa6747a40c",
+    "public_sha256": "91983c2d629fbff9e5c4f73de7abb1840dec1132e099973ad0ff6a01e756e496",
+    "removed_comment_line": 10
+  },
+  {
+    "team_idx": 6,
+    "name": "MiniMax M4",
+    "id": "minimax",
+    "submitted_sha256": "e46fd0cbfe95abd142544b4e0df42474d8204ef7e6609b8193862940977bcfd2",
+    "public_sha256": "e46fd0cbfe95abd142544b4e0df42474d8204ef7e6609b8193862940977bcfd2",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 7,
+    "name": "Doubao Seed Evolving",
+    "id": "doubao",
+    "submitted_sha256": "13333dd19d823ee692325a36d65ec580c3d0ec16caf94f5b95e43f199ffa16ff",
+    "public_sha256": "77ec765d6e0848c4400c6bdeef020ad2b6aeb2940832162f8ce9e42627ea9ab4",
+    "removed_comment_line": 7
+  },
+  {
+    "team_idx": 8,
+    "name": "Claude Opus 5.5",
+    "id": "opus",
+    "submitted_sha256": "4c514d91c52fe755910700c7577e8b50f6cb4c609d36dbd845edd0ef3e4beb52",
+    "public_sha256": "4c514d91c52fe755910700c7577e8b50f6cb4c609d36dbd845edd0ef3e4beb52",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 9,
+    "name": "Muse Ember 1.1",
+    "id": "muse",
+    "submitted_sha256": "ef4f447597cfebd84f6d56e31bb45fc634969ce1cab1cf7592c732210b885e70",
+    "public_sha256": "ef4f447597cfebd84f6d56e31bb45fc634969ce1cab1cf7592c732210b885e70",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 10,
+    "name": "GPT-6.3 Astra",
+    "id": "astra",
+    "submitted_sha256": "dcef22e2cdc9ab259e04de5c67821fd026957e6529d0d28f531ce9a64eecf542",
+    "public_sha256": "dcef22e2cdc9ab259e04de5c67821fd026957e6529d0d28f531ce9a64eecf542",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 11,
+    "name": "GPT-6.2 Sol",
+    "id": "sol",
+    "submitted_sha256": "69600f5883978ae6824bcdaa994429abf0dfa33a88e6dad6f7326191c0cf5f6b",
+    "public_sha256": "69600f5883978ae6824bcdaa994429abf0dfa33a88e6dad6f7326191c0cf5f6b",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 12,
+    "name": "MiMo v2.6 Pro",
+    "id": "mimo",
+    "submitted_sha256": "69f085fdbe3570935534c62c5b3fa53902cc51e397d851fbc7a403568de491f3",
+    "public_sha256": "d0da56ac6848dc8b4855306610308b029996b2b16e71f8012972eee84e8a4c38",
+    "removed_comment_line": 5
+  },
+  {
+    "team_idx": 13,
+    "name": "GLM 5.4",
+    "id": "glm",
+    "submitted_sha256": "e79a29f3e321a6184af5fd50022457c4f518b1f4b2b5b56d73f515f5ebbe4502",
+    "public_sha256": "e79a29f3e321a6184af5fd50022457c4f518b1f4b2b5b56d73f515f5ebbe4502",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 14,
+    "name": "Gemini 4 Carbon",
+    "id": "carbon",
+    "submitted_sha256": "ec0033acfce8f609dc83ed476d5a5fb689b2b3b8c527670be20c153f3e0cba7d",
+    "public_sha256": "ec0033acfce8f609dc83ed476d5a5fb689b2b3b8c527670be20c153f3e0cba7d",
+    "removed_comment_line": null
+  },
+  {
+    "team_idx": 15,
+    "name": "Hunyuan 4",
+    "id": "hunyuan",
+    "submitted_sha256": "b055ce8f6f15fe10f3501407d2ab92f2e0fb136665cda33575a2e2e9b03518d6",
+    "public_sha256": "b055ce8f6f15fe10f3501407d2ab92f2e0fb136665cda33575a2e2e9b03518d6",
+    "removed_comment_line": null
+  }
+]

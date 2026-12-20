@@ -4,7 +4,9 @@
 
 新导出的回放内嵌参赛队长的[角色图与八帧行走动作](assets/CREDITS.md)。用「队长立绘」切换角色和几何标记。地图太小时会自动显示标记，点击队伍即可放大跟随。也可直接打开 [回放页](replay/index.html) 并拖入旧 JSON。陪练和未知队长仍用编号标记。
 
-[返回主页](../../README.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/dungeon.md)
+
+[测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md)
 
 ---
 
@@ -37,11 +39,11 @@ python -c "import json, time, pathlib; p = pathlib.Path.home()/'.dungeon-lab'/'c
 
 ## 3. 批量跑几万局 & 覆盖所有组合
 
-想复现首期 10 席（9 位模型选手 + Strong 基准）跨 2/4/6/8/10 人档位的 **5,000 局 / 上万局**批量循环赛，或者把你自己的程序混进去跑全组合出总榜，使用 `arena.tournament`（**在仓库根目录执行**，Linux / WSL 将 `py -3` 换成 `python3`）：
+用 `arena.tournament` 可以让首期 10 席（9 位模型选手和 Strong 基准）重新比赛，也可以加入自己的程序。请在仓库根目录执行，Linux / WSL 将 `py -3` 换成 `python3`。
 
-### 复现首期全阵容 5,000 局（2/4/6/8/10 人多档全组合）
+### 用首期全阵容重新排 5,000 局
 
-10 席在 2/4/6/8/10 人局共有 `45 + 210 + 210 + 45 + 1 = 511` 种组合，下面命令会先完整覆盖所有组合多轮，并让每位选手总出场数几乎完全相同：
+10 席在 2/4/6/8/10 人局共有 `45 + 210 + 210 + 45 + 1 = 511` 种组合。下面的命令会重新分配出场次数并汇总裁判原始分。原赛程各档局数分别为 1,000、1,020、1,020、960 和 1,000，正式综合分对五档等权平均。对比节目成绩前请看[正式赛程与计分](../../results/dungeon.md#综合分怎么算)。
 
 ```powershell
 py -3 -m arena.tournament --game dungeon --entrants all+practice --players 2,4,6,8,10 --games 5000 --workers 4

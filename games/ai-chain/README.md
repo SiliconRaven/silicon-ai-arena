@@ -2,7 +2,9 @@
 
 2–4 名选手在八张浮岛地图上混战，甩球、收链、控重心，把对手打落悬崖或压墙秒杀。程序每秒决策 20 次，一局最多 45 秒。内置 EP1 下半场 16 位正式赛选手、番外上下半场的 25 份参赛程序和 4 种陪练，附带 3D 回放台。
 
-[返回主页](../../README.md) · [测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [正式选手](entrants/roster.json) · [番外选手](entrants-extra/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [回放与许可](assets/CREDITS.md)
+[返回主页](../../README.md) · [复算 58,240 局正式成绩](../../REPRODUCE.md#复算链球正式榜) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/chain.md)
+
+[测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [正式选手](entrants/roster.json) · [番外选手](entrants-extra/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [回放与许可](assets/CREDITS.md)
 
 ---
 
@@ -36,7 +38,7 @@ python -c "import pathlib, re, time; p = pathlib.Path('clock.py'); t = p.read_te
 
 ## 3. 批量跑几万局 & 覆盖所有组合
 
-想把 16 位正式选手（或加入你自己的程序）在**全部 8 张地图、所有 4 人组合**下并行跑几千到几万局并自动出总榜，使用 `arena.tournament`（**在仓库根目录执行**，Linux / WSL 将 `py -3` 换成 `python3`）：
+`arena.tournament` 会重新排座位、按场次轮换地图和递增种子。正式赛在同一地图和种子下轮换四个席位，单改局数无法还原原赛程。核对正式榜请用[逐局复算](../../REPRODUCE.md#复算链球正式榜)。下面的新比赛命令在仓库根目录执行，Linux / WSL 将 `py -3` 换成 `python3`。
 
 ### 16 位正式选手全组合覆盖，8 图轮换跑 20,000 局
 
@@ -51,7 +53,7 @@ py -3 -m arena.tournament --game chain --map all --games 20000 --workers 4
 16 位正式选手选 3 人与你同场共有 `C(16, 3) = 560` 种组合：
 
 ```powershell
-# 跑完整 1 轮全部 560 种组合（或改用 --games 4480 让每种组合在 8 张图各打 1 局）
+# 跑一轮 560 种组合。要让每种组合都打遍八张图，请逐次指定不同的 --map，每张图各跑一轮
 py -3 -m arena.tournament --game chain --bot "解压目录/workspace/submission" --focus --rounds 1 --map all --workers 4
 ```
 

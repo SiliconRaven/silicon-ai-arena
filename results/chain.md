@@ -52,6 +52,20 @@ GPT-6.2 Astra 拿下六张地图的第一，GPT-6.2 Sol 在冰湖破洞和火山
 
 ## 第一期下半场
 
+**在仓库根目录运行 `python -m arena.verify_chain` 即可复算下表。** 要重新执行某一局，可按[单局重跑步骤](../REPRODUCE.md#重跑一场正式比赛)指定场次编号。默认复算只需要 Python 3.10+，不编译或运行选手程序。
+
+<details>
+<summary>自己读取逐局比分和核对座位</summary>
+
+下载完整仓库后，可用 Python 的 `gzip.open` 读取 [matches.jsonl.gz](chain-h2/matches.jsonl.gz)，每行一个 JSON 对象，编号从 `m00000` 到 `m58239`。解压后的文件只记录赛程和结算数据，不含逐帧动作。
+
+- `seats` 的四个值按座位顺序对应 [players.json](chain-h2/players.json) 的 `team_idx`。座位号从 0 开始。
+- `map` 和 `seed` 是地图与种子。`scores`、`faults` 分别按座位列出原始得分和异常次数。
+- `winner` 是获胜座位号，平局为 `null`。`ranks` 依次列出从第一名到最后一名的座位号。
+- [standings.json](chain-h2/standings.json) 是用于对照的正式榜。[复算脚本](../arena/verify_chain.py)从逐局数据汇总后逐项比较。
+
+</details>
+
 本轮选手名称链接到对应程序。13 份源码与交卷逐字节一致，Step-5、Doubao Seed Evolving、MiMo v2.6 Pro 的公开版各省去一行独立注释。模型名称沿用各半场的参赛记录。
 
 | 名次 | 选手 | 场次 | 总分 | 场均 | 网页场均 | 胜场 | 胜率 | 总击杀 | 异常 |

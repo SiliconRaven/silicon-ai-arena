@@ -24,7 +24,9 @@ def export(revision, output):
     commit = git('rev-parse', '--verify', '--end-of-options', revision + '^{commit}').decode().strip()
     required = {'LICENSE', 'README.md', 'arena/tournament.py', 'games/ai-mech/workspace/my-bot/loadout.json'}
     required.update('selftest/' + name for name in TOOLS)
-    required.add('results/README.md')
+    required.update({'REPRODUCE.md', 'arena/verify_chain.py', 'results/README.md',
+                     'results/chain-h2/matches.jsonl.gz', 'results/chain-h2/players.json',
+                     'results/chain-h2/standings.json'})
     roots = ['arena/', 'arts/', 'tests/', 'index.html', 'server.py', 'start.cmd']
     for game in GAMES:
         required.add(f'results/{game}.md')

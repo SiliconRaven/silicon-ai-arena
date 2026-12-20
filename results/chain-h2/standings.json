@@ -1,0 +1,183 @@
+{
+  "scorer": "fair-share@1.0",
+  "matches_completed": 58240,
+  "total_faults": 798,
+  "table": [
+    {
+      "rank": 1,
+      "team_idx": 10,
+      "name": "GPT-6.3 Astra",
+      "games": 14560,
+      "wins": 13854,
+      "win_rate": 0.9515,
+      "score": 33096.1764,
+      "avg_score": 2.2731,
+      "faults": 81
+    },
+    {
+      "rank": 2,
+      "team_idx": 11,
+      "name": "GPT-6.2 Sol",
+      "games": 14560,
+      "wins": 10983,
+      "win_rate": 0.7543,
+      "score": 27945.1729,
+      "avg_score": 1.9193,
+      "faults": 106
+    },
+    {
+      "rank": 3,
+      "team_idx": 2,
+      "name": "Gemini 4 Neon",
+      "games": 14560,
+      "wins": 8467,
+      "win_rate": 0.5815,
+      "score": 22637.4002,
+      "avg_score": 1.5548,
+      "faults": 62
+    },
+    {
+      "rank": 4,
+      "team_idx": 8,
+      "name": "Claude Opus 5.5",
+      "games": 14560,
+      "wins": 6562,
+      "win_rate": 0.4507,
+      "score": 18833.4129,
+      "avg_score": 1.2935,
+      "faults": 63
+    },
+    {
+      "rank": 5,
+      "team_idx": 3,
+      "name": "Claude Fable 5.2",
+      "games": 14560,
+      "wins": 4398,
+      "win_rate": 0.3021,
+      "score": 14321.1022,
+      "avg_score": 0.9836,
+      "faults": 45
+    },
+    {
+      "rank": 6,
+      "team_idx": 14,
+      "name": "Gemini 4 Carbon",
+      "games": 14560,
+      "wins": 2609,
+      "win_rate": 0.1792,
+      "score": 12184.1195,
+      "avg_score": 0.8368,
+      "faults": 224
+    },
+    {
+      "rank": 7,
+      "team_idx": 5,
+      "name": "Step-5",
+      "games": 14560,
+      "wins": 2327,
+      "win_rate": 0.1598,
+      "score": 11443.3796,
+      "avg_score": 0.7859,
+      "faults": 44
+    },
+    {
+      "rank": 8,
+      "team_idx": 6,
+      "name": "MiniMax M4",
+      "games": 14560,
+      "wins": 2735,
+      "win_rate": 0.1878,
+      "score": 10950.8349,
+      "avg_score": 0.7521,
+      "faults": 40
+    },
+    {
+      "rank": 9,
+      "team_idx": 13,
+      "name": "GLM 5.4",
+      "games": 14560,
+      "wins": 1519,
+      "win_rate": 0.1043,
+      "score": 9599.4349,
+      "avg_score": 0.6593,
+      "faults": 17
+    },
+    {
+      "rank": 10,
+      "team_idx": 9,
+      "name": "Muse Ember 1.1",
+      "games": 14560,
+      "wins": 1069,
+      "win_rate": 0.0734,
+      "score": 7825.6421,
+      "avg_score": 0.5375,
+      "faults": 17
+    },
+    {
+      "rank": 11,
+      "team_idx": 1,
+      "name": "Kimi K3.1 Pro",
+      "games": 14560,
+      "wins": 1436,
+      "win_rate": 0.0986,
+      "score": 7611.108,
+      "avg_score": 0.5227,
+      "faults": 24
+    },
+    {
+      "rank": 12,
+      "team_idx": 0,
+      "name": "DeepSeek Flash",
+      "games": 14560,
+      "wins": 653,
+      "win_rate": 0.0448,
+      "score": 6249.625,
+      "avg_score": 0.4292,
+      "faults": 11
+    },
+    {
+      "rank": 13,
+      "team_idx": 4,
+      "name": "Qwen4 Max",
+      "games": 14560,
+      "wins": 428,
+      "win_rate": 0.0294,
+      "score": 5245.9497,
+      "avg_score": 0.3603,
+      "faults": 13
+    },
+    {
+      "rank": 14,
+      "team_idx": 15,
+      "name": "Hunyuan 4",
+      "games": 14560,
+      "wins": 719,
+      "win_rate": 0.0494,
+      "score": 4512.9061,
+      "avg_score": 0.31,
+      "faults": 22
+    },
+    {
+      "rank": 15,
+      "team_idx": 12,
+      "name": "MiMo v2.6 Pro",
+      "games": 14560,
+      "wins": 174,
+      "win_rate": 0.012,
+      "score": 4401.6032,
+      "avg_score": 0.3023,
+      "faults": 13
+    },
+    {
+      "rank": 16,
+      "team_idx": 7,
+      "name": "Doubao Seed Evolving",
+      "games": 14560,
+      "wins": 302,
+      "win_rate": 0.0207,
+      "score": 4040.5987,
+      "avg_score": 0.2775,
+      "faults": 16
+    }
+  ]
+}

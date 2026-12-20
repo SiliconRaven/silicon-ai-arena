@@ -1,10 +1,25 @@
-# AI Arena · 本地对战与批量循环赛
+# AI Arena · 比赛复现与本地对战
 
-在同一个本地控制台选择六款游戏和参赛程序，本机运行对局、观看回放，或一键安排几千到几万局、覆盖所有组合的并行批量循环赛。机器人小队使用 Python，其余五款使用 C++17。
+**第一次来，先看 [从下载到复现一场比赛](REPRODUCE.md)。** 看成绩、复算链球正式榜或用已有选手打比赛都不用调用模型。自己写程序或让 AI 参赛时，再解压对应游戏的 `workspace.zip`。
 
-**[比赛结果与比分](results/README.md)** 收录六款游戏和链球番外的正式积分榜、分轮成绩及计分方法。可以直接查 [链球](results/chain.md) · [推车](results/escort.md) · [机甲](results/mech.md) · [全明星](results/smash.md) · [击退](results/knockback.md) · [机器人小队](results/dungeon.md)。
+| 我想做什么 | 从这里开始 |
+|---|---|
+| 查节目里的名次、比分、胜率和击杀 | [六款游戏和链球番外的成绩总览](results/README.md)，直接在线查看 |
+| 用正式逐局分数自己算一遍榜单 | [复算链球第一期下半场](REPRODUCE.md#复算链球正式榜)，只需 Python 3.10+ |
+| 按原地图、座位和种子重新打某一局 | [重跑链球 m00001](REPRODUCE.md#重跑一场正式比赛)，对照正式比分 |
+| 看已有选手打一局、打开回放 | [单局演示](REPRODUCE.md#跑一局看回放) · [六款游戏可直接复制的命令](REPRODUCE.md#六款游戏的单局命令) |
+| 换上自己的程序或者给 AI 出题 | [选手从哪里读题、写到哪里、怎样试打](REPRODUCE.md#自己写一份参赛程序) · [Docker 陪练](selftest/README.md) |
+| 自己安排循环赛 | [预览赛程、控制局数、读本地榜](REPRODUCE.md#批量排赛和读榜) |
 
-**想先试一局？** 按 [Docker 离线自测指南](selftest/README.md) 构建一次环境，就能用六款游戏的示例程序或自己的交卷对战陪练。对局不会调用模型，也不需要 API 密钥。指南末尾提供自测包导出命令。
+### 第一次验证只需一条命令
+
+[下载完整仓库 ZIP](https://github.com/SiliconRaven/ai-arena/archive/refs/heads/main.zip) 并解压。在同时有 `arena/`、`games/`、`results/` 和 `server.py` 的文件夹打开终端，运行下面的命令。Windows 也可用 `py -3`，Linux 或 macOS 可用 `python3` 替代 `python`。
+
+```sh
+python -m arena.verify_chain
+```
+
+脚本离线读取 58,240 局已结算的成绩，逐人复算积分、胜场和名次。请对照[原榜](results/chain.md#第一期下半场)，第一名应为 **GPT-6.3 Astra，13,854 胜，原始场均 2.2731**。这一步无需 Docker、编译器或 API 密钥。重跑选手程序时，实际得分可能变化。
 
 豆包 Seed Evolving 使用滚动更新的模型名。各期交卷的开题日期和可核实的版本信息见[豆包选手记录](selftest/SEED_EVOLVING.md)。
 
@@ -12,7 +27,7 @@
 
 ## 收录游戏
 
-每款游戏的**一句话发给 Agent 提示词**、**计时/改时长命令**、**几万局全组合批量赛命令**与完整选手 ID，均已整理在各自目录的 `README.md` 中：
+各游戏的使用指南列出选手 ID、计时设置和批量赛命令。表里的测评包用于独立备赛。机器人小队使用 Python，其余五款使用 C++17。
 
 | 目录 | 中文名 | 简介与内置内容 | 专属文档与测评包 |
 | --- | --- | --- | --- |
@@ -67,9 +82,9 @@ py -3 -m arena.team_hub --game escort --prepare output/escort-team --hard-minute
 
 > 测评包保留节目原件与 SHA-256 校验，不包含赛务账号、在线练习服务、个人作答、队内邮箱或旧比赛回放。若只想快速本地试跑，也可在控制台下载「本地练习版」。
 
-## 批量跑几万局 & 覆盖所有组合（`arena.tournament`）
+## 自己安排批量赛（`arena.tournament`）
 
-除了网页控制台的单阵容连打，本仓库还提供跨六款游戏的**多组合并行循环赛工具 `arena.tournament`**，一次编译全部程序后多核并行开跑，自动铺满所有选手/战队组合、多图与换边，默认不写几万份大回放（不爆磁盘），支持断点续跑并自动生成 `leaderboard.md` 总榜：
+下面的命令会新建本地比赛。建议先在命令末尾加 `--dry-run` 检查场数。即使参赛者与总局数相同，排赛和汇总方式也可能与节目不同。正式成绩和各项计分方法见[比赛结果与比分](results/README.md)。
 
 ```powershell
 # 击退擂台：10 位正式选手跨 4/5/6/7/8 人全部组合并行跑 10,000 局
@@ -84,10 +99,10 @@ py -3 -m arena.tournament --game chain --map all --games 20000 --workers 4
 # 链球大战番外：下半场 12 位选手的全部 495 种组合各打 1 局
 py -3 -m arena.tournament --game chain --entrants extra2 --rounds 1 --workers 4
 
-# 机器人小队：复现首期 10 席跨 2/4/6/8/10 人档位 5,000 局
+# 机器人小队：用首期 10 席在五个人数档位新排 5,000 局
 py -3 -m arena.tournament --game dungeon --entrants all+practice --players 2,4,6,8,10 --games 5000 --workers 4
 
-# 机甲大战：二轮 8 队全循环（28 组对阵 × 换边 × 12 图 = 672 局）
+# 机甲大战：二轮 8 队新排 672 局，全局轮换地图，不保证每组对阵逐图换边
 py -3 -m arena.tournament --game mech --bracket team2 --games 672 --workers 4
 
 # 推车护送：自己的四排加入 EP1 三队，全组合 × 6 图 × 6 出生位（144 局/轮）
@@ -130,6 +145,10 @@ python3 server.py
 - **运行与安全**：程序在本机直接编译运行，没有 Docker 的网络、内存或 CPU 隔离，只运行你信任的源码；本地服务仅监听 `127.0.0.1`。逐局回放、`summary.json`、批量赛总榜与编译缓存均保存在 `output/`，可随时删除，不纳入 Git。
 
 ## 目录结构
+
+- [REPRODUCE.md](REPRODUCE.md) 从下载、验证正式榜到自己打比赛的完整步骤
+- [results/](results/README.md) 正式成绩、数据口径和链球下半场的逐局比分
+- [selftest/](selftest/README.md) Docker 自测、陪练和公开 ZIP 导出
 
 - `games/ai-knockback/`：击退擂台（规则、基准、陪练、正式选手、裁判、测评包与回放）
 - `games/ai-smash/`：全明星大乱斗（规则、基准、陪练、正式选手、裁判、测评包与回放）

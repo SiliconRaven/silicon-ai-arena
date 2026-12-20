@@ -2,7 +2,9 @@
 
 2 对 2 机甲战术对抗，原始规则 `me-0.11`，共 12 张地图。每队两台机甲共用 140 金预算，单台还需满足底盘载重与发电机供电限制。内置 16 位选手在两轮团体赛与一次双机单人赛中的全部 64 个席位、4 种陪练，以及含 17 套涂装的原版 3D 回放台。
 
-[返回主页](../../README.md) · [测评工作区 workspace.zip](workspace.zip) · [配装与对战规则](workspace/RULES.md) · [全部 64 席选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [模型与组件许可](replay/assets/CREDITS.txt)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/mech.md)
+
+[测评工作区 workspace.zip](workspace.zip) · [配装与对战规则](workspace/RULES.md) · [全部 64 席选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [模型与组件许可](replay/assets/CREDITS.txt)
 
 ---
 
@@ -33,7 +35,7 @@ py -3 -m arena.team_hub --game mech --prepare output/mech-team --round 1 --hard-
 # 看 2 局 3D 回放（对阵 Astra + DeepSeek 二轮队）
 py -3 -m arena.mech_match --bots "A1=output/mech-team/seat-0/submission" "A2=output/mech-team/seat-1/submission" astra-team2 deepseek-team2 --games 2 --seed 42
 
-# 挑战全部 8 支二轮强队（8 对手 × 换边 2 × 12 图 = 192 局）
+# 挑战全部 8 支二轮强队，共 192 局，地图按全局场次轮换
 py -3 -m arena.tournament --game mech --bracket team2 --team "我的双人队=output/mech-team/seat-0/submission,output/mech-team/seat-1/submission" --focus --games 192 --workers 4
 ```
 
@@ -76,17 +78,19 @@ python -c "import json, time, pathlib; p = pathlib.Path.home()/'.mech-lab'/'cloc
 
 ## 3. 批量跑几万局 & 覆盖所有组合
 
-机甲大战支持三大内置赛区（`--bracket`）：`team2`（二轮 8 支团体队）、`team1`（一轮 8 支团体队）、`solo`（16 支双机单人队），自动执行**全部队伍两两对阵 × 青/橙换边 × 12 张地图轮换**，开赛前自动校验每队 140 金预算（**在仓库根目录执行**，Linux / WSL 将 `py -3` 换成 `python3`）：
+机甲大战支持三个内置赛区（`--bracket`），包括 `team2`（二轮 8 支团体队）、`team1`（一轮 8 支团体队）和 `solo`（16 支双机单人队）。本地工具先打乱双向对阵顺序，再按全局场次轮换地图，无法保证每组对阵在每张图上都打过两边。正式赛还区分平行和交叉对位，详见[原赛程和计分](../../results/mech.md#赛程与计分)。
 
-### 二轮 8 队全循环（覆盖所有对阵 + 换边 + 12 图）
+开赛前会校验每队的 140 金预算。在仓库根目录执行以下命令，Linux / WSL 将 `py -3` 换成 `python3`。
 
-8 队两两对阵共 `C(8, 2) = 28` 组 × 青橙换边 2 次 = `56` 场定向对阵；`× 12` 张图 = **`672` 局**为一整套全覆盖循环（想要几千上万局直接把 `--games` 调大，例如 `6720` 或 `10000`）：
+### 二轮 8 队循环赛
+
+8 队共 28 组对阵，双方各打一遍青方和橙方，每轮共 56 局。下面的命令安排 12 轮，共 672 局。需要在指定地图上让所有队伍换边，可改用 `--map corners --rounds 1` 替换 `--games 672`。
 
 ```powershell
 py -3 -m arena.tournament --game mech --bracket team2 --games 672 --workers 4
 ```
 
-### 16 队双机单人赛全循环（覆盖 120 组对阵 × 换边 × 12 图 = 2,880 局，或 10,000 局）
+### 16 队双机单人赛（120 组双向对阵，安排 12 轮，共 2,880 局）
 
 ```powershell
 py -3 -m arena.tournament --game mech --bracket solo --games 2880 --workers 4
@@ -98,7 +102,7 @@ py -3 -m arena.tournament --game mech --bracket solo --games 2880 --workers 4
 # 玩法 A（单台机甲）：与指定队友组队（默认 --ally baseline，也可换成 deepseek-team2 等），只跑包含自己的对阵
 py -3 -m arena.tournament --game mech --bracket team2 --bot "解压目录/workspace/round-1/starter/submission" --ally baseline --focus --games 384 --workers 4
 
-# 玩法 B（双机单人赛）：自己的两台机甲组成一队，挑战全部 16 支单人赛强队（16 对手 × 2 换边 × 12 图 = 384 局）
+# 玩法 B（双机单人赛）：自己的两台机甲组成一队，挑战 16 支单人赛强队，共 384 局
 py -3 -m arena.tournament --game mech --bracket solo --team "我的双机=解压目录/workspace/round-2/starter/submission-solo/mech-1,解压目录/workspace/round-2/starter/submission-solo/mech-2" --focus --games 384 --workers 4
 ```
 

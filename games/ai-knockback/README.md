@@ -2,7 +2,9 @@
 
 4–8 人在逐渐缩小的方形擂台上冲刺、挥锤、投弹，把对手撞下擂台。内置 10 位 EP1 R2 正式赛选手与 3 种本地陪练，HTML 回放内嵌素材，可离线播放。
 
-[返回主页](../../README.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [美术与许可](assets/CREDITS.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/knockback.md)
+
+[测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [本地练习版说明](PLAYER_PACKAGE.md) · [美术与许可](assets/CREDITS.md)
 
 ---
 
