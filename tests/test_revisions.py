@@ -1,5 +1,5 @@
-import json
 import unittest
+from unittest.mock import patch
 
 from analysis import practice as unified
 from analysis import revisions
@@ -7,9 +7,12 @@ from analysis import revisions
 
 class RevisionTests(unittest.TestCase):
     def setUp(self):
-        self.data = json.loads((revisions.HERE / "data" / "revisions.json").read_text(encoding="utf-8"))
+        self.data = revisions.load()
 
     def test_snapshot(self):
+        self.assertEqual((len(self.data["revisions"]), len(self.data["games"])), (98, 48))
+        self.assertEqual((self.data["player_count"], self.data["practice_count"],
+                          self.data["replay_count"]), (16, 147, 1417))
         counts = revisions.summarize(self.data)
         for key, expected in (
             ("revision", [60, 3, 35]),
@@ -25,8 +28,8 @@ class RevisionTests(unittest.TestCase):
 
     def test_place_can_differ_from_rank_points(self):
         counts = revisions.summarize({
-            "games": [[1667, 1, 0, 1]],
-            "revisions": [[1, 0, 0, 1667, 1]],
+            "games": [dict(score_units=1667, kills=1, place_direction=0, frequency=1)],
+            "revisions": [dict(up=1, flat=0, down=0, score_units=1667, kills=1)],
         })
         self.assertEqual(counts["rank", 1, -1], 1)
         self.assertEqual(counts["place", 1, 0], 1)
@@ -36,3 +39,10 @@ class RevisionTests(unittest.TestCase):
         self.data["games"].pop()
         with self.assertRaises(ValueError):
             revisions.summarize(self.data)
+
+    def test_historical_sample_must_be_exact(self):
+        archive = revisions.archive("chain")
+        archive[1]["chain_first"].pop()
+        with patch.object(revisions, "archive", return_value=archive):
+            with self.assertRaises(ValueError):
+                revisions.load()

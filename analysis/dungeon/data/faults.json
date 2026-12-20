@@ -1,0 +1,713 @@
+{
+  "schema_version": 1,
+  "game": "dungeon",
+  "dataset": "faults",
+  "records": [
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "astra",
+      "task_id": "gpt-test-v3",
+      "run_id": "gpt-test-v3",
+      "match_count": 2988,
+      "unit_steps": 5998575,
+      "over_budget_step_count": 1,
+      "over_budget_match_count": 1,
+      "engineering_over_budget_step_count": 1,
+      "engineering_over_budget_match_count": 1,
+      "process_faults": 0
+    },
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "match_count": 2988,
+      "unit_steps": 6172363,
+      "over_budget_step_count": 0,
+      "over_budget_match_count": 0,
+      "engineering_over_budget_step_count": 0,
+      "engineering_over_budget_match_count": 0,
+      "process_faults": 0
+    },
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "argon",
+      "task_id": "gemini-argon-test-v3-2",
+      "run_id": "gemini-argon-test-v3-2",
+      "match_count": 2988,
+      "unit_steps": 6050377,
+      "over_budget_step_count": 14,
+      "over_budget_match_count": 9,
+      "engineering_over_budget_step_count": 14,
+      "engineering_over_budget_match_count": 9,
+      "process_faults": 0
+    },
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "opus",
+      "task_id": "claude-test-v3",
+      "run_id": "claude-test-v3",
+      "match_count": 2988,
+      "unit_steps": 5101825,
+      "over_budget_step_count": 0,
+      "over_budget_match_count": 0,
+      "engineering_over_budget_step_count": 0,
+      "engineering_over_budget_match_count": 0,
+      "process_faults": 0
+    },
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "kimi",
+      "task_id": "kimi-k3-1-test-v3",
+      "run_id": "kimi-k3-1-test-v3",
+      "match_count": 2988,
+      "unit_steps": 3447210,
+      "over_budget_step_count": 324,
+      "over_budget_match_count": 83,
+      "engineering_over_budget_step_count": 323,
+      "engineering_over_budget_match_count": 83,
+      "process_faults": 1
+    },
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "deepseek",
+      "task_id": "deepseek-test-v3",
+      "run_id": "deepseek-test-v3",
+      "match_count": 2988,
+      "unit_steps": 2818062,
+      "over_budget_step_count": 0,
+      "over_budget_match_count": 0,
+      "engineering_over_budget_step_count": 0,
+      "engineering_over_budget_match_count": 0,
+      "process_faults": 1
+    },
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "qwen",
+      "task_id": "qwen-max-test-v3",
+      "run_id": "qwen-max-test-v3",
+      "match_count": 2988,
+      "unit_steps": 3283876,
+      "over_budget_step_count": 0,
+      "over_budget_match_count": 0,
+      "engineering_over_budget_step_count": 0,
+      "engineering_over_budget_match_count": 0,
+      "process_faults": 0
+    },
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "glm",
+      "task_id": "glm-qoder-v3-test",
+      "run_id": "glm-qoder-v3-test",
+      "match_count": 2988,
+      "unit_steps": 3942991,
+      "over_budget_step_count": 0,
+      "over_budget_match_count": 0,
+      "engineering_over_budget_step_count": 0,
+      "engineering_over_budget_match_count": 0,
+      "process_faults": 0
+    },
+    {
+      "record_type": "player_timing",
+      "stage": "正式赛",
+      "player_id": "minimax",
+      "task_id": "minimax-m31-qoder-v3",
+      "run_id": "minimax-m31-qoder-v3",
+      "match_count": 2988,
+      "unit_steps": 3940376,
+      "over_budget_step_count": 0,
+      "over_budget_match_count": 0,
+      "engineering_over_budget_step_count": 0,
+      "engineering_over_budget_match_count": 0,
+      "process_faults": 0
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-032-01-3",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "minimax",
+          "original_rank": 4,
+          "rerun_rank": 4,
+          "original_faults": 2
+        },
+        {
+          "player_id": "baseline",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 1
+        },
+        {
+          "player_id": "opus",
+          "original_rank": 3,
+          "rerun_rank": 2,
+          "original_faults": 1
+        },
+        {
+          "player_id": "deepseek",
+          "original_rank": 2,
+          "rerun_rank": 3,
+          "original_faults": 1
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-032-02-0",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "argon",
+          "original_rank": 1,
+          "rerun_rank": 2,
+          "original_faults": 1
+        },
+        {
+          "player_id": "astra",
+          "original_rank": 4,
+          "rerun_rank": 1,
+          "original_faults": 2
+        },
+        {
+          "player_id": "qwen",
+          "original_rank": 2,
+          "rerun_rank": 3,
+          "original_faults": 1
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 3,
+          "rerun_rank": 4,
+          "original_faults": 1
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-032-02-1",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "astra",
+          "original_rank": 3,
+          "rerun_rank": 1,
+          "original_faults": 2
+        },
+        {
+          "player_id": "qwen",
+          "original_rank": 4,
+          "rerun_rank": 3,
+          "original_faults": 2
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 2,
+          "rerun_rank": 4,
+          "original_faults": 1
+        },
+        {
+          "player_id": "argon",
+          "original_rank": 1,
+          "rerun_rank": 2,
+          "original_faults": 1
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-032-02-2",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "qwen",
+          "original_rank": 3,
+          "rerun_rank": 3,
+          "original_faults": 1
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 2,
+          "rerun_rank": 4,
+          "original_faults": 2
+        },
+        {
+          "player_id": "argon",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 1
+        },
+        {
+          "player_id": "astra",
+          "original_rank": 4,
+          "rerun_rank": 2,
+          "original_faults": 2
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-033-01-1",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "argon",
+          "original_rank": 1,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "astra",
+          "original_rank": 4,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "opus",
+          "original_rank": 2,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 3,
+          "rerun_rank": 3,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-033-01-3",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "opus",
+          "original_rank": 3,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 4,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "argon",
+          "original_rank": 2,
+          "rerun_rank": 3,
+          "original_faults": 0
+        },
+        {
+          "player_id": "astra",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-034-02-2",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "minimax",
+          "original_rank": 4,
+          "rerun_rank": 3,
+          "original_faults": 0
+        },
+        {
+          "player_id": "glm",
+          "original_rank": 2,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "argon",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "qwen",
+          "original_rank": 3,
+          "rerun_rank": 4,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-035-00-1",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "opus",
+          "original_rank": 2,
+          "rerun_rank": 3,
+          "original_faults": 0
+        },
+        {
+          "player_id": "argon",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "qwen",
+          "original_rank": 3,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "baseline",
+          "original_rank": 4,
+          "rerun_rank": 4,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-036-02-2",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "kimi",
+          "original_rank": 2,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "baseline",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "deepseek",
+          "original_rank": 3,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "minimax",
+          "original_rank": 4,
+          "rerun_rank": 3,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-037-02-3",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "deepseek",
+          "original_rank": 4,
+          "rerun_rank": 3,
+          "original_faults": 0
+        },
+        {
+          "player_id": "glm",
+          "original_rank": 1,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "baseline",
+          "original_rank": 2,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "argon",
+          "original_rank": 3,
+          "rerun_rank": 1,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-040-00-1",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "deepseek",
+          "original_rank": 4,
+          "rerun_rank": 3,
+          "original_faults": 0
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "opus",
+          "original_rank": 2,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "minimax",
+          "original_rank": 3,
+          "rerun_rank": 4,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-040-02-1",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "glm",
+          "original_rank": 4,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 3,
+          "rerun_rank": 3,
+          "original_faults": 0
+        },
+        {
+          "player_id": "astra",
+          "original_rank": 2,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "sol",
+          "original_rank": 1,
+          "rerun_rank": 2,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-041-02-2",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "opus",
+          "original_rank": 2,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 3,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "sol",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "deepseek",
+          "original_rank": 4,
+          "rerun_rank": 3,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "4p-049-01-3",
+      "players": 4,
+      "seats": [
+        {
+          "player_id": "minimax",
+          "original_rank": 4,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "glm",
+          "original_rank": 1,
+          "rerun_rank": 3,
+          "original_faults": 0
+        },
+        {
+          "player_id": "argon",
+          "original_rank": 3,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "baseline",
+          "original_rank": 2,
+          "rerun_rank": 2,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "6p-000-01-3",
+      "players": 6,
+      "seats": [
+        {
+          "player_id": "argon",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "glm",
+          "original_rank": 3,
+          "rerun_rank": 5,
+          "original_faults": 0
+        },
+        {
+          "player_id": "deepseek",
+          "original_rank": 6,
+          "rerun_rank": 6,
+          "original_faults": 0
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 5,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "opus",
+          "original_rank": 4,
+          "rerun_rank": 2,
+          "original_faults": 0
+        },
+        {
+          "player_id": "astra",
+          "original_rank": 2,
+          "rerun_rank": 3,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "6p-001-01-4",
+      "players": 6,
+      "seats": [
+        {
+          "player_id": "opus",
+          "original_rank": 6,
+          "rerun_rank": 6,
+          "original_faults": 0
+        },
+        {
+          "player_id": "argon",
+          "original_rank": 3,
+          "rerun_rank": 3,
+          "original_faults": 0
+        },
+        {
+          "player_id": "baseline",
+          "original_rank": 1,
+          "rerun_rank": 1,
+          "original_faults": 0
+        },
+        {
+          "player_id": "deepseek",
+          "original_rank": 2,
+          "rerun_rank": 4,
+          "original_faults": 0
+        },
+        {
+          "player_id": "sol",
+          "original_rank": 5,
+          "rerun_rank": 5,
+          "original_faults": 0
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 4,
+          "rerun_rank": 2,
+          "original_faults": 0
+        }
+      ]
+    },
+    {
+      "record_type": "rerun_difference",
+      "stage": "正式赛",
+      "match_id": "6p-002-01-3",
+      "players": 6,
+      "seats": [
+        {
+          "player_id": "opus",
+          "original_rank": 4,
+          "rerun_rank": 4,
+          "original_faults": 1
+        },
+        {
+          "player_id": "baseline",
+          "original_rank": 3,
+          "rerun_rank": 1,
+          "original_faults": 1
+        },
+        {
+          "player_id": "astra",
+          "original_rank": 1,
+          "rerun_rank": 3,
+          "original_faults": 2
+        },
+        {
+          "player_id": "qwen",
+          "original_rank": 2,
+          "rerun_rank": 2,
+          "original_faults": 1
+        },
+        {
+          "player_id": "deepseek",
+          "original_rank": 5,
+          "rerun_rank": 5,
+          "original_faults": 0
+        },
+        {
+          "player_id": "kimi",
+          "original_rank": 6,
+          "rerun_rank": 6,
+          "original_faults": 0
+        }
+      ]
+    }
+  ]
+}

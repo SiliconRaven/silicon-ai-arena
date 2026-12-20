@@ -1,0 +1,5300 @@
+{
+  "schema_version": 1,
+  "game": "dungeon",
+  "dataset": "practice",
+  "records": [
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "astra",
+      "task_id": "gpt-test-v3",
+      "run_id": "gpt-test-v3",
+      "final_version": 21,
+      "end_reason": "explicit_finish",
+      "score": 98.26,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 5.95,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 4,
+          "local_appearances": 2,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 8.22,
+          "lines_added": 31,
+          "lines_removed": 15,
+          "service_appearances": 6,
+          "local_appearances": 4,
+          "first_places": 6,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 9.26,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 9.26,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 9.26,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 13.71,
+          "lines_added": 36,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 3,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 14.67,
+          "lines_added": 23,
+          "lines_removed": 3,
+          "service_appearances": 3,
+          "local_appearances": 1,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 19.11,
+          "lines_added": 15,
+          "lines_removed": 29,
+          "service_appearances": 13,
+          "local_appearances": 1,
+          "first_places": 8,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 8,
+              "appearances": 3
+            },
+            {
+              "players": 10,
+              "appearances": 6
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 24.56,
+          "lines_added": 9,
+          "lines_removed": 3,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 24.56,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 6,
+          "local_appearances": 1,
+          "first_places": 5,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 29.45,
+          "lines_added": 16,
+          "lines_removed": 10,
+          "service_appearances": 0,
+          "local_appearances": 2,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 32.65,
+          "lines_added": 28,
+          "lines_removed": 8,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 33.44,
+          "lines_added": 2,
+          "lines_removed": 2,
+          "service_appearances": 10,
+          "local_appearances": 1,
+          "first_places": 6,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 8,
+              "appearances": 3
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            },
+            {
+              "players": 10,
+              "appearances": 4
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 36.14,
+          "lines_added": 25,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 36.14,
+          "lines_added": 15,
+          "lines_removed": 32,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 40.13,
+          "lines_added": 8,
+          "lines_removed": 13,
+          "service_appearances": 8,
+          "local_appearances": 0,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 4
+            },
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 40.13,
+          "lines_added": 21,
+          "lines_removed": 53,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 4
+            }
+          ],
+          "opponent_role": "opponent_only"
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 48.39,
+          "lines_added": 64,
+          "lines_removed": 26,
+          "service_appearances": 12,
+          "local_appearances": 0,
+          "first_places": 9,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 7
+            },
+            {
+              "players": 10,
+              "appearances": 5
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 19,
+          "first_seen_minutes": 50.72,
+          "lines_added": 7,
+          "lines_removed": 2,
+          "service_appearances": 5,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 20,
+          "first_seen_minutes": 55.0,
+          "lines_added": 9,
+          "lines_removed": 2,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 21,
+          "first_seen_minutes": 57.64,
+          "lines_added": 2,
+          "lines_removed": 7,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 6.26,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 24
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 27
+            }
+          ]
+        },
+        {
+          "start_minutes": 7.7,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 59
+            },
+            {
+              "seed": 2,
+              "rank": 5,
+              "score": 30
+            }
+          ]
+        },
+        {
+          "start_minutes": 9.53,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 92
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 78
+            }
+          ]
+        },
+        {
+          "start_minutes": 12.27,
+          "players": 2,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 25
+            },
+            {
+              "seed": 4,
+              "rank": 1,
+              "score": 28
+            },
+            {
+              "seed": 5,
+              "rank": 1,
+              "score": 19
+            },
+            {
+              "seed": 6,
+              "rank": 2,
+              "score": 7
+            }
+          ]
+        },
+        {
+          "start_minutes": 15.76,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 74
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 80
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 101
+            }
+          ]
+        },
+        {
+          "start_minutes": 19.11,
+          "players": 2,
+          "results": [
+            {
+              "seed": 6,
+              "rank": 1,
+              "score": 11
+            },
+            {
+              "seed": 7,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 8,
+              "rank": 1,
+              "score": 28
+            },
+            {
+              "seed": 9,
+              "rank": 1,
+              "score": 28
+            }
+          ]
+        },
+        {
+          "start_minutes": 21.44,
+          "players": 8,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 104
+            },
+            {
+              "seed": 4,
+              "rank": 2,
+              "score": 110
+            },
+            {
+              "seed": 5,
+              "rank": 1,
+              "score": 91
+            }
+          ]
+        },
+        {
+          "start_minutes": 24.56,
+          "players": 10,
+          "results": [
+            {
+              "seed": 6,
+              "rank": 4,
+              "score": 69
+            },
+            {
+              "seed": 7,
+              "rank": 2,
+              "score": 103
+            }
+          ]
+        },
+        {
+          "start_minutes": 28.29,
+          "players": 2,
+          "results": [
+            {
+              "seed": 11,
+              "rank": 1,
+              "score": 25
+            },
+            {
+              "seed": 12,
+              "rank": 2,
+              "score": 12
+            },
+            {
+              "seed": 13,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 14,
+              "rank": 1,
+              "score": 27
+            }
+          ]
+        },
+        {
+          "start_minutes": 33.44,
+          "players": 2,
+          "results": [
+            {
+              "seed": 12,
+              "rank": 1,
+              "score": 16
+            },
+            {
+              "seed": 15,
+              "rank": 1,
+              "score": 22
+            },
+            {
+              "seed": 16,
+              "rank": 1,
+              "score": 27
+            }
+          ]
+        },
+        {
+          "start_minutes": 36.12,
+          "players": 8,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 104
+            },
+            {
+              "seed": 4,
+              "rank": 2,
+              "score": 81
+            },
+            {
+              "seed": 5,
+              "rank": 1,
+              "score": 109
+            }
+          ]
+        },
+        {
+          "start_minutes": 40.13,
+          "players": 10,
+          "results": [
+            {
+              "seed": 21,
+              "rank": 1,
+              "score": 133
+            },
+            {
+              "seed": 22,
+              "rank": 4,
+              "score": 76
+            },
+            {
+              "seed": 23,
+              "rank": 1,
+              "score": 120
+            },
+            {
+              "seed": 24,
+              "rank": 3,
+              "score": 97
+            }
+          ]
+        },
+        {
+          "start_minutes": 48.39,
+          "players": 4,
+          "results": [
+            {
+              "seed": 31,
+              "rank": 2,
+              "score": 41
+            },
+            {
+              "seed": 32,
+              "rank": 1,
+              "score": 44
+            },
+            {
+              "seed": 33,
+              "rank": 1,
+              "score": 39
+            },
+            {
+              "seed": 34,
+              "rank": 1,
+              "score": 52
+            }
+          ]
+        },
+        {
+          "start_minutes": 50.71,
+          "players": 4,
+          "results": [
+            {
+              "seed": 41,
+              "rank": 3,
+              "score": 24
+            },
+            {
+              "seed": 42,
+              "rank": 2,
+              "score": 48
+            },
+            {
+              "seed": 43,
+              "rank": 2,
+              "score": 55
+            }
+          ]
+        },
+        {
+          "start_minutes": 51.7,
+          "players": 10,
+          "results": [
+            {
+              "seed": 91,
+              "rank": 5,
+              "score": 64
+            },
+            {
+              "seed": 92,
+              "rank": 1,
+              "score": 127
+            }
+          ]
+        },
+        {
+          "start_minutes": 55.0,
+          "players": 10,
+          "results": [
+            {
+              "seed": 93,
+              "rank": 4,
+              "score": 60
+            },
+            {
+              "seed": 94,
+              "rank": 2,
+              "score": 107
+            }
+          ]
+        },
+        {
+          "start_minutes": 57.65,
+          "players": 10,
+          "results": [
+            {
+              "seed": 95,
+              "rank": 2,
+              "score": 86
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "final_version": 15,
+      "end_reason": "explicit_finish",
+      "score": 92.22,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 2.69,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 4,
+          "local_appearances": 4,
+          "first_places": 6,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            },
+            {
+              "players": 8,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 5.2,
+          "lines_added": 41,
+          "lines_removed": 14,
+          "service_appearances": 8,
+          "local_appearances": 3,
+          "first_places": 6,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 10.87,
+          "lines_added": 53,
+          "lines_removed": 9,
+          "service_appearances": 22,
+          "local_appearances": 0,
+          "first_places": 5,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 4
+            },
+            {
+              "players": 10,
+              "appearances": 12
+            },
+            {
+              "players": 3,
+              "appearances": 6
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 15.81,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 20.62,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 24.07,
+          "lines_added": 99,
+          "lines_removed": 16,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 24.07,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 6
+            }
+          ],
+          "opponent_role": "opponent_only"
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 27.98,
+          "lines_added": 33,
+          "lines_removed": 9,
+          "service_appearances": 12,
+          "local_appearances": 0,
+          "first_places": 3,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 6
+            },
+            {
+              "players": 6,
+              "appearances": 6
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 31.48,
+          "lines_added": 19,
+          "lines_removed": 56,
+          "service_appearances": 12,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 12
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 31.48,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 18,
+          "local_appearances": 0,
+          "first_places": 5,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 12
+            },
+            {
+              "players": 6,
+              "appearances": 6
+            }
+          ],
+          "opponent_role": "opponent_only"
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 31.48,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 12,
+          "local_appearances": 0,
+          "first_places": 3,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 12
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 37.77,
+          "lines_added": 5,
+          "lines_removed": 3,
+          "service_appearances": 29,
+          "local_appearances": 0,
+          "first_places": 14,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 12
+            },
+            {
+              "players": 10,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 8
+            },
+            {
+              "players": 6,
+              "appearances": 6
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 37.77,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 12,
+          "local_appearances": 0,
+          "first_places": 4,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 12
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 46.14,
+          "lines_added": 54,
+          "lines_removed": 5,
+          "service_appearances": 7,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 49.19,
+          "lines_added": 4,
+          "lines_removed": 2,
+          "service_appearances": 13,
+          "local_appearances": 0,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            },
+            {
+              "players": 6,
+              "appearances": 6
+            },
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ],
+          "opponent_role": "both"
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 2.93,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 4,
+              "rank": 1,
+              "score": 27
+            }
+          ]
+        },
+        {
+          "start_minutes": 5.48,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 19
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 25
+            },
+            {
+              "seed": 4,
+              "rank": 1,
+              "score": 19
+            }
+          ]
+        },
+        {
+          "start_minutes": 6.46,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 19
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 53
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 42
+            },
+            {
+              "seed": 4,
+              "rank": 2,
+              "score": 20
+            }
+          ]
+        },
+        {
+          "start_minutes": 10.87,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 40
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 50
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 50
+            },
+            {
+              "seed": 4,
+              "rank": 2,
+              "score": 26
+            }
+          ]
+        },
+        {
+          "start_minutes": 12.59,
+          "players": 10,
+          "results": [
+            {
+              "seed": 11,
+              "rank": 2,
+              "score": 91
+            },
+            {
+              "seed": 12,
+              "rank": 3,
+              "score": 89
+            },
+            {
+              "seed": 13,
+              "rank": 2,
+              "score": 94
+            }
+          ]
+        },
+        {
+          "start_minutes": 15.81,
+          "players": 10,
+          "results": [
+            {
+              "seed": 11,
+              "rank": 1,
+              "score": 113
+            },
+            {
+              "seed": 12,
+              "rank": 3,
+              "score": 79
+            },
+            {
+              "seed": 13,
+              "rank": 1,
+              "score": 118
+            }
+          ]
+        },
+        {
+          "start_minutes": 20.62,
+          "players": 10,
+          "results": [
+            {
+              "seed": 11,
+              "rank": 1,
+              "score": 110
+            },
+            {
+              "seed": 12,
+              "rank": 2,
+              "score": 88
+            },
+            {
+              "seed": 13,
+              "rank": 1,
+              "score": 119
+            }
+          ]
+        },
+        {
+          "start_minutes": 24.07,
+          "players": 3,
+          "results": [
+            {
+              "seed": 91,
+              "rank": 2,
+              "score": 36
+            },
+            {
+              "seed": 92,
+              "rank": 3,
+              "score": 0
+            },
+            {
+              "seed": 93,
+              "rank": 1,
+              "score": 44
+            },
+            {
+              "seed": 94,
+              "rank": 3,
+              "score": 12
+            },
+            {
+              "seed": 95,
+              "rank": 3,
+              "score": 6
+            },
+            {
+              "seed": 96,
+              "rank": 2,
+              "score": 13
+            }
+          ]
+        },
+        {
+          "start_minutes": 27.98,
+          "players": 3,
+          "results": [
+            {
+              "seed": 91,
+              "rank": 1,
+              "score": 32
+            },
+            {
+              "seed": 92,
+              "rank": 2,
+              "score": 20
+            },
+            {
+              "seed": 93,
+              "rank": 3,
+              "score": 13
+            },
+            {
+              "seed": 94,
+              "rank": 3,
+              "score": 0
+            },
+            {
+              "seed": 95,
+              "rank": 2,
+              "score": 22
+            },
+            {
+              "seed": 96,
+              "rank": 2,
+              "score": 17
+            }
+          ]
+        },
+        {
+          "start_minutes": 31.48,
+          "players": 4,
+          "results": [
+            {
+              "seed": 141,
+              "rank": 2,
+              "score": 35
+            },
+            {
+              "seed": 142,
+              "rank": 1,
+              "score": 46
+            },
+            {
+              "seed": 143,
+              "rank": 4,
+              "score": 20
+            },
+            {
+              "seed": 144,
+              "rank": 2,
+              "score": 42
+            },
+            {
+              "seed": 145,
+              "rank": 2,
+              "score": 38
+            },
+            {
+              "seed": 146,
+              "rank": 3,
+              "score": 40
+            }
+          ]
+        },
+        {
+          "start_minutes": 34.79,
+          "players": 4,
+          "results": [
+            {
+              "seed": 141,
+              "rank": 2,
+              "score": 36
+            },
+            {
+              "seed": 142,
+              "rank": 1,
+              "score": 41
+            },
+            {
+              "seed": 143,
+              "rank": 4,
+              "score": 4
+            },
+            {
+              "seed": 144,
+              "rank": 4,
+              "score": 5
+            },
+            {
+              "seed": 145,
+              "rank": 3,
+              "score": 10
+            },
+            {
+              "seed": 146,
+              "rank": 4,
+              "score": 12
+            }
+          ]
+        },
+        {
+          "start_minutes": 37.77,
+          "players": 3,
+          "results": [
+            {
+              "seed": 201,
+              "rank": 3,
+              "score": 6
+            },
+            {
+              "seed": 202,
+              "rank": 1,
+              "score": 47
+            },
+            {
+              "seed": 203,
+              "rank": 1,
+              "score": 33
+            },
+            {
+              "seed": 204,
+              "rank": 1,
+              "score": 54
+            },
+            {
+              "seed": 205,
+              "rank": 1,
+              "score": 37
+            },
+            {
+              "seed": 206,
+              "rank": 3,
+              "score": 9
+            }
+          ]
+        },
+        {
+          "start_minutes": 37.8,
+          "players": 3,
+          "results": [
+            {
+              "seed": 201,
+              "rank": 2,
+              "score": 28
+            },
+            {
+              "seed": 202,
+              "rank": 1,
+              "score": 56
+            },
+            {
+              "seed": 203,
+              "rank": 1,
+              "score": 33
+            },
+            {
+              "seed": 204,
+              "rank": 3,
+              "score": 15
+            },
+            {
+              "seed": 205,
+              "rank": 1,
+              "score": 37
+            },
+            {
+              "seed": 206,
+              "rank": 3,
+              "score": 13
+            }
+          ]
+        },
+        {
+          "start_minutes": 41.3,
+          "players": 2,
+          "results": [
+            {
+              "seed": 231,
+              "rank": 1,
+              "score": 14
+            },
+            {
+              "seed": 232,
+              "rank": 1,
+              "score": 23
+            },
+            {
+              "seed": 233,
+              "rank": 1,
+              "score": 25
+            },
+            {
+              "seed": 234,
+              "rank": 1,
+              "score": 26
+            },
+            {
+              "seed": 235,
+              "rank": 2,
+              "score": 0
+            },
+            {
+              "seed": 236,
+              "rank": 1,
+              "score": 25
+            },
+            {
+              "seed": 237,
+              "rank": 1,
+              "score": 20
+            },
+            {
+              "seed": 238,
+              "rank": 2,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "start_minutes": 41.27,
+          "players": 10,
+          "results": [
+            {
+              "seed": 221,
+              "rank": 7,
+              "score": 42
+            },
+            {
+              "seed": 222,
+              "rank": 1,
+              "score": 110
+            },
+            {
+              "seed": 223,
+              "rank": 2,
+              "score": 103
+            }
+          ]
+        },
+        {
+          "start_minutes": 46.16,
+          "players": 2,
+          "results": [
+            {
+              "seed": 235,
+              "rank": 2,
+              "score": 0
+            },
+            {
+              "seed": 238,
+              "rank": 2,
+              "score": 0
+            },
+            {
+              "seed": 239,
+              "rank": 1,
+              "score": 28
+            },
+            {
+              "seed": 240,
+              "rank": 2,
+              "score": 4
+            }
+          ]
+        },
+        {
+          "start_minutes": 46.14,
+          "players": 10,
+          "results": [
+            {
+              "seed": 221,
+              "rank": 7,
+              "score": 42
+            },
+            {
+              "seed": 222,
+              "rank": 1,
+              "score": 110
+            },
+            {
+              "seed": 223,
+              "rank": 2,
+              "score": 103
+            }
+          ]
+        },
+        {
+          "start_minutes": 49.19,
+          "players": 10,
+          "results": [
+            {
+              "seed": 221,
+              "rank": 7,
+              "score": 42
+            },
+            {
+              "seed": 223,
+              "rank": 2,
+              "score": 103
+            }
+          ]
+        },
+        {
+          "start_minutes": 50.52,
+          "players": 6,
+          "results": [
+            {
+              "seed": 261,
+              "rank": 4,
+              "score": 33
+            },
+            {
+              "seed": 262,
+              "rank": 4,
+              "score": 38
+            },
+            {
+              "seed": 263,
+              "rank": 4,
+              "score": 36
+            }
+          ]
+        },
+        {
+          "start_minutes": 53.09,
+          "players": 2,
+          "results": [
+            {
+              "seed": 231,
+              "rank": 1,
+              "score": 14
+            },
+            {
+              "seed": 232,
+              "rank": 1,
+              "score": 23
+            },
+            {
+              "seed": 235,
+              "rank": 2,
+              "score": 0
+            },
+            {
+              "seed": 238,
+              "rank": 2,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "start_minutes": 53.07,
+          "players": 6,
+          "results": [
+            {
+              "seed": 261,
+              "rank": 4,
+              "score": 33
+            },
+            {
+              "seed": 262,
+              "rank": 4,
+              "score": 38
+            },
+            {
+              "seed": 263,
+              "rank": 4,
+              "score": 36
+            }
+          ]
+        },
+        {
+          "start_minutes": 55.72,
+          "players": 10,
+          "results": [
+            {
+              "seed": 271,
+              "rank": 3,
+              "score": 93
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "argon",
+      "task_id": "gemini-argon-test-v3-2",
+      "run_id": "gemini-argon-test-v3-2",
+      "final_version": 6,
+      "end_reason": "harness_failed",
+      "score": 89.59,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 51.98,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 1
+            }
+          ],
+          "matches": [
+            {
+              "players": 8,
+              "seed": 1,
+              "rank": 6,
+              "score": 28
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 55.87,
+          "lines_added": 264,
+          "lines_removed": 284,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 1
+            }
+          ],
+          "matches": [
+            {
+              "players": 8,
+              "seed": 1,
+              "rank": 1,
+              "score": 89
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 59.42,
+          "lines_added": 57,
+          "lines_removed": 24,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 3
+            }
+          ],
+          "matches": [
+            {
+              "players": 8,
+              "seed": 2,
+              "rank": 3,
+              "score": 67
+            },
+            {
+              "players": 8,
+              "seed": 3,
+              "rank": 1,
+              "score": 110
+            },
+            {
+              "players": 8,
+              "seed": 4,
+              "rank": 5,
+              "score": 64
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 69.79,
+          "lines_added": 257,
+          "lines_removed": 139,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 3
+            }
+          ],
+          "matches": [
+            {
+              "players": 8,
+              "seed": 1,
+              "rank": 2,
+              "score": 71
+            },
+            {
+              "players": 8,
+              "seed": 2,
+              "rank": 4,
+              "score": 57
+            },
+            {
+              "players": 8,
+              "seed": 4,
+              "rank": 6,
+              "score": 32
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 81.85,
+          "lines_added": 205,
+          "lines_removed": 277,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ],
+          "matches": [
+            {
+              "players": 8,
+              "seed": 2,
+              "rank": 1,
+              "score": 74
+            },
+            {
+              "players": 8,
+              "seed": 4,
+              "rank": 5,
+              "score": 56
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 85.93,
+          "lines_added": 28,
+          "lines_removed": 10,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 1
+            }
+          ],
+          "matches": [
+            {
+              "players": 8,
+              "seed": 4,
+              "rank": 1,
+              "score": 101
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 10.51,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 53
+            }
+          ]
+        },
+        {
+          "start_minutes": 51.98,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 6,
+              "score": 28
+            }
+          ]
+        },
+        {
+          "start_minutes": 55.87,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 89
+            }
+          ]
+        },
+        {
+          "start_minutes": 60.07,
+          "players": 8,
+          "results": [
+            {
+              "seed": 2,
+              "rank": 3,
+              "score": 67
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 110
+            },
+            {
+              "seed": 4,
+              "rank": 5,
+              "score": 64
+            }
+          ]
+        },
+        {
+          "start_minutes": 69.79,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 71
+            },
+            {
+              "seed": 2,
+              "rank": 4,
+              "score": 57
+            },
+            {
+              "seed": 4,
+              "rank": 6,
+              "score": 32
+            }
+          ]
+        },
+        {
+          "start_minutes": 81.85,
+          "players": 8,
+          "results": [
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 74
+            },
+            {
+              "seed": 4,
+              "rank": 5,
+              "score": 56
+            }
+          ]
+        },
+        {
+          "start_minutes": 85.93,
+          "players": 8,
+          "results": [
+            {
+              "seed": 4,
+              "rank": 1,
+              "score": 101
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "opus",
+      "task_id": "claude-test-v3",
+      "run_id": "claude-test-v3",
+      "final_version": 7,
+      "end_reason": "explicit_finish",
+      "score": 70.55,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 4.71,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 7.29,
+          "lines_added": 23,
+          "lines_removed": 6,
+          "service_appearances": 5,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 9,
+              "appearances": 3
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 14.11,
+          "lines_added": 127,
+          "lines_removed": 3,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 9,
+              "appearances": 6
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 18.04,
+          "lines_added": 41,
+          "lines_removed": 15,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 9,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 21.95,
+          "lines_added": 31,
+          "lines_removed": 20,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 25.14,
+          "lines_added": 27,
+          "lines_removed": 8,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 27.35,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 10,
+          "local_appearances": 0,
+          "first_places": 5,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 4
+            },
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 30.6,
+          "lines_added": 12,
+          "lines_removed": 0,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 31.42,
+          "lines_added": 3,
+          "lines_removed": 15,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 36.05,
+          "lines_added": 11,
+          "lines_removed": 3,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 38.83,
+          "lines_added": 1,
+          "lines_removed": 9,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 3,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 4
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 4.71,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 4,
+              "score": 61
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 60
+            }
+          ]
+        },
+        {
+          "start_minutes": 7.29,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 6,
+              "score": 47
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 78
+            }
+          ]
+        },
+        {
+          "start_minutes": 14.11,
+          "players": 9,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 70
+            },
+            {
+              "seed": 4,
+              "rank": 5,
+              "score": 56
+            },
+            {
+              "seed": 5,
+              "rank": 3,
+              "score": 63
+            }
+          ]
+        },
+        {
+          "start_minutes": 18.04,
+          "players": 9,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 70
+            },
+            {
+              "seed": 4,
+              "rank": 5,
+              "score": 59
+            },
+            {
+              "seed": 5,
+              "rank": 2,
+              "score": 91
+            }
+          ]
+        },
+        {
+          "start_minutes": 20.02,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 4
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 3
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 10
+            }
+          ]
+        },
+        {
+          "start_minutes": 21.95,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 9
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 12
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 26
+            }
+          ]
+        },
+        {
+          "start_minutes": 25.14,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 5,
+              "score": 59
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 63
+            }
+          ]
+        },
+        {
+          "start_minutes": 27.35,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 101
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 76
+            }
+          ]
+        },
+        {
+          "start_minutes": 28.62,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 9
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 12
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 26
+            }
+          ]
+        },
+        {
+          "start_minutes": 30.6,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 9
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 6
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 26
+            }
+          ]
+        },
+        {
+          "start_minutes": 31.42,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 9
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 12
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 26
+            }
+          ]
+        },
+        {
+          "start_minutes": 31.98,
+          "players": 8,
+          "results": [
+            {
+              "seed": 6,
+              "rank": 1,
+              "score": 85
+            },
+            {
+              "seed": 7,
+              "rank": 2,
+              "score": 83
+            }
+          ]
+        },
+        {
+          "start_minutes": 33.08,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 33
+            },
+            {
+              "seed": 2,
+              "rank": 3,
+              "score": 25
+            }
+          ]
+        },
+        {
+          "start_minutes": 33.58,
+          "players": 10,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 5,
+              "score": 53
+            }
+          ]
+        },
+        {
+          "start_minutes": 36.05,
+          "players": 10,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 3,
+              "score": 80
+            }
+          ]
+        },
+        {
+          "start_minutes": 37.02,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 6,
+              "score": 38
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 62
+            }
+          ]
+        },
+        {
+          "start_minutes": 38.83,
+          "players": 8,
+          "results": [
+            {
+              "seed": 6,
+              "rank": 1,
+              "score": 90
+            },
+            {
+              "seed": 7,
+              "rank": 1,
+              "score": 81
+            }
+          ]
+        },
+        {
+          "start_minutes": 40.34,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 103
+            },
+            {
+              "seed": 2,
+              "rank": 3,
+              "score": 53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "kimi",
+      "task_id": "kimi-k3-1-test-v3",
+      "run_id": "kimi-k3-1-test-v3",
+      "final_version": 18,
+      "end_reason": "explicit_finish",
+      "score": 53.45,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 4.25,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 6.14,
+          "lines_added": 44,
+          "lines_removed": 6,
+          "service_appearances": 3,
+          "local_appearances": 7,
+          "first_places": 3,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 10
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 9.5,
+          "lines_added": 36,
+          "lines_removed": 18,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 10.55,
+          "lines_added": 0,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 2,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 11.79,
+          "lines_added": 7,
+          "lines_removed": 6,
+          "service_appearances": 12,
+          "local_appearances": 6,
+          "first_places": 11,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 18
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 16.24,
+          "lines_added": 9,
+          "lines_removed": 4,
+          "service_appearances": 10,
+          "local_appearances": 25,
+          "first_places": 18,
+          "last_places": 14,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 31
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 19.93,
+          "lines_added": 5,
+          "lines_removed": 6,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 20.14,
+          "lines_added": 6,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 20.4,
+          "lines_added": 5,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 20.69,
+          "lines_added": 5,
+          "lines_removed": 6,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 20.95,
+          "lines_added": 6,
+          "lines_removed": 5,
+          "service_appearances": 11,
+          "local_appearances": 6,
+          "first_places": 11,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 15
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 27.55,
+          "lines_added": 17,
+          "lines_removed": 4,
+          "service_appearances": 1,
+          "local_appearances": 3,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 30.73,
+          "lines_added": 17,
+          "lines_removed": 15,
+          "service_appearances": 8,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 35.0,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 17,
+          "local_appearances": 21,
+          "first_places": 22,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 5
+            },
+            {
+              "players": 2,
+              "appearances": 22
+            },
+            {
+              "players": 3,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 5,
+              "appearances": 3
+            },
+            {
+              "players": 7,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 1
+            },
+            {
+              "players": 9,
+              "appearances": 1
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 40.58,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 6,
+          "first_places": 1,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 41.54,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 6,
+          "first_places": 1,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 46.89,
+          "lines_added": 2,
+          "lines_removed": 2,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 5,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 49.71,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 4,
+          "local_appearances": 10,
+          "first_places": 5,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 5,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 3,
+              "appearances": 1
+            },
+            {
+              "players": 6,
+              "appearances": 1
+            },
+            {
+              "players": 7,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 1
+            },
+            {
+              "players": 9,
+              "appearances": 1
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 6.47,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 3
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 3
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "start_minutes": 12.09,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 28
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 28
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 10
+            }
+          ]
+        },
+        {
+          "start_minutes": 12.76,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 6
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 9
+            }
+          ]
+        },
+        {
+          "start_minutes": 13.24,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 19
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 16
+            }
+          ]
+        },
+        {
+          "start_minutes": 13.81,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 6
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 24
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "start_minutes": 16.68,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 21
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 24
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 6
+            }
+          ]
+        },
+        {
+          "start_minutes": 17.3,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 21
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 10
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 28
+            }
+          ]
+        },
+        {
+          "start_minutes": 18.08,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 67
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 80
+            }
+          ]
+        },
+        {
+          "start_minutes": 21.4,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 10
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 28
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 3
+            }
+          ]
+        },
+        {
+          "start_minutes": 22.52,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 13
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 24
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "start_minutes": 23.25,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 16
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 27
+            }
+          ]
+        },
+        {
+          "start_minutes": 23.8,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 67
+            },
+            {
+              "seed": 2,
+              "rank": 4,
+              "score": 57
+            }
+          ]
+        },
+        {
+          "start_minutes": 25.43,
+          "players": 10,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 10,
+              "score": 15
+            }
+          ]
+        },
+        {
+          "start_minutes": 27.55,
+          "players": 10,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 10,
+              "score": 15
+            }
+          ]
+        },
+        {
+          "start_minutes": 28.79,
+          "players": 10,
+          "results": [
+            {
+              "seed": 2,
+              "rank": 7,
+              "score": 39
+            }
+          ]
+        },
+        {
+          "start_minutes": 30.72,
+          "players": 10,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 6,
+              "score": 52
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 98
+            }
+          ]
+        },
+        {
+          "start_minutes": 32.42,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 67
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 97
+            }
+          ]
+        },
+        {
+          "start_minutes": 33.87,
+          "players": 6,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 6,
+              "score": 10
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 49
+            }
+          ]
+        },
+        {
+          "start_minutes": 35.0,
+          "players": 6,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 64
+            },
+            {
+              "seed": 2,
+              "rank": 5,
+              "score": 22
+            }
+          ]
+        },
+        {
+          "start_minutes": 36.04,
+          "players": 6,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 69
+            },
+            {
+              "seed": 4,
+              "rank": 4,
+              "score": 33
+            }
+          ]
+        },
+        {
+          "start_minutes": 37.03,
+          "players": 6,
+          "results": [
+            {
+              "seed": 3,
+              "rank": 3,
+              "score": 56
+            },
+            {
+              "seed": 4,
+              "rank": 2,
+              "score": 43
+            }
+          ]
+        },
+        {
+          "start_minutes": 38.25,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 24
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 3,
+              "rank": 1,
+              "score": 27
+            }
+          ]
+        },
+        {
+          "start_minutes": 38.77,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 25
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 25
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 6
+            }
+          ]
+        },
+        {
+          "start_minutes": 39.44,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 1,
+              "score": 16
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 27
+            },
+            {
+              "seed": 3,
+              "rank": 2,
+              "score": 3
+            }
+          ]
+        },
+        {
+          "start_minutes": 44.88,
+          "players": 5,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 40
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 57
+            }
+          ]
+        },
+        {
+          "start_minutes": 45.94,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 4,
+              "score": 12
+            },
+            {
+              "seed": 2,
+              "rank": 4,
+              "score": 3
+            }
+          ]
+        },
+        {
+          "start_minutes": 46.89,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 27
+            },
+            {
+              "seed": 2,
+              "rank": 3,
+              "score": 16
+            }
+          ]
+        },
+        {
+          "start_minutes": 47.53,
+          "players": 5,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 4,
+              "score": 13
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 47
+            }
+          ]
+        },
+        {
+          "start_minutes": 49.71,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 27
+            },
+            {
+              "seed": 2,
+              "rank": 3,
+              "score": 16
+            }
+          ]
+        },
+        {
+          "start_minutes": 50.35,
+          "players": 5,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 40
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "deepseek",
+      "task_id": "deepseek-test-v3",
+      "run_id": "deepseek-test-v3",
+      "final_version": 8,
+      "end_reason": "harness_exited",
+      "score": 50.21,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 3.54,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 4,
+          "local_appearances": 3,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 8,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 10.48,
+          "lines_added": 182,
+          "lines_removed": 239,
+          "service_appearances": 4,
+          "local_appearances": 2,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 16.45,
+          "lines_added": 53,
+          "lines_removed": 6,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 17.95,
+          "lines_added": 230,
+          "lines_removed": 626,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 22.78,
+          "lines_added": 10,
+          "lines_removed": 3,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 22.78,
+          "lines_added": 4,
+          "lines_removed": 19,
+          "service_appearances": 7,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            },
+            {
+              "players": 8,
+              "appearances": 4
+            },
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ],
+          "opponent_role": "both"
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 22.78,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            }
+          ],
+          "opponent_role": "opponent_only"
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 29.76,
+          "lines_added": 3,
+          "lines_removed": 3,
+          "service_appearances": 8,
+          "local_appearances": 1,
+          "first_places": 3,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 8
+            },
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 35.73,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 8,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 8
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 3.81,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 73
+            },
+            {
+              "seed": 2,
+              "rank": 8,
+              "score": 0
+            },
+            {
+              "seed": 3,
+              "rank": 3,
+              "score": 79
+            },
+            {
+              "seed": 4,
+              "rank": 7,
+              "score": 19
+            }
+          ]
+        },
+        {
+          "start_minutes": 11.36,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 54
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 63
+            },
+            {
+              "seed": 3,
+              "rank": 5,
+              "score": 56
+            },
+            {
+              "seed": 4,
+              "rank": 6,
+              "score": 43
+            }
+          ]
+        },
+        {
+          "start_minutes": 17.95,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 51
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 75
+            },
+            {
+              "seed": 3,
+              "rank": 3,
+              "score": 76
+            },
+            {
+              "seed": 4,
+              "rank": 8,
+              "score": 10
+            }
+          ]
+        },
+        {
+          "start_minutes": 22.78,
+          "players": 10,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 9,
+              "score": 22
+            },
+            {
+              "seed": 2,
+              "rank": 3,
+              "score": 90
+            },
+            {
+              "seed": 3,
+              "rank": 10,
+              "score": 6
+            }
+          ]
+        },
+        {
+          "start_minutes": 27.04,
+          "players": 8,
+          "results": [
+            {
+              "seed": 5,
+              "rank": 2,
+              "score": 78
+            },
+            {
+              "seed": 6,
+              "rank": 8,
+              "score": 10
+            },
+            {
+              "seed": 7,
+              "rank": 4,
+              "score": 57
+            },
+            {
+              "seed": 8,
+              "rank": 2,
+              "score": 63
+            }
+          ]
+        },
+        {
+          "start_minutes": 29.76,
+          "players": 8,
+          "results": [
+            {
+              "seed": 6,
+              "rank": 4,
+              "score": 50
+            }
+          ]
+        },
+        {
+          "start_minutes": 30.74,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 4,
+              "score": 40
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 89
+            },
+            {
+              "seed": 3,
+              "rank": 3,
+              "score": 67
+            },
+            {
+              "seed": 4,
+              "rank": 5,
+              "score": 53
+            }
+          ]
+        },
+        {
+          "start_minutes": 33.0,
+          "players": 8,
+          "results": [
+            {
+              "seed": 5,
+              "rank": 4,
+              "score": 56
+            },
+            {
+              "seed": 7,
+              "rank": 1,
+              "score": 102
+            },
+            {
+              "seed": 8,
+              "rank": 2,
+              "score": 68
+            }
+          ]
+        },
+        {
+          "start_minutes": 35.73,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 50
+            },
+            {
+              "seed": 5,
+              "rank": 4,
+              "score": 53
+            },
+            {
+              "seed": 6,
+              "rank": 4,
+              "score": 50
+            }
+          ]
+        },
+        {
+          "start_minutes": 38.08,
+          "players": 8,
+          "results": [
+            {
+              "seed": 2,
+              "rank": 3,
+              "score": 59
+            },
+            {
+              "seed": 3,
+              "rank": 4,
+              "score": 57
+            },
+            {
+              "seed": 4,
+              "rank": 3,
+              "score": 81
+            },
+            {
+              "seed": 7,
+              "rank": 4,
+              "score": 57
+            },
+            {
+              "seed": 8,
+              "rank": 2,
+              "score": 63
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "qwen",
+      "task_id": "qwen-max-test-v3",
+      "run_id": "qwen-max-test-v3",
+      "final_version": 12,
+      "end_reason": "harness_exited",
+      "score": 46.08,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 14.29,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 1,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 20.94,
+          "lines_added": 73,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 10,
+          "first_places": 7,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 24.7,
+          "lines_added": 31,
+          "lines_removed": 8,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 1
+            },
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 25.86,
+          "lines_added": 8,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 13,
+          "first_places": 8,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 13
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 28.3,
+          "lines_added": 3,
+          "lines_removed": 8,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 30.6,
+          "lines_added": 4,
+          "lines_removed": 12,
+          "service_appearances": 2,
+          "local_appearances": 11,
+          "first_places": 8,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 9
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 33.35,
+          "lines_added": 16,
+          "lines_removed": 6,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 35.51,
+          "lines_added": 7,
+          "lines_removed": 8,
+          "service_appearances": 0,
+          "local_appearances": 6,
+          "first_places": 4,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 37.59,
+          "lines_added": 4,
+          "lines_removed": 4,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 38.34,
+          "lines_added": 12,
+          "lines_removed": 20,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 7,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 39.23,
+          "lines_added": 3,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 9,
+          "first_places": 7,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 41.49,
+          "lines_added": 6,
+          "lines_removed": 10,
+          "service_appearances": 2,
+          "local_appearances": 15,
+          "first_places": 10,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 10
+            },
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 21.86,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 4,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "start_minutes": 31.7,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 46
+            },
+            {
+              "seed": 2,
+              "rank": 4,
+              "score": 9
+            }
+          ]
+        },
+        {
+          "start_minutes": 43.07,
+          "players": 4,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 46
+            },
+            {
+              "seed": 2,
+              "rank": 4,
+              "score": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "glm",
+      "task_id": "glm-qoder-v3-test",
+      "run_id": "glm-qoder-v3-test",
+      "final_version": 20,
+      "end_reason": "harness_exited",
+      "score": 43.13,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 9.03,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 2,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 10.88,
+          "lines_added": 4,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 11.34,
+          "lines_added": 2,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 2,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 11.88,
+          "lines_added": 1,
+          "lines_removed": 2,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 13.73,
+          "lines_added": 55,
+          "lines_removed": 10,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 14.68,
+          "lines_added": 21,
+          "lines_removed": 8,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 2,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 16.25,
+          "lines_added": 12,
+          "lines_removed": 2,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 1,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 17.83,
+          "lines_added": 134,
+          "lines_removed": 150,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 2,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 18.39,
+          "lines_added": 3,
+          "lines_removed": 2,
+          "service_appearances": 2,
+          "local_appearances": 8,
+          "first_places": 8,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 5,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 20.88,
+          "lines_added": 26,
+          "lines_removed": 10,
+          "service_appearances": 4,
+          "local_appearances": 6,
+          "first_places": 6,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 22.65,
+          "lines_added": 10,
+          "lines_removed": 3,
+          "service_appearances": 2,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 24.61,
+          "lines_added": 8,
+          "lines_removed": 2,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 25.01,
+          "lines_added": 4,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 25.66,
+          "lines_added": 6,
+          "lines_removed": 1,
+          "service_appearances": 3,
+          "local_appearances": 18,
+          "first_places": 12,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 12
+            },
+            {
+              "players": 4,
+              "appearances": 6
+            },
+            {
+              "players": 10,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 27.06,
+          "lines_added": 9,
+          "lines_removed": 12,
+          "service_appearances": 2,
+          "local_appearances": 3,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 27.75,
+          "lines_added": 2,
+          "lines_removed": 3,
+          "service_appearances": 3,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 3,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 29.94,
+          "lines_added": 34,
+          "lines_removed": 3,
+          "service_appearances": 2,
+          "local_appearances": 7,
+          "first_places": 5,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 30.81,
+          "lines_added": 5,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 19,
+          "first_seen_minutes": 33.49,
+          "lines_added": 16,
+          "lines_removed": 43,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 4,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 20,
+          "first_seen_minutes": 35.52,
+          "lines_added": 5,
+          "lines_removed": 2,
+          "service_appearances": 1,
+          "local_appearances": 19,
+          "first_places": 11,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 9
+            },
+            {
+              "players": 4,
+              "appearances": 10
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 21,
+          "first_seen_minutes": 36.87,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 7,
+          "first_places": 4,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 22,
+          "first_seen_minutes": 38.69,
+          "lines_added": 2,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 19.31,
+          "players": 4,
+          "results": [
+            {
+              "seed": 21,
+              "rank": 1,
+              "score": 47
+            }
+          ]
+        },
+        {
+          "start_minutes": 19.76,
+          "players": 5,
+          "results": [
+            {
+              "seed": 31,
+              "rank": 2,
+              "score": 40
+            }
+          ]
+        },
+        {
+          "start_minutes": 21.32,
+          "players": 4,
+          "results": [
+            {
+              "seed": 41,
+              "rank": 2,
+              "score": 37
+            }
+          ]
+        },
+        {
+          "start_minutes": 21.99,
+          "players": 2,
+          "results": [
+            {
+              "seed": 51,
+              "rank": 2,
+              "score": 4
+            }
+          ]
+        },
+        {
+          "start_minutes": 23.01,
+          "players": 2,
+          "results": [
+            {
+              "seed": 51,
+              "rank": 2,
+              "score": 4
+            },
+            {
+              "seed": 52,
+              "rank": 2,
+              "score": 9
+            }
+          ]
+        },
+        {
+          "start_minutes": 23.48,
+          "players": 2,
+          "results": [
+            {
+              "seed": 51,
+              "rank": 2,
+              "score": 4
+            },
+            {
+              "seed": 52,
+              "rank": 2,
+              "score": 9
+            }
+          ]
+        },
+        {
+          "start_minutes": 25.96,
+          "players": 2,
+          "results": [
+            {
+              "seed": 51,
+              "rank": 2,
+              "score": 1
+            },
+            {
+              "seed": 52,
+              "rank": 2,
+              "score": 9
+            }
+          ]
+        },
+        {
+          "start_minutes": 27.28,
+          "players": 2,
+          "results": [
+            {
+              "seed": 51,
+              "rank": 2,
+              "score": 0
+            },
+            {
+              "seed": 52,
+              "rank": 2,
+              "score": 6
+            }
+          ]
+        },
+        {
+          "start_minutes": 27.99,
+          "players": 3,
+          "results": [
+            {
+              "seed": 61,
+              "rank": 2,
+              "score": 27
+            }
+          ]
+        },
+        {
+          "start_minutes": 28.75,
+          "players": 2,
+          "results": [
+            {
+              "seed": 51,
+              "rank": 2,
+              "score": 0
+            },
+            {
+              "seed": 52,
+              "rank": 2,
+              "score": 12
+            }
+          ]
+        },
+        {
+          "start_minutes": 30.15,
+          "players": 2,
+          "results": [
+            {
+              "seed": 51,
+              "rank": 2,
+              "score": 0
+            },
+            {
+              "seed": 52,
+              "rank": 2,
+              "score": 9
+            }
+          ]
+        },
+        {
+          "start_minutes": 33.15,
+          "players": 4,
+          "results": [
+            {
+              "seed": 71,
+              "rank": 2,
+              "score": 37
+            }
+          ]
+        },
+        {
+          "start_minutes": 37.42,
+          "players": 4,
+          "results": [
+            {
+              "seed": 81,
+              "rank": 2,
+              "score": 26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "coding_run",
+      "stage": "正式赛",
+      "player_id": "minimax",
+      "task_id": "minimax-m31-qoder-v3",
+      "run_id": "minimax-m31-qoder-v3",
+      "final_version": 19,
+      "end_reason": "explicit_finish",
+      "score": 30.99,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 7.85,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 12.57,
+          "lines_added": 187,
+          "lines_removed": 151,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 14.34,
+          "lines_added": 56,
+          "lines_removed": 22,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 15.49,
+          "lines_added": 12,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 1,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 18.14,
+          "lines_added": 5,
+          "lines_removed": 9,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 0,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 19.38,
+          "lines_added": 20,
+          "lines_removed": 2,
+          "service_appearances": 2,
+          "local_appearances": 5,
+          "first_places": 0,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 20.66,
+          "lines_added": 33,
+          "lines_removed": 10,
+          "service_appearances": 2,
+          "local_appearances": 5,
+          "first_places": 5,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 22.06,
+          "lines_added": 14,
+          "lines_removed": 15,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 23.01,
+          "lines_added": 24,
+          "lines_removed": 7,
+          "service_appearances": 0,
+          "local_appearances": 6,
+          "first_places": 2,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 24.74,
+          "lines_added": 23,
+          "lines_removed": 9,
+          "service_appearances": 0,
+          "local_appearances": 6,
+          "first_places": 0,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 25.32,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 2,
+          "local_appearances": 6,
+          "first_places": 3,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 38.91,
+          "lines_added": 156,
+          "lines_removed": 103,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 43.17,
+          "lines_added": 43,
+          "lines_removed": 16,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 43.45,
+          "lines_added": 2,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 44.77,
+          "lines_added": 32,
+          "lines_removed": 15,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 47.98,
+          "lines_added": 8,
+          "lines_removed": 5,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 50.48,
+          "lines_added": 4,
+          "lines_removed": 2,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 52.74,
+          "lines_added": 2,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 19,
+          "first_seen_minutes": 53.71,
+          "lines_added": 5,
+          "lines_removed": 8,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "start_minutes": 19.82,
+          "players": 2,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 0
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 12
+            }
+          ]
+        },
+        {
+          "start_minutes": 21.45,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 68
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 70
+            }
+          ]
+        },
+        {
+          "start_minutes": 27.27,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 50
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 60
+            }
+          ]
+        },
+        {
+          "start_minutes": 39.47,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 6,
+              "score": 36
+            },
+            {
+              "seed": 2,
+              "rank": 1,
+              "score": 73
+            }
+          ]
+        },
+        {
+          "start_minutes": 45.24,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 68
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 60
+            }
+          ]
+        },
+        {
+          "start_minutes": 47.99,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 50
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 60
+            }
+          ]
+        },
+        {
+          "start_minutes": 50.7,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 3,
+              "score": 50
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 60
+            }
+          ]
+        },
+        {
+          "start_minutes": 54.04,
+          "players": 8,
+          "results": [
+            {
+              "seed": 1,
+              "rank": 2,
+              "score": 68
+            },
+            {
+              "seed": 2,
+              "rank": 2,
+              "score": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 111,
+      "v9_first_winner_version": 9,
+      "v9_second_winner_version": 6
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 112,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 9
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 113,
+      "v9_first_winner_version": 9,
+      "v9_second_winner_version": 6
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 114,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 6
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 115,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 9
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 116,
+      "v9_first_winner_version": 9,
+      "v9_second_winner_version": 6
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 117,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 9
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 118,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 9
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 119,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 9
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 120,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 9
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 121,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 9
+    },
+    {
+      "record_type": "seat_swap",
+      "stage": "正式赛",
+      "player_id": "sol",
+      "task_id": "sol-6-1-v3-test",
+      "run_id": "sol-6-1-v3-test",
+      "seed": 122,
+      "v9_first_winner_version": 6,
+      "v9_second_winner_version": 9
+    }
+  ]
+}

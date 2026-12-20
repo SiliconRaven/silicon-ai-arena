@@ -1,6 +1,5 @@
 """Render and verify the seven games' practice and revision records."""
 import argparse
-import json
 
 from analysis import GAMES, HERE, report_header
 from . import early, escort, extra_dungeon, extra_practice, practice_legacy, practice_modern, revisions
@@ -12,11 +11,11 @@ def join_sections(*parts):
 
 def sections():
     bodies = practice_modern.sections()
-    historical = revisions.report(json.loads((HERE / "data" / "revisions.json").read_bytes()))
+    historical = revisions.report(revisions.load())
     bodies["链球大战"] = join_sections(bodies["链球大战"], historical)
     for game, extra in extra_practice.sections().items():
         bodies[game] = join_sections(bodies[game], extra)
-    bodies.update(practice_legacy.sections(json.loads(practice_legacy.DATA.read_bytes())))
+    bodies.update(practice_legacy.sections(practice_legacy.load()))
     bodies["推车护送"] = escort.practice_section()
     bodies.update(early.practice_sections())
     bodies["机器人小队"] = join_sections(bodies["机器人小队"], extra_dungeon.render(extra_dungeon.load()))

@@ -133,7 +133,7 @@ python3 server.py
 - [REPRODUCE.md](REPRODUCE.md)：查榜、离线复算 7 款游戏正式成绩、重跑链球历史局与单局命令
 - [CHALLENGE.md](CHALLENGE.md)：限时倒计时、多模型组队枢纽（`team_hub`）与万局循环赛（`tournament`）
 - [results/](results/README.md)：七款游戏正式成绩、逐局 `.jsonl.gz` 数据与统计口径（元素反应乱斗仅收录成绩档案）
-- [analysis/](analysis/README.md) 收录评测方法、排名稳定性、故障统计和代码迭代分析，可离线核对量化结果。
+- [analysis/](analysis/README.md) 按游戏收录练习、故障和赛程分析。查数据或复算时，从[文件清单与字段说明](analysis/DATA_SCHEMA.md)进入。
 - [coding/](coding/README.md)：按轮次查选手历史编程工具、模型版本与 Docker 构建配方（含 [豆包版本记录](selftest/SEED_EVOLVING.md)）
 - [selftest/](selftest/README.md)：可选的 Docker 隔离陪练与公开自测包导出
 - `games/ai-dungeon/`：机器人小队（首期三兵种裁判、Python 交卷、测评工作区与离线回放）

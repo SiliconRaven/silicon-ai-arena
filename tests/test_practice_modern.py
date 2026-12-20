@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 
 from analysis import practice as unified
 from analysis import practice_modern as pm
@@ -18,16 +19,60 @@ class PracticeModernTests(unittest.TestCase):
             self.assertIn(expected, report)
 
     def test_filter_and_precision(self):
-        def run(v, batch, score, strong=1):
-            return [v, 0, batch, strong, [[score, 1, [0], 0, 0]]]
+        def batch(v, condition, units, strong=True):
+            games = [dict(score=units/10000, rank=1, down_causes=[None], kills=0, rejected_casts=None)]
+            return dict(version_id=v, status="ok", condition_id=condition,
+                        complete_conditions=strong, games=games)
 
-        rows = [run(1, 1, 0), [2, 2, 0, 0, []], run(2, 1, 1),
-                run(2, 1, 1), run(3, 2, 3, 0), run(4, 2, 2, 0)]
-        c = pm.measure(rows, [1, 0], "chain")
+        rows = [batch(1, 1, 0), dict(version_id=2, status="bad_request", games=[]),
+                batch(2, 1, 1), batch(2, 1, 1), batch(3, 2, 3, False), batch(4, 2, 2, False)]
+        c = pm.measure(dict(practices=rows, copied_ok=1, copied_no_result=0), "chain")
         self.assertEqual((c["edges"], c["same"], c["changed"]), (4, 1, 1))
         self.assertEqual((c["S+"], c["W-"], c["raw"]), (1, 1, 7))
         self.assertIn("0/1/0", pm.effect(c))
 
     def test_mismatched_game_counts(self):
         with self.assertRaises(ValueError):
-            pm.compare({}, [[1]], [[2], [3]], "S")
+            pm.compare({}, [{"score": 1}], [{"score": 2}, {"score": 3}], "S")
+        with self.assertRaises(ValueError):
+            pm.units(1.00001)
+
+    def test_run_identity_and_order(self):
+        runs = pm.load("chain")
+        rows = list(reversed(runs.values()))
+        with patch.object(pm, "load_records", return_value=rows):
+            self.assertEqual(pm.load("chain"), runs)
+            rows[0]["task_id"] = "missing"
+            with self.assertRaises(ValueError):
+                pm.load("chain")
+
+    def test_revision_values_and_helium(self):
+        runs = pm.load("element")
+        rows = pm.load_records("element", "revisions")
+        self.assertEqual(sum(r["player_id"] == "helium" for r in rows), 5)
+        self.assertEqual(len(rows), 194)
+        pm.verify_revisions("element", runs, rows[::-1])
+        for field, value in (("after_practice_id", -1), ("source_changed", 1),
+                             ("direction", "unknown"), ("score_delta_mean", 999)):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                pm.verify_revisions("element", runs, [dict(rows[0], **{field: value}), *rows[1:]])
+
+    def test_score_source_and_cast_applicability(self):
+        for game, invalid in (("chain", 0), ("element", None)):
+            rows = pm.load_records(game, "practice")
+            with patch.object(pm, "load_records", return_value=rows):
+                rows[0]["score_field"] = "points"
+                with self.assertRaises(ValueError):
+                    pm.load(game)
+                rows[0]["score_field"] = "score"
+                match = next(m for r in rows for p in r["practices"] for m in p["games"])
+                match["rejected_casts"] = invalid
+                with self.assertRaises(ValueError):
+                    pm.load(game)
+
+    def test_rank_is_one_based(self):
+        for archived in (False, True):
+            batch = dict(practice_id=1, version_id=1, status="ok", condition_id=1,
+                         complete_conditions=True, games=[dict(score=0, rank=0)])
+            with self.assertRaisesRegex(ValueError, "invalid rank"):
+                pm.validate_batches([batch], "chain", archived=archived)

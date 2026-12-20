@@ -1,46 +1,44 @@
 """Check additional dungeon runs independently of the tournament."""
-import json
-
-from analysis import HERE
-
-ENDS = {"explicit_finish": "主动结束", "harness_failed": "运行器失败",
-        "harness_exited": "运行器退出"}
+from analysis.datasets import load_records
+from analysis.early import ENDS, check, check_version, count, records
 
 
 def load():
-    return json.loads((HERE / "data" / "extra_dungeon.json").read_bytes())
-
-
-def check(ok, label):
-    if not ok:
-        raise ValueError(label)
+    rows = records("dungeon", "archive", {"archive_run", "version_overlap"})
+    runs = [r for r in rows if r["record_type"] == "archive_run"]
+    overlaps = [r for r in rows if r["record_type"] == "version_overlap"]
+    check(len(overlaps) == 1, "overlap")
+    return dict(runs=runs, overlap=overlaps[0])
 
 
 def totals(versions):
-    return [sum(v[i] for v in versions) for i in range(1, 7)]
+    return [sum(v[key] for v in versions) for key in
+            ("lines_added", "lines_removed", "service_appearances", "local_appearances",
+             "first_places", "last_places")]
 
 
 def validate(data):
-    main = json.loads((HERE / "data" / "early.json").read_bytes())["dungeon"]
+    main = {t["player_id"]: t for t in load_records("dungeon", "practice")
+            if t["record_type"] == "coding_run"}
     runs = data["runs"]
-    check(data["overlap"] == {"minimax": len(main["minimax"]["versions"])} == {"minimax": 19},
-          "overlap")
+    overlap = data["overlap"]
+    check(overlap["player_id"] == "minimax" and
+          overlap["versions_matched"] == len(main["minimax"]["versions"]) == 19, "overlap")
     check(sum(len(t["versions"]) for t in main.values()) == 133, "main")
-    check(len(runs) == len({(t["name"], t["package"]) for t in runs}) == 15, "runs")
+    check(len(runs) == len({t["archive_id"] for t in runs}) ==
+          len({(t["player_id"], t["package"]) for t in runs}) == 15, "runs")
     for t in runs:
         vs = t["versions"]
-        check(t["package"] in {"A", "B", "C", "D"} and t["end"] in ENDS, "run")
-        check((1 <= t["final"] <= len(vs) and not t["baseline"]) if vs else
-              t["final"] == 0 and t["end"] == "harness_failed", "seal")
-        for i, v in enumerate(vs):
-            at, plus, minus, service, local, first, last, sizes = v
-            check(at >= 0 and (i or not (plus or minus)), "version")
-            check(all(type(n) is int and n >= 0 for n in v[1:7] + list(sizes.values())),
-                  "counts")
-            check(first + last <= service + local == sum(sizes.values()), "placements")
+        check(t["package"] in {"A", "B", "C", "D"} and t["end_reason"] in ENDS, "run")
+        check((type(t["final_version"]) is int and 1 <= t["final_version"] <= len(vs)
+               and not t["baseline_only"]) if vs else
+              t["final_version"] is None and t["end_reason"] == "harness_failed", "seal")
+        for i, v in enumerate(vs, 1):
+            check_version(v, i)
+            check(i > 1 or not (v["lines_added"] or v["lines_removed"]), "first")
     for source, expected in [(True, [6, 130, 5160, 2963, 367, 839, 561, 469]),
                              (False, [9, 104, 4470, 2910, 212, 356, 229, 126])]:
-        group = [t for t in runs if t["summary"] is source]
+        group = [t for t in runs if t["in_summary"] is source]
         versions = [v for t in group for v in t["versions"]]
         check([len(group), len(versions), *totals(versions)] == expected, "source")
 
@@ -62,11 +60,11 @@ def render(data):
              "|来源|运行|版本|服务 / 本地出场|第一 / 末位|无练习版本|每次均末位的版本|",
              "|---|---:|---:|---:|---:|---:|---:|"]
     for source, label in [(True, "摘要去重后"), (False, "归档另见")]:
-        group = [t for t in runs if t["summary"] is source]
+        group = [t for t in runs if t["in_summary"] is source]
         vs = [v for t in group for v in t["versions"]]
         _, _, service, local, first, last = totals(vs)
-        empty = sum(v[3] + v[4] == 0 for v in vs)
-        bottom = sum(v[3] + v[4] == v[6] > 0 for v in vs)
+        empty = sum(count(v) == 0 for v in vs)
+        bottom = sum(count(v) == v["last_places"] > 0 for v in vs)
         lines.append(f"|{label}|{len(group)}|{len(vs)}|{service} / {local}|{first} / {last}|"
                      f"{empty}|{bottom}|")
     lines += ["", "合计 1,774 次版本出场，同场多个版本可重复计入。缺少练习记录的版本不算失败。"
@@ -76,16 +74,16 @@ def render(data):
     for t in runs:
         vs = t["versions"]
         plus, minus, service, local, first, last = totals(vs)
-        source = "摘要" if t["summary"] else "归档"
-        prefix = (f"|{t['package']}|{t['name']}|{source}|{t['minutes']:.2f}|"
-                  f"{ENDS[t['end']]}|")
+        source = "摘要" if t["in_summary"] else "归档"
+        prefix = (f"|{t['package']}|{t['player_name']}|{source}|{t['duration_minutes']:.2f}|"
+                  f"{ENDS[t['end_reason']]}|")
         if not vs:
-            seal = "仅基准" if t["baseline"] else "无交卷"
+            seal = "仅基准" if t["baseline_only"] else "无交卷"
             lines.append(prefix + f"{seal} / 0|—|—|—|")
             continue
-        v = vs[t["final"] - 1]
-        lines.append(prefix + f"v{t['final']} / {len(vs)}|{plus} / {minus}|"
-                     f"{service+local} / {first} / {last}|{v[3]+v[4]} / {v[5]} / {v[6]}|")
+        v = vs[t["final_version"] - 1]
+        lines.append(prefix + f"v{t['final_version']} / {len(vs)}|{plus} / {minus}|"
+                     f"{service+local} / {first} / {last}|{count(v)} / {v['first_places']} / {v['last_places']}|")
     lines += ["", "### 如何解释失败", "",
               "- 三次运行器失败的结果不同。C 包 Opus 未交卷，Argon 封存了任务包基准，"
               "B 包 Gemini Flash 仍封存了 v13。不能把这三次都算作选手程序运行错误。",
@@ -94,10 +92,9 @@ def render(data):
               "- D 包 Terra 的 740 次出场中有 612 次来自本地。"
               "这些汇总缺少完整的逐局对照，未找到能对应到额外各轮的正式榜，无法判定迭代带来的净收益。", "",
               "### 复核", "",
-              "统一命令核对[补充数据](../data/extra_dungeon.json)、"
+              "统一命令核对[补充数据](data/archive.json)、"
               "首期版本数及本报告。原始源码和摘要未公开，无法仅凭公开数据重算散列交集。", "",
-              "versions 按 v1 起顺序排列，每行依次为首次出现分钟、增行、删行、服务出场、本地出场、"
-              "第一、末位、按人数分组的出场数。summary 表示该轮在跨游戏摘要中出现。", ""]
+              "archive_id 仅标识本补充档内的一次运行。in_summary 表示该轮在跨游戏摘要中出现。", ""]
     return "\n".join(lines)
 
 

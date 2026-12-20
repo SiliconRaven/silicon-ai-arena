@@ -1,10 +1,12 @@
 """Check the public evidence behind the worked examples. No contestant code runs."""
 from collections import Counter
-import csv
 import gzip
 import json
 from pathlib import Path
 import unittest
+
+from analysis import GAMES
+from analysis.datasets import load_records
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,8 +19,14 @@ def matches(path):
 
 class AnalysisExamples(unittest.TestCase):
     def test_sensitivity_examples(self):
-        with (ROOT / 'analysis/data/sensitivity.csv').open(encoding='utf-8', newline='') as stream:
-            data = list(csv.DictReader(stream))
+        data = [row for game in GAMES for row in load_records(game, 'sensitivity')]
+        self.assertEqual(len(data), 2351)
+        for row in data:
+            self.assertEqual(row['record_type'], 'exclusion')
+            for key in ('removed_games', 'moved_count', 'max_shift'):
+                self.assertIs(type(row[key]), int)
+            for key in ('first_score', 'second_score'):
+                self.assertIn(type(row[key]), (int, float))
         self.assertEqual(len({r['board'] for r in data}), 24)
         self.assertEqual(Counter(r['dimension'] for r in data), {'map': 2142, 'opponent': 209})
         self.assertEqual(len({(r['board'], r['dimension'], r['excluded']) for r in data}), len(data))
@@ -31,8 +39,8 @@ class AnalysisExamples(unittest.TestCase):
             if r['dimension'] == 'opponent' and r['first'] != leaders[r['board']]:
                 flips.append((r['board'], r['excluded'], r['removed_games'], r['first']))
         self.assertCountEqual(flips, [
-            ('机器人 4 人', 'qwen', '408', 'sol'),
-            ('机甲个人综合', 'doubao+fable', '2064', 'sol'),
+            ('机器人 4 人', 'qwen', 408, 'sol'),
+            ('机甲个人综合', 'doubao+fable', 2064, 'sol'),
         ])
 
     def test_why_the_most_wins_did_not_win_the_table(self):

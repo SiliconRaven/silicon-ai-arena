@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "game": "escort",
+  "dataset": "sensitivity",
+  "records": [
+    {
+      "record_type": "exclusion",
+      "board": "推车",
+      "dimension": "map",
+      "excluded": "bastion",
+      "removed_games": 60,
+      "first": "GPT",
+      "first_score": 7965.0,
+      "second": "Gemini",
+      "second_score": 2940.0,
+      "moved_count": 0,
+      "max_shift": 0
+    },
+    {
+      "record_type": "exclusion",
+      "board": "推车",
+      "dimension": "map",
+      "excluded": "clover",
+      "removed_games": 60,
+      "first": "GPT",
+      "first_score": 7995.0,
+      "second": "Gemini",
+      "second_score": 2932.5,
+      "moved_count": 0,
+      "max_shift": 0
+    },
+    {
+      "record_type": "exclusion",
+      "board": "推车",
+      "dimension": "map",
+      "excluded": "hive",
+      "removed_games": 60,
+      "first": "GPT",
+      "first_score": 8085.0,
+      "second": "Gemini",
+      "second_score": 3022.5,
+      "moved_count": 0,
+      "max_shift": 0
+    },
+    {
+      "record_type": "exclusion",
+      "board": "推车",
+      "dimension": "map",
+      "excluded": "orbit",
+      "removed_games": 60,
+      "first": "GPT",
+      "first_score": 8040.0,
+      "second": "Gemini",
+      "second_score": 2842.5,
+      "moved_count": 0,
+      "max_shift": 0
+    },
+    {
+      "record_type": "exclusion",
+      "board": "推车",
+      "dimension": "map",
+      "excluded": "prism",
+      "removed_games": 60,
+      "first": "GPT",
+      "first_score": 8175.0,
+      "second": "Claude",
+      "second_score": 2677.5,
+      "moved_count": 2,
+      "max_shift": 1
+    },
+    {
+      "record_type": "exclusion",
+      "board": "推车",
+      "dimension": "map",
+      "excluded": "vortex",
+      "removed_games": 60,
+      "first": "GPT",
+      "first_score": 8040.0,
+      "second": "Gemini",
+      "second_score": 2902.5,
+      "moved_count": 0,
+      "max_shift": 0
+    }
+  ]
+}

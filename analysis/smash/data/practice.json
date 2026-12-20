@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "game": "smash",
+  "dataset": "practice",
+  "records": [
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "kimi-r2",
+      "task_id": "kimi-1-r2-25m",
+      "run_id": "kimi-1-r2-25m",
+      "end_reason": "explicit_finish"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "astra-r2",
+      "task_id": "astra-6-1-r2-25m",
+      "run_id": "astra-6-1-r2-25m",
+      "end_reason": "hard_limit"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "sol-r2",
+      "task_id": "sol-1-r2",
+      "run_id": "sol-1-r2",
+      "end_reason": "organizer_fallback_handoff"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "dsf-r2",
+      "task_id": "dsf-1-r2-25m",
+      "run_id": "dsf-1-r2-25m",
+      "end_reason": "explicit_finish"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "opus-r2",
+      "task_id": "opus-1-r2",
+      "run_id": "opus-1-r2",
+      "end_reason": "explicit_finish"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "claude-fable-r2",
+      "task_id": "fable-1-r2",
+      "run_id": "fable-1-r2",
+      "end_reason": "explicit_finish"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "glm-r2",
+      "task_id": "glm-1-r2",
+      "run_id": "glm-1-r2",
+      "end_reason": "resume_failed"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "argon-r2",
+      "task_id": "argon-1-r2-25m",
+      "run_id": "argon-1-r2-25m",
+      "end_reason": "explicit_finish"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "grok-r2",
+      "task_id": "grok-1-r2-25m",
+      "run_id": "grok-1-r2-25m",
+      "end_reason": "harness_exited"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "hy4-r2",
+      "task_id": "hy4-1-r2-25m",
+      "run_id": "hy4-1-r2-25m",
+      "end_reason": "harness_exited"
+    },
+    {
+      "record_type": "coding_end",
+      "stage": "第二轮",
+      "player_id": "doubao-r2",
+      "task_id": "doubao-1-r2-25m",
+      "run_id": "doubao-1-r2-25m",
+      "end_reason": "explicit_finish"
+    },
+    {
+      "record_type": "excluded_attempts",
+      "stage": "第二轮",
+      "attempts": 1076,
+      "reason": "unsupported_version_metadata"
+    }
+  ]
+}

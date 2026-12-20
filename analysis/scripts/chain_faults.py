@@ -2,13 +2,12 @@
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 
-from analysis import HERE
+from analysis.datasets import load_records
 from analysis.faults import LEDGERS, RESULTS, read, reused, rows
 from arena.ledger_chain import STAGES
 
-DATA = HERE / "data" / "chain_faults.json"
-TURNS = ("turn_0", "turn_1_99", "turn_100_499", "turn_500_plus")
-CPU = ("ms_lt80", "ms_80_139", "ms_140_plus")
+TURNS = ("timeouts_turn_zero", "timeouts_turn_1_to_99", "timeouts_turn_100_to_499", "timeouts_turn_500_or_later")
+CPU = ("timeouts_below_80_ms", "timeouts_80_to_under_140_ms", "timeouts_at_least_140_ms")
 
 
 @dataclass
@@ -42,11 +41,11 @@ def rate(wins, total):
 
 
 def validate(stats, games, hits, affected):
-    fields = {"games", "cpu_timeout", "replay_games", *TURNS, *CPU}
+    fields = {"match_count", "cpu_timeout_count", "verified_replay_count", *TURNS, *CPU}
     if set(stats) != fields or any(type(n) is not int or n < 0 for n in stats.values()):
         raise ValueError("异常汇总格式错误")
-    if (stats["games"] != games or stats["cpu_timeout"] != hits
-            or stats["replay_games"] > affected
+    if (stats["match_count"] != games or stats["cpu_timeout_count"] != hits
+            or stats["verified_replay_count"] > affected
             or any(sum(stats[k] for k in group) != hits for group in (TURNS, CPU))):
         raise ValueError("异常分箱与去重账本不一致")
 
@@ -64,11 +63,23 @@ def matched(groups):
 
 
 def bins(stats):
-    return " | ".join(f"{stats[key]:,}" for key in ("games", "cpu_timeout", *TURNS, *CPU, "replay_games"))
+    return " | ".join(f"{stats[key]:,}" for key in ("match_count", "cpu_timeout_count", *TURNS, *CPU, "verified_replay_count"))
+
+
+def by_stage(records):
+    data = {}
+    for record in records:
+        counts = record.copy()
+        stage = counts.pop("stage_id", None)
+        if (counts.pop("record_type", None) != "deduplicated_stage"
+                or stage not in STAGES or stage in data):
+            raise ValueError("链球去重赛段不符")
+        data[stage] = counts
+    return data
 
 
 def render():
-    data = read(DATA)
+    data = by_stage(load_records("chain", "faults"))
     if set(data) != set(STAGES):
         raise ValueError("赛段不全")
     boards = read(LEDGERS / "chain/index.json")["standings"]
@@ -128,7 +139,7 @@ def render():
     map_rows = [f"| {m} | {s.cells()} |" for m, s in sorted(maps.items(), key=lambda x: -x[1].hits/x[1].total)]
     return "\n".join([f"""## CPU 超时与胜负
 
-去重后 {totals['games']:,} 局、{4*totals['games']:,} 席，{affected:,} 局涉及 {totals['cpu_timeout']:,} 席异常。每个异常席只记一次。原始赛果中这些事件全部标为 `cpu_timeout`，上限均为 70 ms。记录耗时低于 80 ms 的有 {totals['ms_lt80']:,} 次，达到两倍上限的有 {totals['ms_140_plus']} 次。
+去重后 {totals['match_count']:,} 局、{4*totals['match_count']:,} 席，{affected:,} 局涉及 {totals['cpu_timeout_count']:,} 席异常。每个异常席只记一次。原始赛果中这些事件全部标为 `cpu_timeout`，上限均为 70 ms。记录耗时低于 80 ms 的有 {totals['timeouts_below_80_ms']:,} 次，达到两倍上限的有 {totals['timeouts_at_least_140_ms']} 次。
 
 在同一赛段、同一选手、同一地图内，能找到无异常席对照的异常席胜率为 **{rate(wins, hits)}**。按各组异常席数加权，无异常席胜率为 **{baseline:.1%}**。胜负按 `winner` 字段统计。对手、出生位、存活时长和运行负载未控制，胜率差不能解释成超时造成的损失。最终获胜也不能证明程序恢复。
 
@@ -151,8 +162,8 @@ def render():
 |---|---|---:|---:|---:|---:|---:|""", *people, f"""
 ## 证据范围
 
-- 提取时逐局比对[公开账本](../../results/chain.md)的所有字段，将原始事件按座位计数。类型和分箱来自七榜全部原始赛果。另核对其中 {totals['replay_games']} 局保存的异常回放，种子与结算事件一致。回放样本仅覆盖第一期和跨届挑战。
-- 公开账本能复算异常次数、席位、地图和胜负。[脱敏汇总](../data/chain_faults.json)保留类型、回合和耗时分箱及回放核对数。公开文件只能检查分箱合计与账本的一致性，无法独立复核原始事件、回放、计时精度或源码根因。
+- 提取时逐局比对[公开账本](../../results/chain.md)的所有字段，将原始事件按座位计数。类型和分箱来自七榜全部原始赛果。另核对其中 {totals['verified_replay_count']} 局保存的异常回放，种子与结算事件一致。回放样本仅覆盖第一期和跨届挑战。
+- 公开账本能复算异常次数、席位、地图和胜负。[脱敏汇总](data/faults.json)保留类型、回合和耗时分箱及回放核对数。公开文件只能检查分箱合计与账本的一致性，无法独立复核原始事件、回放、计时精度或源码根因。
 """])
 
 

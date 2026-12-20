@@ -4,20 +4,32 @@ import gzip
 import io
 import json
 
-from analysis import HERE
+from analysis.datasets import load_records
 from arena.ledger_element import STAGES, _checked
 
-SUMMARY = HERE / "data" / "element_faults.json"
 LABELS = {"r1": "第一轮", "r2": "第二轮", "helium": "Helium 补测"}
 
 
+def by_group(records):
+    groups = {prefix: stage for stage, (_, parts) in STAGES.items() for prefix, _ in parts}
+    summary = {}
+    for record in records:
+        row = record.copy()
+        prefix = row.pop("match_id_prefix", None)
+        if (row.pop("record_type", None) != "replay_group" or prefix not in groups
+                or row.pop("stage_id", None) != groups[prefix] or prefix in summary):
+            raise ValueError("回放赛段或组别不符")
+        summary[prefix] = row
+    return summary
+
+
 def validate(summary):
-    expected = {prefix[:-2]: total for _, groups in STAGES.values() for prefix, total in groups}
+    expected = {prefix: total for _, groups in STAGES.values() for prefix, total in groups}
     if set(summary) != set(expected):
         raise ValueError("回放分组不符")
     for key, games in expected.items():
         row = summary[key]
-        if (row != dict(games=games, events=0, affected=0, quarantined=0)
+        if (row != dict(match_count=games, fault_count=0, affected_match_count=0, quarantined_match_count=0)
                 or any(type(n) is not int for n in row.values())):
             raise ValueError(f"{key} 未全覆盖或存在非零计数，不能按全员零故障报告")
 
@@ -37,7 +49,7 @@ def exposures(stage):
 
 
 def render():
-    summary = json.loads(SUMMARY.read_bytes())
+    summary = by_group(load_records("element", "faults"))
     validate(summary)
     players = json.loads(_checked("standings.json"))["players"]
     seats = {stage: exposures(stage) for stage in STAGES}
@@ -51,10 +63,10 @@ def render():
     for stage, (_, groups) in STAGES.items():
         totals = Counter()
         for prefix, _ in groups:
-            totals.update(summary[prefix[:-2]])
-        lines.append(f"| {LABELS[stage]} | {totals['games']:,} / {sum(n for _, n in groups):,} "
-                     f"| {seats[stage].total():,} | {totals['events']} | {totals['affected']} "
-                     f"| {totals['quarantined']} |")
+            totals.update(summary[prefix])
+        lines.append(f"| {LABELS[stage]} | {totals['match_count']:,} / {sum(n for _, n in groups):,} "
+                     f"| {seats[stage].total():,} | {totals['fault_count']} | {totals['affected_match_count']} "
+                     f"| {totals['quarantined_match_count']} |")
     lines += [
         "",
         "每格为受故障影响的出场席 / 全部出场席。每名选手每局占一席。"
@@ -76,7 +88,7 @@ def render():
         "所有账本局均能匹配。按回放 META.faultCount 计事件，并与 RSLT.faults 列表长度核对。"
         "正数局计入涉及局，RSLT.quarantined 单独统计。",
         "",
-        "仓库只提供[五组计数](../data/element_faults.json)。运行 `python -m analysis.faults` "
+        "仓库只提供[五组计数](data/faults.json)。运行 `python -m analysis.faults` "
         "可校验公开账本文件、复算各人出场数并检查汇总覆盖率和本文一致性。"
         "公开账本没有上述故障字段，无法从中重新提取或独立证实原始回放的零计数。",
     ]

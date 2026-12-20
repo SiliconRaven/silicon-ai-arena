@@ -9,10 +9,11 @@ class StabilityTests(unittest.TestCase):
     def test_published_tables(self):
         outputs = render()
         root = Path(__file__).resolve().parents[1] / "analysis"
-        self.assertEqual(set(outputs), {"data/sensitivity.csv"} | {f"{game}/RESULTS.md" for game in GAMES})
+        self.assertEqual(set(outputs), {f"{game}/{name}" for game in GAMES
+                                        for name in ("data/sensitivity.json", "RESULTS.md")})
         for name, body in outputs.items():
             with self.subTest(name=name):
-                self.assertEqual(body, (root / name).read_text(encoding="utf-8"))
+                self.assertEqual(body.encode("utf-8"), (root / name).read_bytes())
                 if name.endswith(".md"):
                     for heading in ("正式赛跨轮比较", "地图与对手敏感性", "同组换位成绩", "复核方法"):
                         self.assertEqual(body.count(f"\n## {heading}\n"), 1)

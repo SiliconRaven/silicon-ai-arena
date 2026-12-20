@@ -1,6 +1,6 @@
 # 全明星大乱斗 · 代码迭代与练习
 
-[分析首页](../README.md) · [赛中故障](FAULTS.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/smash.md)
+[分析首页](../README.md) · [赛中故障](FAULTS.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/smash.md) · [本游戏数据](data/) · [字段说明](../DATA_SCHEMA.md)
 
 ## 编程与练习记录
 
@@ -22,7 +22,7 @@
 
 9 人行数增加，混元持平，豆包减少 138 行。净变化不能反映重写量，也无法推断成绩提高。Astra、Argon 的记录均超过 40 分钟，只有 Astra 标为硬限。GLM 恢复失败和 Sol 兜底交接后均有正式成绩。
 
-两轮用量、第二轮榜单与[脱敏结束记录](../data/early.json)按名单核对。
+两轮用量、第二轮榜单与[脱敏结束记录](data/practice.json)按名单核对。
 
 ## 编程工具与续跑
 

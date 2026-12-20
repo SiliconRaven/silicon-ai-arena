@@ -1,6 +1,4 @@
 """Offline leave-one-block-out checks for the published points tables."""
-import csv
-import io
 from collections import defaultdict
 import gzip
 import json
@@ -205,7 +203,7 @@ def boards():
             yield game, board
 
 
-def sensitivity(board, baseline, dimension, writer=None):
+def sensitivity(board, baseline, dimension, records=None):
     """Compare with the published order restricted to the surviving participants."""
     cases = changes = flips = jump = 0
     examples = []
@@ -224,10 +222,20 @@ def sensitivity(board, baseline, dimension, writer=None):
         shifts = [abs(i - original.index(p)) for i, p in enumerate(ranking)]
         jump = max(jump, *shifts)
         winner, runner = list(ranking)[:2]
-        if writer is not None:
-            writer.writerow([board.title, dimension, key[1], board.games[key], winner,
-                             round(ranking[winner][0], 10), runner, round(ranking[runner][0], 10),
-                             sum(d > 0 for d in shifts), max(shifts)])
+        if records is not None:
+            records.append({
+                "record_type": "exclusion",
+                "board": board.title,
+                "dimension": dimension,
+                "excluded": key[1],
+                "removed_games": board.games[key],
+                "first": winner,
+                "first_score": round(ranking[winner][0], 10),
+                "second": runner,
+                "second_score": round(ranking[runner][0], 10),
+                "moved_count": sum(d > 0 for d in shifts),
+                "max_shift": max(shifts),
+            })
         margins.append((ranking[winner][0] - ranking[runner][0], key[1]))
         if winner != original[0]:
             flips += 1
@@ -242,14 +250,11 @@ def sensitivity(board, baseline, dimension, writer=None):
 
 def sections():
     tables, examples = defaultdict(list), defaultdict(list)
-    stream = io.StringIO(newline="")
-    writer = csv.writer(stream, lineterminator="\n")
-    writer.writerow(["board", "dimension", "excluded", "removed_games", "first", "first_score",
-                     "second", "second_score", "moved_count", "max_shift"])
+    records = defaultdict(list)
     for game, board in boards():
         full = board.check()
-        maps, map_flips, margins = sensitivity(board, full, "map", writer)
-        opponents, flips, _ = sensitivity(board, full, "opponent", writer)
+        maps, map_flips, margins = sensitivity(board, full, "map", records[game])
+        opponents, flips, _ = sensitivity(board, full, "opponent", records[game])
         if map_flips:
             raise ValueError("出现去地图换冠，请核对报告正文")
         examples[game].extend(flips)
@@ -293,7 +298,7 @@ def sections():
             method(game),
         ]
         reports[game] = "\n".join(lines)
-    return reports, stream.getvalue()
+    return reports, dict(records)
 
 
 def method(game):

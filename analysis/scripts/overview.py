@@ -6,19 +6,19 @@ import json
 from analysis import HERE
 from statistics import mean
 
-from . import practice_legacy, practice_modern
+from .datasets import load_records
 
 
 START = "<!-- practice-summary -->"
 END = "<!-- /practice-summary -->"
 
 
-def tasks(game):
+def tasks(game, include_supplement=False):
     rows = json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
     # A coding task can have several launches, then appear on multiple leaderboards.
     result = {}
     for row in rows:
-        if game == "element" and row["player"] == "helium":
+        if not include_supplement and game == "element" and row["player"] == "helium":
             continue
         key = tuple(row["coding_round_ids"])
         result.setdefault(key, (row["stage"], row["player"]))
@@ -28,33 +28,42 @@ def tasks(game):
     return result
 
 
-def modern(game, data):
-    grouped = tasks(game)
-    records = json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
-    # Archived sequences use first appearance order, including the supplementary entrant.
-    ids = dict.fromkeys(i for row in records for i in row["coding_round_ids"])
-    copies, sequences = data[game]
-    counts = {i: practice_modern.measure(seq, cp, game)
-              for i, cp, seq in zip(ids, copies, sequences, strict=True)}
-    for launches in grouped:
-        changes = []
-        for i in launches:
-            sample = counts[i]
-            changes.extend(k[1] for k, n in sample.items() if isinstance(k, tuple) and k[0] == "delta"
-                           for _ in range(n))
-        if len(changes) != sum(counts[i]["S"] for i in launches):
-            raise ValueError("严格组的分差数量不符")
-        yield changes
-
-
-def legacy(game, data, fixed_kit=False):
-    expected = set(tasks(game).values())
-    for row in data[game]["rows"]:
-        expected.remove((row["stage"], row["player"]))
-        yield [Fraction(c["points"]) / c["n"] for c in row["changes"]
-               if c["n"] and c["source"] and (not fixed_kit or not c["kit"])]
-    if expected:
-        raise ValueError(f"{game} 缺少编程任务")
+def by_task(game, records, fixed_kit=False):
+    """Keep empty tasks in the denominator. Count each change once, independent of file order."""
+    owners = {runs[0]: (runs, stage, player)
+              for runs, (stage, player) in tasks(game, include_supplement=True).items()}
+    changes = {ids[0]: [] for ids in tasks(game)}
+    seen = {key: set() for key in owners}
+    for row in records:
+        key, index = row["task_id"], row["revision_index"]
+        if key not in owners or type(index) is not int or index < 1 or index in seen[key]:
+            raise ValueError(f"{game}: 改版编号或编程任务无效")
+        seen[key].add(index)
+        runs, stage, player = owners[key]
+        if (row["record_type"] != "revision" or row["run_id"] not in runs
+                or (row["stage"], row["player_id"]) != (stage, player)
+                or type(row["source_changed"]) is not bool or type(row["loadout_changed"]) is not bool):
+            raise ValueError(f"{game}/{key}: 改版归属或文件变更标志无效")
+        n = row["matched_games"]
+        total, average, direction = row["score_delta_sum"], row["score_delta_mean"], row["direction"]
+        if type(n) is not int or n < 0:
+            raise ValueError("配对局数无效")
+        if n == 0:
+            if (total, average, direction) != (None, None, None):
+                raise ValueError("无配对的修改不能标注分差和方向")
+            continue
+        if type(total) not in (int, float) or type(average) not in (int, float):
+            raise ValueError("缺少配对分差")
+        # Aggregate exact score units, never the rounded display means.
+        delta = Fraction(str(total)) / n
+        if (average != round(total / n, 8)
+                or direction != ("up" if delta > 0 else "down" if delta < 0 else "flat")):
+            raise ValueError(f"{game}/{key}: 分差与改版方向不一致")
+        if key in changes and row["source_changed"] and not (fixed_kit and row["loadout_changed"]):
+            changes[key].append(delta)
+    if any(indices != set(range(1, len(indices)+1)) for indices in seen.values()):
+        raise ValueError(f"{game}: 改版编号不连续")
+    return list(changes.values())
 
 
 def describe(series):
@@ -69,9 +78,6 @@ def describe(series):
 
 
 def table():
-    old = json.loads(practice_legacy.DATA.read_bytes())
-    practice_legacy.validate(old)
-    new = json.loads((HERE / "data" / "practice_modern.json").read_bytes())
     lines = [
         "| 游戏 | 有对照的任务 | 改版数 | 改版升 / 平 / 降 | 改版等权分差 | 任务升 / 平 / 降 | 任务等权分差 |",
         "|---|---:|---:|---:|---:|---:|---:|",
@@ -79,8 +85,7 @@ def table():
     for game, label, fixed_kit in (("chain", "链球大战", False), ("element", "元素反应乱斗", False),
                                   ("mech", "机甲大战", False), ("mech", "机甲中装备未变", True),
                                   ("knockback", "击退擂台", False)):
-        current = game in ("chain", "element")
-        groups = list(modern(game, new) if current else legacy(game, old, fixed_kit))
+        groups = by_task(game, load_records(game, "revisions"), fixed_kit)
         used, total, edits, signs, delta, grouped_signs, grouped_delta = describe(groups)
         link = f"{game}/PRACTICE.md"
         lines.append(f"| [{label}]({link}) | {used} / {total} | {edits} | {signs} | {float(delta):+.4f} "

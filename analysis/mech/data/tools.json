@@ -1,0 +1,1280 @@
+{
+  "schema_version": 1,
+  "game": "mech",
+  "dataset": "tools",
+  "records": [
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "qwen-team1",
+      "task_id": "terra-qwen-seat-0",
+      "run_id": "terra-qwen-seat-0",
+      "harness": "qoder",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 225,
+      "exit_code_count": 162,
+      "positive_count": 158,
+      "negative_count": 4,
+      "unknown_count": 63,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "terra-team1",
+      "task_id": "terra-qwen-seat-1",
+      "run_id": "terra-qwen-seat-1",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 363,
+      "exit_code_count": 352,
+      "positive_count": 359,
+      "negative_count": 4,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 4
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "sol-team1",
+      "task_id": "sol-hy-1-seat-0",
+      "run_id": "sol-hy-1-seat-0",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 200,
+      "exit_code_count": 195,
+      "positive_count": 196,
+      "negative_count": 4,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 4
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "hunyuan-team1",
+      "task_id": "sol-hy-1-seat-1",
+      "run_id": "sol-hy-1-seat-1",
+      "harness": "opencode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 95,
+      "exit_code_count": 59,
+      "positive_count": 90,
+      "negative_count": 5,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 4
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "astra-team1",
+      "task_id": "astra-deepseek-3-seat-0",
+      "run_id": "astra-deepseek-3-seat-0",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 200,
+      "exit_code_count": 192,
+      "positive_count": 198,
+      "negative_count": 2,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "deepseek-team1",
+      "task_id": "astra-deepseek-3-seat-1",
+      "run_id": "astra-deepseek-3-seat-1",
+      "harness": "dsh",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 121,
+      "exit_code_count": 0,
+      "positive_count": 121,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "fable-team1",
+      "task_id": "fable-doubao-1-seat-0",
+      "run_id": "fable-doubao-1-seat-0",
+      "harness": "claude-code",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 110,
+      "exit_code_count": 0,
+      "positive_count": 105,
+      "negative_count": 1,
+      "unknown_count": 4,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 41,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "doubao-team1",
+      "task_id": "fable-doubao-1-seat-1",
+      "run_id": "fable-doubao-1-seat-1",
+      "harness": "opencode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 115,
+      "exit_code_count": 63,
+      "positive_count": 112,
+      "negative_count": 3,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 1,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 1,
+        "edit": 0,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "build",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "opus-team1",
+      "task_id": "opus-glmflash-seat-0",
+      "run_id": "opus-glmflash-seat-0",
+      "harness": "claude-code",
+      "end_reason": "no_exit_after_result",
+      "archive_valid": true,
+      "result_count": 101,
+      "exit_code_count": 0,
+      "positive_count": 93,
+      "negative_count": 2,
+      "unknown_count": 6,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 11,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "glm-team1",
+      "task_id": "opus-glmflash-seat-1",
+      "run_id": "opus-glmflash-seat-1",
+      "harness": "zcode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 121,
+      "exit_code_count": 0,
+      "positive_count": 121,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "carbon-team1",
+      "task_id": "carbon-mimo-5-seat-0",
+      "run_id": "carbon-mimo-5-seat-0",
+      "harness": "agy",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 91,
+      "exit_code_count": 0,
+      "positive_count": 91,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "mimo-team1",
+      "task_id": "carbon-mimo-5-seat-1",
+      "run_id": "carbon-mimo-5-seat-1",
+      "harness": "opencode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 96,
+      "exit_code_count": 84,
+      "positive_count": 95,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 1,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 1,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [
+        "build"
+      ],
+      "zero_exit_after_candidate": [
+        "build"
+      ],
+      "positive_after_last_candidate": [
+        "build"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "hydrogen-team1",
+      "task_id": "hydrogen-grok-1-seat-0",
+      "run_id": "hydrogen-grok-1-seat-0",
+      "harness": "agy",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 176,
+      "exit_code_count": 0,
+      "positive_count": 175,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "grok-team1",
+      "task_id": "hydrogen-grok-1-seat-1",
+      "run_id": "hydrogen-grok-1-seat-1",
+      "harness": "grok",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 159,
+      "exit_code_count": 81,
+      "positive_count": 155,
+      "negative_count": 4,
+      "unknown_count": 0,
+      "excluded_negative_count": 4,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "kimi-team1",
+      "task_id": "kimi-minimax-1-seat-0",
+      "run_id": "kimi-minimax-1-seat-0",
+      "harness": "kimi-code",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 138,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 138,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第一轮",
+      "player_id": "minimax-team1",
+      "task_id": "kimi-minimax-1-seat-1",
+      "run_id": "kimi-minimax-1-seat-1",
+      "harness": "opencode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 156,
+      "exit_code_count": 93,
+      "positive_count": 152,
+      "negative_count": 4,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "qwen-team2",
+      "task_id": "r2-terra-qwen-seat-0",
+      "run_id": "r2-terra-qwen-seat-0",
+      "harness": "qoder",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 75,
+      "exit_code_count": 66,
+      "positive_count": 65,
+      "negative_count": 1,
+      "unknown_count": 9,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "terra-team2",
+      "task_id": "r2-terra-qwen-seat-1",
+      "run_id": "r2-terra-qwen-seat-1",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 239,
+      "exit_code_count": 235,
+      "positive_count": 236,
+      "negative_count": 3,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 1,
+        "edit": 0,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "build",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "sol-team2",
+      "task_id": "r2-sol-hy4-seat-0",
+      "run_id": "r2-sol-hy4-seat-0",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 74,
+      "exit_code_count": 72,
+      "positive_count": 72,
+      "negative_count": 2,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "hunyuan-team2",
+      "task_id": "r2-sol-hy4-seat-1",
+      "run_id": "r2-sol-hy4-seat-1",
+      "harness": "opencode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 55,
+      "exit_code_count": 35,
+      "positive_count": 54,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "astra-team2",
+      "task_id": "r2-astra-deepseek-seat-0",
+      "run_id": "r2-astra-deepseek-seat-0",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 148,
+      "exit_code_count": 145,
+      "positive_count": 144,
+      "negative_count": 4,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 4
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "deepseek-team2",
+      "task_id": "r2-astra-deepseek-seat-1",
+      "run_id": "r2-astra-deepseek-seat-1",
+      "harness": "dsh",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 64,
+      "exit_code_count": 0,
+      "positive_count": 64,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "fable-team2",
+      "task_id": "r2-fable-doubao-seat-0",
+      "run_id": "r2-fable-doubao-seat-0",
+      "harness": "claude-code",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 37,
+      "exit_code_count": 0,
+      "positive_count": 36,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 19,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "doubao-team2",
+      "task_id": "r2-fable-doubao-seat-1",
+      "run_id": "r2-fable-doubao-seat-1",
+      "harness": "opencode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 76,
+      "exit_code_count": 47,
+      "positive_count": 70,
+      "negative_count": 6,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 1,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 3,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "build",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "opus-team2",
+      "task_id": "r2-opus-glmflash-seat-0",
+      "run_id": "r2-opus-glmflash-seat-0",
+      "harness": "claude-code",
+      "end_reason": "operator_stop",
+      "archive_valid": true,
+      "result_count": 60,
+      "exit_code_count": 0,
+      "positive_count": 57,
+      "negative_count": 1,
+      "unknown_count": 2,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 10,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "opus-team2",
+      "task_id": "r2-opus-glmflash-seat-0",
+      "run_id": "r2-opus-glmflash-seat-0-makeup",
+      "harness": "claude-code",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 16,
+      "exit_code_count": 0,
+      "positive_count": 16,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 3,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "glm-team2",
+      "task_id": "r2-opus-glmflash-seat-1",
+      "run_id": "r2-opus-glmflash-seat-1",
+      "harness": "zcode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 48,
+      "exit_code_count": 0,
+      "positive_count": 48,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "carbon-team2",
+      "task_id": "r2-carbon-mimo-seat-0",
+      "run_id": "r2-carbon-mimo-seat-0",
+      "harness": "agy",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 55,
+      "exit_code_count": 0,
+      "positive_count": 55,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "mimo-team2",
+      "task_id": "r2-carbon-mimo-seat-1",
+      "run_id": "r2-carbon-mimo-seat-1",
+      "harness": "opencode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 55,
+      "exit_code_count": 53,
+      "positive_count": 50,
+      "negative_count": 5,
+      "unknown_count": 0,
+      "excluded_negative_count": 2,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "hydrogen-team2",
+      "task_id": "r2-hydrogen-grok-seat-0",
+      "run_id": "r2-hydrogen-grok-seat-0",
+      "harness": "agy",
+      "end_reason": "operator_stop",
+      "archive_valid": true,
+      "result_count": 161,
+      "exit_code_count": 0,
+      "positive_count": 161,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "hydrogen-team2",
+      "task_id": "r2-hydrogen-grok-seat-0",
+      "run_id": "r2-hydrogen-grok-seat-0-makeup",
+      "harness": "agy",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 92,
+      "exit_code_count": 0,
+      "positive_count": 92,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "grok-team2",
+      "task_id": "r2-hydrogen-grok-seat-1",
+      "run_id": "r2-hydrogen-grok-seat-1",
+      "harness": "grok",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 97,
+      "exit_code_count": 47,
+      "positive_count": 95,
+      "negative_count": 2,
+      "unknown_count": 0,
+      "excluded_negative_count": 2,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "kimi-team2",
+      "task_id": "r2-kimi-minimax-seat-0",
+      "run_id": "r2-kimi-minimax-seat-0",
+      "harness": "kimi-code",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 55,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 55,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "团体第二轮",
+      "player_id": "minimax-team2",
+      "task_id": "r2-kimi-minimax-seat-1",
+      "run_id": "r2-kimi-minimax-seat-1",
+      "harness": "opencode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 113,
+      "exit_code_count": 80,
+      "positive_count": 109,
+      "negative_count": 4,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 1,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "edit",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "edit",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 1
+      }
+    }
+  ]
+}

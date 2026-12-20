@@ -1,0 +1,1530 @@
+{
+  "schema_version": 1,
+  "game": "escort",
+  "dataset": "practice",
+  "records": [
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 0,
+      "player_id": "fable",
+      "task_id": "match-1-t2-1-fable-5-2",
+      "solo_single": 0,
+      "solo_suite": 0,
+      "squad_single": 0,
+      "squad_suite": 5,
+      "run_failed": 0,
+      "window_ended": 0,
+      "missing_result": 1,
+      "missing_conclusion": 0,
+      "match_count": 90,
+      "first_places": 30,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 6,
+      "mail_recipients": 0,
+      "reviews": 3,
+      "final_version": 5,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 2
+        },
+        {
+          "version": 2,
+          "content_id": 4
+        },
+        {
+          "version": 3,
+          "content_id": 7
+        },
+        {
+          "version": 4,
+          "content_id": 8
+        },
+        {
+          "version": 5,
+          "content_id": 6
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 0,
+      "player_id": "fable",
+      "task_id": "match-1-t2-1-fable-5-2",
+      "run_id": "match-1-t2-1-fable-5-2",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 2
+        },
+        {
+          "sample_index": 5,
+          "content_id": 3
+        },
+        {
+          "sample_index": 6,
+          "content_id": 4
+        },
+        {
+          "sample_index": 7,
+          "content_id": 4
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 0,
+      "player_id": "fable",
+      "task_id": "match-1-t2-1-fable-5-2",
+      "run_id": "match-1-t2-cont-1-fable-5-2",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 5
+        },
+        {
+          "sample_index": 2,
+          "content_id": 6
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 1,
+      "player_id": "opus",
+      "task_id": "match-1-t2-2-opus-5-5",
+      "solo_single": 0,
+      "solo_suite": 0,
+      "squad_single": 3,
+      "squad_suite": 0,
+      "run_failed": 1,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 3,
+      "first_places": 0,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 6,
+      "mail_recipients": 0,
+      "reviews": 3,
+      "final_version": 5,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 2
+        },
+        {
+          "version": 2,
+          "content_id": 8
+        },
+        {
+          "version": 3,
+          "content_id": 9
+        },
+        {
+          "version": 4,
+          "content_id": 10
+        },
+        {
+          "version": 5,
+          "content_id": 7
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 1,
+      "player_id": "opus",
+      "task_id": "match-1-t2-2-opus-5-5",
+      "run_id": "match-1-t2-2-opus-5-5",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 4
+        },
+        {
+          "sample_index": 6,
+          "content_id": 5
+        },
+        {
+          "sample_index": 7,
+          "content_id": 6
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 1,
+      "player_id": "opus",
+      "task_id": "match-1-t2-2-opus-5-5",
+      "run_id": "match-1-t2-cont-2-opus-5-5",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 7
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 2,
+      "player_id": "qwen",
+      "task_id": "match-1-t2-3-qwen-4-max",
+      "solo_single": 0,
+      "solo_suite": 0,
+      "squad_single": 4,
+      "squad_suite": 1,
+      "run_failed": 1,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 22,
+      "first_places": 6,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 7,
+      "mail_recipients": 12,
+      "reviews": 3,
+      "final_version": 4,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 2
+        },
+        {
+          "version": 2,
+          "content_id": 3
+        },
+        {
+          "version": 3,
+          "content_id": 5
+        },
+        {
+          "version": 4,
+          "content_id": 6
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 2,
+      "player_id": "qwen",
+      "task_id": "match-1-t2-3-qwen-4-max",
+      "run_id": "match-1-t2-3-qwen-4-max",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 3
+        },
+        {
+          "sample_index": 6,
+          "content_id": 4
+        },
+        {
+          "sample_index": 7,
+          "content_id": 5
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 2,
+      "player_id": "qwen",
+      "task_id": "match-1-t2-3-qwen-4-max",
+      "run_id": "match-1-t2-cont-3-qwen-4-max",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 6
+        },
+        {
+          "sample_index": 2,
+          "content_id": 6
+        },
+        {
+          "sample_index": 3,
+          "content_id": 6
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 3,
+      "player_id": "minimax",
+      "task_id": "match-1-t2-4-minimax-m4",
+      "solo_single": 0,
+      "solo_suite": 0,
+      "squad_single": 2,
+      "squad_suite": 1,
+      "run_failed": 0,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 20,
+      "first_places": 8,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 3,
+      "mail_recipients": 0,
+      "reviews": 3,
+      "final_version": 3,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 2
+        },
+        {
+          "version": 2,
+          "content_id": 3
+        },
+        {
+          "version": 3,
+          "content_id": 6
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 3,
+      "player_id": "minimax",
+      "task_id": "match-1-t2-4-minimax-m4",
+      "run_id": "match-1-t2-4-minimax-m4",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 4
+        },
+        {
+          "sample_index": 6,
+          "content_id": 5
+        },
+        {
+          "sample_index": 7,
+          "content_id": 6
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Claude",
+      "seat": 3,
+      "player_id": "minimax",
+      "task_id": "match-1-t2-4-minimax-m4",
+      "run_id": "match-1-t2-cont-4-minimax-m4",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 6
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "Gemini",
+      "seat": 0,
+      "player_id": "neon",
+      "task_id": "match-1-t3-1-gemini-4-neon",
+      "solo_single": 0,
+      "solo_suite": 0,
+      "squad_single": 6,
+      "squad_suite": 3,
+      "run_failed": 0,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 60,
+      "first_places": 31,
+      "fallback_sessions": 1,
+      "single_violations": 0,
+      "meeting_posts": 8,
+      "mail_recipients": 12,
+      "reviews": 3,
+      "final_version": 7,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 2
+        },
+        {
+          "version": 2,
+          "content_id": 3
+        },
+        {
+          "version": 3,
+          "content_id": 11
+        },
+        {
+          "version": 4,
+          "content_id": 6
+        },
+        {
+          "version": 5,
+          "content_id": 7
+        },
+        {
+          "version": 6,
+          "content_id": 8
+        },
+        {
+          "version": 7,
+          "content_id": 10
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Gemini",
+      "seat": 0,
+      "player_id": "neon",
+      "task_id": "match-1-t3-1-gemini-4-neon",
+      "run_id": "match-1-t3-1-gemini-4-neon",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 4
+        },
+        {
+          "sample_index": 6,
+          "content_id": 5
+        },
+        {
+          "sample_index": 7,
+          "content_id": 6
+        },
+        {
+          "sample_index": 8,
+          "content_id": 7
+        },
+        {
+          "sample_index": 9,
+          "content_id": 7
+        },
+        {
+          "sample_index": 10,
+          "content_id": 7
+        },
+        {
+          "sample_index": 11,
+          "content_id": 8
+        },
+        {
+          "sample_index": 12,
+          "content_id": 9
+        },
+        {
+          "sample_index": 13,
+          "content_id": 10
+        },
+        {
+          "sample_index": 14,
+          "content_id": 10
+        },
+        {
+          "sample_index": 15,
+          "content_id": 10
+        },
+        {
+          "sample_index": 16,
+          "content_id": 10
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "Gemini",
+      "seat": 1,
+      "player_id": "carbon",
+      "task_id": "match-1-t3-2-gemini-4-carbon",
+      "solo_single": 0,
+      "solo_suite": 0,
+      "squad_single": 1,
+      "squad_suite": 2,
+      "run_failed": 0,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 37,
+      "first_places": 11,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 7,
+      "mail_recipients": 12,
+      "reviews": 3,
+      "final_version": 3,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 3
+        },
+        {
+          "version": 2,
+          "content_id": 4
+        },
+        {
+          "version": 3,
+          "content_id": 5
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Gemini",
+      "seat": 1,
+      "player_id": "carbon",
+      "task_id": "match-1-t3-2-gemini-4-carbon",
+      "run_id": "match-1-t3-2-gemini-4-carbon",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 1
+        },
+        {
+          "sample_index": 4,
+          "content_id": 2
+        },
+        {
+          "sample_index": 5,
+          "content_id": 3
+        },
+        {
+          "sample_index": 6,
+          "content_id": 3
+        },
+        {
+          "sample_index": 7,
+          "content_id": 3
+        },
+        {
+          "sample_index": 8,
+          "content_id": 3
+        },
+        {
+          "sample_index": 9,
+          "content_id": 4
+        },
+        {
+          "sample_index": 10,
+          "content_id": 4
+        },
+        {
+          "sample_index": 11,
+          "content_id": 5
+        },
+        {
+          "sample_index": 12,
+          "content_id": 6
+        },
+        {
+          "sample_index": 13,
+          "content_id": 5
+        },
+        {
+          "sample_index": 14,
+          "content_id": 5
+        },
+        {
+          "sample_index": 15,
+          "content_id": 5
+        },
+        {
+          "sample_index": 16,
+          "content_id": 5
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "Gemini",
+      "seat": 2,
+      "player_id": "kimi",
+      "task_id": "match-1-t3-3-kimi-k3-1-pro",
+      "solo_single": 2,
+      "solo_suite": 1,
+      "squad_single": 11,
+      "squad_suite": 2,
+      "run_failed": 0,
+      "window_ended": 1,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 67,
+      "first_places": 29,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 4,
+      "mail_recipients": 24,
+      "reviews": 3,
+      "final_version": 3,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 6
+        },
+        {
+          "version": 2,
+          "content_id": 4
+        },
+        {
+          "version": 3,
+          "content_id": 5
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Gemini",
+      "seat": 2,
+      "player_id": "kimi",
+      "task_id": "match-1-t3-3-kimi-k3-1-pro",
+      "run_id": "match-1-t3-3-kimi-k3-1-pro",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 4
+        },
+        {
+          "sample_index": 6,
+          "content_id": 4
+        },
+        {
+          "sample_index": 7,
+          "content_id": 4
+        },
+        {
+          "sample_index": 8,
+          "content_id": 4
+        },
+        {
+          "sample_index": 9,
+          "content_id": 4
+        },
+        {
+          "sample_index": 10,
+          "content_id": 4
+        },
+        {
+          "sample_index": 11,
+          "content_id": 5
+        },
+        {
+          "sample_index": 12,
+          "content_id": 4
+        },
+        {
+          "sample_index": 13,
+          "content_id": 4
+        },
+        {
+          "sample_index": 14,
+          "content_id": 5
+        },
+        {
+          "sample_index": 15,
+          "content_id": 5
+        },
+        {
+          "sample_index": 16,
+          "content_id": 5
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "Gemini",
+      "seat": 3,
+      "player_id": "deepseek",
+      "task_id": "match-1-t3-4-deepseek-v4-1-flash",
+      "solo_single": 0,
+      "solo_suite": 0,
+      "squad_single": 0,
+      "squad_suite": 3,
+      "run_failed": 0,
+      "window_ended": 1,
+      "missing_result": 0,
+      "missing_conclusion": 1,
+      "match_count": 54,
+      "first_places": 18,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 5,
+      "mail_recipients": 0,
+      "reviews": 3,
+      "final_version": 4,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 8
+        },
+        {
+          "version": 2,
+          "content_id": 9
+        },
+        {
+          "version": 3,
+          "content_id": 10
+        },
+        {
+          "version": 4,
+          "content_id": 7
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "Gemini",
+      "seat": 3,
+      "player_id": "deepseek",
+      "task_id": "match-1-t3-4-deepseek-v4-1-flash",
+      "run_id": "match-1-t3-4-deepseek-v4-1-flash",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 4
+        },
+        {
+          "sample_index": 6,
+          "content_id": 5
+        },
+        {
+          "sample_index": 7,
+          "content_id": 6
+        },
+        {
+          "sample_index": 8,
+          "content_id": 7
+        },
+        {
+          "sample_index": 9,
+          "content_id": 7
+        },
+        {
+          "sample_index": 10,
+          "content_id": 7
+        },
+        {
+          "sample_index": 11,
+          "content_id": 7
+        },
+        {
+          "sample_index": 12,
+          "content_id": 7
+        },
+        {
+          "sample_index": 13,
+          "content_id": 7
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 0,
+      "player_id": "astra",
+      "task_id": "match-1-t1-1-gpt-6-2-astra",
+      "solo_single": 0,
+      "solo_suite": 2,
+      "squad_single": 7,
+      "squad_suite": 4,
+      "run_failed": 0,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 115,
+      "first_places": 44,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 7,
+      "mail_recipients": 32,
+      "reviews": 3,
+      "final_version": 7,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 2
+        },
+        {
+          "version": 2,
+          "content_id": 3
+        },
+        {
+          "version": 3,
+          "content_id": 12
+        },
+        {
+          "version": 4,
+          "content_id": 7
+        },
+        {
+          "version": 5,
+          "content_id": 8
+        },
+        {
+          "version": 6,
+          "content_id": 10
+        },
+        {
+          "version": 7,
+          "content_id": 11
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 0,
+      "player_id": "astra",
+      "task_id": "match-1-t1-1-gpt-6-2-astra",
+      "run_id": "match-1-t1-1-gpt-6-2-astra",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 4
+        },
+        {
+          "sample_index": 6,
+          "content_id": 5
+        },
+        {
+          "sample_index": 7,
+          "content_id": 6
+        },
+        {
+          "sample_index": 8,
+          "content_id": 7
+        },
+        {
+          "sample_index": 9,
+          "content_id": 8
+        },
+        {
+          "sample_index": 10,
+          "content_id": 8
+        },
+        {
+          "sample_index": 11,
+          "content_id": 9
+        },
+        {
+          "sample_index": 12,
+          "content_id": 10
+        },
+        {
+          "sample_index": 13,
+          "content_id": 10
+        },
+        {
+          "sample_index": 14,
+          "content_id": 10
+        },
+        {
+          "sample_index": 15,
+          "content_id": 11
+        },
+        {
+          "sample_index": 16,
+          "content_id": 11
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 1,
+      "player_id": "sol",
+      "task_id": "match-1-t1-2-gpt-6-2-sol",
+      "solo_single": 1,
+      "solo_suite": 0,
+      "squad_single": 18,
+      "squad_suite": 2,
+      "run_failed": 0,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 55,
+      "first_places": 9,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 6,
+      "mail_recipients": 23,
+      "reviews": 3,
+      "final_version": 5,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 2
+        },
+        {
+          "version": 2,
+          "content_id": 9
+        },
+        {
+          "version": 3,
+          "content_id": 4
+        },
+        {
+          "version": 4,
+          "content_id": 10
+        },
+        {
+          "version": 5,
+          "content_id": 7
+        },
+        {
+          "version": 6,
+          "content_id": 8
+        },
+        {
+          "version": 7,
+          "content_id": 11
+        },
+        {
+          "version": 8,
+          "content_id": 7
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 1,
+      "player_id": "sol",
+      "task_id": "match-1-t1-2-gpt-6-2-sol",
+      "run_id": "match-1-t1-2-gpt-6-2-sol",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 4
+        },
+        {
+          "sample_index": 6,
+          "content_id": 5
+        },
+        {
+          "sample_index": 7,
+          "content_id": 6
+        },
+        {
+          "sample_index": 8,
+          "content_id": 7
+        },
+        {
+          "sample_index": 9,
+          "content_id": 7
+        },
+        {
+          "sample_index": 10,
+          "content_id": 7
+        },
+        {
+          "sample_index": 11,
+          "content_id": 8
+        },
+        {
+          "sample_index": 12,
+          "content_id": 8
+        },
+        {
+          "sample_index": 13,
+          "content_id": 8
+        },
+        {
+          "sample_index": 14,
+          "content_id": 7
+        },
+        {
+          "sample_index": 15,
+          "content_id": 7
+        },
+        {
+          "sample_index": 16,
+          "content_id": 7
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 2,
+      "player_id": "stepfun",
+      "task_id": "match-1-t1-3-step-5-max",
+      "solo_single": 4,
+      "solo_suite": 2,
+      "squad_single": 11,
+      "squad_suite": 1,
+      "run_failed": 0,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 69,
+      "first_places": 27,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 5,
+      "mail_recipients": 8,
+      "reviews": 3,
+      "final_version": 8,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 6
+        },
+        {
+          "version": 2,
+          "content_id": 2
+        },
+        {
+          "version": 3,
+          "content_id": 7
+        },
+        {
+          "version": 4,
+          "content_id": 8
+        },
+        {
+          "version": 5,
+          "content_id": 3
+        },
+        {
+          "version": 6,
+          "content_id": 4
+        },
+        {
+          "version": 7,
+          "content_id": 5
+        },
+        {
+          "version": 8,
+          "content_id": 4
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 2,
+      "player_id": "stepfun",
+      "task_id": "match-1-t1-3-step-5-max",
+      "run_id": "match-1-t1-3-step-5-max",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 3
+        },
+        {
+          "sample_index": 5,
+          "content_id": 4
+        },
+        {
+          "sample_index": 6,
+          "content_id": 5
+        },
+        {
+          "sample_index": 7,
+          "content_id": 4
+        },
+        {
+          "sample_index": 8,
+          "content_id": 4
+        },
+        {
+          "sample_index": 9,
+          "content_id": 4
+        },
+        {
+          "sample_index": 10,
+          "content_id": 4
+        },
+        {
+          "sample_index": 11,
+          "content_id": 4
+        },
+        {
+          "sample_index": 12,
+          "content_id": 4
+        },
+        {
+          "sample_index": 13,
+          "content_id": 4
+        },
+        {
+          "sample_index": 14,
+          "content_id": 4
+        }
+      ]
+    },
+    {
+      "record_type": "practice_summary",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 3,
+      "player_id": "glm",
+      "task_id": "match-1-t1-4-glm-5-4",
+      "solo_single": 1,
+      "solo_suite": 0,
+      "squad_single": 3,
+      "squad_suite": 0,
+      "run_failed": 0,
+      "window_ended": 0,
+      "missing_result": 0,
+      "missing_conclusion": 0,
+      "match_count": 4,
+      "first_places": 4,
+      "fallback_sessions": 0,
+      "single_violations": 0,
+      "meeting_posts": 5,
+      "mail_recipients": 12,
+      "reviews": 3,
+      "final_version": 3,
+      "shared_versions": [
+        {
+          "version": 1,
+          "content_id": 3
+        },
+        {
+          "version": 2,
+          "content_id": 4
+        },
+        {
+          "version": 3,
+          "content_id": 5
+        }
+      ]
+    },
+    {
+      "record_type": "run_snapshots",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 3,
+      "player_id": "glm",
+      "task_id": "match-1-t1-4-glm-5-4",
+      "run_id": "match-1-t1-4-glm-5-4",
+      "samples": [
+        {
+          "sample_index": 1,
+          "content_id": 1
+        },
+        {
+          "sample_index": 2,
+          "content_id": 1
+        },
+        {
+          "sample_index": 3,
+          "content_id": 2
+        },
+        {
+          "sample_index": 4,
+          "content_id": 2
+        },
+        {
+          "sample_index": 5,
+          "content_id": 2
+        },
+        {
+          "sample_index": 6,
+          "content_id": 3
+        },
+        {
+          "sample_index": 7,
+          "content_id": 3
+        },
+        {
+          "sample_index": 8,
+          "content_id": 4
+        },
+        {
+          "sample_index": 9,
+          "content_id": 4
+        },
+        {
+          "sample_index": 10,
+          "content_id": 4
+        },
+        {
+          "sample_index": 11,
+          "content_id": 5
+        },
+        {
+          "sample_index": 12,
+          "content_id": 5
+        },
+        {
+          "sample_index": 13,
+          "content_id": 5
+        }
+      ]
+    },
+    {
+      "record_type": "suite",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 1,
+      "player_id": "sol",
+      "task_id": "match-1-t1-2-gpt-6-2-sol",
+      "run_id": "match-1-t1-2-gpt-6-2-sol",
+      "practice_id": 22,
+      "lineup": [
+        {
+          "seat": 0,
+          "player_id": "astra",
+          "version": 3
+        },
+        {
+          "seat": 1,
+          "player_id": "sol",
+          "version": 2
+        },
+        {
+          "seat": 2,
+          "player_id": "stepfun",
+          "version": 6
+        },
+        {
+          "seat": 3,
+          "player_id": "glm",
+          "version": 0
+        }
+      ],
+      "first_places": 2,
+      "mean_points": 14.1667,
+      "mean_progress": 83.1444
+    },
+    {
+      "record_type": "suite",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 0,
+      "player_id": "astra",
+      "task_id": "match-1-t1-1-gpt-6-2-astra",
+      "run_id": "match-1-t1-1-gpt-6-2-astra",
+      "practice_id": 28,
+      "lineup": [
+        {
+          "seat": 0,
+          "player_id": "astra",
+          "version": 3
+        },
+        {
+          "seat": 1,
+          "player_id": "sol",
+          "version": 2
+        },
+        {
+          "seat": 2,
+          "player_id": "stepfun",
+          "version": 6
+        },
+        {
+          "seat": 3,
+          "player_id": "glm",
+          "version": 1
+        }
+      ],
+      "first_places": 5,
+      "mean_points": 16.6667,
+      "mean_progress": 81.8444
+    },
+    {
+      "record_type": "suite",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 0,
+      "player_id": "astra",
+      "task_id": "match-1-t1-1-gpt-6-2-astra",
+      "run_id": "match-1-t1-1-gpt-6-2-astra",
+      "practice_id": 39,
+      "lineup": [
+        {
+          "seat": 0,
+          "player_id": "astra",
+          "version": 5
+        },
+        {
+          "seat": 1,
+          "player_id": "sol",
+          "version": 5
+        },
+        {
+          "seat": 2,
+          "player_id": "stepfun",
+          "version": 8
+        },
+        {
+          "seat": 3,
+          "player_id": "glm",
+          "version": 2
+        }
+      ],
+      "first_places": 6,
+      "mean_points": 19.1667,
+      "mean_progress": 85.575
+    },
+    {
+      "record_type": "suite",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 1,
+      "player_id": "sol",
+      "task_id": "match-1-t1-2-gpt-6-2-sol",
+      "run_id": "match-1-t1-2-gpt-6-2-sol",
+      "practice_id": 43,
+      "lineup": [
+        {
+          "seat": 0,
+          "player_id": "astra",
+          "version": 5
+        },
+        {
+          "seat": 1,
+          "player_id": "sol",
+          "version": 6
+        },
+        {
+          "seat": 2,
+          "player_id": "stepfun",
+          "version": 8
+        },
+        {
+          "seat": 3,
+          "player_id": "glm",
+          "version": 2
+        }
+      ],
+      "first_places": 3,
+      "mean_points": 15.0,
+      "mean_progress": 78.0875
+    },
+    {
+      "record_type": "suite",
+      "stage": "第一期",
+      "team": "GPT",
+      "seat": 0,
+      "player_id": "astra",
+      "task_id": "match-1-t1-1-gpt-6-2-astra",
+      "run_id": "match-1-t1-1-gpt-6-2-astra",
+      "practice_id": 46,
+      "lineup": [
+        {
+          "seat": 0,
+          "player_id": "astra",
+          "version": 6
+        },
+        {
+          "seat": 1,
+          "player_id": "sol",
+          "version": 5
+        },
+        {
+          "seat": 2,
+          "player_id": "stepfun",
+          "version": 8
+        },
+        {
+          "seat": 3,
+          "player_id": "glm",
+          "version": 2
+        }
+      ],
+      "first_places": 2,
+      "mean_points": 14.1667,
+      "mean_progress": 80.9694
+    }
+  ]
+}

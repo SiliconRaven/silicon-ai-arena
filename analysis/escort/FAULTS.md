@@ -1,6 +1,6 @@
 # 推车护送 · 赛中故障
 
-[分析首页](../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/escort.md)
+[分析首页](../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/escort.md) · [本游戏数据](data/) · [字段说明](../DATA_SCHEMA.md)
 
 ## 信号与回放译文
 
@@ -33,7 +33,7 @@
 |stepfun|7814/7814|3|0|
 |glm|7292/8331|4|0|
 
-[公开汇总](../data/escort.json)中 signals 按 M01 至 M360 排列，每行为状态 3 总数、其中偷电译文数、状态 1 总数、其中偷电译文数。match 末项为死亡数。[正式账本](../../results/ledgers/escort/matches.jsonl.gz)可核对席位、死亡数与队伍成绩。回放译文只在内部存档中核验，公开材料无法独立重提取。
+[赛中数据](data/faults.json)中 `match_signal` 按场次列出两种状态的变化数和偷电译文数，`player_totals` 记录每席的信号、友军击杀、自杀和死亡数。[正式账本](../../results/ledgers/escort/matches.jsonl.gz)可核对席位、死亡数与队伍成绩。回放译文只在内部存档中核验，公开材料无法独立重提取。
 
 ## 译码与源码
 

@@ -2,9 +2,11 @@
 import json
 from collections import Counter
 from fractions import Fraction
+from operator import itemgetter
 from statistics import median, mean
 
 from analysis import HERE
+from analysis.datasets import load_records
 
 CAUSES = {
     "chain": "cliff_ko ball_ko self_cliff wall_ko slam_ko".split(),
@@ -13,12 +15,135 @@ CAUSES = {
 }
 
 
+STATUS = ("ok", "opponent_list", "bad_request", "round_over", "compile_error")
+IDENTITY = ("run_id", "task_id", "stage", "player_id")
+
+
+def owner_map(game):
+    records = json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
+    owners = {}
+    for entry in records:
+        task = entry["coding_round_ids"]
+        for run in task:
+            owners.setdefault(run, dict(run_id=run, task_id=task[0], stage=entry["stage"],
+                                        player_id=entry["player"]))
+    return owners
+
+
+def units(score):
+    if type(score) not in (int, float) or score != round(score, 4):
+        raise ValueError("invalid native score precision")
+    return round(score * 10000)
+
+
+def validate_batches(seq, game, archived=False):
+    if not isinstance(seq, list):
+        raise ValueError("invalid practice list")
+    previous = 0
+    for p in seq:
+        pid = p["practice_id"]
+        valid = p["status"] == "ok"
+        condition = p["condition_id"]
+        if not (type(pid) is int and pid > previous and p["status"] in STATUS
+                and type(p["version_id"]) is int and p["version_id"] > 0
+                and type(p["complete_conditions"]) is bool and (valid or not p["complete_conditions"])
+                and isinstance(p["games"], list) and bool(p["games"]) == valid
+                and ((type(condition) is int and condition > 0) if valid else condition is None)):
+            raise ValueError("invalid practice batch")
+        previous = pid
+        for m in p["games"]:
+            units(m["score"])
+            if type(m["rank"]) is not int or m["rank"] < 1:
+                raise ValueError("invalid rank")
+            fields = ("fault_count",) if archived else ("kills",)
+            if not archived and game == "element":
+                fields += ("rejected_casts",)
+            if not archived and game == "chain" and m["rejected_casts"] is not None:
+                raise ValueError("casting does not apply to chain")
+            if any(type(m[field]) is not int or m[field] < 0 for field in fields):
+                raise ValueError("invalid game count")
+            if not archived and (not isinstance(m["down_causes"], list) or not m["down_causes"] or any(
+                    cause is not None and cause not in CAUSES[game] for cause in m["down_causes"])):
+                raise ValueError("unknown down cause")
+
+
+def load(game):
+    owners = owner_map(game)
+    runs = {}
+    conditions = {}
+    for row in load_records(game, "practice"):
+        run = row["run_id"]
+        if (row["record_type"] != "practice_run" or row.get("score_field") != "score" or run in runs
+                or owners.get(run) != {k: row[k] for k in IDENTITY}
+                or any(type(row[k]) is not int or row[k] < 0 for k in ("copied_ok", "copied_no_result"))):
+            raise ValueError("invalid practice run")
+        validate_batches(row["practices"], game)
+        for p in row["practices"]:
+            shape = (len(p["games"]), p["complete_conditions"])
+            if conditions.setdefault(p["condition_id"], shape) != shape:
+                raise ValueError("inconsistent schedule")
+        runs[run] = row
+    if runs.keys() != owners.keys():
+        raise ValueError("missing practice run")
+    return {i: runs[i] for i in owners}
+
+
+def edges(seq):
+    previous = None
+    for p in seq:
+        if p["status"] == "ok":
+            if previous is not None:
+                yield previous, p
+            previous = p
+
+
+def kind(a, b):
+    if a["version_id"] == b["version_id"]:
+        return "same"
+    if a["condition_id"] != b["condition_id"]:
+        return "changed"
+    return "S" if a["complete_conditions"] and b["complete_conditions"] else "W"
+
+
+def differences(a, b):
+    return [units(y["score"]) - units(x["score"]) for x, y in zip(a, b, strict=True)]
+
+
+def build_revisions(game, runs):
+    indices = Counter()
+    rows = []
+    for run_id, identity in owner_map(game).items():
+        for a, b in edges(runs[run_id]["practices"]):
+            if kind(a, b) != "S":
+                continue
+            indices[identity["task_id"]] += 1
+            diffs = differences(a["games"], b["games"])
+            total = sum(diffs)
+            rows.append(dict(
+                record_type="revision", **identity, revision_index=indices[identity["task_id"]],
+                before_practice_id=a["practice_id"], after_practice_id=b["practice_id"],
+                before_version_id=a["version_id"], after_version_id=b["version_id"],
+                source_changed=True, loadout_changed=False, matched_games=len(diffs),
+                score_delta_sum=total / 10000, score_delta_mean=round(total / (10000 * len(diffs)), 8),
+                direction="up" if total > 0 else "down" if total < 0 else "flat"))
+    return rows
+
+
+def verify_revisions(game, runs, rows):
+    expected = build_revisions(game, runs)
+    key = itemgetter("task_id", "revision_index")
+    if (len(rows) != len(expected) or any(
+            json.dumps(x, sort_keys=True) != json.dumps(y, sort_keys=True)
+            for x, y in zip(sorted(rows, key=key), sorted(expected, key=key)))):
+        raise ValueError("strict revision mismatch")
+
+
 def directions(c, prefix):
     return "/".join(str(c[prefix + s]) for s in "+0-")
 
 
 def compare(c, a, b, prefix):
-    diffs = [y[0] - x[0] for x, y in zip(a, b, strict=True)]
+    diffs = differences(a, b)
     total = sum(diffs)
     if prefix == "S":
         c["delta", Fraction(total, len(diffs) * 10000)] += 1
@@ -32,38 +157,30 @@ def compare(c, a, b, prefix):
         c[prefix + "game" + ("+" if d > 0 else "-" if d < 0 else "0")] += 1
 
 
-def measure(seq, copies, game):
-    c = Counter(raw=len(seq) + sum(copies), copy=sum(copies), runs=len(seq),
-                versions=len({a[0] for a in seq}), empty=int(not seq))
-    previous = None
-    for v, status, batch, strong, games in seq:
-        if not (v > 0 and status in range(5) and strong in (0, 1)
-                and bool(games) == (status == 0) == (batch > 0)):
-            raise ValueError("invalid batch")
-        c[status] += 1
-        if status:
-            continue
-        for score, place, deaths, kills, rejects in games:
-            if place < 1 or min(kills, rejects) < 0 or not deaths:
-                raise ValueError("invalid result")
+def measure(run, game):
+    seq = run["practices"]
+    copies = run["copied_ok"] + run["copied_no_result"]
+    c = Counter(raw=len(seq) + copies, copy=copies, runs=len(seq),
+                versions=len({a["version_id"] for a in seq}), empty=int(not seq))
+    for p in seq:
+        c[STATUS.index(p["status"])] += 1
+        for m in p["games"]:
             c["games"] += 1
-            c["loss"] += place != 1
-            c["reject"] += rejects > 0
-            c["seats"] += len(deaths)
-            for death in deaths:
-                if death:
+            c["loss"] += m["rank"] != 1
+            if game == "element":
+                c["reject"] += m["rejected_casts"] > 0
+            c["seats"] += len(m["down_causes"])
+            for cause in m["down_causes"]:
+                if cause:
                     c["downs"] += 1
-                    c[CAUSES[game][death - 1]] += 1
-        if previous:
-            old_v, _, old_batch, old_strong, old_games = previous
-            c["edges"] += 1
-            if old_v == v:
-                c["same"] += 1
-            elif old_batch != batch:
-                c["changed"] += 1
-            else:
-                compare(c, old_games, games, "S" if strong and old_strong else "W")
-        previous = v, status, batch, strong, games
+                    c[cause] += 1
+    for a, b in edges(seq):
+        c["edges"] += 1
+        group = kind(a, b)
+        if group in ("same", "changed"):
+            c[group] += 1
+        else:
+            compare(c, a["games"], b["games"], group)
     return c
 
 
@@ -107,9 +224,8 @@ def details(c):
 def summarize(game, payload):
     records = json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
     ids = list(dict.fromkeys(i for r in records for i in r["coding_round_ids"]))
-    copies, data = payload
-    stats = {i: measure(seq, cp, game)
-             for i, cp, seq in zip(ids, copies, data, strict=True)}
+    verify_revisions(game, payload, load_records(game, "revisions"))
+    stats = {i: measure(payload[i], game) for i in ids}
     stages, owners, totals, rows = {}, {}, Counter(), []
     extra = Counter()
     boundary = Counter()
@@ -124,19 +240,19 @@ def summarize(game, payload):
             tag += f"（复用 {owners[key]}）"
         else:
             owners[key] = tag
-            sequences = [[a for a in data[ids.index(i)] if not a[1]] for i in key]
+            sequences = [[a for a in payload[i]["practices"] if a["status"] == "ok"] for i in key]
             sequences = [s for s in sequences if s]
             for x, y in zip(sequences, sequences[1:]):
                 left, right = x[-1], y[0]
                 boundary["all"] += 1
-                if left[0] != right[0] and left[2] == right[2] and left[3] and right[3]:
-                    compare(boundary, left[4], right[4], "S")
+                if kind(left, right) == "S":
+                    compare(boundary, left["games"], right["games"], "S")
             if game == "chain" and stage == "第一期下半场":
                 for i in key:
-                    seq = data[ids.index(i)]
+                    seq = payload[i]["practices"]
                     for x, y in zip(seq, seq[1:]):
-                        if not x[1] and x[0] != y[0] and x[2] == y[2] and x[3] and y[3]:
-                            compare(legacy, x[4], y[4], "S")
+                        if x["status"] == y["status"] == "ok" and kind(x, y) == "S":
+                            compare(legacy, x["games"], y["games"], "S")
             if "增补" in stage:
                 extra.update(c)
             else:
@@ -146,7 +262,7 @@ def summarize(game, payload):
         raise ValueError("overlapping groups")
     n, ok, games = {"chain": (811, 757, 6914), "element": (1249, 1243, 9730)}[game]
     all_stats = totals + extra
-    if (all_stats["raw"], all_stats[0] + sum(x[0] for x in copies)) != (n, ok):
+    if (all_stats["raw"], all_stats[0] + sum(x["copied_ok"] for x in payload.values())) != (n, ok):
         raise ValueError("record coverage changed")
     result = [f"共 {len(records)} 个参赛条目，{len(owners)} 个编程任务，{len(ids)} 次启动，"
               f"其中 {all_stats['empty']} 次没有新练习记录。原始 {n} 条中成功 {ok} 条，"
@@ -174,7 +290,6 @@ def summarize(game, payload):
 
 
 def sections():
-    data = json.loads((HERE / "data" / "practice_modern.json").read_bytes())
     notes = ["## 配对口径", "",
              "一次改版取同一次启动中相邻两次成功练习，跳过无结果请求，不跨续跑。"
              "先剔除同源码，再剔除整批条件不同的修改。后者也可能有部分相同局，未拿来推断改版效果。"
@@ -185,14 +300,14 @@ def sections():
              "阶段行展示该阶段引用的全部编程档，复用行可回查但合计只算一次。"
              "按原轮和开始时间去掉续跑或跨轮拷贝。版本数为每次启动中不同源码数之和，含无结果，按文件摘要区分。"
              "查询专指 opponents=list，参数为其余 bad_request，到时为 round_over。"
-             "无记录不代表没练习。非首按 place≠1，倒下按己方席位，组队局可有两人。"
+             "无记录不代表没练习。非首按 rank≠1，倒下按己方席位，组队局可有两人。"
              "参赛档成功练习的逐局 faults 均为空。所列练习的源码文件均通过摘要核对，成功局均读到回放元数据。四位小数敏感性检查按前后各最多 0.00005 的舍入误差设定，不代表引擎内部精度。练习不并入正式榜。", ""]
-    notes.extend(["[逐轮数表](../data/practice_modern.json)按 coding/records 中 coding_round_ids 首现顺序排列，每游戏含拷贝计数（成功、无结果）和逐轮原生练习序列。"
-                  "每条依次为源码编号、状态（0 成功，1 至 4 对应表中四类）、整批条件编号、完整指纹标志、按条件排序的局列表。"
-                  "每局为原生分乘一万、名次、己方倒下原因编号列表（0 存活，其余按模块 CAUSES 从 1 编号）、击杀、拒绝数。"
+    notes.extend(["[逐轮练习](data/practice.json)按 run_id 关联启动记录，practice_id 是原始练习编号。"
+                  "同条件批次的逐局顺序一致，按原生分计算差值。"
+                  "[严格配对](data/revisions.json)按任务和改版编号逐条复算，含前后版本及练习编号。"
                   "编号只表达游戏内相等关系。公开数据能重算筛选和分布，无法重新验证私有回放及文件摘要。", ""])
     return {
-        title: "\n".join([*notes, "## 参赛档练习", "", *summarize(game, data[game])])
+        title: "\n".join([*notes, "## 参赛档练习", "", *summarize(game, load(game))])
         for game, title in (("chain", "链球大战"), ("element", "元素反应乱斗"))
     }
 

@@ -1,0 +1,940 @@
+{
+  "schema_version": 1,
+  "game": "knockback",
+  "dataset": "tools",
+  "records": [
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "astra",
+      "task_id": "ep1-gpt-astra-6",
+      "run_id": "ep1-gpt-astra-6",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 179,
+      "exit_code_count": 179,
+      "positive_count": 173,
+      "negative_count": 6,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 2,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 1,
+        "edit": 0,
+        "read": 0,
+        "shell": 4
+      },
+      "positive_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "build",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "terra",
+      "task_id": "ep1-terra",
+      "run_id": "ep1-terra",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 263,
+      "exit_code_count": 263,
+      "positive_count": 262,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "task_id": "ep1-opus",
+      "run_id": "ep1-opus",
+      "harness": "claude-code",
+      "end_reason": "no_exit_after_result",
+      "archive_valid": true,
+      "result_count": 100,
+      "exit_code_count": 0,
+      "positive_count": 94,
+      "negative_count": 2,
+      "unknown_count": 4,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 9,
+        "api_retry": 1,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "sonnet",
+      "task_id": "ep1-sonnet",
+      "run_id": "ep1-sonnet",
+      "harness": "claude-code",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 138,
+      "exit_code_count": 0,
+      "positive_count": 115,
+      "negative_count": 7,
+      "unknown_count": 16,
+      "excluded_negative_count": 4,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 9,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "gemini",
+      "task_id": "ep1-argon",
+      "run_id": "ep1-argon",
+      "harness": "agy",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 102,
+      "exit_code_count": 0,
+      "positive_count": 101,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 1,
+        "shell": 0
+      },
+      "positive_after_candidate": [
+        "read"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "read"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "kimi",
+      "task_id": "ep1-kimi-k3.1-pro",
+      "run_id": "ep1-kimi-k3.1-pro",
+      "harness": "kimi-code",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 150,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 150,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "glm",
+      "task_id": "ep1-glm5.3",
+      "run_id": "ep1-glm5.3",
+      "harness": "zcode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 167,
+      "exit_code_count": 0,
+      "positive_count": 167,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "task_id": "ep1-ds-flash",
+      "run_id": "ep1-ds-flash",
+      "harness": "dsh",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 142,
+      "exit_code_count": 0,
+      "positive_count": 140,
+      "negative_count": 2,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 2,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [
+        "edit"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "edit"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "doubao",
+      "task_id": "round-202611042343",
+      "run_id": "round-202611042343",
+      "harness": "opencode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 160,
+      "exit_code_count": 53,
+      "positive_count": 159,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "task_id": "ep1-qwen-3.8-max",
+      "run_id": "ep1-qwen-3.8-max",
+      "harness": "qoder",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 98,
+      "exit_code_count": 66,
+      "positive_count": 63,
+      "negative_count": 3,
+      "unknown_count": 32,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "astra",
+      "task_id": "ep1-gpt-astra-6-next",
+      "run_id": "ep1-gpt-astra-6-next",
+      "harness": "codex",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 48,
+      "exit_code_count": 48,
+      "positive_count": 44,
+      "negative_count": 4,
+      "unknown_count": 0,
+      "excluded_negative_count": 2,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "astra",
+      "task_id": "ep1-gpt-astra-6-next",
+      "run_id": "ep1-gpt-astra-6-next-resume",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 66,
+      "exit_code_count": 66,
+      "positive_count": 63,
+      "negative_count": 3,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "terra",
+      "task_id": "ep1-terra-next",
+      "run_id": "ep1-terra-next",
+      "harness": "codex",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 219,
+      "exit_code_count": 219,
+      "positive_count": 214,
+      "negative_count": 5,
+      "unknown_count": 0,
+      "excluded_negative_count": 2,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "opus",
+      "task_id": "ep1-opus-next",
+      "run_id": "ep1-opus-next",
+      "harness": "claude-code",
+      "end_reason": "no_exit_after_result",
+      "archive_valid": true,
+      "result_count": 6,
+      "exit_code_count": 0,
+      "positive_count": 5,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 3,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "opus",
+      "task_id": "ep1-opus-next",
+      "run_id": "ep1-opus-next-resume",
+      "harness": "claude-code",
+      "end_reason": "no_exit_after_result",
+      "archive_valid": true,
+      "result_count": 70,
+      "exit_code_count": 0,
+      "positive_count": 68,
+      "negative_count": 0,
+      "unknown_count": 2,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 10,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "sonnet",
+      "task_id": "ep1-sonnet-next",
+      "run_id": "ep1-sonnet-next",
+      "harness": "claude-code",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 59,
+      "exit_code_count": 0,
+      "positive_count": 57,
+      "negative_count": 1,
+      "unknown_count": 1,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 10,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "gemini",
+      "task_id": "ep1-argon-next",
+      "run_id": "ep1-argon-next",
+      "harness": "agy",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 97,
+      "exit_code_count": 0,
+      "positive_count": 96,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 1,
+        "shell": 0
+      },
+      "positive_after_candidate": [
+        "read"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "read"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "kimi",
+      "task_id": "ep1-kimi-k3.1-pro-next",
+      "run_id": "ep1-kimi-k3.1-pro-next",
+      "harness": "kimi-code",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 80,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 80,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "glm",
+      "task_id": "ep1-glm5.3-next",
+      "run_id": "ep1-glm5.3-next",
+      "harness": "zcode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 73,
+      "exit_code_count": 0,
+      "positive_count": 67,
+      "negative_count": 6,
+      "unknown_count": 0,
+      "excluded_negative_count": 6,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "deepseek",
+      "task_id": "ep1-ds-flash-next",
+      "run_id": "ep1-ds-flash-next",
+      "harness": "dsh",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 57,
+      "exit_code_count": 0,
+      "positive_count": 57,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "doubao",
+      "task_id": "round-202611042343-next",
+      "run_id": "round-202611042343-next",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 3,
+      "exit_code_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "doubao",
+      "task_id": "round-202611042343-next",
+      "run_id": "round-202611042343-next-resume",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 6,
+      "exit_code_count": 6,
+      "positive_count": 5,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "doubao",
+      "task_id": "round-202611042343-next",
+      "run_id": "round-202611042343-next-resume2",
+      "harness": "opencode",
+      "end_reason": "explicit_finish",
+      "archive_valid": true,
+      "result_count": 50,
+      "exit_code_count": 23,
+      "positive_count": 49,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 1,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [
+        "edit"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "edit"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "qwen",
+      "task_id": "ep1-qwen-3.8-max-next",
+      "run_id": "ep1-qwen-3.8-max-next",
+      "harness": "qoder",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "qwen",
+      "task_id": "ep1-qwen-3.8-max-next",
+      "run_id": "ep1-qwen-3.8-max-next-2",
+      "harness": "qoder",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 71,
+      "exit_code_count": 40,
+      "positive_count": 38,
+      "negative_count": 2,
+      "unknown_count": 31,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    }
+  ]
+}

@@ -1,18 +1,52 @@
 """Audit anonymous paired practice results. All score deltas use 1/10000 units."""
-import json
 from collections import Counter
 
-from analysis import HERE
+from .extra_practice import archive, pair_key, sample_pairs
+from .practice_modern import differences, kind, load as load_practice
 
 
 def sign(delta, tolerance=0):
     return int(delta > tolerance) - int(delta < -tolerance)
 
 
+def load():
+    runs = load_practice("chain")
+    _, refs, coverage = archive("chain")
+    pairs = sample_pairs(runs, refs["chain_first"])
+    expected = {
+        pair_key(i, a, b) for i, run in runs.items() if run["stage"] == "第一期下半场"
+        for a, b in zip(run["practices"], run["practices"][1:])
+        if a["status"] == b["status"] == "ok" and kind(a, b) == "S"
+    }
+    players = {runs[key[0]]["player_id"] for key in pairs}
+    practices = {(i, p) for i, a, b in pairs for p in (a, b)}
+    meta = coverage[0]
+    if (pairs.keys() != expected or len(pairs) != 98 or len(players) != meta["player_count"]
+            or len(practices) != meta["practice_count"] or meta["replay_count"] != 1417):
+        raise ValueError("invalid historical coverage")
+    changes = []
+    bins = Counter()
+    for a, b in pairs.values():
+        diffs = differences(a["games"], b["games"])
+        kills = 0
+        for delta, x, y in zip(diffs, a["games"], b["games"], strict=True):
+            change = y["kills"] - x["kills"]
+            kills += change
+            bins[delta, change, sign(x["rank"] - y["rank"])] += 1
+        changes.append(dict(up=sum(d > 0 for d in diffs), flat=diffs.count(0),
+                            down=sum(d < 0 for d in diffs), score_units=sum(diffs), kills=kills))
+    games = [dict(score_units=d, kills=k, place_direction=p, frequency=n)
+             for (d, k, p), n in bins.items()]
+    return dict(player_count=len(players), practice_count=len(practices), replay_count=meta["replay_count"],
+                revisions=changes, games=games)
+
+
 def summarize(data):
     revisions, games = data["revisions"], data["games"]
     counts = Counter()
-    for up, same, down, score, kills in revisions:
+    for row in revisions:
+        up, same, down = row["up"], row["flat"], row["down"]
+        score, kills = row["score_units"], row["kills"]
         n = up + same + down
         if n <= 0 or min(up, same, down) < 0:
             raise ValueError("invalid revision")
@@ -23,7 +57,9 @@ def summarize(data):
         counts["opposite", sign(score, n)] += int(sign(score, n) * sign(score - 5000 * kills, n) < 0)
         for key, value in zip((1, 0, -1, "score", "kills"), (up, same, down, score, kills)):
             counts["expected", key] += value
-    for score, kills, place, freq in games:
+    for row in games:
+        score, kills = row["score_units"], row["kills"]
+        place, freq = row["place_direction"], row["frequency"]
         if freq <= 0 or place not in (-1, 0, 1):
             raise ValueError("invalid game bin")
         direction = sign(score)
@@ -41,7 +77,7 @@ def summarize(data):
 def report(data):
     c = summarize(data)
     n = len(data["revisions"])
-    m = sum(row[-1] for row in data["games"])
+    m = sum(row["frequency"] for row in data["games"])
     mixed = sum(c["mixed", i] for i in (1, 0, -1))
 
     def triple(key):
@@ -74,16 +110,11 @@ def report(data):
 
 先写清目标是原生分、名次还是胜负。冻结旧版、对手和赛程，保留每局的名次分与击杀变化。对照查看损失最大和收益最大的回放，再用未参与改代码的新种子验证。这里没有新种子复测，也无法从分差判定是哪行改动或哪个模型造成了退步。
 
-历史清单中有 219 次成功练习，201 对相邻成功版本中排除源码相同的 63 对和赛程或程序指纹等不匹配的 40 对。保留的修改来自 {data["players"]} 名选手，按地图、种子、己方座位、对手座位与程序、引擎和规则配对。相邻修改可共享中间版本，{2*m} 个前后回放引用仅涉及 {data["practices"]} 次练习、{data["replays"]} 份不同内容的回放。选手自主选择修改和练习，未成功的提交不在样本里。不能将配对视为独立试验，也不能用下降占比估计所有 Agent 的失败率。
+历史清单中有 219 次成功练习，201 对相邻成功版本中排除源码相同的 63 对和赛程或程序指纹等不匹配的 40 对。保留的修改来自 {data["player_count"]} 名选手，按地图、种子、己方座位、对手座位与程序、引擎和规则配对。相邻修改可共享中间版本，{2*m} 个前后回放引用仅涉及 {data["practice_count"]} 次练习、{data["replay_count"]} 份不同内容的回放。选手自主选择修改和练习，未成功的提交不在样本里。不能将配对视为独立试验，也不能用下降占比估计所有 Agent 的失败率。
 
 ### 离线复算
 
-匿名表 [revisions.json](../data/revisions.json) 中的差值均为新版减旧版，分差单位为万分之一分。
-
-- `revisions` 每行依次为升、平、降的局数，累计原生分差，累计击杀差。
-- `games` 每行依次为原生分差，击杀差，完赛名次变化方向（变好为 1），频数。
-
-两表独立排序，脚本交叉核对升平降局数、总分差和击杀差。筛选过程、去重计数和逐局归属需要原始档案，公开表无法重建。
+[历史样本引用](data/archive.json)中 `chain_first` 的 98 对对应[逐轮练习](data/practice.json)的启动和前后练习编号。脚本从原生分、击杀及名次重算每次修改与逐局分差频数，交叉核对升平降局数、总分差和击杀差。差值均为新版减旧版，以万分之一分换算成整数计算。主表已包含这些修改，回放文件去重仍依赖原始档案。
 """
 
 

@@ -1,0 +1,1507 @@
+{
+  "schema_version": 1,
+  "game": "element",
+  "dataset": "tools",
+  "records": [
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "neon",
+      "task_id": "formal-neon",
+      "run_id": "formal-neon",
+      "harness": "agy",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 144,
+      "exit_code_count": 0,
+      "positive_count": 143,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "sol",
+      "task_id": "formal-sol",
+      "run_id": "formal-sol",
+      "harness": "codex",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 207,
+      "exit_code_count": 199,
+      "positive_count": 200,
+      "negative_count": 7,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 7
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "task_id": "formal-opus",
+      "run_id": "formal-opus",
+      "harness": "claude-code",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 140,
+      "exit_code_count": 0,
+      "positive_count": 135,
+      "negative_count": 2,
+      "unknown_count": 3,
+      "excluded_negative_count": 2,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 11,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "doubao",
+      "task_id": "formal-doubao",
+      "run_id": "formal-doubao",
+      "harness": "opencode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 111,
+      "exit_code_count": 59,
+      "positive_count": 108,
+      "negative_count": 3,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 1,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "edit",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "edit",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "task_id": "formal-deepseek",
+      "run_id": "formal-deepseek",
+      "harness": "dsh",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 144,
+      "exit_code_count": 0,
+      "positive_count": 144,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "kimi",
+      "task_id": "formal-kimi",
+      "run_id": "formal-kimi",
+      "harness": "kimi-code",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 177,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 177,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "task_id": "formal-qwen",
+      "run_id": "formal-qwen",
+      "harness": "qoder",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 192,
+      "exit_code_count": 147,
+      "positive_count": 147,
+      "negative_count": 1,
+      "unknown_count": 44,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 1,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "glm",
+      "task_id": "formal-glm",
+      "run_id": "formal-glm",
+      "harness": "zcode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 102,
+      "exit_code_count": 0,
+      "positive_count": 99,
+      "negative_count": 3,
+      "unknown_count": 0,
+      "excluded_negative_count": 2,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 1,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [
+        "edit"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "edit"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "astra",
+      "task_id": "formal-astra",
+      "run_id": "formal-astra",
+      "harness": "codex",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 273,
+      "exit_code_count": 273,
+      "positive_count": 271,
+      "negative_count": 2,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "fable",
+      "task_id": "formal-fable",
+      "run_id": "formal-fable",
+      "harness": "claude-code",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 121,
+      "exit_code_count": 0,
+      "positive_count": 115,
+      "negative_count": 2,
+      "unknown_count": 4,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 69,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "minimax",
+      "task_id": "formal-minimax",
+      "run_id": "formal-minimax",
+      "harness": "qoder",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 124,
+      "exit_code_count": 110,
+      "positive_count": 104,
+      "negative_count": 8,
+      "unknown_count": 12,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 2,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 4,
+        "edit": 1,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "build",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第一轮",
+      "player_id": "step",
+      "task_id": "formal-step",
+      "run_id": "formal-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 298,
+      "exit_code_count": 141,
+      "positive_count": 283,
+      "negative_count": 15,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 2,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 1,
+        "edit": 8,
+        "read": 1,
+        "shell": 5
+      },
+      "positive_after_candidate": [
+        "build",
+        "edit",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "build",
+        "edit",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "neon",
+      "task_id": "formal2-neon",
+      "run_id": "formal2-neon",
+      "harness": "agy",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 144,
+      "exit_code_count": 0,
+      "positive_count": 142,
+      "negative_count": 2,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 2,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [
+        "edit"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "edit"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "sol",
+      "task_id": "formal2-sol",
+      "run_id": "formal2-sol",
+      "harness": "codex",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 209,
+      "exit_code_count": 196,
+      "positive_count": 197,
+      "negative_count": 12,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 1,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 1,
+        "edit": 0,
+        "read": 0,
+        "shell": 10
+      },
+      "positive_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "build",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "opus",
+      "task_id": "formal2-opus",
+      "run_id": "formal2-opus",
+      "harness": "claude-code",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 169,
+      "exit_code_count": 0,
+      "positive_count": 157,
+      "negative_count": 1,
+      "unknown_count": 11,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 16,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "doubao",
+      "task_id": "formal2-doubao",
+      "run_id": "formal2-doubao",
+      "harness": "opencode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 140,
+      "exit_code_count": 90,
+      "positive_count": 136,
+      "negative_count": 4,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 1,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "edit",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "edit",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "deepseek",
+      "task_id": "formal2-deepseek",
+      "run_id": "formal2-deepseek",
+      "harness": "dsh",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 98,
+      "exit_code_count": 0,
+      "positive_count": 98,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "kimi",
+      "task_id": "formal2-kimi",
+      "run_id": "formal2-kimi",
+      "harness": "kimi-code",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "kimi",
+      "task_id": "formal2-kimi",
+      "run_id": "formal2b-kimi",
+      "harness": "kimi-code",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 65,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 65,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 9,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "kimi",
+      "task_id": "formal2-kimi",
+      "run_id": "formal2d-kimi",
+      "harness": "kimi-code",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 88,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 88,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "kimi",
+      "task_id": "formal2-kimi",
+      "run_id": "formal2e-kimi",
+      "harness": "kimi-code",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "kimi",
+      "task_id": "formal2-kimi",
+      "run_id": "formal2f-kimi",
+      "harness": "kimi-code",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 22,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 22,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "qwen",
+      "task_id": "formal2-qwen",
+      "run_id": "formal2-qwen",
+      "harness": "qoder",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 119,
+      "exit_code_count": 118,
+      "positive_count": 115,
+      "negative_count": 3,
+      "unknown_count": 1,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 3
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "glm",
+      "task_id": "formal2-glm",
+      "run_id": "formal2-glm",
+      "harness": "zcode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "glm",
+      "task_id": "formal2-glm",
+      "run_id": "formal2c-glm",
+      "harness": "zcode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "glm",
+      "task_id": "formal2-glm",
+      "run_id": "formal2d-glm",
+      "harness": "zcode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 85,
+      "exit_code_count": 0,
+      "positive_count": 85,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "astra",
+      "task_id": "formal2-astra",
+      "run_id": "formal2-astra",
+      "harness": "codex",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 307,
+      "exit_code_count": 307,
+      "positive_count": 301,
+      "negative_count": 6,
+      "unknown_count": 0,
+      "excluded_negative_count": 4,
+      "compiler_diagnostic_count": 1,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "fable",
+      "task_id": "formal2-fable",
+      "run_id": "formal2-fable",
+      "harness": "claude-code",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 71,
+      "exit_code_count": 0,
+      "positive_count": 67,
+      "negative_count": 0,
+      "unknown_count": 4,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 51,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "minimax",
+      "task_id": "formal2-minimax",
+      "run_id": "formal2-minimax",
+      "harness": "qoder",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 122,
+      "exit_code_count": 105,
+      "positive_count": 103,
+      "negative_count": 3,
+      "unknown_count": 16,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 1,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 1,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "build",
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "build",
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 9,
+      "exit_code_count": 3,
+      "positive_count": 9,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2c-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 182,
+      "exit_code_count": 131,
+      "positive_count": 179,
+      "negative_count": 3,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 2
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2d-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 28,
+      "exit_code_count": 22,
+      "positive_count": 28,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2e-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2f-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2g-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2h-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2i-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2j-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2k-step",
+      "harness": "opencode",
+      "end_reason": "harness_failed",
+      "archive_valid": true,
+      "result_count": 0,
+      "exit_code_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 1,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "第二轮",
+      "player_id": "step",
+      "task_id": "formal2-step",
+      "run_id": "formal2l-step",
+      "harness": "opencode",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 80,
+      "exit_code_count": 64,
+      "positive_count": 79,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 0,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 1
+      },
+      "positive_after_candidate": [
+        "shell"
+      ],
+      "zero_exit_after_candidate": [
+        "shell"
+      ],
+      "positive_after_last_candidate": [
+        "shell"
+      ],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    },
+    {
+      "record_type": "tool_audit",
+      "stage": "Helium 增补（不排名）",
+      "player_id": "helium",
+      "task_id": "formal-helium",
+      "run_id": "formal-helium",
+      "harness": "agy",
+      "end_reason": "harness_exited",
+      "archive_valid": true,
+      "result_count": 194,
+      "exit_code_count": 0,
+      "positive_count": 193,
+      "negative_count": 1,
+      "unknown_count": 0,
+      "excluded_negative_count": 1,
+      "compiler_diagnostic_count": 0,
+      "timeout_hint_count": 0,
+      "candidate_counts": {
+        "build": 0,
+        "edit": 0,
+        "read": 0,
+        "shell": 0
+      },
+      "positive_after_candidate": [],
+      "zero_exit_after_candidate": [],
+      "positive_after_last_candidate": [],
+      "event_counts": {
+        "rate_limit": 0,
+        "api_retry": 0,
+        "network_resume": 0,
+        "harness_error": 0,
+        "submission_restored": 0
+      }
+    }
+  ]
+}

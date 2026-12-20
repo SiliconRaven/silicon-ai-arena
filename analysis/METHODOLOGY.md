@@ -94,7 +94,7 @@ python selftest/render_effort.py
 
 ## 编程期工具异常与续跑
 
-五款游戏按游戏和公开 coding_round_ids 去重。共享启动只算一次，续跑分开。每次启动可用 tool_failures.json 的 game、run 回查 coding/records 中全部关联选手和阶段。另外两款缺少同口径过程记录。
+五款游戏按游戏和公开 coding_round_ids 去重。共享启动只算一次，续跑分开。可用游戏目录内 tools.json 的 run_id 回查 coding/records 中全部关联选手和阶段。另外两款缺少同口径过程记录。
 
 12 次启动未见结果，其中 12 次以客户端失败结束。无工具结果不能解读为零异常。
 
@@ -173,6 +173,6 @@ Codex、OpenCode、Pi、Qoder、Grok 可取部分退出码。其余主要依赖�
 |knockback|5|1|0|3|0|
 |总计|22|4|1|19|17|
 
-运行 `python -m analysis.tool_failures` 可核对[逐次启动汇总](data/tool_failures.json)、分类加总、后续状态约束和本文。追加 `--write` 重建报告。原始日志和提取步骤留在私有环境。
+运行 `python -m analysis.tool_failures` 可核对[逐次启动字段](DATA_SCHEMA.md)、分类加总、后续状态约束和本文。追加 `--write` 重建报告。原始日志和提取步骤留在私有环境。
 
 <!-- /tool-audit -->

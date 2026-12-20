@@ -5,8 +5,156 @@ from statistics import mean, median
 
 from analysis import HERE
 
-DATA = HERE / "data" / "practice_legacy.json"
+from analysis.datasets import load_records
+
 GAMES = {"mech": "机甲大战", "knockback": "击退擂台"}
+
+
+# Compact keys are private to the report calculations.
+FIELDS = {
+    "starts": "run_count",
+    "raw": "raw_match_count",
+    "carry": "inherited_match_count",
+    "repeat": "repeated_match_count",
+    "games": "match_count",
+    "replay": "replay_count",
+    "service": "service_match_count",
+    "single": "single_focus_match_count",
+    "multi": "multiple_focus_match_count",
+    "none": "no_focus_match_count",
+    "eligible": "eligible_match_count",
+    "seats": "focus_seat_count",
+    "fault_games": "faulty_match_count",
+    "fault": "faulty_seat_count",
+    "seat_timeout": "timeout_seat_count",
+    "seat_error": "program_error_seat_count",
+    "failed": "failed_request_count",
+    "timeouts": "timeout_request_count",
+    "same": "same_version_recovery_count",
+    "other": "other_version_recovery_count",
+    "unresolved": "no_recovery_count",
+    "versions": "version_count",
+    "tested": "tested_version_count",
+    "submission": "new_submission_count",
+    "untested": "untested_submission_count",
+    "final": "final_version_tested",
+    "single_versions": "single_focus_version_count",
+    "edges": "revision_count",
+    "matched": "matched_revision_count",
+    "shared": "candidate_pair_count",
+    "overlap": "overlapping_pair_count",
+    "unchanged": "unchanged_pair_count",
+    "gain": "improved_pair_count",
+    "flat": "tied_pair_count",
+    "loss": "declined_pair_count",
+    "win_before": "wins_before",
+    "win_after": "wins_after",
+    "points": "score_delta_sum",
+    "code_pairs": "source_changed_pair_count",
+    "other_pairs": "source_unchanged_pair_count",
+    "code_delta": "source_changed_score_delta_sum",
+    "up": "improved_revision_count",
+    "even": "tied_revision_count",
+    "down": "declined_revision_count",
+    "weak_up": "unpaired_improved_revision_count",
+    "weak_flat": "unpaired_tied_revision_count",
+    "weak_down": "unpaired_declined_revision_count",
+    "flip": "opposite_direction_count",
+}
+
+
+def tasks(game):
+    source = HERE.parent / "coding" / "records" / f"{game}.json"
+    result = {}
+    for item in json.loads(source.read_bytes()):
+        ids = item["coding_round_ids"]
+        result.setdefault(ids[0], dict(task_id=ids[0], run_ids=ids,
+                                       player_id=item["player"], stage=item["stage"]))
+        if result[ids[0]]["run_ids"] != ids:
+            raise ValueError(f"{game}: inconsistent runs")
+    return result
+
+
+def decode_delta(row):
+    count = row["matched_games"]
+    clean = row["clean_matched_games"]
+    if type(count) is not int or type(clean) is not int or not 0 <= clean <= count:
+        raise ValueError("Invalid pair count")
+    for prefix, size in (("", count), ("clean_", clean)):
+        total = row[prefix + "score_delta_sum"]
+        if (total is None) != (size == 0):
+            raise ValueError("Missing or unexpected score")
+        if row[prefix + "score_delta_mean"] != (round(total / size, 8) if size else None):
+            raise ValueError("Invalid mean")
+    total = row["score_delta_sum"]
+    direction = None if not count else "up" if total > 0 else "down" if total < 0 else "flat"
+    if row["direction"] != direction:
+        raise ValueError("Invalid direction")
+    if any(type(row[k]) is not bool for k in ("source_changed", "loadout_changed")):
+        raise ValueError("Invalid file flags")
+    # Only the internal accumulators use zero for empty sums.
+    return dict(n=count, points=total if count else 0, clean_n=clean,
+                clean_points=row["clean_score_delta_sum"] if clean else 0,
+                kit=row["loadout_changed"], source=row["source_changed"],
+                raw_delta=row["unpaired_score_delta_mean"])
+
+
+def decode(game, practice, revisions):
+    summaries = [r for r in practice if r["record_type"] == "game_summary"]
+    if len(summaries) != 1:
+        raise ValueError("Expected one game summary")
+    summary = summaries[0]
+    expected = tasks(game)
+    if not 0 <= summary["archived_version_count"] <= summary["distinct_version_count"]:
+        raise ValueError("Invalid game summary")
+    rows = {}
+    for record in practice:
+        if record is summary:
+            continue
+        key = record["task_id"]
+        if (key in rows or record["record_type"] != "task_summary" or key not in expected
+                or any(record[k] != v for k, v in expected[key].items())):
+            raise ValueError(f"Invalid task {key}")
+        counts = {k: record[name] for k, name in FIELDS.items()}
+        for name, value in counts.items():
+            if name in ("points", "code_delta"):
+                continue
+            if name == "final":
+                if type(value) is not bool:
+                    raise ValueError("Invalid final flag")
+            elif type(value) is not int or value < 0:
+                raise ValueError(f"Invalid count {name}")
+        counts["final"] = int(counts["final"])
+        for name, size in [("points", counts["code_pairs"] + counts["other_pairs"]),
+                           ("code_delta", counts["code_pairs"])]:
+            if (counts[name] is None) != (size == 0):
+                raise ValueError("Invalid aggregate score")
+            if not size:
+                counts[name] = 0
+        if counts["starts"] != len(record["run_ids"]):
+            raise ValueError("Invalid run count")
+        rows[key] = dict(player=record["player_id"], stage=record["stage"], counts=counts, changes=[])
+    if rows.keys() != expected.keys():
+        raise ValueError(f"{game}: missing task")
+    if any(type(r["revision_index"]) is not int or not isinstance(r["task_id"], str) for r in revisions):
+        raise ValueError("Invalid revision key")
+    for item in sorted(revisions, key=lambda r: (r["task_id"], r["revision_index"])):
+        key = item["task_id"]
+        if (item["record_type"] != "revision" or key not in rows
+                or item["stage"] != rows[key]["stage"] or item["player_id"] != rows[key]["player"]
+                or item["run_id"] not in expected[key]["run_ids"]
+                or item["revision_index"] != 1 + len(rows[key]["changes"])):
+            raise ValueError(f"Invalid revision {key}")
+        rows[key]["changes"].append(decode_delta(item))
+    return dict(archived=summary["archived_version_count"], distinct=summary["distinct_version_count"],
+                rows=[rows[key] for key in expected])
+
+
+def load():
+    data = {game: decode(game, load_records(game, "practice"), load_records(game, "revisions"))
+            for game in GAMES}
+    validate(data)
+    return data
 
 
 def validate(data):
@@ -26,6 +174,7 @@ def validate(data):
                 (c["games"], c["single"] + c["multi"] + c["none"]),
                 (c["single"], c["eligible"]),
                 (c["fault"] + c["failed"], c["same"] + c["other"] + c["unresolved"]),
+                (pairs, c["code_pairs"] + c["other_pairs"]),
                 (c["shared"], pairs + c["overlap"] + c["unchanged"]),
                 (c["edges"], max(0, c["single_versions"] - 1)),
                 (c["edges"], len(changes)),
@@ -76,7 +225,7 @@ def sections(data):
         "",
         "改版比较只用恰有一个上述练习席的场次。按首次开赛给不同版本排序，相邻版本构成一次比较，可能跨分支。粗比用各自所有单席练习均分。严格比较固定本地或服务环境、原生镜像字段、规则和版本、地图与出生信息、种子、时限、队伍和座位、其余各席二进制指纹与装备。每个版本每个条件取首次，排除前场尚未结束以及本席二进制和装备均相同的配对。",
         "",
-        "分差为后版减前版。每次改版先对配对分差取平均，再按改版等权汇总。胜指机甲队伍获胜或击退名列第一。相邻版本会复用场次，选种和测试顺序也会影响结果，不能外推正式赛胜率。JSON 的 clean_n 和 clean_points 仅含双方各席均无异常的场对。changes 按顺序保存配对数 n、分差总和 points、粗比分差 raw_delta 和文件变化标记，n 为零时无配对结论。",
+        "分差为后版减前版。每次改版先对配对分差取平均，再按改版等权汇总。胜指机甲队伍获胜或击退名列第一。相邻版本会复用场次，选种和测试顺序也会影响结果，不能外推正式赛胜率。逐改版数据中，matched_games 为配对数，score_delta_sum 为分差总和，unpaired_score_delta_mean 为粗比均分差。clean_ 前缀只计双方各席均无异常的场对。无配对时，配对分差和方向均为空。",
     ]
     for game, title in GAMES.items():
         lines = list(notes)
@@ -118,7 +267,7 @@ def sections(data):
             s = Counter(row["counts"])
             lines.append(f"|{row['stage']} {row['player']}|{s['games']}|{s['tested']}/{s['versions']}|{s['untested']}/{s['submission']}|{'是' if s['final'] else '否'}|{s['fault']}/{s['seats']}|{s['failed']}|{s['same']}/{s['other']}/{s['unresolved']}|{s['matched']}/{s['edges']}|{s['gain']+s['flat']+s['loss']}|{s['up']}/{s['even']}/{s['down']}|{summary(row['changes'])}|")
         lines.extend(["", "### 数据复核", "",
-                  "统一命令检查[逐任务与逐改版数据](../data/practice_legacy.json)的"
+                  "统一命令检查[逐任务数据](data/practice.json)和[逐改版数据](data/revisions.json)的"
                   "覆盖、配对分差和统计关系。配对条件、逐场异常与源码变化"
                   "已从本地回放和版本存档提取，公开汇总不含原始文件，不能独立重做筛选。"])
         result[title] = "\n".join(lines)

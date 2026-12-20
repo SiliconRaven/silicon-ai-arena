@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "game": "element",
+  "dataset": "faults",
+  "records": [
+    {
+      "record_type": "replay_group",
+      "stage_id": "r1",
+      "match_id_prefix": "r1-m",
+      "match_count": 43560,
+      "fault_count": 0,
+      "affected_match_count": 0,
+      "quarantined_match_count": 0
+    },
+    {
+      "record_type": "replay_group",
+      "stage_id": "r2",
+      "match_id_prefix": "r2-m",
+      "match_count": 43560,
+      "fault_count": 0,
+      "affected_match_count": 0,
+      "quarantined_match_count": 0
+    },
+    {
+      "record_type": "replay_group",
+      "stage_id": "r2",
+      "match_id_prefix": "r2-1004-m",
+      "match_count": 35640,
+      "fault_count": 0,
+      "affected_match_count": 0,
+      "quarantined_match_count": 0
+    },
+    {
+      "record_type": "replay_group",
+      "stage_id": "r2",
+      "match_id_prefix": "r2-1007-m",
+      "match_count": 35640,
+      "fault_count": 0,
+      "affected_match_count": 0,
+      "quarantined_match_count": 0
+    },
+    {
+      "record_type": "replay_group",
+      "stage_id": "helium",
+      "match_id_prefix": "helium-h",
+      "match_count": 44736,
+      "fault_count": 0,
+      "affected_match_count": 0,
+      "quarantined_match_count": 0
+    }
+  ]
+}

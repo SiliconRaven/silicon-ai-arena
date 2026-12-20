@@ -1,0 +1,4461 @@
+{
+  "schema_version": 1,
+  "game": "dungeon",
+  "dataset": "archive",
+  "records": [
+    {
+      "record_type": "version_overlap",
+      "stage": "正式赛",
+      "player_id": "minimax",
+      "task_id": "minimax-m31-qoder-v3",
+      "run_id": "minimax-m31-qoder-v3",
+      "versions_matched": 19
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-01",
+      "player_id": "gemini_flash",
+      "player_name": "Gemini Flash",
+      "package": "A",
+      "in_summary": false,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 15.21,
+      "final_version": 7,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 3.9,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 6,
+          "first_places": 6,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 7.3,
+          "lines_added": 360,
+          "lines_removed": 120,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 7.6,
+          "lines_added": 143,
+          "lines_removed": 48,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 4,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 9.3,
+          "lines_added": 67,
+          "lines_removed": 71,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 9.5,
+          "lines_added": 36,
+          "lines_removed": 29,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 2,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 10.4,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 2,
+          "local_appearances": 7,
+          "first_places": 8,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 12.4,
+          "lines_added": 26,
+          "lines_removed": 4,
+          "service_appearances": 2,
+          "local_appearances": 4,
+          "first_places": 5,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 13.1,
+          "lines_added": 29,
+          "lines_removed": 9,
+          "service_appearances": 1,
+          "local_appearances": 5,
+          "first_places": 5,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-02",
+      "player_id": "opus",
+      "player_name": "Opus",
+      "package": "A",
+      "in_summary": false,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 15.1,
+      "final_version": 16,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 1.5,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 1.7,
+          "lines_added": 191,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 2.1,
+          "lines_added": 2,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 2.4,
+          "lines_added": 10,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 3.0,
+          "lines_added": 14,
+          "lines_removed": 2,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 1,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 3.8,
+          "lines_added": 1,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 4.2,
+          "lines_added": 66,
+          "lines_removed": 17,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 4.8,
+          "lines_added": 2,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 4.9,
+          "lines_added": 1,
+          "lines_removed": 10,
+          "service_appearances": 0,
+          "local_appearances": 6,
+          "first_places": 4,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 5.8,
+          "lines_added": 11,
+          "lines_removed": 7,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 6,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 6.7,
+          "lines_added": 34,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 15,
+          "first_places": 11,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 3,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 8.4,
+          "lines_added": 11,
+          "lines_removed": 4,
+          "service_appearances": 3,
+          "local_appearances": 24,
+          "first_places": 13,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 9
+            },
+            {
+              "players": 4,
+              "appearances": 18
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 8.4,
+          "lines_added": 142,
+          "lines_removed": 430,
+          "service_appearances": 0,
+          "local_appearances": 33,
+          "first_places": 2,
+          "last_places": 14,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 6
+            },
+            {
+              "players": 4,
+              "appearances": 24
+            },
+            {
+              "players": 7,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 9.9,
+          "lines_added": 430,
+          "lines_removed": 142,
+          "service_appearances": 0,
+          "local_appearances": 12,
+          "first_places": 4,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 12
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 11.3,
+          "lines_added": 5,
+          "lines_removed": 2,
+          "service_appearances": 6,
+          "local_appearances": 13,
+          "first_places": 6,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 12
+            },
+            {
+              "players": 3,
+              "appearances": 6
+            },
+            {
+              "players": 7,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 12.8,
+          "lines_added": 4,
+          "lines_removed": 4,
+          "service_appearances": 6,
+          "local_appearances": 7,
+          "first_places": 8,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 6
+            },
+            {
+              "players": 3,
+              "appearances": 6
+            },
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-03",
+      "player_id": "astra",
+      "player_name": "Astra",
+      "package": "B",
+      "in_summary": false,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 58.41,
+      "final_version": 27,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 3.0,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 5.3,
+          "lines_added": 52,
+          "lines_removed": 5,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 7.5,
+          "lines_added": 19,
+          "lines_removed": 10,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 3,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 8.0,
+          "lines_added": 9,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 9.1,
+          "lines_added": 3,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 11.1,
+          "lines_added": 24,
+          "lines_removed": 9,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 13.8,
+          "lines_added": 12,
+          "lines_removed": 7,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 14.3,
+          "lines_added": 2,
+          "lines_removed": 2,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 15.3,
+          "lines_added": 3,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 16.3,
+          "lines_added": 18,
+          "lines_removed": 8,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 17.3,
+          "lines_added": 2,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 18.4,
+          "lines_added": 2,
+          "lines_removed": 2,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 20.1,
+          "lines_added": 3,
+          "lines_removed": 5,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 3,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 21.9,
+          "lines_added": 6,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 22.1,
+          "lines_added": 0,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 25.0,
+          "lines_added": 15,
+          "lines_removed": 7,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 26.9,
+          "lines_added": 11,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 28.7,
+          "lines_added": 24,
+          "lines_removed": 7,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 19,
+          "first_seen_minutes": 28.8,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 4,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 20,
+          "first_seen_minutes": 29.9,
+          "lines_added": 10,
+          "lines_removed": 4,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 21,
+          "first_seen_minutes": 33.2,
+          "lines_added": 8,
+          "lines_removed": 6,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 5,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 22,
+          "first_seen_minutes": 39.7,
+          "lines_added": 13,
+          "lines_removed": 2,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 23,
+          "first_seen_minutes": 44.9,
+          "lines_added": 3,
+          "lines_removed": 14,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 24,
+          "first_seen_minutes": 48.2,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 6,
+          "local_appearances": 1,
+          "first_places": 5,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 25,
+          "first_seen_minutes": 50.9,
+          "lines_added": 21,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 26,
+          "first_seen_minutes": 50.9,
+          "lines_added": 232,
+          "lines_removed": 515,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 27,
+          "first_seen_minutes": 52.6,
+          "lines_added": 510,
+          "lines_removed": 232,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-04",
+      "player_id": "deepseek",
+      "player_name": "DeepSeek",
+      "package": "B",
+      "in_summary": true,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 45.22,
+      "final_version": 25,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 2.8,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 3.8,
+          "lines_added": 501,
+          "lines_removed": 122,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 4.2,
+          "lines_added": 336,
+          "lines_removed": 63,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 4.4,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 6,
+          "first_places": 2,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 5.4,
+          "lines_added": 4,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 5.6,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 6.0,
+          "lines_added": 4,
+          "lines_removed": 8,
+          "service_appearances": 0,
+          "local_appearances": 7,
+          "first_places": 3,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 8.4,
+          "lines_added": 117,
+          "lines_removed": 86,
+          "service_appearances": 2,
+          "local_appearances": 6,
+          "first_places": 4,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 10.6,
+          "lines_added": 5,
+          "lines_removed": 4,
+          "service_appearances": 3,
+          "local_appearances": 6,
+          "first_places": 6,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            },
+            {
+              "players": 6,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 13.2,
+          "lines_added": 39,
+          "lines_removed": 11,
+          "service_appearances": 3,
+          "local_appearances": 3,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 14.8,
+          "lines_added": 9,
+          "lines_removed": 7,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 15.7,
+          "lines_added": 3,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 15.8,
+          "lines_added": 2,
+          "lines_removed": 2,
+          "service_appearances": 3,
+          "local_appearances": 3,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 17.4,
+          "lines_added": 31,
+          "lines_removed": 7,
+          "service_appearances": 3,
+          "local_appearances": 2,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 18.9,
+          "lines_added": 27,
+          "lines_removed": 5,
+          "service_appearances": 3,
+          "local_appearances": 2,
+          "first_places": 2,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 20.2,
+          "lines_added": 16,
+          "lines_removed": 2,
+          "service_appearances": 3,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 3
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 22.0,
+          "lines_added": 45,
+          "lines_removed": 17,
+          "service_appearances": 5,
+          "local_appearances": 3,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 23.7,
+          "lines_added": 21,
+          "lines_removed": 1,
+          "service_appearances": 6,
+          "local_appearances": 3,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 8,
+              "appearances": 3
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 19,
+          "first_seen_minutes": 27.1,
+          "lines_added": 29,
+          "lines_removed": 3,
+          "service_appearances": 3,
+          "local_appearances": 2,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 20,
+          "first_seen_minutes": 29.6,
+          "lines_added": 31,
+          "lines_removed": 24,
+          "service_appearances": 7,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 5
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 21,
+          "first_seen_minutes": 36.0,
+          "lines_added": 8,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 22,
+          "first_seen_minutes": 36.1,
+          "lines_added": 11,
+          "lines_removed": 1,
+          "service_appearances": 2,
+          "local_appearances": 2,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 23,
+          "first_seen_minutes": 37.7,
+          "lines_added": 15,
+          "lines_removed": 11,
+          "service_appearances": 5,
+          "local_appearances": 4,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 8,
+              "appearances": 5
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 24,
+          "first_seen_minutes": 41.4,
+          "lines_added": 3,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 25,
+          "first_seen_minutes": 42.5,
+          "lines_added": 6,
+          "lines_removed": 2,
+          "service_appearances": 4,
+          "local_appearances": 4,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            },
+            {
+              "players": 8,
+              "appearances": 4
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-05",
+      "player_id": "gemini_flash",
+      "player_name": "Gemini Flash",
+      "package": "B",
+      "in_summary": false,
+      "end_reason": "harness_failed",
+      "duration_minutes": 49.34,
+      "final_version": 13,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 7.8,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 2,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 11.4,
+          "lines_added": 211,
+          "lines_removed": 138,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 14.0,
+          "lines_added": 122,
+          "lines_removed": 54,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 17.3,
+          "lines_added": 104,
+          "lines_removed": 57,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 22.1,
+          "lines_added": 57,
+          "lines_removed": 71,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 24.6,
+          "lines_added": 75,
+          "lines_removed": 59,
+          "service_appearances": 5,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 30.8,
+          "lines_added": 31,
+          "lines_removed": 67,
+          "service_appearances": 4,
+          "local_appearances": 1,
+          "first_places": 4,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 33.0,
+          "lines_added": 31,
+          "lines_removed": 7,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 35.8,
+          "lines_added": 47,
+          "lines_removed": 25,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 38.0,
+          "lines_added": 49,
+          "lines_removed": 14,
+          "service_appearances": 1,
+          "local_appearances": 5,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 44.2,
+          "lines_added": 42,
+          "lines_removed": 22,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 45.6,
+          "lines_added": 5,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 46.6,
+          "lines_added": 11,
+          "lines_removed": 7,
+          "service_appearances": 1,
+          "local_appearances": 7,
+          "first_places": 6,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 1
+            },
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-06",
+      "player_id": "opus",
+      "player_name": "Opus",
+      "package": "B",
+      "in_summary": false,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 45.21,
+      "final_version": 23,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 2.3,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 2.4,
+          "lines_added": 10,
+          "lines_removed": 4,
+          "service_appearances": 2,
+          "local_appearances": 25,
+          "first_places": 9,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 6,
+              "appearances": 24
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 4.8,
+          "lines_added": 22,
+          "lines_removed": 4,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 6.7,
+          "lines_added": 1,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 7.6,
+          "lines_added": 8,
+          "lines_removed": 3,
+          "service_appearances": 2,
+          "local_appearances": 4,
+          "first_places": 3,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 4
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 10.5,
+          "lines_added": 37,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 11.5,
+          "lines_added": 7,
+          "lines_removed": 1,
+          "service_appearances": 12,
+          "local_appearances": 25,
+          "first_places": 16,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 20
+            },
+            {
+              "players": 4,
+              "appearances": 4
+            },
+            {
+              "players": 10,
+              "appearances": 11
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 14.0,
+          "lines_added": 18,
+          "lines_removed": 8,
+          "service_appearances": 2,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 15.8,
+          "lines_added": 2,
+          "lines_removed": 1,
+          "service_appearances": 6,
+          "local_appearances": 23,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 14
+            },
+            {
+              "players": 4,
+              "appearances": 4
+            },
+            {
+              "players": 10,
+              "appearances": 9
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 18.1,
+          "lines_added": 5,
+          "lines_removed": 4,
+          "service_appearances": 2,
+          "local_appearances": 2,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 20.0,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 20.9,
+          "lines_added": 4,
+          "lines_removed": 3,
+          "service_appearances": 4,
+          "local_appearances": 2,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 23.1,
+          "lines_added": 12,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 2,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 24.0,
+          "lines_added": 4,
+          "lines_removed": 2,
+          "service_appearances": 4,
+          "local_appearances": 2,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 25.1,
+          "lines_added": 2,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 25.4,
+          "lines_added": 3,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 26.3,
+          "lines_added": 18,
+          "lines_removed": 7,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 26.8,
+          "lines_added": 9,
+          "lines_removed": 26,
+          "service_appearances": 4,
+          "local_appearances": 2,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 19,
+          "first_seen_minutes": 28.7,
+          "lines_added": 2,
+          "lines_removed": 1,
+          "service_appearances": 4,
+          "local_appearances": 6,
+          "first_places": 3,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 20,
+          "first_seen_minutes": 30.5,
+          "lines_added": 11,
+          "lines_removed": 0,
+          "service_appearances": 10,
+          "local_appearances": 5,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 15
+            }
+          ]
+        },
+        {
+          "version": 21,
+          "first_seen_minutes": 36.1,
+          "lines_added": 20,
+          "lines_removed": 9,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 22,
+          "first_seen_minutes": 38.9,
+          "lines_added": 13,
+          "lines_removed": 20,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 23,
+          "first_seen_minutes": 39.5,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 4,
+          "local_appearances": 2,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-07",
+      "player_id": "argon",
+      "player_name": "Argon",
+      "package": "C",
+      "in_summary": false,
+      "end_reason": "harness_failed",
+      "duration_minutes": 25.62,
+      "final_version": null,
+      "baseline_only": true,
+      "versions": []
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-08",
+      "player_id": "gemini_flash",
+      "player_name": "Gemini Flash",
+      "package": "C",
+      "in_summary": false,
+      "end_reason": "harness_exited",
+      "duration_minutes": 46.62,
+      "final_version": 12,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 8.7,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 6,
+          "first_places": 3,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 12.4,
+          "lines_added": 195,
+          "lines_removed": 116,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 15.9,
+          "lines_added": 30,
+          "lines_removed": 28,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 4,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 17.1,
+          "lines_added": 3,
+          "lines_removed": 2,
+          "service_appearances": 1,
+          "local_appearances": 6,
+          "first_places": 6,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 20.3,
+          "lines_added": 38,
+          "lines_removed": 166,
+          "service_appearances": 1,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 22.4,
+          "lines_added": 49,
+          "lines_removed": 15,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 25.4,
+          "lines_added": 52,
+          "lines_removed": 19,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 28.7,
+          "lines_added": 16,
+          "lines_removed": 27,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 30.3,
+          "lines_added": 6,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 32.9,
+          "lines_added": 143,
+          "lines_removed": 17,
+          "service_appearances": 0,
+          "local_appearances": 7,
+          "first_places": 6,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            },
+            {
+              "players": 6,
+              "appearances": 1
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 36.5,
+          "lines_added": 41,
+          "lines_removed": 22,
+          "service_appearances": 0,
+          "local_appearances": 2,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 40.4,
+          "lines_added": 46,
+          "lines_removed": 22,
+          "service_appearances": 3,
+          "local_appearances": 4,
+          "first_places": 4,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 6,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-09",
+      "player_id": "opus",
+      "player_name": "Opus",
+      "package": "C",
+      "in_summary": false,
+      "end_reason": "harness_failed",
+      "duration_minutes": 0.05,
+      "final_version": null,
+      "baseline_only": false,
+      "versions": []
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-10",
+      "player_id": "sonnet",
+      "player_name": "Sonnet",
+      "package": "C",
+      "in_summary": false,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 47.67,
+      "final_version": 4,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 11.2,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 17.1,
+          "lines_added": 141,
+          "lines_removed": 41,
+          "service_appearances": 11,
+          "local_appearances": 0,
+          "first_places": 5,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 4
+            },
+            {
+              "players": 8,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 33.1,
+          "lines_added": 68,
+          "lines_removed": 22,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 35.3,
+          "lines_added": 26,
+          "lines_removed": 14,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 8,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 39.2,
+          "lines_added": 31,
+          "lines_removed": 19,
+          "service_appearances": 7,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 8,
+              "appearances": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-11",
+      "player_id": "argon",
+      "player_name": "Argon",
+      "package": "D",
+      "in_summary": true,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 56.99,
+      "final_version": 13,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 11.6,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 4,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 17.7,
+          "lines_added": 684,
+          "lines_removed": 591,
+          "service_appearances": 4,
+          "local_appearances": 9,
+          "first_places": 5,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 9
+            },
+            {
+              "players": 10,
+              "appearances": 3
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 25.1,
+          "lines_added": 317,
+          "lines_removed": 220,
+          "service_appearances": 0,
+          "local_appearances": 5,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 27.2,
+          "lines_added": 20,
+          "lines_removed": 13,
+          "service_appearances": 4,
+          "local_appearances": 21,
+          "first_places": 12,
+          "last_places": 12,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 17
+            },
+            {
+              "players": 4,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 28.6,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 1,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 4
+            },
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 28.6,
+          "lines_added": 3,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 28.6,
+          "lines_added": 2,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 1,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 38.9,
+          "lines_added": 316,
+          "lines_removed": 168,
+          "service_appearances": 0,
+          "local_appearances": 18,
+          "first_places": 8,
+          "last_places": 8,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 14
+            },
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 39.3,
+          "lines_added": 2,
+          "lines_removed": 2,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 39.3,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 44.1,
+          "lines_added": 116,
+          "lines_removed": 118,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 2,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 45.5,
+          "lines_added": 82,
+          "lines_removed": 63,
+          "service_appearances": 6,
+          "local_appearances": 12,
+          "first_places": 10,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 16
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 50.0,
+          "lines_added": 47,
+          "lines_removed": 25,
+          "service_appearances": 12,
+          "local_appearances": 3,
+          "first_places": 10,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-12",
+      "player_id": "deepseek",
+      "player_name": "DeepSeek",
+      "package": "D",
+      "in_summary": true,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 45.11,
+      "final_version": 24,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 3.2,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 4.0,
+          "lines_added": 51,
+          "lines_removed": 28,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 4.7,
+          "lines_added": 7,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 5.3,
+          "lines_added": 75,
+          "lines_removed": 20,
+          "service_appearances": 0,
+          "local_appearances": 2,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 5.9,
+          "lines_added": 16,
+          "lines_removed": 11,
+          "service_appearances": 2,
+          "local_appearances": 2,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 7.3,
+          "lines_added": 26,
+          "lines_removed": 8,
+          "service_appearances": 2,
+          "local_appearances": 2,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 1
+            },
+            {
+              "players": 2,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 8.4,
+          "lines_added": 17,
+          "lines_removed": 16,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 9.4,
+          "lines_added": 10,
+          "lines_removed": 23,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 3,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 10.1,
+          "lines_added": 6,
+          "lines_removed": 4,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 11.9,
+          "lines_added": 101,
+          "lines_removed": 9,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 13.2,
+          "lines_added": 3,
+          "lines_removed": 3,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 13.8,
+          "lines_added": 7,
+          "lines_removed": 7,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 14.7,
+          "lines_added": 13,
+          "lines_removed": 16,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 15.4,
+          "lines_added": 32,
+          "lines_removed": 14,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 16.0,
+          "lines_added": 4,
+          "lines_removed": 4,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 16.8,
+          "lines_added": 14,
+          "lines_removed": 8,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 18.9,
+          "lines_added": 33,
+          "lines_removed": 20,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 19.9,
+          "lines_added": 36,
+          "lines_removed": 2,
+          "service_appearances": 0,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": []
+        },
+        {
+          "version": 19,
+          "first_seen_minutes": 20.1,
+          "lines_added": 11,
+          "lines_removed": 0,
+          "service_appearances": 5,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 20,
+          "first_seen_minutes": 23.2,
+          "lines_added": 38,
+          "lines_removed": 13,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 21,
+          "first_seen_minutes": 25.9,
+          "lines_added": 15,
+          "lines_removed": 40,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 22,
+          "first_seen_minutes": 27.1,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 23,
+          "first_seen_minutes": 30.8,
+          "lines_added": 6,
+          "lines_removed": 2,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 24,
+          "first_seen_minutes": 32.2,
+          "lines_added": 11,
+          "lines_removed": 4,
+          "service_appearances": 7,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 25,
+          "first_seen_minutes": 35.4,
+          "lines_added": 7,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 26,
+          "first_seen_minutes": 36.0,
+          "lines_added": 4,
+          "lines_removed": 4,
+          "service_appearances": 2,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-13",
+      "player_id": "kimi",
+      "player_name": "Kimi",
+      "package": "D",
+      "in_summary": true,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 45.52,
+      "final_version": 9,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 7.0,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 1,
+          "first_places": 0,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 10.4,
+          "lines_added": 38,
+          "lines_removed": 18,
+          "service_appearances": 2,
+          "local_appearances": 5,
+          "first_places": 4,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            },
+            {
+              "players": 4,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 14.8,
+          "lines_added": 10,
+          "lines_removed": 6,
+          "service_appearances": 2,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 17.2,
+          "lines_added": 20,
+          "lines_removed": 4,
+          "service_appearances": 4,
+          "local_appearances": 4,
+          "first_places": 3,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 7
+            },
+            {
+              "players": 6,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 21.5,
+          "lines_added": 11,
+          "lines_removed": 20,
+          "service_appearances": 4,
+          "local_appearances": 3,
+          "first_places": 5,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 24.8,
+          "lines_added": 10,
+          "lines_removed": 0,
+          "service_appearances": 4,
+          "local_appearances": 5,
+          "first_places": 4,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 6
+            },
+            {
+              "players": 10,
+              "appearances": 1
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 26.9,
+          "lines_added": 5,
+          "lines_removed": 13,
+          "service_appearances": 0,
+          "local_appearances": 4,
+          "first_places": 3,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 27.1,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 7,
+          "local_appearances": 6,
+          "first_places": 5,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 10
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            },
+            {
+              "players": 8,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 32.1,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 11,
+          "local_appearances": 10,
+          "first_places": 16,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 14
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 6,
+              "appearances": 1
+            },
+            {
+              "players": 8,
+              "appearances": 1
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 37.8,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 2,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-14",
+      "player_id": "opus",
+      "player_name": "Opus",
+      "package": "D",
+      "in_summary": true,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 45.05,
+      "final_version": 9,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 5.3,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 5,
+          "local_appearances": 0,
+          "first_places": 1,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 7.1,
+          "lines_added": 24,
+          "lines_removed": 4,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 8.2,
+          "lines_added": 7,
+          "lines_removed": 1,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 14.0,
+          "lines_added": 156,
+          "lines_removed": 20,
+          "service_appearances": 3,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 3,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 15.6,
+          "lines_added": 7,
+          "lines_removed": 5,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 16.5,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 17.8,
+          "lines_added": 4,
+          "lines_removed": 3,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 19.2,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 22.3,
+          "lines_added": 21,
+          "lines_removed": 3,
+          "service_appearances": 12,
+          "local_appearances": 0,
+          "first_places": 4,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            },
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 4,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 26.7,
+          "lines_added": 16,
+          "lines_removed": 2,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 30.6,
+          "lines_added": 6,
+          "lines_removed": 1,
+          "service_appearances": 8,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 32.6,
+          "lines_added": 6,
+          "lines_removed": 2,
+          "service_appearances": 6,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 4
+            },
+            {
+              "players": 6,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 38.8,
+          "lines_added": 4,
+          "lines_removed": 22,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "archive_id": "dungeon-archive-15",
+      "player_id": "terra",
+      "player_name": "Terra",
+      "package": "D",
+      "in_summary": true,
+      "end_reason": "explicit_finish",
+      "duration_minutes": 59.45,
+      "final_version": 42,
+      "baseline_only": false,
+      "versions": [
+        {
+          "version": 1,
+          "first_seen_minutes": 2.6,
+          "lines_added": 0,
+          "lines_removed": 0,
+          "service_appearances": 2,
+          "local_appearances": 1,
+          "first_places": 1,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "first_seen_minutes": 4.3,
+          "lines_added": 113,
+          "lines_removed": 41,
+          "service_appearances": 8,
+          "local_appearances": 52,
+          "first_places": 32,
+          "last_places": 27,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 54
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 10,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 3,
+          "first_seen_minutes": 5.7,
+          "lines_added": 32,
+          "lines_removed": 8,
+          "service_appearances": 4,
+          "local_appearances": 21,
+          "first_places": 15,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 17
+            },
+            {
+              "players": 4,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 4,
+          "first_seen_minutes": 5.7,
+          "lines_added": 6,
+          "lines_removed": 6,
+          "service_appearances": 0,
+          "local_appearances": 17,
+          "first_places": 9,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 9
+            },
+            {
+              "players": 4,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 5,
+          "first_seen_minutes": 7.2,
+          "lines_added": 63,
+          "lines_removed": 45,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 4,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "first_seen_minutes": 7.8,
+          "lines_added": 45,
+          "lines_removed": 63,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 2,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 7,
+          "first_seen_minutes": 7.8,
+          "lines_added": 2,
+          "lines_removed": 2,
+          "service_appearances": 3,
+          "local_appearances": 8,
+          "first_places": 6,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 4,
+              "appearances": 11
+            }
+          ]
+        },
+        {
+          "version": 8,
+          "first_seen_minutes": 10.4,
+          "lines_added": 52,
+          "lines_removed": 58,
+          "service_appearances": 0,
+          "local_appearances": 10,
+          "first_places": 3,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 10
+            }
+          ]
+        },
+        {
+          "version": 9,
+          "first_seen_minutes": 11.3,
+          "lines_added": 41,
+          "lines_removed": 4,
+          "service_appearances": 0,
+          "local_appearances": 9,
+          "first_places": 4,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 9
+            }
+          ]
+        },
+        {
+          "version": 10,
+          "first_seen_minutes": 12.3,
+          "lines_added": 18,
+          "lines_removed": 1,
+          "service_appearances": 7,
+          "local_appearances": 68,
+          "first_places": 55,
+          "last_places": 18,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 72
+            },
+            {
+              "players": 6,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 11,
+          "first_seen_minutes": 14.0,
+          "lines_added": 47,
+          "lines_removed": 22,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 2,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 12,
+          "first_seen_minutes": 15.1,
+          "lines_added": 29,
+          "lines_removed": 50,
+          "service_appearances": 0,
+          "local_appearances": 2,
+          "first_places": 0,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 13,
+          "first_seen_minutes": 16.3,
+          "lines_added": 59,
+          "lines_removed": 2,
+          "service_appearances": 1,
+          "local_appearances": 9,
+          "first_places": 3,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 1
+            },
+            {
+              "players": 2,
+              "appearances": 9
+            }
+          ]
+        },
+        {
+          "version": 14,
+          "first_seen_minutes": 17.2,
+          "lines_added": 4,
+          "lines_removed": 3,
+          "service_appearances": 3,
+          "local_appearances": 2,
+          "first_places": 3,
+          "last_places": 2,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 3
+            },
+            {
+              "players": 2,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 15,
+          "first_seen_minutes": 17.6,
+          "lines_added": 3,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 1,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 16,
+          "first_seen_minutes": 18.8,
+          "lines_added": 6,
+          "lines_removed": 8,
+          "service_appearances": 5,
+          "local_appearances": 16,
+          "first_places": 12,
+          "last_places": 8,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 16
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            },
+            {
+              "players": 10,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 17,
+          "first_seen_minutes": 19.6,
+          "lines_added": 57,
+          "lines_removed": 8,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 1,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 18,
+          "first_seen_minutes": 20.6,
+          "lines_added": 24,
+          "lines_removed": 59,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 0,
+          "last_places": 8,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 19,
+          "first_seen_minutes": 22.2,
+          "lines_added": 4,
+          "lines_removed": 1,
+          "service_appearances": 21,
+          "local_appearances": 113,
+          "first_places": 107,
+          "last_places": 25,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 127
+            },
+            {
+              "players": 4,
+              "appearances": 3
+            },
+            {
+              "players": 6,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 20,
+          "first_seen_minutes": 22.9,
+          "lines_added": 82,
+          "lines_removed": 8,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 3,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 21,
+          "first_seen_minutes": 23.3,
+          "lines_added": 11,
+          "lines_removed": 83,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 2,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 22,
+          "first_seen_minutes": 23.9,
+          "lines_added": 3,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 1,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 23,
+          "first_seen_minutes": 24.7,
+          "lines_added": 14,
+          "lines_removed": 6,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 2,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 24,
+          "first_seen_minutes": 25.1,
+          "lines_added": 42,
+          "lines_removed": 0,
+          "service_appearances": 5,
+          "local_appearances": 8,
+          "first_places": 7,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 13
+            }
+          ]
+        },
+        {
+          "version": 25,
+          "first_seen_minutes": 26.0,
+          "lines_added": 44,
+          "lines_removed": 60,
+          "service_appearances": 4,
+          "local_appearances": 8,
+          "first_places": 6,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 12
+            }
+          ]
+        },
+        {
+          "version": 26,
+          "first_seen_minutes": 27.3,
+          "lines_added": 38,
+          "lines_removed": 48,
+          "service_appearances": 3,
+          "local_appearances": 8,
+          "first_places": 4,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            },
+            {
+              "players": 6,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 27,
+          "first_seen_minutes": 27.5,
+          "lines_added": 1,
+          "lines_removed": 1,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 2,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 28,
+          "first_seen_minutes": 29.6,
+          "lines_added": 36,
+          "lines_removed": 39,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 3,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 29,
+          "first_seen_minutes": 31.4,
+          "lines_added": 115,
+          "lines_removed": 36,
+          "service_appearances": 0,
+          "local_appearances": 52,
+          "first_places": 0,
+          "last_places": 52,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 52
+            }
+          ]
+        },
+        {
+          "version": 30,
+          "first_seen_minutes": 31.5,
+          "lines_added": 90,
+          "lines_removed": 111,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 8,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 31,
+          "first_seen_minutes": 33.7,
+          "lines_added": 50,
+          "lines_removed": 4,
+          "service_appearances": 4,
+          "local_appearances": 8,
+          "first_places": 11,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 4
+            },
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 32,
+          "first_seen_minutes": 34.5,
+          "lines_added": 33,
+          "lines_removed": 132,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 1,
+          "last_places": 7,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 33,
+          "first_seen_minutes": 36.1,
+          "lines_added": 5,
+          "lines_removed": 30,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 34,
+          "first_seen_minutes": 37.2,
+          "lines_added": 130,
+          "lines_removed": 5,
+          "service_appearances": 0,
+          "local_appearances": 3,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 3
+            }
+          ]
+        },
+        {
+          "version": 35,
+          "first_seen_minutes": 37.4,
+          "lines_added": 9,
+          "lines_removed": 0,
+          "service_appearances": 9,
+          "local_appearances": 39,
+          "first_places": 24,
+          "last_places": 9,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 26
+            },
+            {
+              "players": 6,
+              "appearances": 4
+            },
+            {
+              "players": 10,
+              "appearances": 18
+            }
+          ]
+        },
+        {
+          "version": 36,
+          "first_seen_minutes": 38.8,
+          "lines_added": 3,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 8,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 37,
+          "first_seen_minutes": 40.7,
+          "lines_added": 26,
+          "lines_removed": 2,
+          "service_appearances": 4,
+          "local_appearances": 0,
+          "first_places": 2,
+          "last_places": 1,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 38,
+          "first_seen_minutes": 41.7,
+          "lines_added": 8,
+          "lines_removed": 26,
+          "service_appearances": 2,
+          "local_appearances": 8,
+          "first_places": 5,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 39,
+          "first_seen_minutes": 42.3,
+          "lines_added": 28,
+          "lines_removed": 0,
+          "service_appearances": 0,
+          "local_appearances": 8,
+          "first_places": 2,
+          "last_places": 6,
+          "by_players": [
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 40,
+          "first_seen_minutes": 43.7,
+          "lines_added": 2,
+          "lines_removed": 2,
+          "service_appearances": 7,
+          "local_appearances": 1,
+          "first_places": 5,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 6,
+              "appearances": 4
+            },
+            {
+              "players": 10,
+              "appearances": 4
+            }
+          ]
+        },
+        {
+          "version": 41,
+          "first_seen_minutes": 46.4,
+          "lines_added": 12,
+          "lines_removed": 0,
+          "service_appearances": 4,
+          "local_appearances": 9,
+          "first_places": 7,
+          "last_places": 4,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 5
+            },
+            {
+              "players": 2,
+              "appearances": 8
+            }
+          ]
+        },
+        {
+          "version": 42,
+          "first_seen_minutes": 49.9,
+          "lines_added": 10,
+          "lines_removed": 2,
+          "service_appearances": 27,
+          "local_appearances": 12,
+          "first_places": 30,
+          "last_places": 5,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 6
+            },
+            {
+              "players": 2,
+              "appearances": 21
+            },
+            {
+              "players": 4,
+              "appearances": 6
+            },
+            {
+              "players": 6,
+              "appearances": 4
+            },
+            {
+              "players": 8,
+              "appearances": 2
+            }
+          ]
+        },
+        {
+          "version": 43,
+          "first_seen_minutes": 58.2,
+          "lines_added": 13,
+          "lines_removed": 0,
+          "service_appearances": 1,
+          "local_appearances": 0,
+          "first_places": 0,
+          "last_places": 0,
+          "by_players": [
+            {
+              "players": 10,
+              "appearances": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

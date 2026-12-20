@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 
 from analysis import practice as unified
 from analysis import extra_practice as ep
@@ -16,14 +17,25 @@ class ExtraPracticeTests(unittest.TestCase):
             self.assertIn(token, text)
 
     def test_duplicate_or_nonadjacent_reference(self):
-        seq = [[i, 0, 1, 1, [[i]]] for i in range(3)]
-        ref = [0, 0, 1, 1, 2]
+        runs, samples, _ = ep.archive("element")
+        ref = samples["cup"][0]
         with self.assertRaises(ValueError):
-            ep.summarize([seq], [ref, ref])
+            ep.sample_pairs(runs, [ref, ref])
         with self.assertRaises(ValueError):
-            ep.summarize([seq], [[0, 0, 2, 1, 3]])
+            ep.sample_pairs(runs, [dict(ref, after_practice_id=ref["after_practice_id"] + 1)])
+        with self.assertRaises(ValueError):
+            ep.sample_pairs(runs, [dict(ref, run_id="missing")])
 
     def test_same_version_and_schedule_change(self):
-        seq = [[1, 0, 1, 1, [[1]]], [1, 0, 2, 1, [[1]]], [2, 0, 3, 1, [[2]]]]
-        result = ep.summarize([seq], ep.all_refs([seq]))
-        self.assertEqual((result["same"], result["different"], result["S"]), (1, 1, 0))
+        seq = [dict(practice_id=i, status="ok", version_id=v, condition_id=i)
+               for i, v in enumerate([1, 1, 2], 1)]
+        result = ep.summarize(ep.all_refs({"demo": dict(practices=seq)}))
+        self.assertEqual((result["same"], result["changed"], result["S"]), (1, 1, 0))
+
+    def test_archive_score_field(self):
+        rows = ep.load_records("element", "archive")
+        run = next(r for r in rows if r["record_type"] == "archive_run")
+        self.assertEqual(run["score_field"], "points")
+        run["score_field"] = "score"
+        with patch.object(ep, "load_records", return_value=rows), self.assertRaises(ValueError):
+            ep.archive("element")

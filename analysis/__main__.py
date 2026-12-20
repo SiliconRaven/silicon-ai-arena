@@ -7,6 +7,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKS = (
+    ('各游戏数据格式', '-m', 'analysis.datasets'),
     ('正式榜、复用对局和补测', '-m', 'arena.verify_results'),
     ('编程记录与用量', 'selftest/render_effort.py'),
     ('各游戏的跨轮变化、换位成绩和排名稳定性', '-m', 'analysis.outcomes'),

@@ -1,6 +1,6 @@
 # 元素反应乱斗 · 赛中故障
 
-[分析首页](../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/element.md)
+[分析首页](../README.md) · [代码迭代与练习](PRACTICE.md) · [赛程与成绩](RESULTS.md) · [正式比分](../../results/element.md) · [本游戏数据](data/) · [字段说明](../DATA_SCHEMA.md)
 
 **正式两轮和 Helium 补测都没有记录到程序故障或隔离。** 这些记录无法用程序故障解释名次变化，也不能排除策略错误、无效操作或练习阶段失败。
 
@@ -32,4 +32,4 @@
 
 按[公开账本](../../results/element.md)的局号前缀分五组，第二轮含基础组和 1004、1007 两组。去掉前缀后以局号定位原始回放，逐局核对地图、种子、选手座次、胜者、名次、终局 tick 与结束原因。所有账本局均能匹配。按回放 META.faultCount 计事件，并与 RSLT.faults 列表长度核对。正数局计入涉及局，RSLT.quarantined 单独统计。
 
-仓库只提供[五组计数](../data/element_faults.json)。运行 `python -m analysis.faults` 可校验公开账本文件、复算各人出场数并检查汇总覆盖率和本文一致性。公开账本没有上述故障字段，无法从中重新提取或独立证实原始回放的零计数。
+仓库只提供[五组计数](data/faults.json)。运行 `python -m analysis.faults` 可校验公开账本文件、复算各人出场数并检查汇总覆盖率和本文一致性。公开账本没有上述故障字段，无法从中重新提取或独立证实原始回放的零计数。

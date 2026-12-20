@@ -1,0 +1,4815 @@
+{
+  "schema_version": 1,
+  "game": "element",
+  "dataset": "archive",
+  "records": [
+    {
+      "record_type": "archive_run",
+      "score_field": "points",
+      "run_id": "archive-element-01",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 309,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 2,
+          "version_id": 310,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "score_field": "points",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 311,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 2,
+          "version_id": 321,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 3,
+          "version_id": 325,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 4,
+          "version_id": 326,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 5,
+          "version_id": 327,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 6,
+          "version_id": 328,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 7,
+          "version_id": 329,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 8,
+          "version_id": 330,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 9,
+          "version_id": 331,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 10,
+          "version_id": 312,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 11,
+          "version_id": 313,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 12,
+          "version_id": 314,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 13,
+          "version_id": 315,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 14,
+          "version_id": 316,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 15,
+          "version_id": 317,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 1
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 16,
+          "version_id": 318,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 17,
+          "version_id": 319,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 18,
+          "version_id": 320,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 19,
+          "version_id": 316,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 20,
+          "version_id": 322,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 21,
+          "version_id": 323,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 22,
+          "version_id": 324,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "score_field": "points",
+      "run_id": "archive-element-03",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 332,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 2,
+          "version_id": 333,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "score_field": "points",
+      "run_id": "archive-element-04",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 85,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 2,
+          "version_id": 335,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 3,
+          "version_id": 336,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 4,
+          "version_id": 337,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 5,
+          "version_id": 338,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 6,
+          "version_id": 339,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 7,
+          "version_id": 340,
+          "status": "ok",
+          "condition_id": 131,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 8,
+          "version_id": 341,
+          "status": "bad_request",
+          "condition_id": null,
+          "complete_conditions": false,
+          "games": []
+        },
+        {
+          "practice_id": 9,
+          "version_id": 341,
+          "status": "ok",
+          "condition_id": 132,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 10,
+          "version_id": 334,
+          "status": "ok",
+          "condition_id": 130,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "score_field": "points",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 85,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 2,
+          "version_id": 346,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 3,
+          "version_id": 347,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 4,
+          "version_id": 348,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 5,
+          "version_id": 349,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 6,
+          "version_id": 350,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 7,
+          "version_id": 351,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 8,
+          "version_id": 352,
+          "status": "ok",
+          "condition_id": 133,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 9,
+          "version_id": 353,
+          "status": "ok",
+          "condition_id": 133,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 10,
+          "version_id": 342,
+          "status": "ok",
+          "condition_id": 133,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 11,
+          "version_id": 343,
+          "status": "ok",
+          "condition_id": 134,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 12,
+          "version_id": 344,
+          "status": "ok",
+          "condition_id": 135,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 13,
+          "version_id": 345,
+          "status": "ok",
+          "condition_id": 136,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 14,
+          "version_id": 345,
+          "status": "ok",
+          "condition_id": 137,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "score_field": "points",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 354,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 2,
+          "version_id": 363,
+          "status": "ok",
+          "condition_id": 129,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 3,
+          "version_id": 364,
+          "status": "ok",
+          "condition_id": 136,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 4,
+          "version_id": 365,
+          "status": "ok",
+          "condition_id": 136,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 5,
+          "version_id": 366,
+          "status": "ok",
+          "condition_id": 136,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 6,
+          "version_id": 366,
+          "status": "ok",
+          "condition_id": 139,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 7,
+          "version_id": 367,
+          "status": "ok",
+          "condition_id": 139,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 8,
+          "version_id": 366,
+          "status": "ok",
+          "condition_id": 138,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 9,
+          "version_id": 358,
+          "status": "ok",
+          "condition_id": 138,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 10,
+          "version_id": 355,
+          "status": "ok",
+          "condition_id": 138,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 11,
+          "version_id": 356,
+          "status": "ok",
+          "condition_id": 138,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 12,
+          "version_id": 357,
+          "status": "ok",
+          "condition_id": 138,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 13,
+          "version_id": 358,
+          "status": "ok",
+          "condition_id": 136,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 14,
+          "version_id": 359,
+          "status": "ok",
+          "condition_id": 138,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 15,
+          "version_id": 360,
+          "status": "ok",
+          "condition_id": 136,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 16,
+          "version_id": 361,
+          "status": "ok",
+          "condition_id": 138,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 17,
+          "version_id": 361,
+          "status": "ok",
+          "condition_id": 139,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 18,
+          "version_id": 361,
+          "status": "ok",
+          "condition_id": 140,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 19,
+          "version_id": 362,
+          "status": "ok",
+          "condition_id": 140,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 3.0,
+              "rank": 1,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 20,
+          "version_id": 362,
+          "status": "ok",
+          "condition_id": 141,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 21,
+          "version_id": 361,
+          "status": "ok",
+          "condition_id": 141,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "archive_run",
+      "score_field": "points",
+      "run_id": "archive-element-07",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 85,
+          "status": "ok",
+          "condition_id": 142,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 2,
+          "version_id": 369,
+          "status": "ok",
+          "condition_id": 142,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 3,
+          "version_id": 370,
+          "status": "ok",
+          "condition_id": 143,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 4,
+          "version_id": 371,
+          "status": "ok",
+          "condition_id": 143,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 5,
+          "version_id": 372,
+          "status": "ok",
+          "condition_id": 143,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 6,
+          "version_id": 373,
+          "status": "ok",
+          "condition_id": 143,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 7,
+          "version_id": 374,
+          "status": "ok",
+          "condition_id": 143,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 8,
+          "version_id": 375,
+          "status": "ok",
+          "condition_id": 143,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 9,
+          "version_id": 376,
+          "status": "ok",
+          "condition_id": 143,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 10,
+          "version_id": 368,
+          "status": "ok",
+          "condition_id": 143,
+          "complete_conditions": false,
+          "games": [
+            {
+              "score": 2.0,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.0,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-astra",
+      "task_id": "formal-astra",
+      "stage": "第一轮",
+      "player_id": "astra",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-astra",
+      "task_id": "formal-astra",
+      "stage": "第一轮",
+      "player_id": "astra",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-astra",
+      "task_id": "formal-astra",
+      "stage": "第一轮",
+      "player_id": "astra",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-astra",
+      "task_id": "formal-astra",
+      "stage": "第一轮",
+      "player_id": "astra",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-astra",
+      "task_id": "formal-astra",
+      "stage": "第一轮",
+      "player_id": "astra",
+      "before_practice_id": 18,
+      "after_practice_id": 19
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 11,
+      "after_practice_id": 12
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 14,
+      "after_practice_id": 15
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-deepseek",
+      "task_id": "formal-deepseek",
+      "stage": "第一轮",
+      "player_id": "deepseek",
+      "before_practice_id": 16,
+      "after_practice_id": 17
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-doubao",
+      "task_id": "formal-doubao",
+      "stage": "第一轮",
+      "player_id": "doubao",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-fable",
+      "task_id": "formal-fable",
+      "stage": "第一轮",
+      "player_id": "fable",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-fable",
+      "task_id": "formal-fable",
+      "stage": "第一轮",
+      "player_id": "fable",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-fable",
+      "task_id": "formal-fable",
+      "stage": "第一轮",
+      "player_id": "fable",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-fable",
+      "task_id": "formal-fable",
+      "stage": "第一轮",
+      "player_id": "fable",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-fable",
+      "task_id": "formal-fable",
+      "stage": "第一轮",
+      "player_id": "fable",
+      "before_practice_id": 12,
+      "after_practice_id": 13
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-fable",
+      "task_id": "formal-fable",
+      "stage": "第一轮",
+      "player_id": "fable",
+      "before_practice_id": 22,
+      "after_practice_id": 23
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-fable",
+      "task_id": "formal-fable",
+      "stage": "第一轮",
+      "player_id": "fable",
+      "before_practice_id": 23,
+      "after_practice_id": 24
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-glm",
+      "task_id": "formal-glm",
+      "stage": "第一轮",
+      "player_id": "glm",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-glm",
+      "task_id": "formal-glm",
+      "stage": "第一轮",
+      "player_id": "glm",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-glm",
+      "task_id": "formal-glm",
+      "stage": "第一轮",
+      "player_id": "glm",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-kimi",
+      "task_id": "formal-kimi",
+      "stage": "第一轮",
+      "player_id": "kimi",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-kimi",
+      "task_id": "formal-kimi",
+      "stage": "第一轮",
+      "player_id": "kimi",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-kimi",
+      "task_id": "formal-kimi",
+      "stage": "第一轮",
+      "player_id": "kimi",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-kimi",
+      "task_id": "formal-kimi",
+      "stage": "第一轮",
+      "player_id": "kimi",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-kimi",
+      "task_id": "formal-kimi",
+      "stage": "第一轮",
+      "player_id": "kimi",
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-minimax",
+      "task_id": "formal-minimax",
+      "stage": "第一轮",
+      "player_id": "minimax",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-minimax",
+      "task_id": "formal-minimax",
+      "stage": "第一轮",
+      "player_id": "minimax",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-minimax",
+      "task_id": "formal-minimax",
+      "stage": "第一轮",
+      "player_id": "minimax",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-neon",
+      "task_id": "formal-neon",
+      "stage": "第一轮",
+      "player_id": "neon",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-neon",
+      "task_id": "formal-neon",
+      "stage": "第一轮",
+      "player_id": "neon",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-neon",
+      "task_id": "formal-neon",
+      "stage": "第一轮",
+      "player_id": "neon",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-neon",
+      "task_id": "formal-neon",
+      "stage": "第一轮",
+      "player_id": "neon",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-neon",
+      "task_id": "formal-neon",
+      "stage": "第一轮",
+      "player_id": "neon",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 11,
+      "after_practice_id": 12
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 12,
+      "after_practice_id": 13
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 13,
+      "after_practice_id": 14
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 14,
+      "after_practice_id": 15
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 15,
+      "after_practice_id": 16
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 18,
+      "after_practice_id": 19
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 20,
+      "after_practice_id": 21
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 21,
+      "after_practice_id": 22
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-opus",
+      "task_id": "formal-opus",
+      "stage": "第一轮",
+      "player_id": "opus",
+      "before_practice_id": 24,
+      "after_practice_id": 25
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 11,
+      "after_practice_id": 12
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 12,
+      "after_practice_id": 13
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 13,
+      "after_practice_id": 14
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 14,
+      "after_practice_id": 15
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 15,
+      "after_practice_id": 16
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 16,
+      "after_practice_id": 17
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 17,
+      "after_practice_id": 18
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-qwen",
+      "task_id": "formal-qwen",
+      "stage": "第一轮",
+      "player_id": "qwen",
+      "before_practice_id": 18,
+      "after_practice_id": 19
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-sol",
+      "task_id": "formal-sol",
+      "stage": "第一轮",
+      "player_id": "sol",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-sol",
+      "task_id": "formal-sol",
+      "stage": "第一轮",
+      "player_id": "sol",
+      "before_practice_id": 17,
+      "after_practice_id": 18
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-sol",
+      "task_id": "formal-sol",
+      "stage": "第一轮",
+      "player_id": "sol",
+      "before_practice_id": 19,
+      "after_practice_id": 20
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-sol",
+      "task_id": "formal-sol",
+      "stage": "第一轮",
+      "player_id": "sol",
+      "before_practice_id": 22,
+      "after_practice_id": 23
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 12,
+      "after_practice_id": 13
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "formal",
+      "run_id": "formal-step",
+      "task_id": "formal-step",
+      "stage": "第一轮",
+      "player_id": "step",
+      "before_practice_id": 14,
+      "after_practice_id": 15
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 11,
+      "after_practice_id": 12
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 12,
+      "after_practice_id": 13
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 13,
+      "after_practice_id": 14
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 16,
+      "after_practice_id": 17
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 17,
+      "after_practice_id": 18
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 18,
+      "after_practice_id": 19
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 19,
+      "after_practice_id": 20
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 20,
+      "after_practice_id": 21
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-02",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 21,
+      "after_practice_id": 22
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-04",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-04",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-04",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-04",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-04",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-05",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 11,
+      "after_practice_id": 12
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 18,
+      "after_practice_id": 19
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "cup",
+      "run_id": "archive-element-06",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "before_practice_id": 20,
+      "after_practice_id": 21
+    }
+  ]
+}

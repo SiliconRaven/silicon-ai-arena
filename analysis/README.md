@@ -1,20 +1,20 @@
 # 七款游戏的失败模式与代码迭代
 
-[项目首页](../README.md) · [评测方法](METHODOLOGY.md) · [同条件改版对比](#改代码有多少次提分) · [表头说明](#七列分别怎么看) · [改版筛选条件](#怎样的改版才能比较) · [本地复核](#在本地复核)
+[项目首页](../README.md) · [评测方法](METHODOLOGY.md) · [数据清单与字段说明](DATA_SCHEMA.md) · [同条件改版对比](#改代码有多少次提分) · [表头说明](#七列分别怎么看) · [改版筛选条件](#怎样的改版才能比较) · [本地复核](#在本地复核)
 
 ## 按游戏查报告
 
 查编译失败、客户端中断或版本变化，看「代码迭代与练习」。查正式比赛里的超时、程序错误或回放误报，看「赛中故障」。查换位、换对手或跨轮后成绩怎样变化，看「赛程与成绩」。
 
-| 游戏 | 写程序时 | 比赛运行时 | 赛后分析 | 原榜 |
-|---|---|---|---|---|
-| 链球大战 | [代码迭代与练习](chain/PRACTICE.md) | [赛中故障](chain/FAULTS.md) | [赛程与成绩](chain/RESULTS.md) | [比分](../results/chain.md) |
-| 元素反应乱斗 | [代码迭代与练习](element/PRACTICE.md) | [赛中故障](element/FAULTS.md) | [赛程与成绩](element/RESULTS.md) | [比分](../results/element.md) |
-| 机甲大战 | [代码迭代与练习](mech/PRACTICE.md) | [赛中故障](mech/FAULTS.md) | [赛程与成绩](mech/RESULTS.md) | [比分](../results/mech.md) |
-| 击退擂台 | [代码迭代与练习](knockback/PRACTICE.md) | [赛中故障](knockback/FAULTS.md) | [赛程与成绩](knockback/RESULTS.md) | [比分](../results/knockback.md) |
-| 推车护送 | [代码迭代与练习](escort/PRACTICE.md) | [赛中故障](escort/FAULTS.md) | [赛程与成绩](escort/RESULTS.md) | [比分](../results/escort.md) |
-| 机器人小队 | [代码迭代与练习](dungeon/PRACTICE.md) | [赛中故障](dungeon/FAULTS.md) | [赛程与成绩](dungeon/RESULTS.md) | [比分](../results/dungeon.md) |
-| 全明星大乱斗 | [代码迭代与练习](smash/PRACTICE.md) | [赛中故障](smash/FAULTS.md) | [赛程与成绩](smash/RESULTS.md) | [比分](../results/smash.md) |
+| 游戏 | 写程序时 | 比赛运行时 | 赛后分析 | 原榜 | 脱敏数据 |
+|---|---|---|---|---|---|
+| 链球大战 | [代码迭代与练习](chain/PRACTICE.md) | [赛中故障](chain/FAULTS.md) | [赛程与成绩](chain/RESULTS.md) | [比分](../results/chain.md) | [数据目录](chain/data/) |
+| 元素反应乱斗 | [代码迭代与练习](element/PRACTICE.md) | [赛中故障](element/FAULTS.md) | [赛程与成绩](element/RESULTS.md) | [比分](../results/element.md) | [数据目录](element/data/) |
+| 机甲大战 | [代码迭代与练习](mech/PRACTICE.md) | [赛中故障](mech/FAULTS.md) | [赛程与成绩](mech/RESULTS.md) | [比分](../results/mech.md) | [数据目录](mech/data/) |
+| 击退擂台 | [代码迭代与练习](knockback/PRACTICE.md) | [赛中故障](knockback/FAULTS.md) | [赛程与成绩](knockback/RESULTS.md) | [比分](../results/knockback.md) | [数据目录](knockback/data/) |
+| 推车护送 | [代码迭代与练习](escort/PRACTICE.md) | [赛中故障](escort/FAULTS.md) | [赛程与成绩](escort/RESULTS.md) | [比分](../results/escort.md) | [数据目录](escort/data/) |
+| 机器人小队 | [代码迭代与练习](dungeon/PRACTICE.md) | [赛中故障](dungeon/FAULTS.md) | [赛程与成绩](dungeon/RESULTS.md) | [比分](../results/dungeon.md) | [数据目录](dungeon/data/) |
+| 全明星大乱斗 | [代码迭代与练习](smash/PRACTICE.md) | [赛中故障](smash/FAULTS.md) | [赛程与成绩](smash/RESULTS.md) | [比分](../results/smash.md) | [数据目录](smash/data/) |
 
 ## 改代码有多少次提分？
 
@@ -72,7 +72,7 @@
 
 ## 哪些结论更依赖赛程？
 
-对七款游戏的 **24 张榜**逐一去掉一个地图单元，2,142 次重算都保住了原第一名。中游名次仍会变化，例如链球上半场少了草原小村，Muse 从第九降到第十一。去对手时保留原冠军，剔除另一位选手或一对固定搭档参加过的整局。209 次有效检查中，有以下两次第一名发生变化。各次检查大量复用相同对局，不能把这个比例当成再次参赛时的胜率。各游戏的「赛程与成绩」列出完整结果，也可下载[逐项结果 CSV](data/sensitivity.csv)。
+对七款游戏的 **24 张榜**逐一去掉一个地图单元，2,142 次重算都保住了原第一名。中游名次仍会变化，例如链球上半场少了草原小村，Muse 从第九降到第十一。去对手时保留原冠军，剔除另一位选手或一对固定搭档参加过的整局。209 次有效检查中，有以下两次第一名发生变化。各次检查大量复用相同对局，不能把这个比例当成再次参赛时的胜率。各游戏的「赛程与成绩」列出结果，可按游戏查看[逐项剔除数据](DATA_SCHEMA.md#数据清单)。
 
 | 检查对象 | 全部正式对局 | 仅看剩余对局 |
 |---|---|---|
@@ -83,13 +83,13 @@
 
 ## 在本地复核
 
-各游戏目录只放三份报告。[计算脚本](scripts/)与[脱敏数据](data/)供需要核对数字的读者使用。在完整仓库根目录使用 Python 3.10+ 运行以下命令。只需标准库，不联网、不执行参赛程序，也不调用模型。
+每款游戏的三份报告旁都有一个 `data/` 目录。先看[文件清单、字段说明与示例](DATA_SCHEMA.md)，或直接使用[复算脚本](scripts/)。在完整仓库根目录使用 Python 3.10+ 运行以下命令。只需标准库，不联网、不执行参赛程序，也不调用模型。
 
 ```sh
 python -m analysis
 ```
 
-可单独运行 `python -m analysis.overview` 核对本页的练习对比表，或按各报告末尾的命令复算单项。命令默认只读，单项显式加 `--write` 才会更新生成的表格或报告。
+只看各文件有多少条记录并检查格式，运行 `python -m analysis.datasets`。可单独运行 `python -m analysis.overview` 核对本页的练习对比表，或按各报告末尾的命令复算单项。命令默认只读，生成报告时才需要 `--write`，其中 `python -m analysis.outcomes --write` 还会从逐局账本重建各游戏的 `sensitivity.json`。
 
 正式赛去重后有 **335,728 局**，另有 44,736 局 Helium 补测。[编程用量](../results/effort.md)有 **176 份**按选手和轮次归并的记录。[编程工具统计](METHODOLOGY.md#编程期工具异常与续跑)按客户端启动计，包含续跑，覆盖五款游戏的 178 次启动。这些分母不能互换。
 

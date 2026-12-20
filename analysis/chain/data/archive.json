@@ -1,0 +1,1855 @@
+{
+  "schema_version": 1,
+  "game": "chain",
+  "dataset": "archive",
+  "records": [
+    {
+      "record_type": "historical_coverage",
+      "player_count": 16,
+      "practice_count": 147,
+      "replay_count": 1417
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-astra-h2",
+      "task_id": "cup1-astra-h2",
+      "stage": "第一期下半场",
+      "player_id": "astra",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-astra-h2",
+      "task_id": "cup1-astra-h2",
+      "stage": "第一期下半场",
+      "player_id": "astra",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-astra-h2",
+      "task_id": "cup1-astra-h2",
+      "stage": "第一期下半场",
+      "player_id": "astra",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-astra-h2",
+      "task_id": "cup1-astra-h2",
+      "stage": "第一期下半场",
+      "player_id": "astra",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-astra-h2",
+      "task_id": "cup1-astra-h2",
+      "stage": "第一期下半场",
+      "player_id": "astra",
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-astra-h2",
+      "task_id": "cup1-astra-h2",
+      "stage": "第一期下半场",
+      "player_id": "astra",
+      "before_practice_id": 13,
+      "after_practice_id": 14
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-astra-h2",
+      "task_id": "cup1-astra-h2",
+      "stage": "第一期下半场",
+      "player_id": "astra",
+      "before_practice_id": 17,
+      "after_practice_id": 18
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 12,
+      "after_practice_id": 13
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 14,
+      "after_practice_id": 15
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 16,
+      "after_practice_id": 17
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-sol-h2",
+      "task_id": "cup1-sol-h2",
+      "stage": "第一期下半场",
+      "player_id": "sol",
+      "before_practice_id": 18,
+      "after_practice_id": 19
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-neon-h2",
+      "task_id": "cup1-neon-h2",
+      "stage": "第一期下半场",
+      "player_id": "neon",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-neon-h2",
+      "task_id": "cup1-neon-h2",
+      "stage": "第一期下半场",
+      "player_id": "neon",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-neon-h2",
+      "task_id": "cup1-neon-h2",
+      "stage": "第一期下半场",
+      "player_id": "neon",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-neon-h2",
+      "task_id": "cup1-neon-h2",
+      "stage": "第一期下半场",
+      "player_id": "neon",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-neon-h2",
+      "task_id": "cup1-neon-h2",
+      "stage": "第一期下半场",
+      "player_id": "neon",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-opus-h2",
+      "task_id": "cup1-opus-h2",
+      "stage": "第一期下半场",
+      "player_id": "opus",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-opus-h2",
+      "task_id": "cup1-opus-h2",
+      "stage": "第一期下半场",
+      "player_id": "opus",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-opus-h2",
+      "task_id": "cup1-opus-h2",
+      "stage": "第一期下半场",
+      "player_id": "opus",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-opus-h2",
+      "task_id": "cup1-opus-h2",
+      "stage": "第一期下半场",
+      "player_id": "opus",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-opus-h2",
+      "task_id": "cup1-opus-h2",
+      "stage": "第一期下半场",
+      "player_id": "opus",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 11,
+      "after_practice_id": 12
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 12,
+      "after_practice_id": 13
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 15,
+      "after_practice_id": 16
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 16,
+      "after_practice_id": 17
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 18,
+      "after_practice_id": 19
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-fable-h2",
+      "task_id": "cup1-fable-h2",
+      "stage": "第一期下半场",
+      "player_id": "fable",
+      "before_practice_id": 21,
+      "after_practice_id": 22
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-carbon-h2",
+      "task_id": "cup1-carbon-h2",
+      "stage": "第一期下半场",
+      "player_id": "carbon",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-carbon-h2",
+      "task_id": "cup1-carbon-h2",
+      "stage": "第一期下半场",
+      "player_id": "carbon",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-carbon-h2",
+      "task_id": "cup1-carbon-h2",
+      "stage": "第一期下半场",
+      "player_id": "carbon",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-carbon-h2",
+      "task_id": "cup1-carbon-h2",
+      "stage": "第一期下半场",
+      "player_id": "carbon",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-carbon-h2",
+      "task_id": "cup1-carbon-h2",
+      "stage": "第一期下半场",
+      "player_id": "carbon",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 11,
+      "after_practice_id": 12
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 13,
+      "after_practice_id": 14
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-step-h2",
+      "task_id": "cup1-step-h2",
+      "stage": "第一期下半场",
+      "player_id": "step",
+      "before_practice_id": 16,
+      "after_practice_id": 17
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-minimax-h2",
+      "task_id": "cup1-minimax-h2",
+      "stage": "第一期下半场",
+      "player_id": "minimax",
+      "before_practice_id": 1,
+      "after_practice_id": 2
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-minimax-h2",
+      "task_id": "cup1-minimax-h2",
+      "stage": "第一期下半场",
+      "player_id": "minimax",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-minimax-h2",
+      "task_id": "cup1-minimax-h2",
+      "stage": "第一期下半场",
+      "player_id": "minimax",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-minimax-h2",
+      "task_id": "cup1-minimax-h2",
+      "stage": "第一期下半场",
+      "player_id": "minimax",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-minimax-h2",
+      "task_id": "cup1-minimax-h2",
+      "stage": "第一期下半场",
+      "player_id": "minimax",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-minimax-h2-c2",
+      "task_id": "cup1-minimax-h2",
+      "stage": "第一期下半场",
+      "player_id": "minimax",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-minimax-h2-c2",
+      "task_id": "cup1-minimax-h2",
+      "stage": "第一期下半场",
+      "player_id": "minimax",
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-glm-h2",
+      "task_id": "cup1-glm-h2",
+      "stage": "第一期下半场",
+      "player_id": "glm",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-glm-h2",
+      "task_id": "cup1-glm-h2",
+      "stage": "第一期下半场",
+      "player_id": "glm",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-glm-h2",
+      "task_id": "cup1-glm-h2",
+      "stage": "第一期下半场",
+      "player_id": "glm",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-glm-h2",
+      "task_id": "cup1-glm-h2",
+      "stage": "第一期下半场",
+      "player_id": "glm",
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-glm-h2",
+      "task_id": "cup1-glm-h2",
+      "stage": "第一期下半场",
+      "player_id": "glm",
+      "before_practice_id": 10,
+      "after_practice_id": 11
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-glm-h2",
+      "task_id": "cup1-glm-h2",
+      "stage": "第一期下半场",
+      "player_id": "glm",
+      "before_practice_id": 11,
+      "after_practice_id": 12
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-glm-h2",
+      "task_id": "cup1-glm-h2",
+      "stage": "第一期下半场",
+      "player_id": "glm",
+      "before_practice_id": 12,
+      "after_practice_id": 13
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-glm-h2",
+      "task_id": "cup1-glm-h2",
+      "stage": "第一期下半场",
+      "player_id": "glm",
+      "before_practice_id": 14,
+      "after_practice_id": 15
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-muse-h2",
+      "task_id": "cup1-muse-h2",
+      "stage": "第一期下半场",
+      "player_id": "muse",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-muse-h2",
+      "task_id": "cup1-muse-h2",
+      "stage": "第一期下半场",
+      "player_id": "muse",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-muse-h2",
+      "task_id": "cup1-muse-h2",
+      "stage": "第一期下半场",
+      "player_id": "muse",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-muse-h2",
+      "task_id": "cup1-muse-h2",
+      "stage": "第一期下半场",
+      "player_id": "muse",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-muse-h2",
+      "task_id": "cup1-muse-h2",
+      "stage": "第一期下半场",
+      "player_id": "muse",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-kimi-h2",
+      "task_id": "cup1-kimi-h2",
+      "stage": "第一期下半场",
+      "player_id": "kimi",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-kimi-h2",
+      "task_id": "cup1-kimi-h2",
+      "stage": "第一期下半场",
+      "player_id": "kimi",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-kimi-h2",
+      "task_id": "cup1-kimi-h2",
+      "stage": "第一期下半场",
+      "player_id": "kimi",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-kimi-h2",
+      "task_id": "cup1-kimi-h2",
+      "stage": "第一期下半场",
+      "player_id": "kimi",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-kimi-h2",
+      "task_id": "cup1-kimi-h2",
+      "stage": "第一期下半场",
+      "player_id": "kimi",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-kimi-h2-c2",
+      "task_id": "cup1-kimi-h2",
+      "stage": "第一期下半场",
+      "player_id": "kimi",
+      "before_practice_id": 14,
+      "after_practice_id": 15
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-dsh-h2",
+      "task_id": "cup1-dsh-h2",
+      "stage": "第一期下半场",
+      "player_id": "deepseek",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-dsh-h2",
+      "task_id": "cup1-dsh-h2",
+      "stage": "第一期下半场",
+      "player_id": "deepseek",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-dsh-h2",
+      "task_id": "cup1-dsh-h2",
+      "stage": "第一期下半场",
+      "player_id": "deepseek",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-dsh-h2",
+      "task_id": "cup1-dsh-h2",
+      "stage": "第一期下半场",
+      "player_id": "deepseek",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-dsh-h2",
+      "task_id": "cup1-dsh-h2",
+      "stage": "第一期下半场",
+      "player_id": "deepseek",
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-dsh-h2",
+      "task_id": "cup1-dsh-h2",
+      "stage": "第一期下半场",
+      "player_id": "deepseek",
+      "before_practice_id": 17,
+      "after_practice_id": 18
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-qwen-h2",
+      "task_id": "cup1-qwen-h2",
+      "stage": "第一期下半场",
+      "player_id": "qwen",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-hy4b-h2",
+      "task_id": "cup1-hy4b-h2",
+      "stage": "第一期下半场",
+      "player_id": "hunyuan",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-hy4b-h2",
+      "task_id": "cup1-hy4b-h2",
+      "stage": "第一期下半场",
+      "player_id": "hunyuan",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-hy4b-h2",
+      "task_id": "cup1-hy4b-h2",
+      "stage": "第一期下半场",
+      "player_id": "hunyuan",
+      "before_practice_id": 4,
+      "after_practice_id": 5
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-hy4b-h2",
+      "task_id": "cup1-hy4b-h2",
+      "stage": "第一期下半场",
+      "player_id": "hunyuan",
+      "before_practice_id": 5,
+      "after_practice_id": 6
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-hy4b-h2",
+      "task_id": "cup1-hy4b-h2",
+      "stage": "第一期下半场",
+      "player_id": "hunyuan",
+      "before_practice_id": 7,
+      "after_practice_id": 8
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-hy4b-h2",
+      "task_id": "cup1-hy4b-h2",
+      "stage": "第一期下半场",
+      "player_id": "hunyuan",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-mimo-h2",
+      "task_id": "cup1-mimo-h2",
+      "stage": "第一期下半场",
+      "player_id": "mimo",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-mimo-h2",
+      "task_id": "cup1-mimo-h2",
+      "stage": "第一期下半场",
+      "player_id": "mimo",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-doubao-h2",
+      "task_id": "cup1-doubao-h2",
+      "stage": "第一期下半场",
+      "player_id": "doubao",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "chain_first",
+      "run_id": "cup1-doubao-h2",
+      "task_id": "cup1-doubao-h2",
+      "stage": "第一期下半场",
+      "player_id": "doubao",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "archive_run",
+      "score_field": "score",
+      "run_id": "archive-chain-01",
+      "stage": null,
+      "player_id": null,
+      "task_id": null,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 146,
+          "status": "opponent_list",
+          "condition_id": null,
+          "complete_conditions": false,
+          "games": []
+        },
+        {
+          "practice_id": 2,
+          "version_id": 146,
+          "status": "ok",
+          "condition_id": 208,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.8333,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 3,
+          "version_id": 349,
+          "status": "ok",
+          "condition_id": 208,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 4,
+          "version_id": 350,
+          "status": "ok",
+          "condition_id": 208,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.8333,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 5,
+          "version_id": 351,
+          "status": "ok",
+          "condition_id": 208,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 6,
+          "version_id": 352,
+          "status": "ok",
+          "condition_id": 208,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 1.1667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 7,
+          "version_id": 353,
+          "status": "ok",
+          "condition_id": 208,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 8,
+          "version_id": 354,
+          "status": "ok",
+          "condition_id": 208,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.8333,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 9,
+          "version_id": 355,
+          "status": "ok",
+          "condition_id": 207,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 10,
+          "version_id": 344,
+          "status": "ok",
+          "condition_id": 207,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 11,
+          "version_id": 345,
+          "status": "ok",
+          "condition_id": 207,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.5,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 12,
+          "version_id": 346,
+          "status": "ok",
+          "condition_id": 207,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 13,
+          "version_id": 347,
+          "status": "ok",
+          "condition_id": 207,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 14,
+          "version_id": 345,
+          "status": "ok",
+          "condition_id": 208,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 1.1667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 15,
+          "version_id": 348,
+          "status": "ok",
+          "condition_id": 207,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 16,
+          "version_id": 146,
+          "status": "ok",
+          "condition_id": 209,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.1667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.1667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 17,
+          "version_id": 345,
+          "status": "ok",
+          "condition_id": 209,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 1.5,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 2.0,
+              "rank": 1,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 0.3333,
+              "rank": 3,
+              "fault_count": 0
+            },
+            {
+              "score": 1.6667,
+              "rank": 2,
+              "fault_count": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "fault_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-dsh-1214",
+      "task_id": "pi1-dsh-1214",
+      "stage": "番外 12 人上半场",
+      "player_id": "deepseek1214-extra1",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-dsh-1214-h2",
+      "task_id": "pi1-dsh-1214-h2",
+      "stage": "番外 12 人下半场",
+      "player_id": "deepseek1214-extra2",
+      "before_practice_id": 22,
+      "after_practice_id": 23
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-fable5",
+      "task_id": "pi1-fable5",
+      "stage": "番外 10 人上半场",
+      "player_id": "fable5-extra1",
+      "before_practice_id": 3,
+      "after_practice_id": 4
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-fable5-h2",
+      "task_id": "pi1-fable5-h2",
+      "stage": "番外 10 人下半场",
+      "player_id": "fable5-extra2",
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-kimi31-h2",
+      "task_id": "pi1-kimi31-h2",
+      "stage": "番外 10 人下半场",
+      "player_id": "kimi-extra2",
+      "before_practice_id": 28,
+      "after_practice_id": 29
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-qwen4",
+      "task_id": "pi1-qwen4",
+      "stage": "番外 10 人上半场",
+      "player_id": "qwen-extra1",
+      "before_practice_id": 6,
+      "after_practice_id": 7
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-qwen4",
+      "task_id": "pi1-qwen4",
+      "stage": "番外 10 人上半场",
+      "player_id": "qwen-extra1",
+      "before_practice_id": 9,
+      "after_practice_id": 10
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol56",
+      "task_id": "pi1-sol56",
+      "stage": "番外 10 人上半场",
+      "player_id": "sol56-extra1",
+      "before_practice_id": 13,
+      "after_practice_id": 14
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61",
+      "task_id": "pi1-sol61",
+      "stage": "番外 12 人上半场",
+      "player_id": "sol61-extra1",
+      "before_practice_id": 2,
+      "after_practice_id": 3
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61",
+      "task_id": "pi1-sol61",
+      "stage": "番外 12 人上半场",
+      "player_id": "sol61-extra1",
+      "before_practice_id": 8,
+      "after_practice_id": 9
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61-h2",
+      "task_id": "pi1-sol61-h2",
+      "stage": "番外 12 人下半场",
+      "player_id": "sol61-extra2",
+      "before_practice_id": 21,
+      "after_practice_id": 22
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61-h2",
+      "task_id": "pi1-sol61-h2",
+      "stage": "番外 12 人下半场",
+      "player_id": "sol61-extra2",
+      "before_practice_id": 24,
+      "after_practice_id": 25
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61-h2",
+      "task_id": "pi1-sol61-h2",
+      "stage": "番外 12 人下半场",
+      "player_id": "sol61-extra2",
+      "before_practice_id": 38,
+      "after_practice_id": 39
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61-h2",
+      "task_id": "pi1-sol61-h2",
+      "stage": "番外 12 人下半场",
+      "player_id": "sol61-extra2",
+      "before_practice_id": 42,
+      "after_practice_id": 43
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61-h2",
+      "task_id": "pi1-sol61-h2",
+      "stage": "番外 12 人下半场",
+      "player_id": "sol61-extra2",
+      "before_practice_id": 44,
+      "after_practice_id": 45
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61-h2",
+      "task_id": "pi1-sol61-h2",
+      "stage": "番外 12 人下半场",
+      "player_id": "sol61-extra2",
+      "before_practice_id": 48,
+      "after_practice_id": 49
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-sol61-h2",
+      "task_id": "pi1-sol61-h2",
+      "stage": "番外 12 人下半场",
+      "player_id": "sol61-extra2",
+      "before_practice_id": 83,
+      "after_practice_id": 84
+    },
+    {
+      "record_type": "sample_pair",
+      "sample": "pi",
+      "run_id": "pi1-step5",
+      "task_id": "pi1-step5",
+      "stage": "番外 10 人上半场",
+      "player_id": "step-extra1",
+      "before_practice_id": 14,
+      "after_practice_id": 15
+    }
+  ]
+}

@@ -18,7 +18,8 @@ class PracticeTests(unittest.TestCase):
                 self.assertNotRegex(body, r"(?m)^####")
                 self.assertEqual(body.splitlines()[2],
                                  "[分析首页](../README.md) · [赛中故障](FAULTS.md) · "
-                                 f"[赛程与成绩](RESULTS.md) · [正式比分](../../results/{slug}.md)")
+                                 f"[赛程与成绩](RESULTS.md) · [正式比分](../../results/{slug}.md) · "
+                                 "[本游戏数据](data/) · [字段说明](../DATA_SCHEMA.md)")
                 for anchor in re.findall(r"\]\(#([^)]+)\)", body):
                     self.assertIn(f"## {anchor}\n", body)
 
