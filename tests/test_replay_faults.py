@@ -10,7 +10,11 @@ class ReplayFaultTests(unittest.TestCase):
         self.data = rf.read(rf.DATA)
 
     def test_summary(self):
-        self.assertEqual(rf.render(self.data), rf.REPORT.read_text(encoding="utf-8"))
+        sections = rf.fault_sections()
+        self.assertEqual(set(sections), {"knockback", "mech", "smash"})
+        for game, section in sections.items():
+            report = rf.HERE / game / "FAULTS.md"
+            self.assertIn(section, report.read_text(encoding="utf-8"))
         self.assertEqual(sum(n for _, n in rf.STAGES.values()), 17088)
         totals = Counter()
         for stage in self.data.values():

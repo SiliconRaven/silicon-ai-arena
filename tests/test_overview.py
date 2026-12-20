@@ -34,8 +34,32 @@ class AnalysisIndexTests(unittest.TestCase):
         self.assertEqual(len(ANALYSIS), len(set(ANALYSIS)))
         for name in ANALYSIS:
             self.assertTrue((overview.HERE / name).is_file(), name)
-        checks = [args[-1].split(".")[1] + ".py" for args in CHECKS if args[-1].startswith("analysis.")]
-        self.assertCountEqual(checks, [f for f in ANALYSIS if f.endswith(".py") and not f.startswith("__")])
+        checks = [args[-1].split(".")[1] for args in CHECKS if args[-1].startswith("analysis.")]
+        self.assertCountEqual(checks, ["outcomes", "practice", "faults", "tool_failures", "overview"])
+        for check in checks:
+            self.assertIn(f"scripts/{check}.py", ANALYSIS)
         linked = set(re.findall(r"\]\(([^)#]+\.md)(?:#[^)]*)?\)", report))
         reports = {f for f in ANALYSIS if f.endswith(".md") and f != "README.md"}
         self.assertFalse(reports - linked)
+
+    def test_find_the_same_three_reports_for_every_game(self):
+        games = ("chain", "element", "mech", "knockback", "escort", "dungeon", "smash")
+        pages = ("PRACTICE.md", "FAULTS.md", "RESULTS.md")
+        expected = {f"{g}/{p}" for g in games for p in pages}
+        self.assertEqual({name for name in ANALYSIS if name.endswith(".md")},
+                         expected | {"README.md", "METHODOLOGY.md"})
+        for game in games:
+            for page in pages:
+                body = (overview.HERE / game / page).read_text(encoding="utf-8")
+                links = set(re.findall(r"\]\(([^)#]+\.md)(?:#[^)]*)?\)", body))
+                self.assertTrue(set(pages) - {page} <= links, f"{game}/{page}")
+                self.assertIn("../README.md", links)
+
+    def test_table_explains_every_column_and_pairing_rules(self):
+        report = (overview.HERE / "README.md").read_text(encoding="utf-8")
+        after = report.split(overview.END, 1)[1]
+        glossary, criteria = after.split("### 怎样的改版才能比较", 1)
+        headings = [s.strip() for s in overview.table().splitlines()[0].strip("|").split("|")]
+        self.assertEqual(re.findall(r"^\| ([^|]+?) \|", glossary, re.M)[1:], headings)
+        for condition in ("随机种子", "出生", "程序指纹", "装备", "每版", "源文件"):
+            self.assertIn(condition, criteria.split("\n## ", 1)[0])

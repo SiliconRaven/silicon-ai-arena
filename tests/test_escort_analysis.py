@@ -9,7 +9,12 @@ class EscortAnalysisTest(unittest.TestCase):
 
     def test_public_report(self):
         escort.validate(self.data)
-        self.assertEqual(escort.REPORT.read_text(encoding="utf-8"), escort.render(self.data))
+        for report, body in (("FAULTS.md", escort.fault_section()),
+                             ("PRACTICE.md", escort.practice_section())):
+            with self.subTest(report=report):
+                self.assertTrue(body.strip())
+                self.assertNotRegex(body, r"(?m)^#{1,2} ")
+                self.assertIn(body, (escort.HERE / "escort" / report).read_text(encoding="utf8"))
 
     def test_missing_game(self):
         self.data["signals"].pop()

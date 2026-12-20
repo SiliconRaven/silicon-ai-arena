@@ -4,7 +4,7 @@
 
 我的 [B 站空间](https://space.bilibili.com/3691002512541717)
 
-**想知道改完程序有没有进步？** [七款游戏的失败模式和迭代结果](analysis/README.md)按游戏列出能比较的版本、运行异常和证据缺口。也可以看[正式赛跨轮变化](analysis/ROUNDS.md)、[同场换位](analysis/ROTATION.md)或[排名稳定性](analysis/STABILITY.md)。在线阅读即可。
+**想知道改完程序有没有进步？** [按游戏查报告](analysis/README.md#按游戏查报告)，每款都有代码迭代与练习、赛中故障、赛程与成绩三页。也可以直接看[同条件改版对比和读表说明](analysis/README.md#改代码有多少次提分)。在线阅读即可。
 
 ## 先选一条路线
 

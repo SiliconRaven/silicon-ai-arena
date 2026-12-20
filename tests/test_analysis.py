@@ -17,7 +17,7 @@ def matches(path):
 
 class AnalysisExamples(unittest.TestCase):
     def test_sensitivity_examples(self):
-        with (ROOT / 'analysis/sensitivity.csv').open(encoding='utf-8', newline='') as stream:
+        with (ROOT / 'analysis/data/sensitivity.csv').open(encoding='utf-8', newline='') as stream:
             data = list(csv.DictReader(stream))
         self.assertEqual(len({r['board'] for r in data}), 24)
         self.assertEqual(Counter(r['dimension'] for r in data), {'map': 2142, 'opponent': 209})

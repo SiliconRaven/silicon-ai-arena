@@ -1,12 +1,16 @@
 import unittest
 
+from analysis import practice as unified
 from analysis import extra_practice as ep
 
 
 class ExtraPracticeTests(unittest.TestCase):
     def test_public_reconciliation(self):
-        text = ep.render()
-        self.assertEqual(text, ep.REPORT.read_text(encoding="utf8"))
+        sections = ep.sections()
+        for slug in ("chain", "element"):
+            page = (unified.HERE / slug / "PRACTICE.md").read_text(encoding="utf8")
+            self.assertIn(sections[unified.GAMES[slug]].strip(), page)
+        text = "\n".join(sections.values())
         for token in ("47/8/28", "25/2/15", "27/2/17", "2/5/1", "7/0/4",
                       "10 对（100 组", "8 对（76 组", "318 组"):
             self.assertIn(token, text)

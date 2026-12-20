@@ -1,12 +1,13 @@
 import unittest
 
+from analysis import practice as unified
 from analysis import extra_dungeon as extra
 
 
 class ExtraDungeonTests(unittest.TestCase):
     def test_published(self):
         data = extra.load()
-        self.assertEqual(extra.render(data), extra.REPORT.read_text(encoding="utf8"))
+        self.assertIn(extra.render(data).strip(), (unified.HERE / "dungeon/PRACTICE.md").read_text(encoding="utf8"))
         self.assertEqual(sum(len(t["versions"]) for t in data["runs"]), 234)
         failures = [t for t in data["runs"] if t["end"] == "harness_failed"]
         self.assertCountEqual([(t["final"], t["baseline"]) for t in failures],

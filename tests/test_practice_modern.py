@@ -1,12 +1,16 @@
 import unittest
 
+from analysis import practice as unified
 from analysis import practice_modern as pm
 
 
 class PracticeModernTests(unittest.TestCase):
     def test_public_archive(self):
-        report = pm.render()
-        self.assertEqual(report, pm.REPORT.read_text(encoding="utf8"))
+        sections = pm.sections()
+        for slug in ("chain", "element"):
+            page = (unified.HERE / slug / "PRACTICE.md").read_text(encoding="utf8")
+            self.assertIn(sections[unified.GAMES[slug]].strip(), page)
+        report = "\n".join(sections.values())
         for expected in ("811/174 | 637/599", "1220/673 | 547/542",
                          "121/11/81 | 31/7/24", "101/21/67 | 0/0/0",
                          "60/3/35，逐局升/平/降 375/270/293",

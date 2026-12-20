@@ -1,12 +1,13 @@
 import json
 import unittest
 
+from analysis import practice as unified
 from analysis import revisions
 
 
 class RevisionTests(unittest.TestCase):
     def setUp(self):
-        self.data = json.loads((revisions.HERE / "revisions.json").read_text(encoding="utf-8"))
+        self.data = json.loads((revisions.HERE / "data" / "revisions.json").read_text(encoding="utf-8"))
 
     def test_snapshot(self):
         counts = revisions.summarize(self.data)
@@ -20,7 +21,7 @@ class RevisionTests(unittest.TestCase):
             self.assertEqual([counts[key, i] for i in (1, 0, -1)], expected)
         self.assertEqual(counts["place", 1, -1], 6)
         self.assertEqual(counts["place", -1, 1], 4)
-        self.assertEqual(revisions.report(self.data), revisions.REPORT.read_text(encoding="utf-8"))
+        self.assertIn(revisions.report(self.data).strip(), (unified.HERE / "chain/PRACTICE.md").read_text(encoding="utf8"))
 
     def test_place_can_differ_from_rank_points(self):
         counts = revisions.summarize({

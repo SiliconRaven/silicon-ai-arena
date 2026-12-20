@@ -2,7 +2,7 @@
 
 **[各选手的 Token 用量与 API 折合费用](effort.md)** · [下载汇总数据](effort.json)
 
-读榜时可以对照[各游戏失败模式与代码迭代](../analysis/README.md)、[正式赛跨轮变化](../analysis/ROUNDS.md)、[评测方法](../analysis/METHODOLOGY.md)和[地图与对手敏感性](../analysis/STABILITY.md)。这些分析沿用原计分规则，不改变正式排名。
+读榜时可以[按游戏查看练习、赛中故障和赛程分析](../analysis/README.md#按游戏查报告)，或查阅[评测方法](../analysis/METHODOLOGY.md)。这些分析沿用原计分规则，不改变正式排名。
 
 费用按写程序的轮次计算，沿用各期制作时的价格和缓存规则。程序打了多少局不会改变这笔费用。不同订阅的实付金额可能相差很大。
 

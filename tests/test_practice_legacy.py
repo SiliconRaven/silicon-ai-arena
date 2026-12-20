@@ -1,6 +1,7 @@
 import json
 import unittest
 
+from analysis import practice as unified
 from analysis import practice_legacy as practice
 
 
@@ -9,7 +10,9 @@ class PracticeLegacyTests(unittest.TestCase):
         self.data = json.loads(practice.DATA.read_bytes())
 
     def test_report_and_coverage(self):
-        self.assertEqual(practice.REPORT.read_text(encoding="utf-8"), practice.render(self.data))
+        for slug, title in practice.GAMES.items():
+            body = practice.sections(self.data)[title]
+            self.assertIn(body, (unified.HERE / slug / "PRACTICE.md").read_text(encoding="utf8"))
         for game, expected in (("mech", (179, 994)), ("knockback", (73, 299))):
             rows = self.data[game]["rows"]
             self.assertEqual(len(rows), len({(r["stage"], r["player"]) for r in rows}))

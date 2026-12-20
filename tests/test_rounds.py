@@ -23,7 +23,9 @@ class RoundTests(unittest.TestCase):
         self.assertEqual(sizes, [16, 10, 12, 8, 10, 12])
 
     def test_report(self):
-        text = rounds.render()
+        reports = rounds.sections()
+        text = "\n".join(reports.values())
         self.assertIn("| 7 | 1 | +6 | 异 / 同 |", text)
         self.assertIn("minimax |", text)
-        self.assertEqual(text, rounds.REPORT.read_text(encoding="utf-8"))
+        self.assertEqual(text.count("| 选手或固定队 |"), 6)
+        self.assertEqual(len(reports), 7)

@@ -1,7 +1,7 @@
 """Regression cases for public match incident counts."""
 import unittest
 
-from analysis.faults import Metric, paired_lines, reused
+from analysis.faults import Metric, paired_lines, reused, reports
 
 
 class FaultTests(unittest.TestCase):
@@ -31,8 +31,20 @@ class FaultTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             reused("extra12-h2", dict(row, faults=[1, 0]), original, cache)
 
+    def test_game_reports(self):
+        rendered = reports()
+        self.assertEqual({p.parent.name for p in rendered},
+                         {"chain", "element", "mech", "knockback", "escort", "dungeon", "smash"})
+        for path, text in rendered.items():
+            with self.subTest(path=path):
+                self.assertEqual(path.name, "FAULTS.md")
+                self.assertEqual(text, path.read_text(encoding="utf-8"))
+                self.assertIn("[赛程与成绩](RESULTS.md)", text)
+                self.assertIn(f"[正式比分](../../results/{path.parent.name}.md)", text)
+                self.assertNotIn("(../CASES.md)", text)
+
     def test_overlap_and_previous_attempts(self):
-        report = "\n".join(paired_lines())
+        report = "\n".join(paired_lines("knockback"))
         self.assertIn("2 席，至少一项为正的有 96 席、66 局", report)
         self.assertIn("其中 149 局最终所有席位 F 和 E 都是零", report)
         self.assertIn("其中 3 局最终所有席位 F 和 E 都是零", report)

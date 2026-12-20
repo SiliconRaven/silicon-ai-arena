@@ -1,17 +1,23 @@
 import unittest
 from pathlib import Path
 
-from analysis.stability import Board, render, sensitivity
+from analysis.outcomes import GAMES, render
+from analysis.stability import Board, sensitivity
 
 
 class StabilityTests(unittest.TestCase):
     def test_published_tables(self):
         outputs = render()
-        report = outputs["STABILITY.md"]
-        self.assertEqual(outputs["sensitivity.csv"], Path(__file__).resolve().parents[1].joinpath(
-            "analysis/sensitivity.csv").read_text(encoding="utf-8"))
-        self.assertEqual(report, Path(__file__).resolve().parents[1].joinpath(
-            "analysis/STABILITY.md").read_text(encoding="utf-8"))
+        root = Path(__file__).resolve().parents[1] / "analysis"
+        self.assertEqual(set(outputs), {"data/sensitivity.csv"} | {f"{game}/RESULTS.md" for game in GAMES})
+        for name, body in outputs.items():
+            with self.subTest(name=name):
+                self.assertEqual(body, (root / name).read_text(encoding="utf-8"))
+                if name.endswith(".md"):
+                    for heading in ("正式赛跨轮比较", "地图与对手敏感性", "同组换位成绩", "复核方法"):
+                        self.assertEqual(body.count(f"\n## {heading}\n"), 1)
+        report = "\n".join(body for name, body in outputs.items() if name.endswith(".md"))
+        self.assertEqual(report.count("换位不完整"), 32)
         self.assertIn("**3.44**", report)
         self.assertIn("**5.81**", report)
         self.assertIn("1/9 ·", report)

@@ -13,18 +13,17 @@ GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech')
 TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
          'export_selftest.py', 'render_effort.py')
 # Only the reviewed reports, their offline checks and anonymous inputs belong in the public ZIP.
-ANALYSIS = ('README.md', 'METHODOLOGY.md', 'STABILITY.md', 'FAILURES.md', 'FAULTS.md', 'REVISIONS.md',
-            '__init__.py', '__main__.py', 'overview.py', 'stability.py', 'sensitivity.csv', 'faults.py',
-            'revisions.py', 'revisions.json', 'rounds.py', 'ROUNDS.md', 'rotation.py', 'ROTATION.md',
-            'chain_faults.py', 'chain_faults.json', 'CHAIN_FAULTS.md',
-            'replay_faults.py', 'replay_faults.json', 'REPLAY_FAULTS.md',
-            'element_faults.py', 'element_faults.json', 'ELEMENT_FAULTS.md',
-            'tool_failures.py', 'tool_failures.json', 'TOOL_FAILURES.md',
-            'practice_legacy.py', 'practice_legacy.json', 'PRACTICE_LEGACY.md',
-            'practice_modern.py', 'practice_modern.json', 'PRACTICE_MODERN.md',
-            'escort.py', 'escort.json', 'ESCORT.md', 'early.py', 'early.json', 'EARLY.md',
-            'extra_dungeon.py', 'extra_dungeon.json', 'EXTRA_DUNGEON.md',
-            'extra_practice.py', 'extra_practice.json', 'EXTRA_PRACTICE.md')
+ANALYSIS_INPUTS = ('chain_faults', 'replay_faults', 'element_faults', 'tool_failures',
+                   'practice_legacy', 'practice_modern', 'revisions', 'early', 'escort',
+                   'extra_dungeon', 'extra_practice')
+ANALYSIS_SCRIPTS = (*ANALYSIS_INPUTS, 'overview', 'cases', 'faults', 'practice', 'outcomes',
+                    'rotation', 'rounds', 'stability')
+ANALYSIS = (
+    'README.md', 'METHODOLOGY.md', '__init__.py', '__main__.py', 'data/sensitivity.csv',
+    *(f'data/{name}.json' for name in ANALYSIS_INPUTS),
+    *(f'scripts/{name}.py' for name in ANALYSIS_SCRIPTS),
+    *(f'{game}/{page}.md' for game in (*GAMES, 'element') for page in ('PRACTICE', 'FAULTS', 'RESULTS')),
+)
 
 
 def git(*args, data=None):
