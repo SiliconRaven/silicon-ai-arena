@@ -14,8 +14,17 @@ TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps
          'export_selftest.py', 'render_effort.py')
 # Only the reviewed reports, their offline checks and anonymous inputs belong in the public ZIP.
 ANALYSIS = ('README.md', 'METHODOLOGY.md', 'STABILITY.md', 'FAILURES.md', 'FAULTS.md', 'REVISIONS.md',
-            '__init__.py', '__main__.py', 'stability.py', 'sensitivity.csv', 'faults.py',
-            'revisions.py', 'revisions.json')
+            '__init__.py', '__main__.py', 'overview.py', 'stability.py', 'sensitivity.csv', 'faults.py',
+            'revisions.py', 'revisions.json', 'rounds.py', 'ROUNDS.md', 'rotation.py', 'ROTATION.md',
+            'chain_faults.py', 'chain_faults.json', 'CHAIN_FAULTS.md',
+            'replay_faults.py', 'replay_faults.json', 'REPLAY_FAULTS.md',
+            'element_faults.py', 'element_faults.json', 'ELEMENT_FAULTS.md',
+            'tool_failures.py', 'tool_failures.json', 'TOOL_FAILURES.md',
+            'practice_legacy.py', 'practice_legacy.json', 'PRACTICE_LEGACY.md',
+            'practice_modern.py', 'practice_modern.json', 'PRACTICE_MODERN.md',
+            'escort.py', 'escort.json', 'ESCORT.md', 'early.py', 'early.json', 'EARLY.md',
+            'extra_dungeon.py', 'extra_dungeon.json', 'EXTRA_DUNGEON.md',
+            'extra_practice.py', 'extra_practice.json', 'EXTRA_PRACTICE.md')
 
 
 def git(*args, data=None):
