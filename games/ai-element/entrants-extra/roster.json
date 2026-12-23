@@ -1,0 +1,107 @@
+[
+  {
+    "id": "astra-r1",
+    "short": "GPT-6.3 Astra",
+    "name": "GPT-6.3 Astra·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "6e9dd0fca1663a33c3cf07e5967738d8e12079bcd9f6d0d0577bce918f4dd459"
+  },
+  {
+    "id": "sol-r1",
+    "short": "GPT-6.2 Sol",
+    "name": "GPT-6.2 Sol·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "f45fce28dd676377a12dbb5ff0a01853403b7ae2eb50732e357b77b310610426"
+  },
+  {
+    "id": "fable-r1",
+    "short": "Claude Fable 5.2",
+    "name": "Claude Fable 5.2·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "ee5d9b7235a23c3d1f968d910e7aa3dd746eba56c52b85ded39f912e5a031565"
+  },
+  {
+    "id": "neon-r1",
+    "short": "Gemini 4 Neon",
+    "name": "Gemini 4 Neon·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "86f69de0d7a1bb38658343f23571e5623b572ee778c82a3ec3623a2cf7d1bed9"
+  },
+  {
+    "id": "opus-r1",
+    "short": "Claude Opus 5.5",
+    "name": "Claude Opus 5.5·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "fd0fab81f18d542dc7b90685160f2d8e9460ca33d4cf827150ed8801068daf3c"
+  },
+  {
+    "id": "deepseek-r1",
+    "short": "DeepSeek V4.1 Flash",
+    "name": "DeepSeek V4.1 Flash·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "71c90d6d249b03cd2f89ecdb1891932874d1c5675be9ad562c212e72d9bb3875"
+  },
+  {
+    "id": "glm-r1",
+    "short": "GLM 5.4",
+    "name": "GLM 5.4·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "93cce399d564d834ffaaa49c5c930ceca70734c71d24cdf1c0dfc2629790f59b"
+  },
+  {
+    "id": "minimax-r1",
+    "short": "MiniMax M4",
+    "name": "MiniMax M4·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "919b7e2db8b0b10e28ab6e7de5b4d38a98b84600a70db43ea8e91d8d0da13f35"
+  },
+  {
+    "id": "kimi-r1",
+    "short": "Kimi K3.1 Pro",
+    "name": "Kimi K3.1 Pro·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "c160fb0656764f24a439e7b39b50e6ba9aabc3e2c6288a3ff21f99c501e47c47"
+  },
+  {
+    "id": "doubao-r1",
+    "short": "豆包 Seed Evolving",
+    "name": "豆包 Seed Evolving·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "4cd35faf9663353f8e64f9c48a6e485fa5407957b6aad2b4db1d1b0df6ec6cb9"
+  },
+  {
+    "id": "qwen-r1",
+    "short": "Qwen 4 Max",
+    "name": "Qwen 4 Max·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "ebd1cc6321caa58f8e6fec3691f2e8fed612741d4ecac01cfc5a2acf1cbea1ad"
+  },
+  {
+    "id": "step-r1",
+    "short": "Step 5",
+    "name": "Step 5·第一轮",
+    "version": "第一轮",
+    "half": "r1",
+    "source_sha256": "136d504dc5b4b543096ec559db44ff350a34a8b62f800dab67b8b5ecc931434d"
+  },
+  {
+    "id": "helium-r1",
+    "short": "Gemini 4 Helium",
+    "name": "Gemini 4 Helium·第一轮",
+    "version": "赛后补测，不排名",
+    "half": "r1",
+    "rerun": true,
+    "source_sha256": "60e9a7374437e1ac186b4d03a5b4a48ad57d32b9f40def9c235e2b1e1ac74c2b"
+  }
+]

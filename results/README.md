@@ -10,7 +10,7 @@
 
 在完整仓库根目录运行 `python -m arena.verify_results`，只用 Python 3.10+ 就能复算这里的正式成绩。想查某一局，从下面的成绩页找到逐局记录和字段说明，或看[读取示例](../REPRODUCE.md#复算各款游戏的正式榜)。
 
-**七款游戏合计 335,728 局正式赛**。六款可在本地玩的游戏共 177,328 局，含链球番外和跨届挑战。另有元素反应乱斗正式赛 158,400 局及不排名的 44,736 局补测。下表每行对应一张正式榜，点击赛段可查看完整名次、比分和计分方法。不同游戏各有评分规则，分数只在同一张榜内比较。
+**七款游戏合计 335,728 局正式赛**。其中元素反应乱斗 158,400 局，其余六款共 177,328 局，含链球番外和跨届挑战。元素反应乱斗另有不排名的 44,736 局补测。下表每行对应一张正式榜，点击赛段可查看完整名次、比分和计分方法。不同游戏各有评分规则，分数只在同一张榜内比较。
 
 ## 正片
 
@@ -30,7 +30,7 @@
 
 ## 元素反应乱斗
 
-本项仅收录[成绩和逐局数据](element.md)。三种人数档的场均分等权计入各轮总分。补测只用于展示 Helium 的第一轮表现，未改动原排名。
+两轮的[成绩和逐局数据](element.md)单独列在这里，[游戏和选手程序](../games/ai-element/README.md)可在本地运行。三种人数档的场均分等权计入各轮总分。补测只用于展示 Helium 的第一轮表现，未改动原排名。
 
 | 赛段 | 计分局数 | 第一名 | 第二名 |
 |---|---:|---|---|
@@ -65,8 +65,8 @@
 
 榜单沿用比赛当时公布的计分规则，按最终生效的赛果核对。补赛替换的旧结果不再计数。局数按整场比赛统计，个人胜率按该选手实际出场数计算。击杀分会影响总分，因此胜场最多的选手也可能排在第二名。
 
-各页列出了原比赛结算数据、与公开赛事档案交叉核对的范围，以及可用的交卷版本。仓库同时提供六款游戏的部分参赛程序。自己排赛时，地图、配对、座位和计时环境都可能影响结果，尤其要留意[推车的并列积分](escort.md#为什么会有半分)和[机甲的交叉对位](mech.md#赛程与计分)。
+各页列出了原比赛结算数据、与公开赛事档案交叉核对的范围，以及可用的交卷版本。仓库同时提供七款游戏的部分参赛程序。自己排赛时，地图、配对、座位和计时环境都可能影响结果，尤其要留意[推车的并列积分](escort.md#为什么会有半分)和[机甲的交叉对位](mech.md#赛程与计分)。
 
 ## 节目
 
-[链球大战](https://www.bilibili.com/video/BV1uAyuzME81/) · [链球番外](https://www.bilibili.com/video/BV12xmmz2Ejq/) · [推车护送](https://www.bilibili.com/video/BV1hhCbzoEEy/) · [机甲大战](https://www.bilibili.com/video/BV1bgsJ6eEwU/) · [全明星大乱斗](https://www.bilibili.com/video/BV1KRWV6jEoi/) · [击退擂台](https://www.bilibili.com/video/BV1624Y6PEUG/) · [机器人小队](https://www.bilibili.com/video/BV1iis96yE98/)
+[链球大战](https://www.bilibili.com/video/BV1uAyuzME81/) · [链球番外](https://www.bilibili.com/video/BV12xmmz2Ejq/) · [推车护送](https://www.bilibili.com/video/BV1hhCbzoEEy/) · [机甲大战](https://www.bilibili.com/video/BV1bgsJ6eEwU/) · [全明星大乱斗](https://www.bilibili.com/video/BV1KRWV6jEoi/) · [击退擂台](https://www.bilibili.com/video/BV1624Y6PEUG/) · [机器人小队](https://www.bilibili.com/video/BV1iis96yE98/) · [元素反应乱斗](https://www.bilibili.com/video/BV11sUhzTES3/)

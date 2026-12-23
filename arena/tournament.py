@@ -1,10 +1,11 @@
-"""Run multi-combination parallel batch tournaments across all six AI Arena games.
+"""Run multi-combination parallel batch tournaments across all seven AI Arena games.
 
 Examples:
     python -m arena.tournament --game knockback --games 1000 --workers 4
     python -m arena.tournament --game smash --bot path/to/submission --rounds 1 --workers 4
     python -m arena.tournament --game chain --bot path/to/submission --focus --games 500 --workers 4
     python -m arena.tournament --game chain --entrants extra2 --rounds 1 --workers 4
+    python -m arena.tournament --game element --players 2,4,8 --games 600 --workers 4
     python -m arena.tournament --game dungeon --entrants all+practice --players 2,4,6,8,10 --games 5000 --workers 4
     python -m arena.tournament --game mech --bracket team2 --games 672 --workers 4
     python -m arena.tournament --game escort --bot path/to/workspace --games 360 --workers 4
@@ -28,7 +29,7 @@ import tempfile
 import threading
 import time
 
-from arena import ROOT, chain_match, dungeon_replay, escort_match, mech_match, native_match, public_match, replay
+from arena import ROOT, dungeon_replay, escort_match, mech_match, native_match, public_match, replay
 
 MAX_ENUMERATE_COMBOS = 50_000
 SEED_MAX = 2**31 - 1
@@ -129,11 +130,11 @@ def _resolve_ffa_pool(game, entrant_specs: list[str] | None, bot_specs: list[str
             elif token == 'all+practice':
                 selected_ids.extend(row['id'] for row in game.competitors())
                 selected_ids.extend(row['id'] for row in game.practice())
-            elif token in ('extra1', 'extra2'):
-                # A rerun shares its half with the first attempt, so it joins only by ID.
+            elif token in ('extra1', 'extra2', 'r1'):
+                # A rerun or an unranked addition shares its group with the official field, so it joins only by ID.
                 half = [eid for eid, row in extra_by_id.items() if row['half'] == token and not row.get('rerun')]
                 if not half:
-                    raise ValueError(f'{game.title} 没有番外选手')
+                    raise ValueError(f'{game.title} 没有 {token} 这一组选手')
                 selected_ids.extend(half)
             elif token == 'none':
                 pass
@@ -157,7 +158,7 @@ def _resolve_ffa_pool(game, entrant_specs: list[str] | None, bot_specs: list[str
             seen_names.add(row['name'])
         elif eid in prac_by_id:
             row = prac_by_id[eid]
-            if game.mode == 'chain':
+            if game.runner:
                 pool.append({'id': eid, 'name': row['name'], 'kind': 'style', 'style': eid, 'custom': False})
             else:
                 folder = (game.practice_root / eid).resolve()
@@ -270,7 +271,7 @@ def _schedule_ffa(game, pool: list[dict], custom_ids: set[str], counts: list[int
     if focus and not custom_ids:
         raise ValueError('使用 --focus 时需要至少指定一个 --bot')
 
-    fields = chain_match.schedule(game.root, map_id) if game.mode == 'chain' else []
+    fields = game.runner.schedule(game.root, map_id) if game.runner else []
     map_ids = [f['id'] for f in fields] if fields else ['default']
 
     # Determine per-k quotas if --games is specified.
@@ -872,21 +873,13 @@ class PrebuiltRunner:
                 self.hashes[eid] = native_match.hashlib.sha256(binary.read_bytes()).hexdigest()
             self.limits = (['--worker-limits', native_match.windows_worker_limits(game.rules)]
                            if game.limit_workers and os.name == 'nt' else [])
-        elif self.mode == 'chain':
+        elif game.runner:
             self.entrants = {row['id']: row for row in self.schedule['entrants']}
-            native = game.root / 'native'
-            self.fields = {m['id']: m for m in chain_match.maps(game.root)}
-            self.referee = str(native_match.build_program(native, cache, include=native / 'include', entry='referee.cpp'))
-            self.sparring: str | None = None
-            self.commands: dict[str, list[str]] = {}
-            for eid, row in self.entrants.items():
-                if row['kind'] == 'style':
-                    if self.sparring is None:
-                        self.sparring = str(native_match.build_program(native, cache, include=native / 'include', entry='bot_sparring.cpp'))
-                    self.commands[eid] = [self.sparring, '--style', row['style']]
-                else:
-                    binary = str(native_match.build_program(Path(row['path']), cache, include=native / 'include', entry='bot.cpp'))
-                    self.commands[eid] = [binary]
+            self.fields = {m['id']: m for m in game.runner.maps(game.root)}
+            self.referee, commands = game.runner.prepare(game.root, [
+                (row['name'], row['style'] if row['kind'] == 'style' else Path(row['path']))
+                for row in self.entrants.values()])
+            self.commands: dict[str, list[str]] = dict(zip(self.entrants, commands))
         elif self.mode == 'team_mech':
             self.teams = {row['id']: row for row in self.schedule['teams']}
             self.trusted = {}
@@ -929,8 +922,8 @@ class PrebuiltRunner:
         try:
             if self.mode == 'ffa':
                 return self._run_ffa(match, save_replay, t0)
-            if self.mode == 'chain':
-                return self._run_chain(match, save_replay, t0)
+            if self.game.runner:
+                return self._run_step(match, save_replay, t0)
             if self.mode == 'team_mech':
                 return self._run_mech(match, save_replay, t0)
             if self.mode == 'team_escort':
@@ -987,16 +980,13 @@ class PrebuiltRunner:
             'replay': replay_rel,
         }
 
-    def _run_chain(self, match: dict, save_replay: bool, t0: float) -> dict:
+    def _run_step(self, match: dict, save_replay: bool, t0: float) -> dict:
         seat_ids = match['seats']
         names = [self.entrants[eid]['name'] for eid in seat_ids]
         cmds = [self.commands[eid] for eid in seat_ids]
         field = self.fields[match['map']]
-        doc = asyncio.run(chain_match.run_match((self.referee, cmds), names, self.game.rules, field, match['seed']))
+        doc = asyncio.run(self.game.runner.run_match((self.referee, cmds), names, self.game.rules, field, match['seed']))
         rslt = doc['RSLT']
-        scores = [round(float(rslt['scores'][str(k)]) * 100.0, 4) for k in range(len(seat_ids))]
-        kills = [int(p['kills']) for p in doc['FRAM'][-1]['players']]
-        ranks = [rslt['ranks'].index(k) + 1 for k in range(len(seat_ids))]
         faults = [0] * len(seat_ids)
         for f in rslt.get('faults', []):
             s_idx = int(f['seat'])
@@ -1014,9 +1004,7 @@ class PrebuiltRunner:
             'seed': match['seed'],
             'map': match['map'],
             'seats': seat_ids,
-            'scores': scores,
-            'ranks': ranks,
-            'kills': kills,
+            **self.game.runner.tally(doc),
             'faults': faults,
             'winner': seat_ids[rslt['winner']] if rslt.get('winner') is not None else None,
             'duration_s': round(time.monotonic() - t0, 3),
@@ -1156,6 +1144,7 @@ def _aggregate(schedule: dict, records: dict[int, dict]) -> dict:
             'kills': 0,
             'faults': 0,
             'progress_sum': 0.0,
+            'by_size': {},
         }
         for row in entities
     }
@@ -1179,6 +1168,7 @@ def _aggregate(schedule: dict, records: dict[int, dict]) -> dict:
             row = stats[eid]
             row['matches'] += 1
             row['total_score'] += float(scores[i])
+            row['by_size'].setdefault(len(ids), []).append(float(scores[i]))
             row['rank_sum'] += float(ranks[i])
             row['kills'] += int(kills[i])
             row['faults'] += int(faults[i])
@@ -1194,12 +1184,16 @@ def _aggregate(schedule: dict, records: dict[int, dict]) -> dict:
     rows = []
     for row in stats.values():
         m = row['matches']
+        avg_score = row['total_score'] / m if m else 0.0
+        if schedule['mode'] == 'element' and m:
+            # As at the event: every player count weighs the same, however many matches it had.
+            avg_score = sum(sum(s) / len(s) for s in row['by_size'].values()) / len(row['by_size'])
         entry = {
             'id': row['id'],
             'name': row['name'],
             'custom': row['custom'],
             'matches': m,
-            'avg_score': round(row['total_score'] / m, 2) if m else 0.0,
+            'avg_score': round(avg_score, 2),
             'total_score': round(row['total_score'], 2),
             'wins': row['wins'],
             'win_rate': round(row['wins'] * 100.0 / m, 2) if m else 0.0,
@@ -1256,6 +1250,8 @@ def _render_markdown(summary: dict) -> str:
                 f"{r['wins']} | {r['draws']} | {r['win_rate']:.1f}% | {r['avg_kills']:.2f} | {r['faults']} |"
             )
     else:
+        if mode == 'element':
+            lines[-1:] = ['- 打了多种人数时，「场均分」是各人数档场均分的平均', '']
         lines.append('| 排名 | 选手 | 场数 | 场均分 | 总分 | 第一名 | 胜率 | 场均名次 | 场均击杀 | 故障 |')
         lines.append('| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |')
         for r in summary['leaderboard']:
@@ -1384,8 +1380,8 @@ def run_tournament(schedule: dict, out_dir: Path, workers: int, replay_limit: in
 def main(argv: list[str] | None = None) -> int:
     default_workers = max(1, min(8, (os.cpu_count() or 2) // 2))
     parser = argparse.ArgumentParser(description='AI Arena 跨游戏多组合批量循环赛工具')
-    parser.add_argument('--game', choices=public_match.GAMES, help='游戏 ID（knockback / smash / escort / chain / dungeon / mech）')
-    parser.add_argument('--entrants', nargs='+', help='FFA 游戏参赛池：all（默认，全部内置正式选手）/ all+practice / practice / none，链球大战另有 extra1 / extra2（番外上、下半场），或空格分隔的选手 ID')
+    parser.add_argument('--game', choices=public_match.GAMES, help='游戏 ID（knockback / smash / escort / chain / dungeon / mech / element）')
+    parser.add_argument('--entrants', nargs='+', help='FFA 游戏参赛池：all（默认，全部内置正式选手）/ all+practice / practice / none，链球大战另有 extra1 / extra2（番外上、下半场），元素反应乱斗另有 r1（第一轮），或空格分隔的选手 ID')
     parser.add_argument('--bot', action='append', help='加入自定义程序：路径 或 名称=路径（可多次传入）')
     parser.add_argument('--team', action='append', help='团队赛自定义队伍：机甲用 队名=席位1,席位2；推车用 队名=席1,席2,席3,席4（可多次传入）')
     parser.add_argument('--bracket', help='团队赛内置阵容分组：机甲默认 team2（可选 team1 / solo / practice / none）；推车默认 ep1（可选 practice / ep1+practice / none）')

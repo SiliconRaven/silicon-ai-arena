@@ -6,7 +6,7 @@ import threading
 from urllib.parse import parse_qs, urlsplit
 import uuid
 
-from arena import ROOT, chain_match, escort_match, mech_match, package, public_match
+from arena import ROOT, escort_match, mech_match, package, public_match
 
 STATIC_TYPES = {
     '.html': 'text/html; charset=utf-8',
@@ -16,6 +16,7 @@ STATIC_TYPES = {
     '.svg': 'image/svg+xml',
     '.png': 'image/png',
     '.glb': 'model/gltf-binary',
+    '.mp3': 'audio/mpeg',
     '.txt': 'text/plain; charset=utf-8',
 }
 
@@ -91,14 +92,17 @@ class Handler(BaseHTTPRequestHandler):
             if image.is_relative_to(directory) and image.suffix == '.png' and image.is_file():
                 return self.respond(200, image.read_bytes(), 'image/png')
             return self.respond(404, {'error': '找不到角色图片'})
-        if url.path.startswith(('/escort-replay/', '/chain-replay/', '/mech-replay/')):
+        if url.path.startswith(('/escort-replay/', '/chain-replay/', '/mech-replay/', '/element-replay/')):
             prefix, _, asset = url.path[1:].partition('/')
             game = public_match.GAMES.get(prefix.removesuffix('-replay'))
             if game is not None:
                 directory = (game.root / 'replay').resolve()
-                if game.mode == 'team_mech' and asset.startswith('three/'):
+                if game.mode in ('team_mech', 'element') and asset.startswith('three/'):
                     directory = (public_match.CHAIN.root / 'replay/three').resolve()
                     asset = asset.removeprefix('three/')
+                if game.mode == 'element' and asset in ('rules.json', 'maps.json'):
+                    # The skill gallery prints the numbers and maps the referee uses.
+                    directory = (game.root / ('game' if asset == 'maps.json' else '')).resolve()
                 target = (directory / asset).resolve()
                 ctype = STATIC_TYPES.get(target.suffix.lower())
                 if ctype and target.is_relative_to(directory) and target.is_file():
@@ -152,8 +156,8 @@ class Handler(BaseHTTPRequestHandler):
                     raise ValueError('请选择有效的小人形象')
                 bots = public_match.select(bot, data['opponents'], game=game)
                 map_id = data.get('map', 'all')
-                if game.mode == 'chain':
-                    chain_match.schedule(game.root, map_id)
+                if game.runner:
+                    game.runner.schedule(game.root, map_id)
                 elif game.mode == 'team_mech':
                     mech_match.schedule(game.root, map_id, seed, games)
                     mech_match.loadouts(bots, game.rules)

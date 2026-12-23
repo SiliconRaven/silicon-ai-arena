@@ -25,7 +25,7 @@ class PlayTest(unittest.TestCase):
 
     def test_prepare_extracts_official_workspace_for_all_games(self):
         self.assertIn('arena/play.py', package.SHARED_FILES)
-        for key in ('chain', 'dungeon', 'escort', 'knockback', 'smash', 'mech'):
+        for key in ('chain', 'dungeon', 'escort', 'knockback', 'smash', 'mech', 'element'):
             with self.subTest(game=key):
                 folder = self.root / 'new folder' / key
                 game = public_match.GAMES[key]
@@ -124,7 +124,7 @@ class PlayTest(unittest.TestCase):
             bot_dir = self.root / f'bot-{key}'
             bot_dir.mkdir()
             (bot_dir / game.entry_file).write_text('{}' if key == 'dungeon' else '// bot', encoding='utf-8')
-            is_3d = key in ('chain', 'mech', 'escort')
+            is_3d = key in ('chain', 'mech', 'escort', 'element')
             replay = '/viewer.html?src=/output/test/0001.json' if is_3d else '/output/test/0001.html'
             for expected, options in ((game.root / 'workspace/baseline', []), (bot_dir, ['--bot', str(bot_dir)])):
                 with self.subTest(game=key, options=options):

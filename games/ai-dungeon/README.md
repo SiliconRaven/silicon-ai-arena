@@ -4,7 +4,7 @@
 
 新导出的回放内嵌参赛队长的[角色图与八帧行走动作](assets/CREDITS.md)。用「队长立绘」切换角色和几何标记。地图太小时会自动显示标记，点击队伍即可放大跟随。也可直接打开 [回放页](replay/index.html) 并拖入旧 JSON。陪练和未知队长仍用编号标记。
 
-[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/dungeon.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#七款游戏的单局命令) · [正式比分](../../results/dungeon.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json)
 
 ## 快速跑一局
 

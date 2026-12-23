@@ -18,10 +18,14 @@ PRACTICE = [
 PROTO = 'aae-step-1'
 MAX_LINE = 65536
 MAX_OUTPUT = 8 * 1024 * 1024
+VIEWER = '/chain-replay/viewer.html'
 
 
 def maps(root: Path):
-    return json.loads((root / 'game/maps.json').read_text(encoding='utf-8'))['maps']
+    doc = json.loads((root / 'game/maps.json').read_text(encoding='utf-8'))
+    if isinstance(doc['maps'], dict):
+        return [{'id': key, **doc['maps'][key]} for key in doc['order']]
+    return doc['maps']
 
 
 def map_options(root):
@@ -38,9 +42,9 @@ def schedule(root, map_id):
     return selected
 
 
-def prepare(root, bots):
+def prepare(root, bots, stage=lambda folder, cache: folder):
     native = root / 'native'
-    cache = ROOT / 'output/cache/chain'
+    cache = ROOT / 'output/cache' / root.name.removeprefix('ai-')
 
     def build(folder, filename):
         return str(native_match.build_program(folder, cache, include=native / 'include', entry=filename))
@@ -52,7 +56,7 @@ def prepare(root, bots):
             if isinstance(program, str):
                 commands.append([build(native, 'bot_sparring.cpp'), '--style', program])
             else:
-                commands.append([build(program, 'bot.cpp')])
+                commands.append([build(stage(program, cache), 'bot.cpp')])
         except native_match.CompileError as exc:
             raise native_match.CompileError(f'{name} 编译失败\n{exc}') from exc
     return referee, commands
@@ -74,17 +78,31 @@ async def process(command, limit=MAX_LINE):
         await proc.communicate()
 
 
-def send(proc, packet):
-    proc.stdin.write(json.dumps(packet, separators=(',', ':'), allow_nan=False).encode() + b'\n')
+def encode(packet):
+    return json.dumps(packet, separators=(',', ':'), allow_nan=False).encode() + b'\n'
 
 
-async def exchange(proc, packet):
-    send(proc, packet)
+async def exchange(proc, line):
+    proc.stdin.write(line)
     await proc.stdin.drain()
     return await proc.stdout.readline()
 
 
 class Seat:
+    encode = staticmethod(encode)
+    end_reason = 'finished'
+
+    @staticmethod
+    def action(act):
+        # Only pass the seven numeric controls to the local referee.
+        action = {}
+        for key in ('move_x', 'move_y', 'stance', 'whip_x', 'whip_y', 'whip_power', 'reel_power'):
+            val = act.get(key, 0)
+            if type(val) not in (int, float) or not -1e100 < val < 1e100:
+                raise ValueError('动作参数有误')
+            action[key] = val
+        return action
+
     def __init__(self, process, index):
         self.proc = process
         self.index = index
@@ -96,7 +114,7 @@ class Seat:
             return {}
         turn = packet.get('turn', -1)
         try:
-            line = await asyncio.wait_for(exchange(self.proc, packet), 5 if turn <= 0 else 2)
+            line = await asyncio.wait_for(exchange(self.proc, self.encode(packet)), 5 if turn <= 0 else 2)
             self.used += len(line)
             if not line or not line.endswith(b'\n'):
                 raise ValueError('进程提前退出')
@@ -112,14 +130,7 @@ class Seat:
             if (reply.get('t') != 'act' or reply.get('turn') != turn
                     or not isinstance(reply.get('act'), dict)):
                 raise ValueError('动作格式或回合号有误')
-            # Only pass the seven numeric controls to the local referee.
-            action = {}
-            for key in ('move_x', 'move_y', 'stance', 'whip_x', 'whip_y', 'whip_power', 'reel_power'):
-                val = reply['act'].get(key, 0)
-                if type(val) not in (int, float) or not -1e100 < val < 1e100:
-                    raise ValueError('动作参数有误')
-                action[key] = val
-            return action
+            return self.action(reply['act'])
         except (ValueError, RecursionError, OSError, asyncio.TimeoutError) as err:
             reason = '响应超时' if isinstance(err, asyncio.TimeoutError) else '程序退出或输出无效'
             if isinstance(err, ValueError) and str(err) in ('输出超限', '未就绪', '动作格式或回合号有误', '动作参数有误', '协议标记有误'):
@@ -134,29 +145,35 @@ class Seat:
 
 
 async def round_trip(referee, packet):
-    line = await asyncio.wait_for(exchange(referee, packet), timeout=10)
+    line = await asyncio.wait_for(exchange(referee, encode(packet)), timeout=10)
     if not line:
-        raise RuntimeError('链球裁判意外退出')
+        raise RuntimeError('裁判意外退出')
     return json.loads(line)
 
 
 async def run_match(setup, names, base, field, seed):
-    ref_exe, commands = setup
     arena = {**base['arena'], **field['arena']}
     arena['pillar_count'] = len(arena['pillars'])
     rules = {**base, 'arena': arena}
     seats = [dict(seat=i, team=i, label=name) for i, name in enumerate(names)]
-    budgets = dict(firstCpuMs=rules['match']['first_cpu_ms'], stepCpuMs=rules['match']['step_cpu_ms'],
-                   stepWallMs=2000, maxLineBytes=MAX_LINE, maxTotalBytes=MAX_OUTPUT)
     meta = dict(proto=PROTO, seed=seed, seats=seats, map=field['id'], theme=field['theme'],
                 mapName=field['name'], rules=rules,
                 obstacleKinds={k: [item.get('kind', '') for item in arena[k]] for k in ('pillars', 'walls')})
+    return await simulate(setup, meta)
+
+
+async def simulate(setup, meta, seat_type=Seat):
+    """Play one match between the referee and one process per seat, as described by the replay's META."""
+    ref_exe, commands = setup
+    seed, seats, rules = meta['seed'], meta['seats'], meta['rules']
+    budgets = dict(firstCpuMs=rules['match']['first_cpu_ms'], stepCpuMs=rules['match']['step_cpu_ms'],
+                   stepWallMs=2000, maxLineBytes=MAX_LINE, maxTotalBytes=MAX_OUTPUT)
     init = dict(t='init', rules=rules, seed=seed)
     async with AsyncExitStack() as stack:
         referee = await stack.enter_async_context(process([ref_exe], limit=2**20))
-        clients = [Seat(await stack.enter_async_context(process(cmd)), i) for i, cmd in enumerate(commands)]
+        clients = [seat_type(await stack.enter_async_context(process(cmd)), i) for i, cmd in enumerate(commands)]
         state = await round_trip(referee, {**init, 'seats': seats})
-        await asyncio.gather(*(s.request(dict(**init, proto=PROTO, seat=s.index, team=s.index,
+        await asyncio.gather(*(s.request(dict(**init, proto=PROTO, seat=s.index, team=seats[s.index]['team'],
                                               seatCount=len(seats), budgets=budgets)) for s in clients))
         frames = [state['frame']]
         events = state['events']
@@ -177,7 +194,7 @@ async def run_match(setup, names, base, field, seed):
         for s in clients:
             if not s.fault:
                 try:
-                    send(s.proc, dict(t='end', proto=PROTO, reason='finished', turn=len(actions)))
+                    s.proc.stdin.write(s.encode(dict(t='end', proto=PROTO, reason=s.end_reason, turn=len(actions))))
                     await s.proc.stdin.drain()
                 except OSError:
                     pass
@@ -187,8 +204,19 @@ async def run_match(setup, names, base, field, seed):
     return dict(schema='aae.replay/1', META=meta, FRAM=frames, EVNT=events, ACTN=actions, RSLT=result)
 
 
+def tally(doc):
+    """Scores, knock-outs and places of one match, by seat."""
+    result = doc['RSLT']
+    seats = range(len(result['ranks']))
+    return dict(scores=[round(result['scores'][str(k)]*100, 4) for k in seats],
+                kills=[p['kills'] for p in doc['FRAM'][-1]['players']],
+                ranks=[result['ranks'].index(k)+1 for k in seats])
+
+
 async def play(bots, count, seed, progress, on_match, game, map_id):
-    fields = schedule(game.root, map_id)
+    """Run a series for any game whose module offers what this one does (Game.runner)."""
+    runner = game.runner
+    fields = runner.schedule(game.root, map_id)
     names = [name for name, _ in bots]
     totals = [dict(name=name, score=0, wins=0, kills=0, faults=0) for name in names]
     matches = []
@@ -199,27 +227,25 @@ async def play(bots, count, seed, progress, on_match, game, map_id):
                     games=count, completed=len(matches), output=out.name, totals=[dict(t) for t in totals])
 
     progress(snapshot('running'))
-    setup = prepare(game.root, bots)
+    setup = runner.prepare(game.root, bots)
     out.mkdir(parents=True)
     for i in range(count):
         field = fields[i % len(fields)]
-        doc = await run_match(setup, names, game.rules, field, seed+i)
+        doc = await runner.run_match(setup, names, game.rules, field, seed+i)
         result = doc['RSLT']
-        scores = [round(result['scores'][str(k)]*100, 4) for k in range(len(names))]
-        kills = [p['kills'] for p in doc['FRAM'][-1]['players']]
+        counts = runner.tally(doc)
         winner = result['winner']
         for k, row in enumerate(totals):
-            row['score'] = round(row['score'] + scores[k], 4)
+            row['score'] = round(row['score'] + counts['scores'][k], 4)
             row['wins'] += winner == k
-            row['kills'] += kills[k]
+            row['kills'] += counts['kills'][k]
         for fault in result['faults']:
             totals[fault['seat']]['faults'] += 1
         path = out / f'{i+1:04}.json'
         path.write_text(json.dumps(doc, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         match = dict(number=i+1, seed=seed+i, map=field['id'], map_name=field['name'],
-                     winner=names[winner] if winner is not None else '平局', scores=scores, kills=kills,
-                     ranks=[result['ranks'].index(k)+1 for k in range(len(names))],
-                     faults=result['faults'], replay=f'/chain-replay/viewer.html?replay=/output/{out.name}/{path.name}')
+                     winner=names[winner] if winner is not None else '平局', **counts,
+                     faults=result['faults'], replay=f'{runner.VIEWER}?replay=/output/{out.name}/{path.name}')
         matches.append(match)
         on_match(match)
         progress(snapshot('running'))

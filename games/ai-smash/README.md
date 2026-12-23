@@ -4,7 +4,7 @@
 
 HTML 回放内嵌画面和音效，可离线播放。点击播放后能听到命中、格挡、击飞和出局的声音，用底栏「音效开／关」切换。想给旧对局配上音效，可把旧版 HTML、JSON 或 JSON.gz 拖进新版回放窗口。
 
-[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/smash.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [美术与许可](assets/CREDITS.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#七款游戏的单局命令) · [正式比分](../../results/smash.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [美术与许可](assets/CREDITS.md)
 
 ## 快速跑一局
 

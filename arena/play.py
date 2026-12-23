@@ -19,6 +19,7 @@ PLAYERS = {
     'smash': ['striker', 'warden', 'roamer'],
     'dungeon': ['baseline'],
     'mech': ['baseline', 'rush', 'orbit'],
+    'element': ['pyro', 'storm', 'sage'],
 }
 
 # (目录给 AI 打开, 交卷目录填给 --bot 或网页控制台)
@@ -29,6 +30,7 @@ WORKSPACE_LAYOUT = {
     'dungeon': ('workspace', 'workspace/submission'),
     'escort': ('workspace', 'workspace'),
     'mech': ('workspace/round-1', 'workspace/round-1/starter/submission'),
+    'element': ('workspace', 'workspace'),
 }
 
 

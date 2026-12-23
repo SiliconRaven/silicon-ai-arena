@@ -1,6 +1,6 @@
 # AI Arena · 本地对战、自测与赛事档案
 
-这里收录节目里 **6 款可在本地运行的 AI 编程对战游戏**（含正式赛选手源码、陪练、裁判与回放台）和 **7 款游戏的完整正式成绩档案**。
+这里收录节目里 **7 款可在本地运行的 AI 编程对战游戏**（含正式赛选手源码、陪练、裁判与回放台）和它们的**完整正式成绩档案**。
 
 我的 [B 站空间](https://space.bilibili.com/3691002512541717)
 
@@ -43,6 +43,7 @@
 | [全明星大乱斗](games/ai-smash/README.md) | `smash` | [workspace.zip](games/ai-smash/workspace.zip) | 同上 | 离线 HTML（双击 `0001.html`） |
 | [推车护送](games/ai-escort/README.md) | `escort` | [workspace.zip](games/ai-escort/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 | [机甲大战](games/ai-mech/README.md) | `mech` | [workspace.zip](games/ai-mech/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
+| [元素反应乱斗](games/ai-element/README.md) | `element` | [workspace.zip](games/ai-element/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 
 > 表格里的 `workspace.zip` 在 GitHub 上点开后请点击页面右上角的 **Download / Raw** 下载；已有完整仓库时，直接用下面的 `--prepare` 命令一键解压更方便。
 
@@ -64,7 +65,7 @@
      ```sh
      python -m arena.play dungeon --bot ../my-dungeon/workspace/submission
      ```
-   - **和视频里的正式选手对打**：在仓库根目录运行 `python server.py`，打开 <http://127.0.0.1:8786>，勾选「加入自己的程序」，填入下面的交卷目录，再勾选想挑战的视频选手点击「开始对战」即可（或使用 [六款游戏的单局命令行](REPRODUCE.md#六款游戏的单局命令)）。
+   - **和视频里的正式选手对打**：在仓库根目录运行 `python server.py`，打开 <http://127.0.0.1:8786>，勾选「加入自己的程序」，填入下面的交卷目录，再勾选想挑战的视频选手点击「开始对战」即可（或使用 [七款游戏的单局命令行](REPRODUCE.md#七款游戏的单局命令)）。
 
 | 游戏 | 只交给 AI 打开的目录 | 写完后填给 `--bot` / 网页控制台的交卷目录 |
 |---|---|---|
@@ -74,6 +75,7 @@
 | 全明星大乱斗 (`smash`) | `解压目录/workspace/` | `解压目录/workspace/submission/`（含 `bot.cpp`） |
 | 推车护送 (`escort`) | `解压目录/workspace/` | `解压目录/workspace/`（根目录含 `bot.cpp`） |
 | 机甲大战 (`mech`) | `解压目录/workspace/round-1/`（代码在 `starter/` 内） | `解压目录/workspace/round-1/starter/submission/`（含 `bot.cpp` 与 `loadout.json`） |
+| 元素反应乱斗 (`element`) | `解压目录/workspace/` | `解压目录/workspace/`（根目录含 `bot.cpp`） |
 
 ---
 
@@ -99,7 +101,7 @@
 
 ### Windows x64
 
-仅运行机器人小队时，只需 Python 3.10+。运行其他五款 C++17 游戏还需要 MinGW-w64 的 `g++`（GCC 11 或更新版本；本版用 [w64devkit 2.11.0](https://github.com/skeeto/w64devkit/releases/tag/v2.11.0) 随附的 GCC 16.2 验证）。建议把工具链和仓库都放在英文路径下（例如 `C:\w64devkit` 和 `C:\arena`）；你自己的交卷目录内源码与头文件请使用 ASCII 文件名。
+仅运行机器人小队时，只需 Python 3.10+。运行其他六款 C++17 游戏还需要 MinGW-w64 的 `g++`（GCC 11 或更新版本；本版用 [w64devkit 2.11.0](https://github.com/skeeto/w64devkit/releases/tag/v2.11.0) 随附的 GCC 16.2 验证）。建议把工具链和仓库都放在英文路径下（例如 `C:\w64devkit` 和 `C:\arena`）；你自己的交卷目录内源码与头文件请使用 ASCII 文件名。
 
 在仓库根目录打开 PowerShell，将编译器加入当前终端 PATH 并启动控制台：
 
@@ -112,7 +114,7 @@ $env:Path = "C:\w64devkit\bin;$env:Path"
 
 ### Linux / WSL
 
-安装 Python 3.10+，运行其他五款游戏另需支持 C++17 的 `g++`（GCC 11 或更新版本）。在仓库根目录运行：
+安装 Python 3.10+，运行其他六款游戏另需支持 C++17 的 `g++`（GCC 11 或更新版本）。在仓库根目录运行：
 
 ```bash
 python3 server.py
@@ -122,7 +124,7 @@ python3 server.py
 
 打开 <http://127.0.0.1:8786>（可用 `--port 端口号` 更换端口），选择游戏、选手与场数（1–100000）及起始种子，点击「开始对战」：
 
-- **回放查看**：击退擂台、全明星大乱斗、机器人小队生成可离线打开的 HTML；链球大战、推车护送、机甲大战生成 JSON，保持控制台运行即可直接点开 3D 回放。
+- **回放查看**：击退擂台、全明星大乱斗、机器人小队生成可离线打开的 HTML；链球大战、推车护送、机甲大战、元素反应乱斗生成 JSON，保持控制台运行即可直接点开 3D 回放。
 - **单游戏离线包**：控制台里的「下载单游戏离线包」（对应 `python -m arena.package`）只打包当前这一款游戏的本地裁判、陪练、回放台和 `workspace.zip`，不含其他游戏和正式选手源码，适合单独发给朋友试玩这一款。
 - **运行与安全**：本地模式直接在你的系统权限下编译和运行选手程序，无容器隔离，请只运行可信源码；服务仅监听 `127.0.0.1`。对局回放、`summary.json`、批量赛榜单与编译缓存都落在 `output/`，可随时删除，不纳入 Git。
 
@@ -132,7 +134,7 @@ python3 server.py
 
 - [REPRODUCE.md](REPRODUCE.md)：查榜、离线复算 7 款游戏正式成绩、重跑链球历史局与单局命令
 - [CHALLENGE.md](CHALLENGE.md)：限时倒计时、多模型组队枢纽（`team_hub`）与万局循环赛（`tournament`）
-- [results/](results/README.md)：七款游戏正式成绩、逐局 `.jsonl.gz` 数据与统计口径（元素反应乱斗仅收录成绩档案）
+- [results/](results/README.md)：七款游戏正式成绩、逐局 `.jsonl.gz` 数据与统计口径
 - [analysis/](analysis/README.md) 按游戏收录练习、故障和赛程分析。查数据或复算时，从[文件清单与字段说明](analysis/DATA_SCHEMA.md)进入。
 - [coding/](coding/README.md)：按轮次查选手历史编程工具、模型版本与 Docker 构建配方（含 [豆包版本记录](selftest/SEED_EVOLVING.md)）
 - [selftest/](selftest/README.md)：可选的 Docker 隔离陪练与公开自测包导出
@@ -142,7 +144,8 @@ python3 server.py
 - `games/ai-smash/`：全明星大乱斗（规则、陪练、正式选手、裁判、测评工作区与离线回放）
 - `games/ai-escort/`：推车护送（规则、压测器、正式战队、陪练、引擎、测评工作区与 3D 回放）
 - `games/ai-mech/`：机甲大战（机甲裁判、64 席配装、测评工作区与 3D 回放）
-- `arena/`：六款游戏共用的编译、试玩（`play.py`）、单阵容对战（`public_match.py`）、批量循环赛（`tournament.py`）、本地组队枢纽（`team_hub.py`）、成绩复算（`verify_results.py`）与单游戏离线包打包（`package.py`）
+- `games/ai-element/`：元素反应乱斗（六张地图、两轮正式选手、陪练、裁判、测评工作区、3D 回放与招式图鉴）
+- `arena/`：七款游戏共用的编译、试玩（`play.py`）、单阵容对战（`public_match.py`）、批量循环赛（`tournament.py`）、本地组队枢纽（`team_hub.py`）、成绩复算（`verify_results.py`）与单游戏离线包打包（`package.py`）
 - `server.py`、`index.html`、`start.cmd`：本地网页控制台入口
 - `output/`：运行结果、回放与编译缓存（不纳入 Git）
 
@@ -154,6 +157,7 @@ python3 server.py
 - **角色头像和 Q 版小人（全部不可商用）**：角色原画大多来自 B 站 UP 主 **ZipZipPipe**，头像裁自立绘，小人由仓库作者参考原画用 AI 重新生成或改作，使用时须署名 ZipZipPipe，仅限非商业用途。豆包参考官方形象生成，同样不可商用。仓库不再提供这些角色的完整立绘。清单见 [击退擂台](games/ai-knockback/assets/CREDITS.md)、[全明星大乱斗](games/ai-smash/assets/CREDITS.md) 和 [机器人小队](games/ai-dungeon/assets/CREDITS.md)。
 - **推车护送（`ai-escort`）**：不含外部 3D 模型，全部由代码程序化生成，详见 [推车护送说明](games/ai-escort/assets/CREDITS.md)。
 - **AI 链球大战（`ai-chain`）**：使用按席位着色的程序化陪练小人，不含外部角色模型或立绘，详见 [链球大战回放说明](games/ai-chain/assets/CREDITS.md)。
+- **元素反应乱斗（`ai-element`）**：使用按席位着色的程序化小人，不含角色模型或立绘。音效采用 CC0 录音，详见 [元素反应乱斗回放说明](games/ai-element/assets/CREDITS.md)。
 - **机器人小队**的正式队长使用八帧行走图，机器人、陪练和未知队长使用几何标记。角色署名与许可见[队长美术说明](games/ai-dungeon/assets/CREDITS.md)。
 - **机甲大战**使用节目自制的 3D 机甲。Three.js、OrbitControls、GLTFLoader、BufferGeometryUtils 使用 MIT 许可，见 [机甲模型与组件说明](games/ai-mech/replay/assets/CREDITS.txt)。
 

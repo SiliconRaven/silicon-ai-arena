@@ -2,7 +2,7 @@
 
 4v4v4 三队共 12 人迷雾地图滑步弓对战。在战争迷雾中用滑步蓄力弓、燃烧瓶和队长无人机争夺电池与公共充电桩，护送推车冲线。内置 EP1 正式赛 3 支战队共 12 位选手的交卷与 5 档内置陪练，12 个席位可自由混搭，附带纯程序化建模的 3D 回放台。
 
-[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/escort.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [开源与说明](assets/CREDITS.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#七款游戏的单局命令) · [正式比分](../../results/escort.md) · [测评工作区 workspace.zip](workspace.zip) · [规则说明](workspace/RULES.md) · [选手名单](entrants/roster.json) · [开源与说明](assets/CREDITS.md)
 
 ## 快速跑一局
 

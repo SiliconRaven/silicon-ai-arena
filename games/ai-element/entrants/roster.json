@@ -1,0 +1,74 @@
+[
+  {
+    "id": "astra-r2",
+    "name": "GPT-6.3 Astra",
+    "version": "第二轮",
+    "source_sha256": "2a7880cc20662690605e226675f71fa36620953ab597d30518dc88f35f8a9299"
+  },
+  {
+    "id": "sol-r2",
+    "name": "GPT-6.2 Sol",
+    "version": "第二轮",
+    "source_sha256": "f732f8d61a15df2407970f55efdec0f86551daab06c5f39877f29518b3541080"
+  },
+  {
+    "id": "fable-r2",
+    "name": "Claude Fable 5.2",
+    "version": "第二轮",
+    "source_sha256": "566e30fbf6818e57199a8fd36646a2d2af150a241964fe513a4978974eae4753"
+  },
+  {
+    "id": "neon-r2",
+    "name": "Gemini 4 Neon",
+    "version": "第二轮",
+    "source_sha256": "c1f001de2f2d61cf584e18e657032524d9ae625ea11a3f6179081a8faa4a6090"
+  },
+  {
+    "id": "opus-r2",
+    "name": "Claude Opus 5.5",
+    "version": "第二轮",
+    "source_sha256": "eb8270a1c5eb66108071726cd96754635b5f76d07fe5cc93ad33926e01a1b866"
+  },
+  {
+    "id": "deepseek-r2",
+    "name": "DeepSeek V4.1 Flash",
+    "version": "第二轮",
+    "source_sha256": "84d9dda59e263cbfc40184555c7aead26e1a8a1c1f4ffa71fffb3df0b5a05823"
+  },
+  {
+    "id": "glm-r2",
+    "name": "GLM 5.4",
+    "version": "第二轮",
+    "source_sha256": "24d8e8f2dfd97f1e0c7687cd190347d0da9f3169e6e6135ddb4bdb7beec69aa7"
+  },
+  {
+    "id": "minimax-r2",
+    "name": "MiniMax M4",
+    "version": "第二轮",
+    "source_sha256": "1df6e596e8e275da9f278465c9842c2eac56215d245a3bd56cbeff50bf93cd99"
+  },
+  {
+    "id": "kimi-r2",
+    "name": "Kimi K3.1 Pro",
+    "version": "第二轮",
+    "source_sha256": "700605d12763baa3a7d4e87cd99e92b1f53f0135c30ab65b111b8955c8466c5e"
+  },
+  {
+    "id": "step-r2",
+    "name": "Step 5",
+    "version": "第二轮",
+    "source_sha256": "79103a80b76a601f767cf2e5f8c224e266601027cdac90200f58653a6bdd1d0f"
+  },
+  {
+    "id": "qwen-r2",
+    "name": "Qwen 4 Max",
+    "version": "第二轮",
+    "source_sha256": "fb48a08b7376fd923b4309b6cee22ce328c8e5ea34ec0cc8615140d8a36bbcfb"
+  },
+  {
+    "id": "doubao-r2",
+    "name": "豆包 Seed Evolving",
+    "version": "第二轮",
+    "source_sha256": "fe080b153e7024971b501481594bc8c0208c9ab15bdbbbc00f9191e2294fe306"
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "version": "elem-0.10",
+  "match": {
+    "tick_rate": 10,
+    "decision_ticks": 2,
+    "max_ticks": 1500,
+    "first_cpu_ms": 1000,
+    "step_cpu_ms": 30,
+    "cpu_strikes": 3,
+    "cpu_hard_factor": 3
+  },
+  "teams": {
+    "count": 4,
+    "size": 1,
+    "captain": null
+  },
+  "player": {
+    "hp": 100,
+    "move_ticks": 3,
+    "water_move_ticks": 5,
+    "slots": 3,
+    "energy_cap": 12,
+    "start_slots": [["fire", 4], ["water", 6], ["bolt", 4], ["ice", 4], ["wind", 4]],
+    "start_draw": 3
+  },
+  "draw": {
+    "reach": 1,
+    "per_tick": 1
+  },
+  "cast": {
+    "cooldown_ticks": 6
+  },
+  "fire": {
+    "range": 6,
+    "speed": 1,
+    "hit_damage": 12,
+    "floor_burn_ticks": 12,
+    "grass_burn_ticks": 40,
+    "wood_burn_ticks": 80,
+    "spread_after_ticks": 6,
+    "damage_per_tick": 3,
+    "cost": 4,
+    "flame": {
+      "range": 3,
+      "cost_per_tick": 1,
+      "damage_per_tick": 2,
+      "cooldown_ticks": 2
+    }
+  },
+  "water": {
+    "range": 6,
+    "speed": 1,
+    "radius": 1,
+    "puddle_ticks": 250,
+    "cost": 6,
+    "jet": {
+      "range": 5,
+      "cost": 2,
+      "damage": 3,
+      "push": 2,
+      "impact_per_cell": 4,
+      "cooldown_ticks": 2,
+      "wet_ticks": 30
+    },
+    "rain": {
+      "cost": 8,
+      "range": 6,
+      "radius": 1,
+      "ticks": 50
+    }
+  },
+  "bolt": {
+    "range": 7,
+    "delay_ticks": 6,
+    "strike_damage": 30,
+    "strike_stun_ticks": 4,
+    "zap_damage": 40,
+    "zap_stun_ticks": 4,
+    "cost": 4,
+    "spear": {
+      "min_charge": 2,
+      "max_charge": 8,
+      "cost_per_charge": 1,
+      "range_base": 2,
+      "range_per_charge": 1,
+      "damage_base": 4,
+      "damage_per_charge": 4,
+      "speed_base": 1,
+      "speed_charge_step": 3,
+      "stun_ticks": 0
+    },
+    "chain": {
+      "cost": 6,
+      "range": 5,
+      "damage": 12,
+      "decay_percent": 75,
+      "jump": 3,
+      "hops": 3
+    }
+  },
+  "ice": {
+    "freeze": {
+      "range": 6,
+      "cells_per_energy": 2
+    },
+    "frozen_ticks": 60,
+    "melt_puddle_ticks": 60,
+    "freeze_damage": 0,
+    "root_ticks": 10,
+    "ball_damage": 10,
+    "shield": {
+      "cost": 4,
+      "wall_ticks": 60
+    }
+  },
+  "wind": {
+    "gust": {
+      "max_power": 6,
+      "impact_per_cell": 4,
+      "radius_base": 1,
+      "radius_step": 3
+    },
+    "tornado": {
+      "range": 4,
+      "cost": 6,
+      "ticks": 60,
+      "move_ticks": 3,
+      "damage": 3,
+      "fire_damage": 6,
+      "steer_cost": 1,
+      "radius": 1,
+      "storm_damage": 8,
+      "storm_stun_ticks": 2,
+      "gust_cut_ticks_per_power": 10,
+      "steer_refill_ticks": 10
+    }
+  },
+  "tower": {
+    "hp": 60,
+    "burn_damage_per_tick": 2,
+    "fall_length": 3,
+    "collapse_damage": 35,
+    "collapse_stun_ticks": 4
+  },
+  "pit": {
+    "damage": 50,
+    "stun_ticks": 4,
+    "safe_ticks": 20
+  },
+  "status": {
+    "wet_ticks": 30,
+    "burn_ticks": 30,
+    "burn_damage_per_tick": 1,
+    "brazier_dry_reach": 1
+  },
+  "ring": {
+    "start_tick": 100,
+    "every_ticks": 100,
+    "damage_per_tick": 8
+  },
+  "orb": {
+    "first_tick": 80,
+    "every_ticks": 120,
+    "hp": 25,
+    "max_hp": 200
+  },
+  "score": {
+    "place_points": 100,
+    "kill_points": 35
+  },
+  "credit": {
+    "window_ticks": 50
+  },
+  "practice": {
+    "max_matches": 12
+  },
+  "visual": {
+    "steam_ticks": 12,
+    "zap_ticks": 4
+  }
+}

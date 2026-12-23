@@ -9,9 +9,9 @@
 - **只想让自己的 AI 写个程序和视频选手打一局试试**：不需要配本页任何项目，按[首页路线 1](README.md#自己玩让-ai-写程序和视频选手对打)直接解压 `workspace.zip` 并在本地试打即可。
 - **想逐步还原节目里的正式比赛流程**：本页提供三个可独立开启的进阶环节——**限时倒计时**、**多模型本地组队沟通联调**、**万局全组合批量循环赛**。若还要进一步还原当时选手的编程 CLI 版本或容器隔离环境，再看 [coding/README.md](coding/README.md) 和 [selftest/README.md](selftest/README.md)。
 
-## 六款游戏的测评工作区与交卷目录
+## 七款游戏的测评工作区与交卷目录
 
-各游戏专属指南列出完整选手 ID、独立计时改法与批量赛示例。机器人小队使用 Python，其余五款使用 C++17。
+各游戏专属指南列出完整选手 ID、独立计时改法与批量赛示例。机器人小队使用 Python，其余六款使用 C++17。
 
 | 游戏 | 简介与内置内容 | 测评工作区 | 只交给 AI 打开的目录 | 交卷目录（填控制台或 `--bot`） | 默认计时器配置 |
 | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | **全明星大乱斗**<br>[指南](games/ai-smash/README.md) · [规则](games/ai-smash/workspace/RULES.md) | 每局 4 人平台混战，用攻击、防御、抓投和钩索击飞对手（`sm-1.3` 规则）。内置 11 位 EP2 R2 正式选手与 3 种陪练。 | [workspace.zip](games/ai-smash/workspace.zip) | `workspace/` | `workspace/submission/` | `~/.smash-lab/clock.json`（默认 60 分钟） |
 | **推车护送**<br>[指南](games/ai-escort/README.md) · [规则](games/ai-escort/workspace/RULES.md) | 4v4v4 三队 12 人迷雾地图滑步弓对战，争夺电池与充电桩，护送推车冲线。内置 EP1 三支战队 12 位选手与 5 档陪练。 | [workspace.zip](games/ai-escort/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`） | 见[推车指南](games/ai-escort/README.md#2-怎么计时以及怎么改时长) |
 | **机甲大战**<br>[指南](games/ai-mech/README.md) · [规则](games/ai-mech/workspace/RULES.md) | 2v2 战术对抗，每队共用 140 金预算，12 张地图。内置两轮团体赛与双机单人赛全部 64 席与 3D 回放。 | [workspace.zip](games/ai-mech/workspace.zip) | `workspace/round-1/`（或 `round-2/`，在 `starter/` 内开发） | `starter/submission/`（单人双机为 `submission-solo/mech-1` 与 `mech-2`） | `~/.mech-lab/clock.json`（默认 60 分钟） |
+| **元素反应乱斗**<br>[指南](games/ai-element/README.md) · [规则](games/ai-element/workspace/RULES.md) | 2–8 人在六张地图上用火、水、雷、冰、风互相攻击。内置第二轮 12 位正式选手、第一轮 13 份程序和 4 种陪练。 | [workspace.zip](games/ai-element/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`） | 见[元素指南](games/ai-element/README.md#2-怎么计时以及怎么改时长) |
 
 > 测评工作区保留节目原件与 SHA-256 校验，不包含赛务账号、在线练习服务、个人作答、队内邮箱或旧比赛回放。如只想给朋友单独打包某一款游戏的运行环境，可在网页控制台下载「单游戏离线包」。
 
@@ -36,7 +37,7 @@ python -c "import json, time, pathlib; p = pathlib.Path.home()/'.kb-lab'/'clock.
 
 > 请按 `python clock.py` 的倒计时推进，最早交卷时间前不要停，持续在本地测试和迭代优化，截止前把最强且通过验证的版本放到最终交卷目录。
 
-链球大战和推车护送的本地计时改法见各自指南第 2 节（[链球](games/ai-chain/README.md#2-怎么计时以及怎么改时长) · [推车](games/ai-escort/README.md#2-怎么计时以及怎么改时长)）。
+链球大战、推车护送和元素反应乱斗的本地计时改法见各自指南第 2 节（[链球](games/ai-chain/README.md#2-怎么计时以及怎么改时长) · [推车](games/ai-escort/README.md#2-怎么计时以及怎么改时长) · [元素](games/ai-element/README.md#2-怎么计时以及怎么改时长)）。
 
 ## 多模型组队沟通与联调（机甲 2 人组队 / 推车 4 人组队）
 
@@ -77,6 +78,9 @@ py -3 -m arena.tournament --game mech --bracket team2 --games 672 --workers 4
 
 # 推车护送：自己的四排加入 EP1 三队，全组合 × 6 图 × 6 出生位（144 局/轮）
 py -3 -m arena.tournament --game escort --bot "解压目录/workspace" --rounds 1 --workers 4
+
+# 元素反应乱斗：第二轮 12 位选手，单挑、4 人局、8 人局的全部组合各打 1 局（1,056 局）
+py -3 -m arena.tournament --game element --players 2,4,8 --rounds 1 --workers 4
 ```
 
 常用参数：`--dry-run`（只预览）、`--workers N`（并行局数）、`--replays 20`（只保存前 20 局回放供抽查）、`--resume output/tournament-xxx`（中断后续跑）。Linux / WSL 将 `py -3` 换成 `python3`。

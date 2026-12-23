@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>元素反应乱斗 · 招式图鉴</title>
+  <link rel="stylesheet" href="skills.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="top">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#1a2238" stroke="#33405f"/>
+          <path d="M14 30c-4-3-4-8 0-12 1 3 3 4 4 4-1-5 1-9 5-12 0 4 2 6 4 9 2 3 1 8-2 11z" fill="#ff7a2a"/>
+          <path d="M17 29c-2-2-1-5 1-7 1 2 2 2 3 2 0-2 1-4 3-5 0 3 2 5 1 8-1 2-3 3-8 2z" fill="#ffd25a"/>
+          <path d="M27 6l-4 8h4l-3 7 7-10h-4l3-5z" fill="#7df9ff" stroke="#0b1020" stroke-width="0.8" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h1>招式图鉴</h1>
+          <p id="sub">元素反应乱斗 · 正在读取…</p>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="页面">
+        <button type="button" role="tab" data-tab="demo" class="on">招式演示</button>
+        <button type="button" role="tab" data-tab="maps">地图</button>
+        <button type="button" role="tab" data-tab="table">数值总表</button>
+        <button type="button" role="tab" data-tab="bots">陪练</button>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="tab demo on" id="tab-demo" role="tabpanel">
+        <aside class="list" id="list" aria-label="招式列表"></aside>
+        <div class="stage">
+          <div class="frame-wrap">
+            <iframe id="frame" title="招式演示回放"></iframe>
+            <div class="stage-note" id="stage-note" hidden></div>
+          </div>
+          <div class="bar">
+            <button type="button" class="btn big" id="replay" title="从头重播（R）">↺ 重播</button>
+            <button type="button" class="btn" id="pause" title="暂停 / 继续（空格）">暂停</button>
+            <div class="seg" id="speeds" role="group" aria-label="播放速度">
+              <button type="button" data-speed="0.5">0.5×</button>
+              <button type="button" data-speed="1" class="on">1×</button>
+            </div>
+            <label class="toggle" title="播完从头再放"><input id="loop" type="checkbox" checked><span>循环</span></label>
+            <div class="clock" id="clock">0.0 / 0.0 秒</div>
+            <div class="track" id="track"><i id="track-fill"></i><div id="track-marks"></div></div>
+          </div>
+        </div>
+        <aside class="card" id="card" aria-label="数据"></aside>
+      </section>
+
+      <section class="tab maps" id="tab-maps" role="tabpanel">
+        <div class="maps-scroll" id="maps"></div>
+      </section>
+
+      <section class="tab table" id="tab-table" role="tabpanel">
+        <div class="table-scroll" id="table"></div>
+      </section>
+
+      <section class="tab bots" id="tab-bots" role="tabpanel">
+        <div class="bots-scroll" id="bots"></div>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="./skills.js"></script>
+</body>
+</html>

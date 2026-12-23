@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>元素反应乱斗 · 3D 回放</title>
+  <link rel="stylesheet" href="replay.css">
+</head>
+<body>
+  <div id="app" class="app" data-ui="1">
+    <canvas id="scene" class="scene" aria-label="3D 对局画面"></canvas>
+    <div id="labels" class="labels" aria-hidden="true"></div>
+    <div id="floaters" class="floaters" aria-hidden="true"></div>
+    <div id="flash" class="flash" aria-hidden="true"></div>
+
+    <header class="topbar hud">
+      <div class="brand">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#1a2238" stroke="#33405f"/>
+          <path d="M14 30c-4-3-4-8 0-12 1 3 3 4 4 4-1-5 1-9 5-12 0 4 2 6 4 9 2 3 1 8-2 11z" fill="#ff7a2a"/>
+          <path d="M17 29c-2-2-1-5 1-7 1 2 2 2 3 2 0-2 1-4 3-5 0 3 2 5 1 8-1 2-3 3-8 2z" fill="#ffd25a"/>
+          <path d="M27 6l-4 8h4l-3 7 7-10h-4l3-5z" fill="#7df9ff" stroke="#0b1020" stroke-width="0.8" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h1>元素反应乱斗</h1>
+          <p id="venue">AI Element Arena · 3D 回放</p>
+        </div>
+      </div>
+      <div class="clock-wrap">
+        <div id="clock" class="clock">00:00.0</div>
+        <div id="ring-status" class="ring-status"></div>
+      </div>
+      <div class="top-actions">
+        <label id="open-file" class="open-file" title="打开回放 JSON">
+          <input id="file" type="file" accept=".json,application/json">
+          <span>打开回放</span>
+        </label>
+      </div>
+    </header>
+
+    <aside id="seats" class="seats hud" aria-label="选手状态"></aside>
+    <aside id="feed" class="feed hud" aria-label="战况播报" aria-live="polite"></aside>
+    <div id="banner" class="banner" aria-hidden="true"></div>
+    <section id="result" class="result hud" hidden></section>
+
+    <footer id="transport" class="transport hud" hidden>
+      <button id="play" class="play" type="button" aria-label="播放（空格）" title="播放 / 暂停（空格）">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7z"/></svg>
+      </button>
+      <div id="speeds" class="speeds" role="group" aria-label="播放速度">
+        <button type="button" data-speed="0.5">0.5×</button>
+        <button type="button" data-speed="1" class="on">1×</button>
+        <button type="button" data-speed="2">2×</button>
+        <button type="button" data-speed="4">4×</button>
+      </div>
+      <div class="timeline">
+        <div id="markers" class="markers"></div>
+        <div class="track"><div id="progress" class="progress"></div></div>
+        <input id="seek" type="range" min="0" max="1" step="any" value="0" aria-label="回放进度">
+      </div>
+      <div class="time"><span id="t-cur">00:00</span><span class="sep">/</span><span id="t-end">00:00</span></div>
+      <button id="sound" class="cam-reset" type="button" title="音效（M）" aria-label="音效" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="waves" d="M15.5 8.5a5 5 0 0 1 0 7l1.2 1.2a6.7 6.7 0 0 0 0-9.4zM18 6l-1.2 1.2a6.8 6.8 0 0 1 0 9.6L18 18a8.5 8.5 0 0 0 0-12z"/></svg>
+      </button>
+      <button id="cam-reset" class="cam-reset" type="button" title="重置视角" aria-label="重置视角">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.6 4.7l1.9.6A5 5 0 1 0 12 7v3L7.5 6 12 2z"/></svg>
+      </button>
+    </footer>
+
+    <div id="message" class="message" role="status">正在准备回放…</div>
+    <div id="drop" class="drop-hint" hidden>松开即可载入回放</div>
+  </div>
+
+  <script type="importmap">
+    {"imports": {"three": "./three/three.module.min.js", "three/addons/": "./three/"}}
+  </script>
+  <script src="./sfx.js"></script>
+  <script type="module" src="./replay.js"></script>
+</body>
+</html>

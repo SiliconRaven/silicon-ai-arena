@@ -2,7 +2,7 @@
 
 2 对 2 机甲战术对抗，原始规则 `me-0.11`，共 12 张地图。每队两台机甲共用 140 金预算，单台还需满足底盘载重与发电机供电限制。内置 16 位选手在两轮团体赛与一次双机单人赛中的全部 64 个席位、4 种陪练，以及含 17 套涂装的原版 3D 回放台。
 
-[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#六款游戏的单局命令) · [正式比分](../../results/mech.md) · [测评工作区 workspace.zip](workspace.zip) · [配装与对战规则](workspace/RULES.md) · [全部 64 席选手名单](entrants/roster.json) · [模型与组件许可](replay/assets/CREDITS.txt)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#七款游戏的单局命令) · [正式比分](../../results/mech.md) · [测评工作区 workspace.zip](workspace.zip) · [配装与对战规则](workspace/RULES.md) · [全部 64 席选手名单](entrants/roster.json) · [模型与组件许可](replay/assets/CREDITS.txt)
 
 ## 快速跑一局
 

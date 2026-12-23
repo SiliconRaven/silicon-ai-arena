@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 import uuid
 
-from arena import GAMES_DIR, ROOT, chain_match, dungeon_replay, escort_match, mech_match, native_match, replay
+from arena import GAMES_DIR, ROOT, chain_match, dungeon_replay, element_match, escort_match, mech_match, native_match, replay
 
 CHARACTER_NAMES = {
     'astra': 'GPT Astra', 'claude': 'Claude', 'deepseek': 'DeepSeek', 'doubao': '豆包',
@@ -32,6 +32,11 @@ class Game:
         return GAMES_DIR / f'ai-{self.id}'
 
     @property
+    def runner(self):
+        """The module that plays this game over aae-step-1, or None for the other kinds of match."""
+        return {'chain': chain_match, 'element': element_match}.get(self.mode)
+
+    @property
     def practice_root(self):
         return self.root / 'workspace/practice'
 
@@ -49,7 +54,7 @@ class Game:
 
     @cached_property
     def characters(self):
-        if self.mode in ('team_escort', 'team_mech', 'chain', 'dungeon'):
+        if self.mode in ('team_escort', 'team_mech', 'chain', 'element', 'dungeon'):
             return {}
         return {key: CHARACTER_NAMES.get(key, key) for key in replay.character_ids(self.root / 'assets')}
 
@@ -62,8 +67,8 @@ class Game:
         return json.loads(path.read_text(encoding='utf-8')) if path.is_file() else []
 
     def practice(self):
-        if self.mode == 'chain':
-            return list(chain_match.PRACTICE)
+        if self.runner:
+            return list(self.runner.PRACTICE)
         if self.mode == 'team_escort':
             return list(escort_match.BUILTIN_STYLES)
         return json.loads((self.practice_root / 'roster.json').read_text(encoding='utf-8'))
@@ -74,6 +79,8 @@ class Game:
     def player_limits(self):
         if self.mode == 'chain':
             return self.rules['match']['min_teams'], self.rules['match']['max_teams']
+        if self.mode == 'element':
+            return element_match.PLAYERS
         return self.rules['min_players'], self.rules['max_players']
 
     def options(self):
@@ -98,7 +105,7 @@ class Game:
                 'default_teams': default_teams, 'default_team_names': default_names,
             }
         minimum, maximum = self.player_limits()
-        maps = chain_match.map_options(self.root) if self.mode == 'chain' else []
+        maps = self.runner.map_options(self.root) if self.runner else []
         if self.mode == 'team_mech':
             maps = mech_match.map_options(self.root)
         return {'id': self.id, 'title': self.title, 'mode': self.mode, 'default_bot': default_bot,
@@ -116,7 +123,8 @@ ESCORT = Game('escort', 'AI Escort · 4v4v4 滑步弓', include_bot=False, mode=
 CHAIN = Game('chain', 'AI 链球大战 · 锁链大乱斗', include_bot=False, mode='chain')
 DUNGEON = Game('dungeon', '机器人小队 · 首期三兵种', include_bot=False, mode='dungeon')
 MECH = Game('mech', '机甲大战 · 双机联赛', include_bot=False, mode='team_mech')
-GAMES = {game.id: game for game in (KNOCKBACK, SMASH, ESCORT, CHAIN, DUNGEON, MECH) if game.rule_path.is_file()}
+ELEMENT = Game('element', '元素反应乱斗', include_bot=False, mode='element')
+GAMES = {game.id: game for game in (KNOCKBACK, SMASH, ESCORT, CHAIN, DUNGEON, MECH, ELEMENT) if game.rule_path.is_file()}
 DEFAULT_GAME = next(iter(GAMES.values()))
 RULES = DEFAULT_GAME.rules
 
@@ -146,7 +154,7 @@ def select(bot, ids, *, game=DEFAULT_GAME):
                for entry in game.competitors()}
     entries.update({entry['id']: (entry['name'], game.root / 'entrants-extra' / entry['id'])
                     for entry in game.extras()})
-    entries.update({entry['id']: (entry['name'], entry['id'] if game.mode == 'chain' else game.practice_root / entry['id'])
+    entries.update({entry['id']: (entry['name'], entry['id'] if game.runner else game.practice_root / entry['id'])
                     for entry in game.practice()})
     if any(key not in entries for key in ids):
         raise ValueError('对手不在名单中，请刷新页面')
@@ -165,7 +173,7 @@ def play(bots, games, seed, progress=lambda _: None, on_match=lambda _: None, *,
         raise ValueError('场数必须是 1–100000 的整数')
     if type(seed) is not int or seed < 0 or seed + games - 1 > 2**31 - 1:
         raise ValueError('种子及最后一局种子须在 0–2147483647 之间')
-    if game.mode == 'chain':
+    if game.runner:
         return asyncio.run(chain_match.play(bots, games, seed, progress, on_match, game, map_id))
     if game.mode == 'team_mech':
         return mech_match.play(bots, games, seed, progress, on_match, game, map_id)
@@ -239,7 +247,7 @@ def main():
     parser.add_argument('--team1', help='AI Escort 队伍 2 席位（1 个或逗号分隔 4 个，如 tier3_strong 或 neon,carbon,kimi,deepseek）')
     parser.add_argument('--team2', help='AI Escort 队伍 3 席位（1 个或逗号分隔 4 个，如 tier4_master）')
     parser.add_argument('--names', help='AI Escort 三支队伍名（逗号分隔，可选）')
-    parser.add_argument('--map', default='all', help='推车护送或链球大战的地图 ID，all 轮换全部地图')
+    parser.add_argument('--map', default='all', help='推车护送、链球大战或元素反应乱斗的地图 ID，all 轮换全部地图')
     parser.add_argument('--games', type=int, default=2)
     parser.add_argument('--seed', type=int, default=1)
     args = parser.parse_args()

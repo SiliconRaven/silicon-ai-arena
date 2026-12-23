@@ -16,7 +16,7 @@
 | 离线核对全部 7 款游戏的正式榜 | [复算各款游戏的正式榜](#复算各款游戏的正式榜) | 仅需 Python 3.10+ |
 | 校验链球下半场数据与 16 份公开源码 | [复算链球正式榜](#复算链球正式榜) | 仅需 Python 3.10+ |
 | 用原地图、席位和种子重新执行链球某一场 | [重跑一场正式比赛](#重跑一场正式比赛) | Python 3.10+ 与 C++17 `g++`（或 Docker） |
-| 指定视频选手新打一局并看回放 | [跑一局看回放](#跑一局看回放) · [六款游戏的单局命令](#六款游戏的单局命令) | Python 3.10+（除机器人小队外还需 `g++`） |
+| 指定视频选手新打一局并看回放 | [跑一局看回放](#跑一局看回放) · [七款游戏的单局命令](#七款游戏的单局命令) | Python 3.10+（除机器人小队外还需 `g++`） |
 | 用命令行批量排赛并读榜 | [批量排赛和读榜](#批量排赛和读榜) | 同上 |
 
 查榜、复算和运行已有选手都**不调用在线模型，不需要 API 密钥**。
@@ -81,7 +81,7 @@ python -m arena.verify_chain
 
 ## 重跑一场正式比赛
 
-接下来会编译并执行选手代码。**本机命令和网页控制台没有容器隔离，请只运行可信程序。** 链球、推车、机甲、击退和全明星需要支持 C++17 的 `g++`（建议 GCC 11 或更新版本）。Windows 可使用 [w64devkit](https://github.com/skeeto/w64devkit/releases) 并把 `bin` 加入 PATH（例如 PowerShell 运行 `$env:Path = "C:\w64devkit\bin;$env:Path"`）；Ubuntu / Debian 可运行 `sudo apt install g++`。
+接下来会编译并执行选手代码。**本机命令和网页控制台没有容器隔离，请只运行可信程序。** 链球、推车、机甲、击退、全明星和元素需要支持 C++17 的 `g++`（建议 GCC 11 或更新版本）。Windows 可使用 [w64devkit](https://github.com/skeeto/w64devkit/releases) 并把 `bin` 加入 PATH（例如 PowerShell 运行 `$env:Path = "C:\w64devkit\bin;$env:Path"`）；Ubuntu / Debian 可运行 `sudo apt install g++`。
 
 **本机已有编译器**：
 
@@ -136,7 +136,7 @@ python server.py
 3. 「对战场数」填 `1`，「起始种子」填 `42`，点「开始对战」。首次需要编译，等待出现比赛结果。
 4. 在「比赛结果」第 1 局旁点「观看 3D 回放」。看完后回终端按 `Ctrl+C` 停止服务。
 
-## 六款游戏的单局命令
+## 七款游戏的单局命令
 
 在仓库根目录执行对应命令。各游戏的正式选手 ID 可在对应游戏目录的 `entrants/roster.json` 中查到；要把自己写好的程序加进阵容，直接附加 `--bot "<交卷目录>"`（具体交卷目录见[首页交卷目录表](README.md#2-让自己的-ai-写程序直接挑战视频里的选手无需-docker)）。
 
@@ -170,9 +170,14 @@ python -m arena.public_match --game escort --team0 astra,sol,stepfun,glm --team1
 python -m arena.public_match --game mech --opponents astra-team2 deepseek-team2 hydrogen-team2 grok-team2 --games 1 --seed 42
 ```
 
+**元素反应乱斗**（每局 2–8 人）
+```sh
+python -m arena.public_match --game element --opponents astra-r2 sol-r2 fable-r2 neon-r2 --map skyisles --games 1 --seed 42
+```
+
 **命令行打完后怎么回看？** 根据终端输出的 `output` 目录名打开 `output/<目录名>/summary.json`：
 - 击退、全明星、机器人小队：直接双击同目录的 `0001.html`。
-- 链球、推车、机甲：让 `python server.py` 保持运行，在另一个终端运行下面一行，粘贴 `output` 目录名（不带引号），把打印出的链接复制到浏览器即可观看（无需重打）：
+- 链球、推车、机甲、元素：让 `python server.py` 保持运行，在另一个终端运行下面一行，粘贴 `output` 目录名（不带引号），把打印出的链接复制到浏览器即可观看（无需重打）：
 
 ```sh
 python -c "import json; from pathlib import Path; p=Path('output')/input('output ID > ').strip()/'summary.json'; print('http://127.0.0.1:8786'+json.loads(p.read_text(encoding='utf-8'))['matches'][0]['replay'])"

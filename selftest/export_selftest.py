@@ -9,11 +9,11 @@ import subprocess
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech')
+GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech', 'element')
 TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
          'export_selftest.py', 'render_effort.py')
 # The reviewed analysis inputs retain public competition IDs for offline checks.
-ANALYSIS_GAMES = (*GAMES, 'element')
+ANALYSIS_GAMES = GAMES
 ANALYSIS_DATA = {
     'practice': ANALYSIS_GAMES,
     'faults': ANALYSIS_GAMES,
