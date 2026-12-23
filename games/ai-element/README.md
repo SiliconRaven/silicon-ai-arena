@@ -4,6 +4,8 @@
 
 [返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#七款游戏的单局命令) · [正式比分](../../results/element.md) · [测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [第二轮选手](entrants/roster.json) · [第一轮选手](entrants-extra/roster.json) · [回放与许可](assets/CREDITS.md)
 
+这里是第一季单人赛。第二季三人一队，规则数值和地图有调整，见[团队赛](../ai-element-teams/README.md)。
+
 ## 快速跑一局
 
 在含 `arena/` 和 `server.py` 的仓库根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：

@@ -14,6 +14,7 @@ GAMES = {
     'knockback': ('击退擂台', 6000),
     'dungeon': ('机器人小队', 5000),
     'element': ('元素反应乱斗', 158400),
+    'element-teams': ('元素反应乱斗团队赛', 1120),
 }
 REUSED = 6720 + 4032
 SUPPLEMENT = 44736
@@ -21,7 +22,7 @@ SUPPLEMENT = 44736
 
 def verify_game(game):
     title, expected = GAMES[game]
-    counts = import_module(f'arena.ledger_{game}').verify()
+    counts = import_module(f"arena.ledger_{game.replace('-', '_')}").verify()
     reused = REUSED if game == 'chain' else 0
     extra = SUPPLEMENT if game == 'element' else 0
     total = sum(counts.values()) - reused - extra

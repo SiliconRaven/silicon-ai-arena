@@ -13,7 +13,7 @@ from arena import ROOT, public_match, replay
 SHARED_FILES = (
     "LICENSE", "AGENTS.md", "start.cmd", "server.py", "index.html",
     "arena/__init__.py", "arena/native_match.py", "arena/escort_match.py", "arena/chain_match.py",
-    "arena/element_match.py",
+    "arena/element_match.py", "arena/element_teams.py", "arena/element_formation.py", "arena/element_signals.py",
     "arena/public_match.py", "arena/replay.py", "arena/package.py", "arena/mech_match.py",
     "arena/tournament.py", "arena/team_hub.py", "arena/dungeon_replay.py", "arena/play.py",
 )
@@ -39,10 +39,16 @@ ELEMENT_GAME_FILES = (
     "workspace/RULES.md", "workspace/baseline/bot.cpp", "prompts/PROMPT.md", "PLAYER_PACKAGE.md",
     "rules.json", "game/maps.json", "native/referee.cpp", "native/bot_sparring.cpp",
     "native/include/engine.hpp", "native/include/json.hpp", "native/include/player.hpp", "assets/CREDITS.md",
-    "replay/sfx/CREDITS.md",
 )
 PROGRAM_SUFFIXES = {".cpp", ".h", ".hpp", ".hh", ".inc"}
 REPLAY_SUFFIXES = {".html", ".css", ".js", ".json", ".mp3"}
+
+
+def shared_sounds() -> dict[str, bytes]:
+    """The element sounds are kept once, with the solo game."""
+    folder = public_match.ELEMENT.root / "replay/sfx"
+    return {path.relative_to(ROOT).as_posix(): path.read_bytes()
+            for path in folder.iterdir() if path.suffix == ".mp3" or path.name == "CREDITS.md"}
 
 
 def shared_three() -> dict[str, bytes]:
@@ -53,7 +59,7 @@ def shared_three() -> dict[str, bytes]:
 
 def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str, bytes]:
     if with_entrants and not game.runner:
-        raise ValueError("The audience package is supported for Chain Arena and Element Arena only")
+        raise ValueError("The audience package is supported for Chain Arena and the Element Arena games only")
     prefix = game.root.relative_to(ROOT).as_posix()
     files = {name: (ROOT / name).read_bytes() for name in SHARED_FILES}
     if (game.root / 'workspace.zip').is_file():
@@ -91,14 +97,17 @@ def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str
         return files
     if game.runner:
         names = CHAIN_GAME_FILES
-        if game.mode == "element":
+        if game.mode in ("element", "team_element"):
             names = [*ELEMENT_GAME_FILES, *(path.relative_to(game.root).as_posix()
                      for path in (game.root / "replay").rglob("*") if path.suffix in REPLAY_SUFFIXES)]
-            files.update(shared_three())
+            if game.mode == "team_element":
+                names.extend(["game/modes.json", "workspace/baseline/formation.json"])
+            files.update(shared_three() | shared_sounds())
         files.update({f"{prefix}/{name}": (game.root / name).read_bytes() for name in names})
         files["README.md"] = files[f"{prefix}/PLAYER_PACKAGE.md"]
         files[f"{prefix}/entrants/roster.json"] = b"[]\n"
-        files[f"{prefix}/workspace/my-bot/bot.cpp"] = files[f"{prefix}/workspace/baseline/bot.cpp"]
+        for name in [name for name in names if name.startswith("workspace/baseline/")]:
+            files[f"{prefix}/workspace/my-bot/{name.removeprefix('workspace/baseline/')}"] = files[f"{prefix}/{name}"]
         if with_entrants:
             # Only the listed entry points are public. Never walk player directories.
             entries = game.competitors()
@@ -106,14 +115,19 @@ def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str
                 raise ValueError("Run from the full repository to include the public roster")
             for folder, rows in (("entrants", entries), ("entrants-extra", game.extras())):
                 for entry in rows:
-                    key = entry["id"]
-                    if not key.isascii() or not key.replace("-", "").isalnum():
-                        raise ValueError("Invalid contestant ID")
-                    path = game.root / folder / key / "bot.cpp"
-                    if path.resolve() != path:
-                        raise ValueError("Contestant sources cannot be symlinks")
-                    files[f"{prefix}/{folder}/{key}/bot.cpp"] = path.read_bytes()
-                files[f"{prefix}/{folder}/roster.json"] = (game.root / folder / "roster.json").read_bytes()
+                    names = [f"{m['id']}/bot.cpp" for m in entry.get("members", ())] or ["bot.cpp"]
+                    if "formation_sha256" in entry:
+                        names.append("formation.json")
+                    for name in names:
+                        key = f"{entry['id']}/{name}"
+                        if not key.isascii() or not all(part.replace("-", "").isalnum() for part in key.split("/")[:-1]):
+                            raise ValueError("Invalid contestant ID")
+                        path = game.root / folder / key
+                        if path.resolve() != path:
+                            raise ValueError("Contestant sources cannot be symlinks")
+                        files[f"{prefix}/{folder}/{key}"] = path.read_bytes()
+                if rows:
+                    files[f"{prefix}/{folder}/roster.json"] = (game.root / folder / "roster.json").read_bytes()
             files[f"{prefix}/README.md"] = (game.root / "README.md").read_bytes()
             files["README.md"] = (game.root / "AUDIENCE.md").read_bytes()
             files[f"{prefix}/AUDIENCE.md"] = files["README.md"]
@@ -173,12 +187,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--game", choices=public_match.GAMES, default=public_match.DEFAULT_GAME.id)
     parser.add_argument("--out", type=Path)
-    parser.add_argument("--with-entrants", action="store_true", help="Include the public roster (chain or element)")
+    parser.add_argument("--with-entrants", action="store_true", help="Include the public roster (chain, element or element-teams)")
     args = parser.parse_args()
     name = "player-package.zip" if args.game == "knockback" else f"{args.game}-player-package.zip"
     if args.with_entrants:
         if not public_match.GAMES[args.game].runner:
-            parser.error("--with-entrants requires --game chain or --game element")
+            parser.error("--with-entrants requires --game chain, element or element-teams")
         name = f"{args.game}-audience.zip"
     out = args.out or ROOT / "output" / name
     data = bundle(public_match.GAMES[args.game], with_entrants=args.with_entrants)

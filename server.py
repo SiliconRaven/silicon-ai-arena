@@ -6,7 +6,7 @@ import threading
 from urllib.parse import parse_qs, urlsplit
 import uuid
 
-from arena import ROOT, escort_match, mech_match, package, public_match
+from arena import ROOT, element_teams, escort_match, mech_match, package, public_match
 
 STATIC_TYPES = {
     '.html': 'text/html; charset=utf-8',
@@ -92,15 +92,18 @@ class Handler(BaseHTTPRequestHandler):
             if image.is_relative_to(directory) and image.suffix == '.png' and image.is_file():
                 return self.respond(200, image.read_bytes(), 'image/png')
             return self.respond(404, {'error': '找不到角色图片'})
-        if url.path.startswith(('/escort-replay/', '/chain-replay/', '/mech-replay/', '/element-replay/')):
+        if url.path.startswith(('/escort-replay/', '/chain-replay/', '/mech-replay/', '/element-replay/',
+                                '/element-teams-replay/')):
             prefix, _, asset = url.path[1:].partition('/')
             game = public_match.GAMES.get(prefix.removesuffix('-replay'))
             if game is not None:
                 directory = (game.root / 'replay').resolve()
-                if game.mode in ('team_mech', 'element') and asset.startswith('three/'):
-                    directory = (public_match.CHAIN.root / 'replay/three').resolve()
-                    asset = asset.removeprefix('three/')
-                if game.mode == 'element' and asset in ('rules.json', 'maps.json'):
+                # Three.js is kept once, with the chain game, and the element sounds once, with the solo game.
+                if game.mode in ('team_mech', 'element', 'team_element') and asset.startswith('three/'):
+                    directory = (public_match.CHAIN.root / 'replay').resolve()
+                if game.mode == 'team_element' and asset.startswith('sfx/'):
+                    directory = (public_match.ELEMENT.root / 'replay').resolve()
+                if game.mode in ('element', 'team_element') and asset in ('rules.json', 'maps.json'):
                     # The skill gallery prints the numbers and maps the referee uses.
                     directory = (game.root / ('game' if asset == 'maps.json' else '')).resolve()
                 target = (directory / asset).resolve()
@@ -154,7 +157,10 @@ class Handler(BaseHTTPRequestHandler):
                 bot, character = data.get('bot'), data.get('character')
                 if character is not None and (bot is None or character not in game.characters):
                     raise ValueError('请选择有效的小人形象')
-                bots = public_match.select(bot, data['opponents'], game=game)
+                if game.mode == 'team_element':
+                    bots = element_teams.lineup(game, data['teams'], bot, data.get('team_names'))
+                else:
+                    bots = public_match.select(bot, data['opponents'], game=game)
                 map_id = data.get('map', 'all')
                 if game.runner:
                     game.runner.schedule(game.root, map_id)

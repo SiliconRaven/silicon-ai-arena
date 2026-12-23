@@ -10,7 +10,8 @@ import json
 from pathlib import Path
 import uuid
 
-from arena import GAMES_DIR, ROOT, chain_match, dungeon_replay, element_match, escort_match, mech_match, native_match, replay
+from arena import (GAMES_DIR, ROOT, chain_match, dungeon_replay, element_match, element_teams, escort_match, mech_match,
+                   native_match, replay)
 
 CHARACTER_NAMES = {
     'astra': 'GPT Astra', 'claude': 'Claude', 'deepseek': 'DeepSeek', 'doubao': '豆包',
@@ -34,7 +35,7 @@ class Game:
     @property
     def runner(self):
         """The module that plays this game over aae-step-1, or None for the other kinds of match."""
-        return {'chain': chain_match, 'element': element_match}.get(self.mode)
+        return {'chain': chain_match, 'element': element_match, 'team_element': element_teams}.get(self.mode)
 
     @property
     def practice_root(self):
@@ -54,7 +55,7 @@ class Game:
 
     @cached_property
     def characters(self):
-        if self.mode in ('team_escort', 'team_mech', 'chain', 'element', 'dungeon'):
+        if self.runner or self.mode in ('team_escort', 'team_mech', 'dungeon'):
             return {}
         return {key: CHARACTER_NAMES.get(key, key) for key in replay.character_ids(self.root / 'assets')}
 
@@ -79,8 +80,8 @@ class Game:
     def player_limits(self):
         if self.mode == 'chain':
             return self.rules['match']['min_teams'], self.rules['match']['max_teams']
-        if self.mode == 'element':
-            return element_match.PLAYERS
+        if self.mode in ('element', 'team_element'):
+            return self.runner.PLAYERS
         return self.rules['min_players'], self.rules['max_players']
 
     def options(self):
@@ -104,6 +105,12 @@ class Game:
                 'maps': escort_match.load_maps(self.root),
                 'default_teams': default_teams, 'default_team_names': default_names,
             }
+        if self.mode == 'team_element':
+            return {
+                'id': self.id, 'title': self.title, 'mode': self.mode, 'default_bot': default_bot,
+                'competitors': competitors, 'practice': practice, 'maps': element_teams.map_options(self.root),
+                'default_teams': ['yellow', 'green'] if competitors else ['self', 'pyro'],
+            }
         minimum, maximum = self.player_limits()
         maps = self.runner.map_options(self.root) if self.runner else []
         if self.mode == 'team_mech':
@@ -124,7 +131,9 @@ CHAIN = Game('chain', 'AI 链球大战 · 锁链大乱斗', include_bot=False, m
 DUNGEON = Game('dungeon', '机器人小队 · 首期三兵种', include_bot=False, mode='dungeon')
 MECH = Game('mech', '机甲大战 · 双机联赛', include_bot=False, mode='team_mech')
 ELEMENT = Game('element', '元素反应乱斗', include_bot=False, mode='element')
-GAMES = {game.id: game for game in (KNOCKBACK, SMASH, ESCORT, CHAIN, DUNGEON, MECH, ELEMENT) if game.rule_path.is_file()}
+ELEMENT_TEAMS = Game('element-teams', '元素反应乱斗 · 团队赛', include_bot=False, mode='team_element')
+GAMES = {game.id: game for game in (KNOCKBACK, SMASH, ESCORT, CHAIN, DUNGEON, MECH, ELEMENT, ELEMENT_TEAMS)
+         if game.rule_path.is_file()}
 DEFAULT_GAME = next(iter(GAMES.values()))
 RULES = DEFAULT_GAME.rules
 
@@ -242,12 +251,14 @@ def main():
     parser = argparse.ArgumentParser(description='运行本地对战')
     parser.add_argument('--game', choices=GAMES, default=DEFAULT_GAME.id, help='游戏 ID')
     parser.add_argument('--bot', help='你的程序文件夹。机器人小队使用 Python，其他游戏使用 C++')
-    parser.add_argument('--opponents', nargs='+', help='所选游戏的内置选手 ID（推车护送请用 --team 参数）')
-    parser.add_argument('--team0', help='AI Escort 队伍 1 席位（1 个或逗号分隔 4 个，如 self,tier2_mid,tier2_mid,tier2_mid）')
-    parser.add_argument('--team1', help='AI Escort 队伍 2 席位（1 个或逗号分隔 4 个，如 tier3_strong 或 neon,carbon,kimi,deepseek）')
-    parser.add_argument('--team2', help='AI Escort 队伍 3 席位（1 个或逗号分隔 4 个，如 tier4_master）')
-    parser.add_argument('--names', help='AI Escort 三支队伍名（逗号分隔，可选）')
-    parser.add_argument('--map', default='all', help='推车护送、链球大战或元素反应乱斗的地图 ID，all 轮换全部地图')
+    parser.add_argument('--opponents', nargs='+', help='所选游戏的内置选手 ID（推车护送和元素反应乱斗团队赛请用 --team0 等参数）')
+    parser.add_argument('--team0', help='第 1 队。推车护送填 1 个或逗号分隔的 4 个席位，如 self,tier2_mid,tier2_mid,tier2_mid；'
+                             '元素反应乱斗团队赛填队伍 ID（如 yellow）、self 或逗号分隔的 3 个席位，如 self,sol,sage')
+    parser.add_argument('--team1', help='第 2 队，写法同上')
+    parser.add_argument('--team2', help='第 3 队，写法同上。元素反应乱斗团队赛可以不填')
+    parser.add_argument('--team3', help='第 4 队，仅用于元素反应乱斗团队赛，可以不填')
+    parser.add_argument('--names', help='各队队名（逗号分隔，可选）')
+    parser.add_argument('--map', default='all', help='推车护送、链球大战或元素反应乱斗（含团队赛）的地图 ID，all 轮换全部地图')
     parser.add_argument('--games', type=int, default=2)
     parser.add_argument('--seed', type=int, default=1)
     args = parser.parse_args()
@@ -269,9 +280,14 @@ def main():
                 game=game, map_id=args.map,
             )
         else:
-            if not args.opponents:
+            if game.mode == 'team_element':
+                sides = [side for side in (args.team0, args.team1, args.team2, args.team3) if side]
+                bots = element_teams.lineup(game, sides or game.options()['default_teams'], args.bot,
+                                            args.names.split(',') if args.names else None)
+            elif not args.opponents:
                 parser.error('--opponents is required for this game')
-            bots = select(args.bot, args.opponents, game=game)
+            else:
+                bots = select(args.bot, args.opponents, game=game)
             result = play(bots, args.games, args.seed,
                           lambda state: print(f"\r已完成 {state['completed']}/{state['games']}", end='', flush=True),
                           game=game, map_id=args.map)

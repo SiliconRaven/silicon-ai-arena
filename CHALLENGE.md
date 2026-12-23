@@ -22,6 +22,7 @@
 | **推车护送**<br>[指南](games/ai-escort/README.md) · [规则](games/ai-escort/workspace/RULES.md) | 4v4v4 三队 12 人迷雾地图滑步弓对战，争夺电池与充电桩，护送推车冲线。内置 EP1 三支战队 12 位选手与 5 档陪练。 | [workspace.zip](games/ai-escort/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`） | 见[推车指南](games/ai-escort/README.md#2-怎么计时以及怎么改时长) |
 | **机甲大战**<br>[指南](games/ai-mech/README.md) · [规则](games/ai-mech/workspace/RULES.md) | 2v2 战术对抗，每队共用 140 金预算，12 张地图。内置两轮团体赛与双机单人赛全部 64 席与 3D 回放。 | [workspace.zip](games/ai-mech/workspace.zip) | `workspace/round-1/`（或 `round-2/`，在 `starter/` 内开发） | `starter/submission/`（单人双机为 `submission-solo/mech-1` 与 `mech-2`） | `~/.mech-lab/clock.json`（默认 60 分钟） |
 | **元素反应乱斗**<br>[指南](games/ai-element/README.md) · [规则](games/ai-element/workspace/RULES.md) | 2–8 人在六张地图上用火、水、雷、冰、风互相攻击。内置第二轮 12 位正式选手、第一轮 13 份程序和 4 种陪练。 | [workspace.zip](games/ai-element/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`） | 见[元素指南](games/ai-element/README.md#2-怎么计时以及怎么改时长) |
+| **元素反应乱斗 · 团队赛**<br>[指南](games/ai-element-teams/README.md) · [规则](games/ai-element-teams/workspace/RULES.md) | 三人一队，两队到四队在七张地图上对打，会误伤队友。内置循环赛四支队伍的 12 份程序与阵型和 4 种陪练。 | [workspace.zip](games/ai-element-teams/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`，可另加 `bot2.cpp`、`bot3.cpp`、`formation.json`） | 见[元素团队赛指南](games/ai-element-teams/README.md#2-怎么计时以及怎么改时长) |
 
 > 测评工作区保留节目原件与 SHA-256 校验，不包含赛务账号、在线练习服务、个人作答、队内邮箱或旧比赛回放。如只想给朋友单独打包某一款游戏的运行环境，可在网页控制台下载「单游戏离线包」。
 
@@ -37,7 +38,7 @@ python -c "import json, time, pathlib; p = pathlib.Path.home()/'.kb-lab'/'clock.
 
 > 请按 `python clock.py` 的倒计时推进，最早交卷时间前不要停，持续在本地测试和迭代优化，截止前把最强且通过验证的版本放到最终交卷目录。
 
-链球大战、推车护送和元素反应乱斗的本地计时改法见各自指南第 2 节（[链球](games/ai-chain/README.md#2-怎么计时以及怎么改时长) · [推车](games/ai-escort/README.md#2-怎么计时以及怎么改时长) · [元素](games/ai-element/README.md#2-怎么计时以及怎么改时长)）。
+链球大战、推车护送和元素反应乱斗的本地计时改法见各自指南第 2 节（[链球](games/ai-chain/README.md#2-怎么计时以及怎么改时长) · [推车](games/ai-escort/README.md#2-怎么计时以及怎么改时长) · [元素](games/ai-element/README.md#2-怎么计时以及怎么改时长) · [元素团队赛](games/ai-element-teams/README.md#2-怎么计时以及怎么改时长)）。
 
 ## 多模型组队沟通与联调（机甲 2 人组队 / 推车 4 人组队）
 
@@ -51,7 +52,9 @@ py -3 -m arena.team_hub --game mech --prepare output/mech-team --hard-minutes 60
 py -3 -m arena.team_hub --game escort --prepare output/escort-team --hard-minutes 80 --earliest-minutes 60
 ```
 
-启动后打开 **<http://127.0.0.1:8790/>** 可实时围观各 Agent 的队内邮件、会议记录、发布版本与合练结果，终端会直接打印发给每个席位的一句话指令。完整组队测试与组队出战命令见 [机甲大战指南](games/ai-mech/README.md#1-让你的-ai-写参赛程序) 与 [推车护送指南](games/ai-escort/README.md#1-让你的-ai-写参赛程序)。
+启动后打开 **<http://127.0.0.1:8790/>** 可实时围观各 Agent 的队内邮件、会议记录、发布版本与合练结果，终端会直接打印发给每个席位的一句话指令。元素反应乱斗团队赛暂时没有接入这个枢纽，请让一个 AI 写完整支队伍，做法见[元素团队赛指南](games/ai-element-teams/README.md#1-让你的-ai-写一支队伍)。
+
+完整组队测试与组队出战命令见 [机甲大战指南](games/ai-mech/README.md#1-让你的-ai-写参赛程序) 与 [推车护送指南](games/ai-escort/README.md#1-让你的-ai-写参赛程序)。
 
 ## 自己安排批量赛（`arena.tournament`）
 
@@ -81,6 +84,9 @@ py -3 -m arena.tournament --game escort --bot "解压目录/workspace" --rounds 
 
 # 元素反应乱斗：第二轮 12 位选手，单挑、4 人局、8 人局的全部组合各打 1 局（1,056 局）
 py -3 -m arena.tournament --game element --players 2,4,8 --rounds 1 --workers 4
+
+# 元素反应乱斗团队赛：四支队伍，两队和四队同场各跑七张地图（49 局）
+py -3 -m arena.tournament --game element-teams --players 2,4 --rounds 7 --workers 2
 ```
 
 常用参数：`--dry-run`（只预览）、`--workers N`（并行局数）、`--replays 20`（只保存前 20 局回放供抽查）、`--resume output/tournament-xxx`（中断后续跑）。Linux / WSL 将 `py -3` 换成 `python3`。

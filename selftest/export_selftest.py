@@ -9,11 +9,11 @@ import subprocess
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech', 'element')
+GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech', 'element', 'element-teams')
 TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
          'export_selftest.py', 'render_effort.py')
 # The reviewed analysis inputs retain public competition IDs for offline checks.
-ANALYSIS_GAMES = GAMES
+ANALYSIS_GAMES = tuple(game for game in GAMES if game != 'element-teams')
 ANALYSIS_DATA = {
     'practice': ANALYSIS_GAMES,
     'faults': ANALYSIS_GAMES,
@@ -60,12 +60,16 @@ def export(revision, output):
         'chain': ('ep1-h1', 'extra10-h1', 'extra10-h2', 'extra12-h1', 'extra12-h2', 'challenge'),
         'element': ('r1', 'r2', 'helium'), 'knockback': ('r1', 'r2'), 'smash': ('r2',),
         'mech': ('team1', 'team2', 'solo'), 'dungeon': ('matches',), 'escort': ('matches',),
+        'element-teams': ('league',),
     }.items():
         base = f'results/ledgers/{game}/'
-        record = f'coding/records/{game}.json'
-        required.update({f'arena/ledger_{game}.py', record, f'results/{game}.md',
+        required.update({f"arena/ledger_{game.replace('-', '_')}.py", f'results/{game}.md',
                          base + ('index.json' if game == 'chain' else 'standings.json')})
         required.update(base + stage + '.jsonl.gz' for stage in stages)
+        if game not in ANALYSIS_GAMES:  # Its coding records are not published yet.
+            continue
+        record = f'coding/records/{game}.json'
+        required.add(record)
         for row in json.loads(git('cat-file', 'blob', f'{commit}:{record}')):
             if row.get('recipe'):
                 recipes.add(row['recipe'])

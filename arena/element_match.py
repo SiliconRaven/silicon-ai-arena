@@ -34,8 +34,9 @@ class Seat(chain_match.Seat):
 
 
 def only_bot_cpp(folder, cache):
-    """The event took bot.cpp and nothing else, so other workspace files neither help nor trigger a rebuild."""
-    path = folder / 'bot.cpp'
+    """The event took bot.cpp and nothing else, so other workspace files neither help nor trigger a rebuild.
+    `folder` may also name the source file itself."""
+    path = folder if folder.suffix == '.cpp' else folder / 'bot.cpp'
     if not path.is_file():
         raise ValueError(f'程序文件夹中缺少 bot.cpp：{folder}')
     source = path.read_bytes()
@@ -64,10 +65,10 @@ async def run_match(setup, names, base, field, seed):
 
 def tally(doc):
     """Scores, knock-outs and places of one match, by side. Scoring is the event's fair-share@1.0."""
-    points = doc['META']['rules']['score']
+    points, size = doc['META']['rules']['score'], doc['META']['rules']['teams']['size']
     kills = next(e['kills'] for e in reversed(doc['EVNT']) if e['type'] == 'match_end')
     n = len(kills)
     places = [doc['RSLT']['ranks'].index(k)+1 for k in range(n)]
-    scores = [round((points['place_points']*(n-p) + points['kill_points']*n*k) / (n-1), 4)
+    scores = [round((points['place_points']*(n-p) + points['kill_points']*n*k/size) / (n-1), 4)
               for p, k in zip(places, kills)]
     return dict(scores=scores, kills=kills, ranks=places)

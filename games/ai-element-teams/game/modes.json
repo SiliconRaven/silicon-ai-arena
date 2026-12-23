@@ -1,0 +1,14 @@
+{
+  "default": "3v3v3v3",
+  "event": {"kind": "alliance", "modes": ["3v3v3v3", "3v3"]},
+  "modes": {
+    "duel": {"label": "单挑", "teams": {"count": 2, "size": 1}},
+    "ffa4": {"label": "4 人混战", "teams": {"count": 4, "size": 1}},
+    "ffa8": {"label": "8 人混战", "teams": {"count": 8, "size": 1}},
+    "ffa6": {"label": "6 人混战", "teams": {"count": 6, "size": 1}},
+    "2v2": {"label": "2v2", "teams": {"count": 2, "size": 2}},
+    "3v3": {"label": "3v3", "teams": {"count": 2, "size": 3}},
+    "2v2v2": {"label": "三队 2 人", "teams": {"count": 3, "size": 2}},
+    "2v2v2v2": {"label": "四队 2 人", "teams": {"count": 4, "size": 2}}
+  }
+}

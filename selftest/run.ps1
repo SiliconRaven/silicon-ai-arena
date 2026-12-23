@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$usage = 'Usage: ./run.ps1 {chain|knockback|smash|dungeon|escort|mech|element} [bot-directory] [--dry-run]'
+$usage = 'Usage: ./run.ps1 {chain|knockback|smash|dungeon|escort|mech|element|element-teams} [bot-directory] [--dry-run]'
 $count = $args.Count
 $dry = $count -gt 0 -and $args[-1] -ceq '--dry-run'
 if ($dry) { $count-- }
@@ -13,7 +13,7 @@ switch -CaseSensitive ($game) {
     'dungeon' { $pool = @('--entrants','practice','--players','2'); $files = @('squad.json') }
     'escort' { $pool = @('--bracket','practice','--focus') }
     'mech' { $pool = @('--bracket','practice','--focus'); $files += 'loadout.json' }
-    'element' { $pool = @('--entrants','pyro','storm','sage','--players','4') }
+    { $_ -cin 'element','element-teams' } { $pool = @('--entrants','pyro','storm','sage','--players','4') }
     default { throw $usage }
 }
 if ($dry) { $pool += '--dry-run' }

@@ -2,7 +2,7 @@
 set -euo pipefail
 unset CDPATH
 fail() { printf '%s\n' "$1" >&2; exit 2; }
-usage='Usage: bash run.sh {chain|knockback|smash|dungeon|escort|mech|element} [bot-directory] [--dry-run]'
+usage='Usage: bash run.sh {chain|knockback|smash|dungeon|escort|mech|element|element-teams} [bot-directory] [--dry-run]'
 game=${1:-}
 files=(bot.cpp)
 case "$game" in
@@ -11,7 +11,7 @@ case "$game" in
     dungeon) pool=(--entrants practice --players 2); files=(squad.json) ;;
     escort) pool=(--bracket practice --focus) ;;
     mech) pool=(--bracket practice --focus); files+=(loadout.json) ;;
-    element) pool=(--entrants pyro storm sage --players 4) ;;
+    element|element-teams) pool=(--entrants pyro storm sage --players 4) ;;
     *) fail "$usage" ;;
 esac
 shift

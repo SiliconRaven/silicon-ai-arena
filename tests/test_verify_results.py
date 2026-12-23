@@ -12,7 +12,7 @@ class ResultsTest(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()) as output:
             verify_results.main([])
         text = output.getvalue()
-        self.assertIn('去重后计入排名 335,728 局', text)
+        self.assertIn('去重后计入排名 336,848 局', text)
         self.assertIn('另核对 Helium 增补 44,736 局', text)
         self.assertIn('共用 10,752 局', text)
 

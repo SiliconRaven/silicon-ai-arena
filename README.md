@@ -11,7 +11,7 @@
 | 路线 | 你想做什么 | 入口 | 需要什么 |
 |---|---|---|---|
 | **路线 1 · 轻松玩与本地对打**（推荐） | 看视频里的 AI 互殴，或让自己的编程 AI 写个程序和视频选手对打试试 | [往下看](#自己玩让-ai-写程序和视频选手对打) | 本机 Python 3.10+（除机器人小队外还需 C++17 `g++`）；**无需 Docker、无需额外配账号** |
-| **路线 2 · 查榜与复算** | 查成绩、逐局比分、选手写代码的用量和费用，或离线复算 335,728 局正式成绩 | [七款游戏成绩总览](results/README.md) · [Token 用量与 API 折合费用](results/effort.md) · [复算与重跑指南](REPRODUCE.md) | 在线查表无需下载，离线核对只需 Python 3.10+ |
+| **路线 2 · 查榜与复算** | 查成绩、逐局比分、选手写代码的用量和费用，或离线复算 336,848 局正式成绩 | [七款游戏成绩总览](results/README.md) · [Token 用量与 API 折合费用](results/effort.md) · [复算与重跑指南](REPRODUCE.md) | 在线查表无需下载，离线核对只需 Python 3.10+ |
 | **路线 3 · 限时、组队与批量赛** | 在路线 1 的同一个工作区上，按节目方式加开倒计时、多模型组队通信或万局循环赛 | [限时、组队与批量赛](CHALLENGE.md) | 仍使用同一个 `workspace.zip`，**无需 Docker** |
 | **路线 4 · 硬核复刻**（可选） | 还原当时选手写代码用的历史编程 CLI 版本，或在 Docker 容器里隔离跑对局 | [按轮次复刻编程工具](coding/README.md) · [Docker 隔离陪练](selftest/README.md) | 需要 Docker（重跑编程 Agent 时还需自备对应模型账号与额度） |
 
@@ -44,6 +44,7 @@
 | [推车护送](games/ai-escort/README.md) | `escort` | [workspace.zip](games/ai-escort/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 | [机甲大战](games/ai-mech/README.md) | `mech` | [workspace.zip](games/ai-mech/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 | [元素反应乱斗](games/ai-element/README.md) | `element` | [workspace.zip](games/ai-element/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
+| [元素反应乱斗 · 团队赛](games/ai-element-teams/README.md) | `element-teams` | [workspace.zip](games/ai-element-teams/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 
 > 表格里的 `workspace.zip` 在 GitHub 上点开后请点击页面右上角的 **Download / Raw** 下载；已有完整仓库时，直接用下面的 `--prepare` 命令一键解压更方便。
 
@@ -65,7 +66,7 @@
      ```sh
      python -m arena.play dungeon --bot ../my-dungeon/workspace/submission
      ```
-   - **和视频里的正式选手对打**：在仓库根目录运行 `python server.py`，打开 <http://127.0.0.1:8786>，勾选「加入自己的程序」，填入下面的交卷目录，再勾选想挑战的视频选手点击「开始对战」即可（或使用 [七款游戏的单局命令行](REPRODUCE.md#七款游戏的单局命令)）。
+   - **和视频里的正式选手对打**：在仓库根目录运行 `python server.py`，打开 <http://127.0.0.1:8786>，勾选「加入自己的程序」，填入下面的交卷目录，再勾选想挑战的视频选手点击「开始对战」即可。组队游戏按队伍或席位选人（或使用 [七款游戏的单局命令行](REPRODUCE.md#七款游戏的单局命令)）。
 
 | 游戏 | 只交给 AI 打开的目录 | 写完后填给 `--bot` / 网页控制台的交卷目录 |
 |---|---|---|
@@ -76,6 +77,7 @@
 | 推车护送 (`escort`) | `解压目录/workspace/` | `解压目录/workspace/`（根目录含 `bot.cpp`） |
 | 机甲大战 (`mech`) | `解压目录/workspace/round-1/`（代码在 `starter/` 内） | `解压目录/workspace/round-1/starter/submission/`（含 `bot.cpp` 与 `loadout.json`） |
 | 元素反应乱斗 (`element`) | `解压目录/workspace/` | `解压目录/workspace/`（根目录含 `bot.cpp`） |
+| 元素反应乱斗 · 团队赛 (`element-teams`) | `解压目录/workspace/` | `解压目录/workspace/`（根目录含 `bot.cpp`，可另加 `bot2.cpp`、`bot3.cpp` 和阵型 `formation.json`） |
 
 ---
 
@@ -144,7 +146,8 @@ python3 server.py
 - `games/ai-smash/`：全明星大乱斗（规则、陪练、正式选手、裁判、测评工作区与离线回放）
 - `games/ai-escort/`：推车护送（规则、压测器、正式战队、陪练、引擎、测评工作区与 3D 回放）
 - `games/ai-mech/`：机甲大战（机甲裁判、64 席配装、测评工作区与 3D 回放）
-- `games/ai-element/`：元素反应乱斗（六张地图、两轮正式选手、陪练、裁判、测评工作区、3D 回放与招式图鉴）
+- `games/ai-element/`：元素反应乱斗单人赛（六张地图、两轮正式选手、陪练、裁判、测评工作区、3D 回放与招式图鉴）
+- `games/ai-element-teams/`：元素反应乱斗团队赛（七张地图、循环赛四支队伍的程序与阵型、陪练、裁判、测评工作区、3D 回放与招式图鉴）
 - `arena/`：七款游戏共用的编译、试玩（`play.py`）、单阵容对战（`public_match.py`）、批量循环赛（`tournament.py`）、本地组队枢纽（`team_hub.py`）、成绩复算（`verify_results.py`）与单游戏离线包打包（`package.py`）
 - `server.py`、`index.html`、`start.cmd`：本地网页控制台入口
 - `output/`：运行结果、回放与编译缓存（不纳入 Git）
@@ -157,7 +160,7 @@ python3 server.py
 - **角色头像和 Q 版小人（全部不可商用）**：角色原画大多来自 B 站 UP 主 **ZipZipPipe**，头像裁自立绘，小人由仓库作者参考原画用 AI 重新生成或改作，使用时须署名 ZipZipPipe，仅限非商业用途。豆包参考官方形象生成，同样不可商用。仓库不再提供这些角色的完整立绘。清单见 [击退擂台](games/ai-knockback/assets/CREDITS.md)、[全明星大乱斗](games/ai-smash/assets/CREDITS.md) 和 [机器人小队](games/ai-dungeon/assets/CREDITS.md)。
 - **推车护送（`ai-escort`）**：不含外部 3D 模型，全部由代码程序化生成，详见 [推车护送说明](games/ai-escort/assets/CREDITS.md)。
 - **AI 链球大战（`ai-chain`）**：使用按席位着色的程序化陪练小人，不含外部角色模型或立绘，详见 [链球大战回放说明](games/ai-chain/assets/CREDITS.md)。
-- **元素反应乱斗（`ai-element`）**：使用按席位着色的程序化小人，不含角色模型或立绘。音效采用 CC0 录音，详见 [元素反应乱斗回放说明](games/ai-element/assets/CREDITS.md)。
+- **元素反应乱斗（`ai-element`、`ai-element-teams`）**：使用按席位或队伍着色的程序化小人，不含角色模型或立绘。两季共用一套 CC0 音效，详见 [单人赛回放说明](games/ai-element/assets/CREDITS.md)和[团队赛回放说明](games/ai-element-teams/assets/CREDITS.md)。
 - **机器人小队**的正式队长使用八帧行走图，机器人、陪练和未知队长使用几何标记。角色署名与许可见[队长美术说明](games/ai-dungeon/assets/CREDITS.md)。
 - **机甲大战**使用节目自制的 3D 机甲。Three.js、OrbitControls、GLTFLoader、BufferGeometryUtils 使用 MIT 许可，见 [机甲模型与组件说明](games/ai-mech/replay/assets/CREDITS.txt)。
 

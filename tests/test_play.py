@@ -25,7 +25,7 @@ class PlayTest(unittest.TestCase):
 
     def test_prepare_extracts_official_workspace_for_all_games(self):
         self.assertIn('arena/play.py', package.SHARED_FILES)
-        for key in ('chain', 'dungeon', 'escort', 'knockback', 'smash', 'mech', 'element'):
+        for key in ('chain', 'dungeon', 'escort', 'knockback', 'smash', 'mech', 'element', 'element-teams'):
             with self.subTest(game=key):
                 folder = self.root / 'new folder' / key
                 game = public_match.GAMES[key]
@@ -113,6 +113,9 @@ class PlayTest(unittest.TestCase):
                 slots = lineup['slots']
                 self.assertEqual([s['id'] for s in slots], ['self']*4 + ['tier1_weak']*4 + ['tier2_mid']*4)
                 self.assertEqual(slots[0]['folder'], expected)
+            elif game.id == 'element-teams':
+                self.assertEqual([name for name, _ in lineup], ['我的队伍', '纵火犯队'])
+                self.assertEqual({seat.program for seat in lineup[0][1].seats}, {expected.resolve() / 'bot.cpp'})
             else:
                 self.assertEqual(lineup[0][1], expected)
                 self.assertEqual([p if isinstance(p, str) else p.name for _, p in lineup[1:]], play.PLAYERS[game.id])
@@ -124,7 +127,7 @@ class PlayTest(unittest.TestCase):
             bot_dir = self.root / f'bot-{key}'
             bot_dir.mkdir()
             (bot_dir / game.entry_file).write_text('{}' if key == 'dungeon' else '// bot', encoding='utf-8')
-            is_3d = key in ('chain', 'mech', 'escort', 'element')
+            is_3d = key in ('chain', 'mech', 'escort', 'element', 'element-teams')
             replay = '/viewer.html?src=/output/test/0001.json' if is_3d else '/output/test/0001.html'
             for expected, options in ((game.root / 'workspace/baseline', []), (bot_dir, ['--bot', str(bot_dir)])):
                 with self.subTest(game=key, options=options):

@@ -1,4 +1,4 @@
-"""Run multi-combination parallel batch tournaments across all seven AI Arena games.
+"""Run multi-combination parallel batch tournaments across all AI Arena games.
 
 Examples:
     python -m arena.tournament --game knockback --games 1000 --workers 4
@@ -6,6 +6,7 @@ Examples:
     python -m arena.tournament --game chain --bot path/to/submission --focus --games 500 --workers 4
     python -m arena.tournament --game chain --entrants extra2 --rounds 1 --workers 4
     python -m arena.tournament --game element --players 2,4,8 --games 600 --workers 4
+    python -m arena.tournament --game element-teams --players 2,4 --games 420 --workers 4
     python -m arena.tournament --game dungeon --entrants all+practice --players 2,4,6,8,10 --games 5000 --workers 4
     python -m arena.tournament --game mech --bracket team2 --games 672 --workers 4
     python -m arena.tournament --game escort --bot path/to/workspace --games 360 --workers 4
@@ -29,7 +30,7 @@ import tempfile
 import threading
 import time
 
-from arena import ROOT, dungeon_replay, escort_match, mech_match, native_match, public_match, replay
+from arena import ROOT, dungeon_replay, element_teams, escort_match, mech_match, native_match, public_match, replay
 
 MAX_ENUMERATE_COMBOS = 50_000
 SEED_MAX = 2**31 - 1
@@ -82,6 +83,7 @@ def _parse_bot_spec(raw: str, index: int, entry_file: str) -> tuple[str, str, Pa
 
 def _parse_player_counts(raw: str | None, game, pool_size: int) -> list[int]:
     lo, hi = game.player_limits()
+    who, each = ('支队伍', '队') if game.mode == 'team_element' else ('位选手', '人')
     if raw:
         counts = []
         for token in raw.split(','):
@@ -93,9 +95,9 @@ def _parse_player_counts(raw: str | None, game, pool_size: int) -> list[int]:
             except ValueError as exc:
                 raise ValueError(f'--players 必须是整数或逗号分隔整数，收到：{raw}') from exc
             if not lo <= val <= hi:
-                raise ValueError(f'{game.title} 每局人数须在 {lo}–{hi} 之间，收到：{val}')
+                raise ValueError(f'{game.title} 每局{each}数须在 {lo}–{hi} 之间，收到：{val}')
             if val > pool_size:
-                raise ValueError(f'参赛池只有 {pool_size} 位选手，无法安排 {val} 人局')
+                raise ValueError(f'参赛池只有 {pool_size} {who}，无法安排 {val} {each}局')
             if val not in counts:
                 counts.append(val)
         if not counts:
@@ -107,7 +109,7 @@ def _parse_player_counts(raw: str | None, game, pool_size: int) -> list[int]:
         return [lo]
     default_k = min(pool_size, max(lo, min(hi, 4)))
     if pool_size < lo:
-        raise ValueError(f'{game.title} 至少需要 {lo} 位选手，当前只有 {pool_size} 位')
+        raise ValueError(f'{game.title} 至少需要 {lo} {who}，当前只有 {pool_size}')
     return [default_k]
 
 
@@ -260,6 +262,38 @@ def _balanced_sample_large(ids: list[str], k: int, quota: int, rng: random.Rando
         for a, b in itertools.combinations(combo, 2):
             pairs[(a, b)] += 1
     return chosen
+
+
+def _resolve_element_teams(game, entrant_specs: list[str] | None, bot_specs: list[str] | None,
+                           team_specs: list[str] | None) -> tuple[list[dict], set[str]]:
+    """Whole sides fill the pool here, so every match draws sides the way a free-for-all draws contestants."""
+    groups = {'all': [row['id'] for row in game.competitors()], 'practice': list(element_teams.STYLES), 'none': []}
+    groups['all+practice'] = groups['all'] + groups['practice']
+    specs: list[tuple[str, str, str | None, bool]] = []  # name, side, own program folder, custom
+    for token in entrant_specs or (['all'] if groups['all'] else ['practice']):
+        specs += [('', side, None, False) for side in groups.get(token, [token])]
+    default_bot = None
+    for idx, raw in enumerate(bot_specs or []):
+        _, label, folder = _parse_bot_spec(raw, idx, game.entry_file)
+        default_bot = default_bot or str(folder)
+        specs.append((label, 'self', str(folder), True))
+    for idx, raw in enumerate(team_specs or []):
+        label, _, side = raw.rpartition('=')
+        specs.append((label.strip() or f'自定义队-{idx + 1}', side, default_bot, True))
+    pool: list[dict] = []
+    seen: set[str] = set()
+    for label, side, bot, custom in specs:
+        team = element_teams.resolve(game, side, bot, label)
+        base = f'custom:{label}' if custom else side
+        if not custom and base in seen:
+            continue
+        eid, name, suffix = base, team.name, 2
+        while eid in seen or name in {row['name'] for row in pool}:
+            eid, name = f'{base}-{suffix}', f'{team.name} ({suffix})'
+            suffix += 1
+        seen.add(eid)
+        pool.append({'id': eid, 'name': name, 'kind': 'team', 'side': side, 'bot': bot, 'custom': custom})
+    return pool, {row['id'] for row in pool if row['custom']}
 
 
 def _schedule_ffa(game, pool: list[dict], custom_ids: set[str], counts: list[int],
@@ -876,9 +910,13 @@ class PrebuiltRunner:
         elif game.runner:
             self.entrants = {row['id']: row for row in self.schedule['entrants']}
             self.fields = {m['id']: m for m in game.runner.maps(game.root)}
+            programs = {
+                'style': lambda row: row['style'],
+                'folder': lambda row: Path(row['path']),
+                'team': lambda row: element_teams.resolve(game, row['side'], row['bot'], row['name']),
+            }
             self.referee, commands = game.runner.prepare(game.root, [
-                (row['name'], row['style'] if row['kind'] == 'style' else Path(row['path']))
-                for row in self.entrants.values()])
+                (row['name'], programs[row['kind']](row)) for row in self.entrants.values()])
             self.commands: dict[str, list[str]] = dict(zip(self.entrants, commands))
         elif self.mode == 'team_mech':
             self.teams = {row['id']: row for row in self.schedule['teams']}
@@ -989,9 +1027,7 @@ class PrebuiltRunner:
         rslt = doc['RSLT']
         faults = [0] * len(seat_ids)
         for f in rslt.get('faults', []):
-            s_idx = int(f['seat'])
-            if 0 <= s_idx < len(faults):
-                faults[s_idx] += 1
+            faults[doc['META']['seats'][int(f['seat'])]['team']] += 1
         replay_rel = None
         if save_replay:
             self.replay_dir.mkdir(parents=True, exist_ok=True)
@@ -1185,8 +1221,8 @@ def _aggregate(schedule: dict, records: dict[int, dict]) -> dict:
     for row in stats.values():
         m = row['matches']
         avg_score = row['total_score'] / m if m else 0.0
-        if schedule['mode'] == 'element' and m:
-            # As at the event: every player count weighs the same, however many matches it had.
+        if schedule['mode'] in ('element', 'team_element') and m:
+            # As at the event: every match size weighs the same, however many matches it had.
             avg_score = sum(sum(s) / len(s) for s in row['by_size'].values()) / len(row['by_size'])
         entry = {
             'id': row['id'],
@@ -1250,9 +1286,10 @@ def _render_markdown(summary: dict) -> str:
                 f"{r['wins']} | {r['draws']} | {r['win_rate']:.1f}% | {r['avg_kills']:.2f} | {r['faults']} |"
             )
     else:
-        if mode == 'element':
-            lines[-1:] = ['- 打了多种人数时，「场均分」是各人数档场均分的平均', '']
-        lines.append('| 排名 | 选手 | 场数 | 场均分 | 总分 | 第一名 | 胜率 | 场均名次 | 场均击杀 | 故障 |')
+        if mode in ('element', 'team_element'):
+            size = '人数' if mode == 'element' else '队数'
+            lines[-1:] = [f'- 打了多种{size}时，「场均分」是各{size}档场均分的平均', '']
+        lines.append(f'| 排名 | {"队伍" if mode == "team_element" else "选手"} | 场数 | 场均分 | 总分 | 第一名 | 胜率 | 场均名次 | 场均击杀 | 故障 |')
         lines.append('| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |')
         for r in summary['leaderboard']:
             lines.append(
@@ -1380,14 +1417,14 @@ def run_tournament(schedule: dict, out_dir: Path, workers: int, replay_limit: in
 def main(argv: list[str] | None = None) -> int:
     default_workers = max(1, min(8, (os.cpu_count() or 2) // 2))
     parser = argparse.ArgumentParser(description='AI Arena 跨游戏多组合批量循环赛工具')
-    parser.add_argument('--game', choices=public_match.GAMES, help='游戏 ID（knockback / smash / escort / chain / dungeon / mech / element）')
-    parser.add_argument('--entrants', nargs='+', help='FFA 游戏参赛池：all（默认，全部内置正式选手）/ all+practice / practice / none，链球大战另有 extra1 / extra2（番外上、下半场），元素反应乱斗另有 r1（第一轮），或空格分隔的选手 ID')
+    parser.add_argument('--game', choices=public_match.GAMES, help='游戏 ID（knockback / smash / escort / chain / dungeon / mech / element / element-teams）')
+    parser.add_argument('--entrants', nargs='+', help='FFA 游戏参赛池：all（默认，全部内置正式选手）/ all+practice / practice / none，链球大战另有 extra1 / extra2（番外上、下半场），元素反应乱斗另有 r1（第一轮），或空格分隔的选手 ID。元素反应乱斗团队赛填队伍 ID')
     parser.add_argument('--bot', action='append', help='加入自定义程序：路径 或 名称=路径（可多次传入）')
-    parser.add_argument('--team', action='append', help='团队赛自定义队伍：机甲用 队名=席位1,席位2；推车用 队名=席1,席2,席3,席4（可多次传入）')
+    parser.add_argument('--team', action='append', help='团队赛自定义队伍：机甲用 队名=席位1,席位2；推车用 队名=席1,席2,席3,席4；元素反应乱斗团队赛用 队名=席1,席2,席3（可多次传入）')
     parser.add_argument('--bracket', help='团队赛内置阵容分组：机甲默认 team2（可选 team1 / solo / practice / none）；推车默认 ep1（可选 practice / ep1+practice / none）')
     parser.add_argument('--ally', default='baseline', help='机甲大战使用 --bot 时的默认队友 ID（默认 baseline）')
     parser.add_argument('--teammates', help='推车护送使用 --bot 时其余 3 席的队友 ID（不填则 4 席全用你的程序）')
-    parser.add_argument('--players', help='FFA 每局人数，支持单值（如 4）或逗号分隔多档（如 4,5,6,7,8）')
+    parser.add_argument('--players', help='FFA 每局人数，支持单值（如 4）或逗号分隔多档（如 4,5,6,7,8）。元素反应乱斗团队赛填每局队数')
     parser.add_argument('--rounds', type=int, help='全组合循环轮数（覆盖全部组合 × N 轮；与 --games 二选一，均不填默认 1 轮）')
     parser.add_argument('--games', type=int, help='指定总对局数（如 10000、50000；自动先铺满全组合再均衡补足）')
     parser.add_argument('--focus', action='store_true', help='只跑包含自定义 --bot / --team 的组合（适合专门评测自己的程序）')
@@ -1436,7 +1473,8 @@ def main(argv: list[str] | None = None) -> int:
             teams, custom_ids = _resolve_escort_teams(game, bracket, args.team, args.bot, args.teammates)
             schedule = _schedule_escort(game, teams, custom_ids, args.rounds, args.games, args.seed, args.map, args.focus)
         else:
-            pool, custom_ids = _resolve_ffa_pool(game, args.entrants, args.bot)
+            pool, custom_ids = (_resolve_element_teams(game, args.entrants, args.bot, args.team)
+                                if game.mode == 'team_element' else _resolve_ffa_pool(game, args.entrants, args.bot))
             counts = _parse_player_counts(args.players, game, len(pool))
             schedule = _schedule_ffa(game, pool, custom_ids, counts, args.rounds, args.games, args.seed, args.map, args.focus)
 

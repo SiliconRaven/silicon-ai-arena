@@ -218,7 +218,10 @@ async def play(bots, count, seed, progress, on_match, game, map_id):
     runner = game.runner
     fields = runner.schedule(game.root, map_id)
     names = [name for name, _ in bots]
-    totals = [dict(name=name, score=0, wins=0, kills=0, faults=0) for name in names]
+    totals = [dict(name=name, score=0, wins=0, kills=0, faults=0) for name in names]  # by side
+    for row, (_, program) in zip(totals, bots):
+        if members := getattr(program, 'members', None):
+            row['members'] = members
     matches = []
     out = ROOT / 'output' / uuid.uuid4().hex
 
@@ -240,7 +243,7 @@ async def play(bots, count, seed, progress, on_match, game, map_id):
             row['wins'] += winner == k
             row['kills'] += counts['kills'][k]
         for fault in result['faults']:
-            totals[fault['seat']]['faults'] += 1
+            totals[doc['META']['seats'][fault['seat']]['team']]['faults'] += 1
         path = out / f'{i+1:04}.json'
         path.write_text(json.dumps(doc, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         match = dict(number=i+1, seed=seed+i, map=field['id'], map_name=field['name'],

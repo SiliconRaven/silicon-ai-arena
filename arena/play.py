@@ -10,7 +10,7 @@ import subprocess
 import sys
 import zipfile
 
-from arena import ROOT, escort_match, native_match, public_match
+from arena import ROOT, element_teams, escort_match, native_match, public_match
 
 
 PLAYERS = {
@@ -31,6 +31,7 @@ WORKSPACE_LAYOUT = {
     'escort': ('workspace', 'workspace'),
     'mech': ('workspace/round-1', 'workspace/round-1/starter/submission'),
     'element': ('workspace', 'workspace'),
+    'element-teams': ('workspace', 'workspace'),
 }
 
 
@@ -116,7 +117,8 @@ def play(game, bot):
         lineup = escort_match.resolve_lineup(game, teams, bot_folder=folder)
         result = escort_match.play(lineup, games=1, seed=1, game=game, on_match=matches.append)
     else:
-        bots = public_match.select(folder, PLAYERS[game.id], game=game)
+        bots = (element_teams.lineup(game, ['self', 'pyro'], folder) if game.id == 'element-teams'
+                else public_match.select(folder, PLAYERS[game.id], game=game))
         result = public_match.play(bots, games=1, seed=1, game=game, on_match=matches.append)
     for row in result['totals']:
         faults = f"  程序异常 {row['faults']}" if row.get('faults') else ''

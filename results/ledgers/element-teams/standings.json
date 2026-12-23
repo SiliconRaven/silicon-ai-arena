@@ -1,0 +1,640 @@
+{
+  "teams": [
+    {
+      "id": "red",
+      "name": "红队",
+      "members": [
+        {
+          "id": "fable",
+          "name": "Claude Fable 5.2"
+        },
+        {
+          "id": "kimi",
+          "name": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "deepseek",
+          "name": "DeepSeek V4.1 Flash"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "蓝队",
+      "members": [
+        {
+          "id": "neon",
+          "name": "Gemini 4 Neon"
+        },
+        {
+          "id": "minimax",
+          "name": "MiniMax M4"
+        },
+        {
+          "id": "glm",
+          "name": "GLM 5.4"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "黄队",
+      "members": [
+        {
+          "id": "sol",
+          "name": "GPT-6.2 Sol"
+        },
+        {
+          "id": "step",
+          "name": "Step 5"
+        },
+        {
+          "id": "opus",
+          "name": "Claude Opus 5.5"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "绿队",
+      "members": [
+        {
+          "id": "astra",
+          "name": "GPT-6.3 Astra"
+        },
+        {
+          "id": "qwen",
+          "name": "Qwen 4 Max"
+        },
+        {
+          "id": "doubao",
+          "name": "豆包 Seed Evolving"
+        }
+      ]
+    }
+  ],
+  "maps": {
+    "meadow": "草原湖",
+    "skyisles": "浮空群岛",
+    "astral": "星界裂环",
+    "frost": "冰晶圣殿",
+    "ember": "熔火祭坛",
+    "spire": "雷鸣尖塔",
+    "twin": "双生神殿"
+  },
+  "stages": {
+    "league": {
+      "games": 1120,
+      "table": [
+        {
+          "rank": 1,
+          "id": "yellow",
+          "score": 112.17,
+          "games": 700,
+          "wins": 394,
+          "win_rate": "56.29%",
+          "knockouts": 1893
+        },
+        {
+          "rank": 2,
+          "id": "green",
+          "score": 108.25,
+          "games": 700,
+          "wins": 367,
+          "win_rate": "52.43%",
+          "knockouts": 1840
+        },
+        {
+          "rank": 3,
+          "id": "blue",
+          "score": 79.64,
+          "games": 700,
+          "wins": 212,
+          "win_rate": "30.29%",
+          "knockouts": 1170
+        },
+        {
+          "rank": 4,
+          "id": "red",
+          "score": 63.05,
+          "games": 700,
+          "wins": 147,
+          "win_rate": "21.00%",
+          "knockouts": 969
+        }
+      ],
+      "formats": {
+        "2": {
+          "games": 840,
+          "table": [
+            {
+              "rank": 1,
+              "id": "yellow",
+              "score": 135.64,
+              "games": 420,
+              "wins": 324,
+              "win_rate": "77.14%",
+              "knockouts": 1053
+            },
+            {
+              "rank": 2,
+              "id": "green",
+              "score": 119.38,
+              "games": 420,
+              "wins": 283,
+              "win_rate": "67.38%",
+              "knockouts": 936
+            },
+            {
+              "rank": 3,
+              "id": "blue",
+              "score": 68.83,
+              "games": 420,
+              "wins": 150,
+              "win_rate": "35.71%",
+              "knockouts": 596
+            },
+            {
+              "rank": 4,
+              "id": "red",
+              "score": 43.32,
+              "games": 420,
+              "wins": 83,
+              "win_rate": "19.76%",
+              "knockouts": 424
+            }
+          ]
+        },
+        "4": {
+          "games": 280,
+          "table": [
+            {
+              "rank": 1,
+              "id": "green",
+              "score": 97.13,
+              "games": 280,
+              "wins": 84,
+              "win_rate": "30.00%",
+              "knockouts": 904
+            },
+            {
+              "rank": 2,
+              "id": "blue",
+              "score": 90.46,
+              "games": 280,
+              "wins": 62,
+              "win_rate": "22.14%",
+              "knockouts": 574
+            },
+            {
+              "rank": 3,
+              "id": "yellow",
+              "score": 88.69,
+              "games": 280,
+              "wins": 70,
+              "win_rate": "25.00%",
+              "knockouts": 840
+            },
+            {
+              "rank": 4,
+              "id": "red",
+              "score": 82.78,
+              "games": 280,
+              "wins": 64,
+              "win_rate": "22.86%",
+              "knockouts": 545
+            }
+          ]
+        }
+      },
+      "by_map": {
+        "meadow": [
+          {
+            "rank": 1,
+            "id": "yellow",
+            "score": 119.5,
+            "games": 100,
+            "wins": 59,
+            "win_rate": "59.00%",
+            "knockouts": 291
+          },
+          {
+            "rank": 2,
+            "id": "green",
+            "score": 102.92,
+            "games": 100,
+            "wins": 50,
+            "win_rate": "50.00%",
+            "knockouts": 255
+          },
+          {
+            "rank": 3,
+            "id": "blue",
+            "score": 79.86,
+            "games": 100,
+            "wins": 30,
+            "win_rate": "30.00%",
+            "knockouts": 175
+          },
+          {
+            "rank": 4,
+            "id": "red",
+            "score": 67.86,
+            "games": 100,
+            "wins": 21,
+            "win_rate": "21.00%",
+            "knockouts": 154
+          }
+        ],
+        "skyisles": [
+          {
+            "rank": 1,
+            "id": "green",
+            "score": 109.47,
+            "games": 100,
+            "wins": 53,
+            "win_rate": "53.00%",
+            "knockouts": 263
+          },
+          {
+            "rank": 2,
+            "id": "yellow",
+            "score": 108.5,
+            "games": 100,
+            "wins": 52,
+            "win_rate": "52.00%",
+            "knockouts": 258
+          },
+          {
+            "rank": 3,
+            "id": "blue",
+            "score": 78.14,
+            "games": 100,
+            "wins": 32,
+            "win_rate": "32.00%",
+            "knockouts": 164
+          },
+          {
+            "rank": 4,
+            "id": "red",
+            "score": 61.78,
+            "games": 100,
+            "wins": 23,
+            "win_rate": "23.00%",
+            "knockouts": 127
+          }
+        ],
+        "astral": [
+          {
+            "rank": 1,
+            "id": "yellow",
+            "score": 111.36,
+            "games": 100,
+            "wins": 56,
+            "win_rate": "56.00%",
+            "knockouts": 262
+          },
+          {
+            "rank": 2,
+            "id": "blue",
+            "score": 90.75,
+            "games": 100,
+            "wins": 38,
+            "win_rate": "38.00%",
+            "knockouts": 201
+          },
+          {
+            "rank": 3,
+            "id": "green",
+            "score": 90.06,
+            "games": 100,
+            "wins": 44,
+            "win_rate": "44.00%",
+            "knockouts": 206
+          },
+          {
+            "rank": 4,
+            "id": "red",
+            "score": 63.58,
+            "games": 100,
+            "wins": 22,
+            "win_rate": "22.00%",
+            "knockouts": 132
+          }
+        ],
+        "frost": [
+          {
+            "rank": 1,
+            "id": "green",
+            "score": 118.11,
+            "games": 100,
+            "wins": 56,
+            "win_rate": "56.00%",
+            "knockouts": 301
+          },
+          {
+            "rank": 2,
+            "id": "yellow",
+            "score": 101.69,
+            "games": 100,
+            "wins": 53,
+            "win_rate": "53.00%",
+            "knockouts": 238
+          },
+          {
+            "rank": 3,
+            "id": "blue",
+            "score": 72.83,
+            "games": 100,
+            "wins": 28,
+            "win_rate": "28.00%",
+            "knockouts": 141
+          },
+          {
+            "rank": 4,
+            "id": "red",
+            "score": 68.17,
+            "games": 100,
+            "wins": 23,
+            "win_rate": "23.00%",
+            "knockouts": 147
+          }
+        ],
+        "ember": [
+          {
+            "rank": 1,
+            "id": "green",
+            "score": 118.75,
+            "games": 100,
+            "wins": 59,
+            "win_rate": "59.00%",
+            "knockouts": 285
+          },
+          {
+            "rank": 2,
+            "id": "yellow",
+            "score": 112.33,
+            "games": 100,
+            "wins": 57,
+            "win_rate": "57.00%",
+            "knockouts": 282
+          },
+          {
+            "rank": 3,
+            "id": "blue",
+            "score": 73.75,
+            "games": 100,
+            "wins": 27,
+            "win_rate": "27.00%",
+            "knockouts": 150
+          },
+          {
+            "rank": 4,
+            "id": "red",
+            "score": 62.78,
+            "games": 100,
+            "wins": 17,
+            "win_rate": "17.00%",
+            "knockouts": 145
+          }
+        ],
+        "spire": [
+          {
+            "rank": 1,
+            "id": "yellow",
+            "score": 119.47,
+            "games": 100,
+            "wins": 60,
+            "win_rate": "60.00%",
+            "knockouts": 293
+          },
+          {
+            "rank": 2,
+            "id": "green",
+            "score": 100.72,
+            "games": 100,
+            "wins": 50,
+            "win_rate": "50.00%",
+            "knockouts": 248
+          },
+          {
+            "rank": 3,
+            "id": "blue",
+            "score": 73.06,
+            "games": 100,
+            "wins": 22,
+            "win_rate": "22.00%",
+            "knockouts": 155
+          },
+          {
+            "rank": 4,
+            "id": "red",
+            "score": 69.69,
+            "games": 100,
+            "wins": 28,
+            "win_rate": "28.00%",
+            "knockouts": 142
+          }
+        ],
+        "twin": [
+          {
+            "rank": 1,
+            "id": "green",
+            "score": 117.75,
+            "games": 100,
+            "wins": 55,
+            "win_rate": "55.00%",
+            "knockouts": 282
+          },
+          {
+            "rank": 2,
+            "id": "yellow",
+            "score": 112.31,
+            "games": 100,
+            "wins": 57,
+            "win_rate": "57.00%",
+            "knockouts": 269
+          },
+          {
+            "rank": 3,
+            "id": "blue",
+            "score": 89.11,
+            "games": 100,
+            "wins": 35,
+            "win_rate": "35.00%",
+            "knockouts": 184
+          },
+          {
+            "rank": 4,
+            "id": "red",
+            "score": 47.47,
+            "games": 100,
+            "wins": 13,
+            "win_rate": "13.00%",
+            "knockouts": 122
+          }
+        ]
+      },
+      "duels": [
+        {
+          "red": 48,
+          "blue": 92
+        },
+        {
+          "red": 11,
+          "yellow": 129
+        },
+        {
+          "red": 24,
+          "green": 116
+        },
+        {
+          "blue": 30,
+          "yellow": 110
+        },
+        {
+          "blue": 28,
+          "green": 112
+        },
+        {
+          "yellow": 85,
+          "green": 55
+        }
+      ],
+      "players": [
+        {
+          "team": "red",
+          "player": "fable",
+          "games": 700,
+          "knockouts": 497,
+          "damage": 114.9,
+          "taken": 120.1,
+          "self_damage": 1.7,
+          "team_damage": 2.1,
+          "survived": "18.71%"
+        },
+        {
+          "team": "red",
+          "player": "kimi",
+          "games": 700,
+          "knockouts": 170,
+          "damage": 54.8,
+          "taken": 126.8,
+          "self_damage": 1.4,
+          "team_damage": 1.9,
+          "survived": "7.71%"
+        },
+        {
+          "team": "red",
+          "player": "deepseek",
+          "games": 700,
+          "knockouts": 302,
+          "damage": 85.0,
+          "taken": 120.9,
+          "self_damage": 2.0,
+          "team_damage": 1.9,
+          "survived": "16.29%"
+        },
+        {
+          "team": "blue",
+          "player": "neon",
+          "games": 700,
+          "knockouts": 769,
+          "damage": 157.2,
+          "taken": 127.7,
+          "self_damage": 1.9,
+          "team_damage": 1.1,
+          "survived": "26.71%"
+        },
+        {
+          "team": "blue",
+          "player": "minimax",
+          "games": 700,
+          "knockouts": 210,
+          "damage": 66.4,
+          "taken": 128.7,
+          "self_damage": 0.9,
+          "team_damage": 0.5,
+          "survived": "16.00%"
+        },
+        {
+          "team": "blue",
+          "player": "glm",
+          "games": 700,
+          "knockouts": 191,
+          "damage": 38.6,
+          "taken": 95.5,
+          "self_damage": 0.4,
+          "team_damage": 0.9,
+          "survived": "29.14%"
+        },
+        {
+          "team": "yellow",
+          "player": "sol",
+          "games": 700,
+          "knockouts": 942,
+          "damage": 186.0,
+          "taken": 119.0,
+          "self_damage": 4.5,
+          "team_damage": 6.2,
+          "survived": "49.14%"
+        },
+        {
+          "team": "yellow",
+          "player": "step",
+          "games": 700,
+          "knockouts": 432,
+          "damage": 82.3,
+          "taken": 87.8,
+          "self_damage": 2.4,
+          "team_damage": 4.0,
+          "survived": "43.71%"
+        },
+        {
+          "team": "yellow",
+          "player": "opus",
+          "games": 700,
+          "knockouts": 519,
+          "damage": 99.3,
+          "taken": 96.0,
+          "self_damage": 2.1,
+          "team_damage": 4.5,
+          "survived": "49.29%"
+        },
+        {
+          "team": "green",
+          "player": "astra",
+          "games": 700,
+          "knockouts": 1629,
+          "damage": 301.7,
+          "taken": 109.3,
+          "self_damage": 6.4,
+          "team_damage": 11.0,
+          "survived": "51.29%"
+        },
+        {
+          "team": "green",
+          "player": "qwen",
+          "games": 700,
+          "knockouts": 96,
+          "damage": 25.0,
+          "taken": 120.6,
+          "self_damage": 5.0,
+          "team_damage": 4.7,
+          "survived": "21.00%"
+        },
+        {
+          "team": "green",
+          "player": "doubao",
+          "games": 700,
+          "knockouts": 115,
+          "damage": 32.8,
+          "taken": 119.6,
+          "self_damage": 1.7,
+          "team_damage": 3.5,
+          "survived": "25.43%"
+        }
+      ]
+    }
+  }
+}
