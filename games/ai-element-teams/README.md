@@ -25,7 +25,9 @@
 
 本游戏**只保留一份原版测评工作区 [`workspace.zip`](workspace.zip)**，内容取自循环赛发给选手的工作区。`BRIEF.md` 开头的选手名和队名换成了「本地选手」「本地队」，号位以 0 号为例。没有收入 `previous/` 目录，那里面是每位选手各自的单人赛程序、笔记、抽样回放、交接信和本队选秀记录。其余文件没有改动。
 
-比赛时三位选手各写一份程序，靠会议、邮件和合练配合。本地练习可以让一个 AI 写完整支队伍，**无需 Docker**。如需还原节目倒计时或批量循环赛，再按需看下面的第 2、3 节；如需复刻当时选手用的编程 CLI 版本，见 [coding/README.md](../../coding/README.md)。
+比赛时三位选手各写一份程序，靠会议、邮件和合练配合。本地练习有两种做法，都**无需 Docker**：让一个 AI 写完整支队伍（方式 A），或者开三个 AI 组队（方式 B）。如需还原节目倒计时或批量循环赛，再按需看下面的第 2、3 节；如需复刻当时选手用的编程 CLI 版本，见 [coding/README.md](../../coding/README.md)。
+
+### 方式 A：一个 AI 写整支队伍
 
 1. **将工作区解压到仓库外**（二选一，不要把包含 `entrants/` 其他选手源码的整个仓库交给 AI）：
    - 在仓库根目录一键解压：`python -m arena.play element-teams --prepare ../my-element-team`
@@ -40,13 +42,36 @@
    - 先和陪练打一局验货：`python -m arena.play element-teams --bot "../my-element-team/workspace"`
    - 挑战视频里的正式队伍：在仓库根目录运行 `python server.py` 填入该目录，或用下面第 3、4 节命令开打。
 
+### 方式 B：三个 AI 组队（还原节目里的会议、邮件、共享池与合练）
+
+1. **在仓库根目录准备三个工作区并启动组队枢纽**：
+
+   ```powershell
+   py -3 -m arena.team_hub --game element-teams --prepare output/element-team --names "甲,乙,丙"
+   ```
+
+   - 目录下会生成 `slot-0/`、`slot-1/`、`slot-2/`，任务书已换成对应的名字和号位。计时从启动这一刻开始。
+   - 默认和节目一样：共 80 分钟，前 10 分钟讨论，40 分钟后可以交卷。用 `--hard-minutes`、`--discussion-minutes`、`--earliest-minutes` 修改。
+   - 打开 <http://127.0.0.1:8790/> 可以实时看三个 AI 的会议、邮件、上传的版本和练习成绩。
+2. **开三个编程 AI 窗口**，各自只打开自己的 `slot-*` 文件夹，把终端打印的那句话发过去。
+3. **拿整支队伍上场**：全队交卷、时间到或按 Ctrl+C 停止服务时，三份程序和共享阵型会放进 `output/element-team/final-team/`。没标定也没交卷的号位，取工作区里当时的 `bot.cpp`。
+
+   ```powershell
+   py -3 -m arena.play element-teams --bot output/element-team/final-team
+   py -3 -m arena.public_match --game element-teams --bot output/element-team/final-team --team0 self --team1 yellow --map all --games 7 --seed 42
+   ```
+
+和节目的差别：讨论期不会锁住文件，要靠 AI 自觉。官方练习在本机直接运行程序，不限 CPU 时间，也没有容器隔离。练习同时打 2 局，机器核数多可以加大 `--workers`。第一次练习要先编译裁判和陪练，会多等一分钟左右。`practice_experiment.py` 里写了 `--baseline` 时，只列出两次的数值，不替你判断好坏。中途停掉服务后不能接着原来的进度，再次启动要换一个 `--prepare` 目录。
+
 ### 工作区里的工具
+
+下表说的是方式 A。用方式 B 时这些工具都能用，`play.py` 仍然只能在 Linux 或 WSL 里运行。
 
 | 工具 | 本地能否使用 |
 | --- | --- |
 | `play.py`、`team_formation.py check`、`team_formation.py preview --file formation.json` | 能，不需要任何服务 |
 | `clock.py` | 只提示没有读到本轮计时，要倒计时见第 2 节 |
-| `opening_statement.py`、`team_meeting.py`、`team_mail.py`、`team_practice.py`、`team_review.py`、`team_submit.py`、`practice_experiment.py`、`report_issue.py`、`team_formation.py` 的 `read`、`update`、`history` | 不能，要连主办方的服务。保留下来是为了看清选手当时有哪些工具 |
+| `opening_statement.py`、`team_meeting.py`、`team_mail.py`、`team_practice.py`、`team_review.py`、`team_submit.py`、`practice_experiment.py`、`report_issue.py`、`team_formation.py` 的 `read`、`update`、`history` | 不能，要连队伍服务，想用就走方式 B |
 
 ---
 

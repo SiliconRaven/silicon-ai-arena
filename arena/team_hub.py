@@ -1,6 +1,7 @@
-"""Local team collaboration, mail, meeting, timer and practice hub for AI Mech (2v2) and AI Escort (4v4v4).
+"""Local team collaboration, mail, meeting, timer and practice hub for AI Mech (2v2), AI Escort (4v4v4) and the
+team season of Element Arena (3v3 and 3v3v3v3, in arena/element_hub.py).
 
-Lets users run 2 agents (Mech) or 4 agents (Escort) together locally using the exact original
+Lets users run 2 agents (Mech), 4 agents (Escort) or 3 agents (Element Arena) together locally using the exact original
 workspace scripts (`team.py`, `practice.py`, `team_mail.py`, `team_meeting.py`, `team_practice.py`,
 `clock.py`, etc.) without modifying the archived `workspace.zip`.
 
@@ -10,6 +11,9 @@ Examples:
 
     # Prepare 4 isolated workspaces for Escort and start the local team hub (80 min timer):
     python -m arena.team_hub --game escort --prepare output/escort-team --hard-minutes 80 --earliest-minutes 60
+
+    # Prepare 3 isolated workspaces for the Element Arena team season (80 min timer, 10 of them to talk):
+    python -m arena.team_hub --game element-teams --prepare output/element-team --names "甲,乙,丙"
 """
 from __future__ import annotations
 
@@ -23,13 +27,14 @@ import json
 from pathlib import Path
 import re
 import shutil
+import socket
 import threading
 import time
 from urllib.parse import urlsplit
 import uuid
 import zipfile
 
-from arena import ROOT, escort_match, mech_match, native_match, public_match
+from arena import ROOT, element_hub, escort_match, mech_match, native_match, public_match
 
 
 def _now_iso() -> str:
@@ -1122,7 +1127,7 @@ async function refresh(){
     document.getElementById('mail').innerHTML=d.mail.length?d.mail.slice().reverse().map(m=>
       `<div class="item"><div class="meta">#${esc(m.id)} · ${esc(m.sender_name??('seat '+m.sender))} → ${esc(m.to)} · ${esc(m.ts)}</div>${esc(m.text)}</div>`).join(''):'<div class="empty">暂无邮件</div>';
     document.getElementById('meeting').innerHTML=d.meeting.length?d.meeting.slice().reverse().map(m=>
-      `<div class="item"><div class="meta">${esc(m.name)} (slot ${esc(m.slot)}) · ${esc(m.ts)}</div>${esc(m.text)}</div>`).join(''):'<div class="empty">暂无发言（机甲大战仅使用邮件）</div>';
+      `<div class="item"><div class="meta">${esc(m.name)}${m.slot===''?'':` (slot ${esc(m.slot)})`} · ${esc(m.ts)}</div>${esc(m.text)}</div>`).join(''):'<div class="empty">暂无发言（机甲大战仅使用邮件）</div>';
     document.getElementById('versions').innerHTML=d.versions.length?d.versions.slice().reverse().map(v=>
       `<div class="item"><div class="meta">${esc(v.owner_name??('seat '+v.owner))} · <b>${esc(v.version)}</b> · ${esc(v.ts)}</div>${esc(v.mech_name?`「${v.mech_name}」 `:'')}${esc(v.style||'')}</div>`).join(''):'<div class="empty">暂无发布版本</div>';
     const fin=Object.entries(d.finalized||{}).map(([k,v])=>`<div class="item"><div class="meta">已交卷 · ${esc(k)} · ${esc(v.ts)}</div>${esc(v.name||k)} ${esc(v.sha256?v.sha256.slice(0,12):(v.note||''))}</div>`).join('');
@@ -1206,6 +1211,10 @@ def _print_launch_guide(game_id: str, port: int, workspaces: list[dict], hard_mi
         return
 
     print('\n已为每位 Agent 准备好独立工作区（无需配置任何环境变量，直接打开对应目录即可）：\n')
+    if game_id == 'element-teams':
+        print(*element_hub.guide(workspaces), sep='\n')
+        print('按 Ctrl+C 停止服务。', flush=True)
+        return
     for row in workspaces:
         if game_id == 'mech':
             print(f"[席位 {row['seat']} · {row['name']}] 打开文件夹：{row['dir']}")
@@ -1230,14 +1239,17 @@ def _print_launch_guide(game_id: str, port: int, workspaces: list[dict], hard_mi
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description='AI Mech / AI Escort 本地多 Agent 组队沟通与合练枢纽')
-    parser.add_argument('--game', choices=('mech', 'escort'), required=True, help='游戏：mech（2人组队）或 escort（4人组队）')
+    parser = argparse.ArgumentParser(description='AI Mech / AI Escort / 元素团队赛 本地多 Agent 组队沟通与合练枢纽')
+    parser.add_argument('--game', choices=('mech', 'escort', 'element-teams'), required=True,
+                        help='游戏：mech（2人组队）、escort（4人组队）或 element-teams（3人组队）')
     parser.add_argument('--port', type=int, default=8790, help='本地监听端口（默认 8790）')
-    parser.add_argument('--prepare', type=Path, help='自动解压并初始化 2 个（机甲）或 4 个（推车）独立工作区到该目录')
+    parser.add_argument('--prepare', type=Path, help='自动解压并初始化 2 个（机甲）、4 个（推车）或 3 个（元素团队赛，必填）独立工作区到该目录')
     parser.add_argument('--round', type=int, choices=(1, 2), default=1, help='机甲大战工作区轮次（1 或 2，默认 1）')
-    parser.add_argument('--hard-minutes', type=float, help='硬截止总时长（分钟；机甲默认 60，推车默认 80）')
-    parser.add_argument('--earliest-minutes', type=float, help='最早可交卷时长（分钟；机甲默认 50，推车默认 60）')
-    parser.add_argument('--names', help='逗号分隔的席位显示名（机甲 2 个，如 A,B；推车 4 个，如 队长,2号,3号,4号）')
+    parser.add_argument('--hard-minutes', type=float, help='硬截止总时长（分钟；机甲默认 60，推车和元素团队赛默认 80）')
+    parser.add_argument('--earliest-minutes', type=float, help='最早可交卷时长（分钟；机甲默认 50，推车默认 60，元素团队赛默认 40）')
+    parser.add_argument('--discussion-minutes', type=float, default=10.0, help='元素团队赛开局只讨论不写代码的时长（分钟，默认 10）')
+    parser.add_argument('--workers', type=int, default=2, help='元素团队赛合练同时打几局（默认 2）')
+    parser.add_argument('--names', help='逗号分隔的席位显示名（机甲 2 个，如 A,B；推车 4 个，如 队长,2号,3号,4号；元素团队赛 3 个，如 A,B,C）')
     parser.add_argument('--state-dir', type=Path, help='枢纽状态与发布版本保存目录（默认与 --prepare 同目录或在 output/team-hub-...）')
     args = parser.parse_args(argv)
 
@@ -1247,6 +1259,18 @@ def main(argv: list[str] | None = None) -> int:
         earliest = args.earliest_minutes if args.earliest_minutes is not None else 50.0
         default_names = ['席位0', '席位1']
         seat_count = 2
+    elif args.game == 'element-teams':
+        hard = args.hard_minutes if args.hard_minutes is not None else 80.0
+        earliest = args.earliest_minutes if args.earliest_minutes is not None else min(40.0, hard)
+        default_names, seat_count = element_hub.NAMES, element_hub.SIZE
+        if not args.prepare:
+            parser.error('element-teams 需要 --prepare 目录')
+        if not 0 <= args.discussion_minutes < hard or not 0 <= earliest <= hard or args.workers < 1:
+            parser.error('讨论时长要短于总时长，最早交卷时间不能晚于总时长，--workers 至少是 1')
+        with socket.socket() as probe:
+            probe.settimeout(1)
+            if not probe.connect_ex(('127.0.0.1', args.port)):
+                parser.error(f'端口 {args.port} 已被占用，请用 --port 换一个')
     else:
         hard = args.hard_minutes if args.hard_minutes is not None else 80.0
         earliest = args.earliest_minutes if args.earliest_minutes is not None else 60.0
@@ -1260,6 +1284,11 @@ def main(argv: list[str] | None = None) -> int:
         seat_names = parts
     else:
         seat_names = default_names
+    if args.game == 'element-teams':
+        try:
+            element_hub.check_names(seat_names)
+        except ValueError as exc:
+            parser.error(str(exc))
 
     stamp = datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
     state_dir = (args.state_dir or (args.prepare / '_hub' if args.prepare else ROOT / 'output' / f'team-hub-{args.game}-{stamp}')).expanduser().resolve()
@@ -1273,6 +1302,14 @@ def main(argv: list[str] | None = None) -> int:
                 hard_minutes=hard, earliest_minutes=earliest,
                 seat_names=seat_names, start_epoch=start_epoch,
             )
+        elif args.game == 'element-teams':
+            try:
+                workspaces = element_hub.prepare_workspaces(
+                    dest, port=args.port, hard_minutes=hard, discussion_minutes=args.discussion_minutes,
+                    earliest_minutes=earliest, seat_names=seat_names, start_epoch=start_epoch,
+                )
+            except ValueError as exc:
+                parser.error(str(exc))
         else:
             workspaces = prepare_escort_workspaces(
                 dest, port=args.port,
@@ -1283,16 +1320,24 @@ def main(argv: list[str] | None = None) -> int:
     hub = (
         MechTeamHub(state_dir, seat_names, hard, earliest, start_epoch)
         if args.game == 'mech'
+        else element_hub.ElementTeamHub(state_dir, seat_names, hard, earliest, args.discussion_minutes, start_epoch, workspaces, args.workers)
+        if args.game == 'element-teams'
         else EscortTeamHub(state_dir, seat_names, hard, earliest, start_epoch)
     )
     server = ThreadingHTTPServer(('127.0.0.1', args.port), make_handler(hub))
     _print_launch_guide(args.game, args.port, workspaces, hard, earliest)
+    if args.game == 'element-teams':
+        deadline = threading.Timer(max(0.0, start_epoch + hard * 60 - time.time()), hub.collect)
+        deadline.daemon = True
+        deadline.start()
     try:
         server.serve_forever()
     except KeyboardInterrupt:
         print('\n已停止本地组队枢纽。')
     finally:
         server.server_close()
+        if args.game == 'element-teams' and (final := hub.final_dir or hub.collect()):
+            print(f'整支队伍已放到：{final}\n试打一局：python -m arena.play element-teams --bot "{final}"')
     return 0
 
 

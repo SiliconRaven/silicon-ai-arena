@@ -40,9 +40,9 @@ python -c "import json, time, pathlib; p = pathlib.Path.home()/'.kb-lab'/'clock.
 
 链球大战、推车护送和元素反应乱斗的本地计时改法见各自指南第 2 节（[链球](games/ai-chain/README.md#2-怎么计时以及怎么改时长) · [推车](games/ai-escort/README.md#2-怎么计时以及怎么改时长) · [元素](games/ai-element/README.md#2-怎么计时以及怎么改时长) · [元素团队赛](games/ai-element-teams/README.md#2-怎么计时以及怎么改时长)）。
 
-## 多模型组队沟通与联调（机甲 2 人组队 / 推车 4 人组队）
+## 多模型组队沟通与联调（机甲 2 人 / 元素团队赛 3 人 / 推车 4 人组队）
 
-想让 **2 个模型组队写机甲大战** 或 **4 个模型组队写推车护送**，并像节目里一样互相发队内邮件、开会讨论、上传共享版本、携队友真机合练、共享统一倒计时？直接用仓库自带的本地组队协作枢纽 **`arena.team_hub`**（无需 Docker，无需手动配环境变量）：
+想让 **2 个模型组队写机甲大战**、**3 个模型组队写元素团队赛** 或 **4 个模型组队写推车护送**，并像节目里一样互相发队内邮件、开会讨论、上传共享版本、携队友真机合练、共享统一倒计时？直接用仓库自带的本地组队协作枢纽 **`arena.team_hub`**（无需 Docker，无需手动配环境变量）：
 
 ```powershell
 # 机甲大战：自动准备 2 个隔离工作区（seat-0 / seat-1）并启动本地邮件 + 合练 + 计时枢纽
@@ -50,11 +50,14 @@ py -3 -m arena.team_hub --game mech --prepare output/mech-team --hard-minutes 60
 
 # 推车护送：自动准备 4 个隔离工作区（slot-0..slot-3）并启动本地邮件 + 会议室 + 共享池合练 + 计时枢纽
 py -3 -m arena.team_hub --game escort --prepare output/escort-team --hard-minutes 80 --earliest-minutes 60
+
+# 元素反应乱斗团队赛：自动准备 3 个隔离工作区（slot-0..slot-2），另接通共享阵型。前 10 分钟只讨论
+py -3 -m arena.team_hub --game element-teams --prepare output/element-team --hard-minutes 80 --earliest-minutes 40
 ```
 
-启动后打开 **<http://127.0.0.1:8790/>** 可实时围观各 Agent 的队内邮件、会议记录、发布版本与合练结果，终端会直接打印发给每个席位的一句话指令。元素反应乱斗团队赛暂时没有接入这个枢纽，请让一个 AI 写完整支队伍，做法见[元素团队赛指南](games/ai-element-teams/README.md#1-让你的-ai-写一支队伍)。
+启动后打开 **<http://127.0.0.1:8790/>** 可实时围观各 Agent 的队内邮件、会议记录、发布版本与合练结果，终端会直接打印发给每个席位的一句话指令。
 
-完整组队测试与组队出战命令见 [机甲大战指南](games/ai-mech/README.md#1-让你的-ai-写参赛程序) 与 [推车护送指南](games/ai-escort/README.md#1-让你的-ai-写参赛程序)。
+完整组队测试与组队出战命令见 [机甲大战指南](games/ai-mech/README.md#1-让你的-ai-写参赛程序)、[元素团队赛指南](games/ai-element-teams/README.md#方式-b三个-ai-组队还原节目里的会议邮件共享池与合练) 与 [推车护送指南](games/ai-escort/README.md#1-让你的-ai-写参赛程序)。
 
 ## 自己安排批量赛（`arena.tournament`）
 
