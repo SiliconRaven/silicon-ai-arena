@@ -14,7 +14,7 @@ GAMES = {
     'knockback': ('击退擂台', 6000),
     'dungeon': ('机器人小队', 5000),
     'element': ('元素反应乱斗', 158400),
-    'element-teams': ('元素反应乱斗团队赛', 1120),
+    'element-teams': ('元素反应乱斗团队赛', 1260),
 }
 REUSED = 6720 + 4032
 SUPPLEMENT = 44736

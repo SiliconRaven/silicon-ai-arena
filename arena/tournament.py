@@ -267,10 +267,14 @@ def _balanced_sample_large(ids: list[str], k: int, quota: int, rng: random.Rando
 def _resolve_element_teams(game, entrant_specs: list[str] | None, bot_specs: list[str] | None,
                            team_specs: list[str] | None) -> tuple[list[dict], set[str]]:
     """Whole sides fill the pool here, so every match draws sides the way a free-for-all draws contestants."""
-    groups = {'all': [row['id'] for row in game.competitors()], 'practice': list(element_teams.STYLES), 'none': []}
+    # Two teams changed their programs for the final. Both versions are listed, and only 'all' mixes them.
+    ids = [row['id'] for row in game.competitors()]
+    final = [tid for tid in ids if tid.endswith('-final')]
+    groups = {'all': ids, 'league': [tid for tid in ids if tid not in final], 'final': final,
+              'practice': list(element_teams.STYLES), 'none': []}
     groups['all+practice'] = groups['all'] + groups['practice']
     specs: list[tuple[str, str, str | None, bool]] = []  # name, side, own program folder, custom
-    for token in entrant_specs or (['all'] if groups['all'] else ['practice']):
+    for token in entrant_specs or (['league'] if ids else ['practice']):
         specs += [('', side, None, False) for side in groups.get(token, [token])]
     default_bot = None
     for idx, raw in enumerate(bot_specs or []):
@@ -1418,7 +1422,7 @@ def main(argv: list[str] | None = None) -> int:
     default_workers = max(1, min(8, (os.cpu_count() or 2) // 2))
     parser = argparse.ArgumentParser(description='AI Arena 跨游戏多组合批量循环赛工具')
     parser.add_argument('--game', choices=public_match.GAMES, help='游戏 ID（knockback / smash / escort / chain / dungeon / mech / element / element-teams）')
-    parser.add_argument('--entrants', nargs='+', help='FFA 游戏参赛池：all（默认，全部内置正式选手）/ all+practice / practice / none，链球大战另有 extra1 / extra2（番外上、下半场），元素反应乱斗另有 r1（第一轮），或空格分隔的选手 ID。元素反应乱斗团队赛填队伍 ID')
+    parser.add_argument('--entrants', nargs='+', help='FFA 游戏参赛池：all（默认，全部内置正式选手）/ all+practice / practice / none，链球大战另有 extra1 / extra2（番外上、下半场），元素反应乱斗另有 r1（第一轮），或空格分隔的选手 ID。元素反应乱斗团队赛填队伍 ID，或 league（默认，循环赛四队）/ final（决赛两队）/ all')
     parser.add_argument('--bot', action='append', help='加入自定义程序：路径 或 名称=路径（可多次传入）')
     parser.add_argument('--team', action='append', help='团队赛自定义队伍：机甲用 队名=席位1,席位2；推车用 队名=席1,席2,席3,席4；元素反应乱斗团队赛用 队名=席1,席2,席3（可多次传入）')
     parser.add_argument('--bracket', help='团队赛内置阵容分组：机甲默认 team2（可选 team1 / solo / practice / none）；推车默认 ep1（可选 practice / ep1+practice / none）')

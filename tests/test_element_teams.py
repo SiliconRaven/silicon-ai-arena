@@ -32,9 +32,8 @@ def finished(places, kills):
 class ElementTeamsTest(unittest.TestCase):
     def test_roster_matches_the_published_files_and_results(self):
         board = json.loads((LEDGER / 'standings.json').read_bytes())
-        league = [row for row in ROSTER if not row['id'].endswith('-final')]
-        self.assertEqual([(t['id'], t['name'], [m['name'] for m in t['members']]) for t in board['teams'][:4]],
-                         [(t['id'], t['name'], [m['name'] for m in t['members']]) for t in league])
+        self.assertEqual([(t['id'], t['name'], [m['name'] for m in t['members']]) for t in board['teams']],
+                         [(t['id'], t['name'], [m['name'] for m in t['members']]) for t in ROSTER])
         listed = {'roster.json'}
         for team in ROSTER:
             for member in team['members']:
@@ -53,18 +52,23 @@ class ElementTeamsTest(unittest.TestCase):
 
     def test_scores_equal_the_official_ledger(self):
         seen = set()
-        with gzip.open(LEDGER / 'league.jsonl.gz', 'rt', encoding='utf-8') as lines:
-            for row in map(json.loads, lines):
-                seen.add(len(row['teams']))
-                self.assertEqual(element_teams.tally(finished(row['places'], row['knockouts'])),
-                                 {'scores': row['scores'], 'kills': row['knockouts'], 'ranks': row['places']})
-        self.assertEqual(seen, {2, 4})
+        for stage in ('league', 'final'):
+            with gzip.open(LEDGER / f'{stage}.jsonl.gz', 'rt', encoding='utf-8') as lines:
+                for row in map(json.loads, lines):
+                    seen.add((stage, len(row['teams'])))
+                    self.assertEqual(element_teams.tally(finished(row['places'], row['knockouts'])),
+                                     {'scores': row['scores'], 'kills': row['knockouts'], 'ranks': row['places']})
+        self.assertEqual(seen, {('league', 2), ('league', 4), ('final', 2)})
 
     def test_sides(self):
         team = element_teams.resolve(GAME, 'yellow')
         self.assertEqual((team.name, team.members, team.color), ('黄队', ['Sol', 'Step', 'Opus'], 2))
         self.assertTrue(team.formation)
-        self.assertEqual(element_teams.resolve(GAME, 'sol, step ,opus'), team)
+        self.assertEqual(element_teams.resolve(GAME, 'sol, step ,opus'), team)  # Bare names mean the league version.
+        final = element_teams.resolve(GAME, 'yellow-final')
+        self.assertEqual((final.name, final.members, final.color), ('黄队决赛版', team.members, team.color))
+        self.assertNotEqual(final.seats, team.seats)
+        self.assertIsNone(element_teams.resolve(GAME, 'yellow-final/sol,yellow/step,yellow-final/opus').formation)
         self.assertEqual(element_teams.resolve(GAME, ['yellow/sol', 'yellow/step', 'yellow/opus']), team)
         self.assertIsNone(element_teams.resolve(GAME, 'step,sol,opus').formation)
         self.assertIsNone(element_teams.resolve(GAME, 'red').formation)
@@ -125,7 +129,11 @@ class ElementTeamsTest(unittest.TestCase):
 
     def test_tournament_of_sides(self):
         pool, custom = tournament._resolve_element_teams(GAME, None, None, None)
-        self.assertEqual(([row['id'] for row in pool], custom), ([row['id'] for row in ROSTER], set()))
+        self.assertEqual(([row['id'] for row in pool], custom), (['red', 'blue', 'yellow', 'green'], set()))
+        for group, ids in {'final': ['yellow-final', 'green-final'], 'all': [row['id'] for row in ROSTER]}.items():
+            pool, _ = tournament._resolve_element_teams(GAME, [group], None, None)
+            self.assertEqual([row['id'] for row in pool], ids)
+        self.assertEqual(len({row['name'] for row in pool}), len(ROSTER))
         pool, custom = tournament._resolve_element_teams(
             GAME, ['yellow', 'practice'], [str(GAME.root / 'workspace/baseline')], ['混编=self,sol,sage'])
         self.assertEqual([row['id'] for row in pool][:5], ['yellow', 'starter', 'pyro', 'storm', 'sage'])
@@ -161,6 +169,21 @@ class ElementTeamsTest(unittest.TestCase):
             self.assertFalse([word for word in names if word in text], name)
         self.assertIn('本地选手，你有 80 分钟', files['workspace/PROMPT.md'].decode())
 
+    def test_final_workspace_adds_only_what_the_finalists_got(self):
+        league, final = ({i.filename: archive.read(i) for i in archive.infolist()} for archive in
+                         map(zipfile.ZipFile, (GAME.root / 'workspace.zip', GAME.root / 'workspace-final.zip')))
+        for listing in ('SHA256.txt', 'workspace/SHA256.txt'):
+            base = listing[:-len('SHA256.txt')]
+            for digest, name in (line.split(maxsplit=1) for line in final[listing].decode().splitlines()):
+                self.assertEqual(hashlib.sha256(final[base + name]).hexdigest(), digest, name)
+        self.assertEqual(set(final) - set(league),
+                         {'workspace/NEXT_ROUND.md', *(f'workspace/inputs/{n}' for n in ('REPORT.md', 'matches.csv', 'standings.json'))})
+        self.assertEqual({name for name in league if final[name] != league[name]},
+                         {'README.md', 'SHA256.txt', *(f'workspace/{n}' for n in (
+                             'PROMPT.md', 'SHA256.txt', 'practice_experiment.py', 'team_tools.py'))})
+        self.assertEqual(final['workspace/PROMPT.md'], final['workspace/NEXT_ROUND.md'])
+        self.assertTrue(final['workspace/NEXT_ROUND.md'].decode().startswith('本地选手，循环赛打完了'))
+
     def test_packages(self):
         player, audience = package.contents(GAME), package.contents(GAME, with_entrants=True)
         base = 'games/ai-element-teams/'
@@ -174,7 +197,8 @@ class ElementTeamsTest(unittest.TestCase):
             self.assertFalse([name for name in files if name.endswith(('.glb', '.png', '.jpg', '.webp'))])
         entrants = {name for name in audience if name.startswith(base + 'entrants/')}
         self.assertEqual(len([name for name in entrants if name.endswith('/bot.cpp')]), 3 * len(ROSTER))
-        self.assertIn(base + 'entrants/yellow/formation.json', entrants)
+        self.assertLessEqual({base + 'entrants/yellow/formation.json', base + 'entrants/yellow-final/formation.json'}, entrants)
+        self.assertEqual([base + 'workspace-final.zip' in files for files in (player, audience)], [False, True])
         self.assertEqual([name for name in player if name.startswith(base + 'entrants/')], [base + 'entrants/roster.json'])
         self.assertEqual(player[base + 'entrants/roster.json'], b'[]\n')
         with zipfile.ZipFile(io.BytesIO(package.bundle(GAME, with_entrants=True))) as archive:
@@ -199,7 +223,7 @@ class ElementTeamsTest(unittest.TestCase):
                 self.assertEqual(response.read(), path.read_bytes())
         with urlopen(base + 'api/games') as response:
             shown = next(game for game in json.load(response) if game['id'] == GAME.id)
-        self.assertEqual((shown['mode'], shown['default_teams']), ('team_element', ['yellow', 'green']))
+        self.assertEqual((shown['mode'], shown['default_teams']), ('team_element', ['yellow-final', 'green-final']))
 
 
 if __name__ == '__main__':

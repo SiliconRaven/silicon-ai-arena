@@ -2,7 +2,7 @@
 
 [返回首页](README.md) · [七款游戏正式成绩](results/README.md) · [限时、组队与批量赛](CHALLENGE.md) · [按轮次复刻编程工具](coding/README.md)
 
-本页用于**查榜、离线复算节目里的 336,848 局正式成绩、重跑链球历史对局，以及用命令行指定视频选手跑单局或批量赛**。
+本页用于**查榜、离线复算节目里的 336,988 局正式成绩、重跑链球历史对局，以及用命令行指定视频选手跑单局或批量赛**。
 
 - 想让自己的 AI 写个程序和视频选手打一局（免 Docker），直接看 [首页路线 1](README.md#自己玩让-ai-写程序和视频选手对打)。
 - 想复刻节目的限时倒计时、多模型组队沟通或大样本循环赛，看 [CHALLENGE.md](CHALLENGE.md)。
@@ -55,7 +55,7 @@ python -m arena.verify_results escort
 脚本离线读取[逐局数据](results/README.md#数据怎么核对)，校验文件并按当时计分规则复算，不会编译或运行选手代码，不需要第三方 Python 包。全量运行结束时应看到：
 
 ```text
-逐局复算通过。去重后计入排名 336,848 局。
+逐局复算通过。去重后计入排名 336,988 局。
 另核对 Helium 增补 44,736 局，不计入正式排名。
 ```
 
@@ -177,7 +177,7 @@ python -m arena.public_match --game element --opponents astra-r2 sol-r2 fable-r2
 
 **元素反应乱斗 · 团队赛**（每队三人，写两到四队。一队可以写队伍 ID，也可以用逗号分开写三个席位）
 ```sh
-python -m arena.public_match --game element-teams --team0 yellow --team1 green --map twin --games 1 --seed 42
+python -m arena.public_match --game element-teams --team0 yellow-final --team1 green-final --map twin --games 1 --seed 42
 ```
 
 **命令行打完后怎么回看？** 根据终端输出的 `output` 目录名打开 `output/<目录名>/summary.json`：

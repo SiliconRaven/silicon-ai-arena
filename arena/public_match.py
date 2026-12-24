@@ -109,7 +109,7 @@ class Game:
             return {
                 'id': self.id, 'title': self.title, 'mode': self.mode, 'default_bot': default_bot,
                 'competitors': competitors, 'practice': practice, 'maps': element_teams.map_options(self.root),
-                'default_teams': ['yellow', 'green'] if competitors else ['self', 'pyro'],
+                'default_teams': ['yellow-final', 'green-final'] if competitors else ['self', 'pyro'],
             }
         minimum, maximum = self.player_limits()
         maps = self.runner.map_options(self.root) if self.runner else []

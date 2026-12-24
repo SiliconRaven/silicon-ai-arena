@@ -60,7 +60,7 @@ def export(revision, output):
         'chain': ('ep1-h1', 'extra10-h1', 'extra10-h2', 'extra12-h1', 'extra12-h2', 'challenge'),
         'element': ('r1', 'r2', 'helium'), 'knockback': ('r1', 'r2'), 'smash': ('r2',),
         'mech': ('team1', 'team2', 'solo'), 'dungeon': ('matches',), 'escort': ('matches',),
-        'element-teams': ('league',),
+        'element-teams': ('league', 'final'),
     }.items():
         base = f'results/ledgers/{game}/'
         required.update({f"arena/ledger_{game.replace('-', '_')}.py", f'results/{game}.md',

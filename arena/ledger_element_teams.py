@@ -11,11 +11,13 @@ from arena import ROOT
 DATA = ROOT / 'results/ledgers/element-teams'
 DATA_HASHES = {
     'league.jsonl.gz': 'b1d2adce8ad0286042bdba5f670f94230c7f96589acaa983aa5c8ef196e499eb',
-    'standings.json': 'fb4b1891016b8f748cf35aee943878000e275926b600239bcfc81d1c19bbaa14',
+    'final.jsonl.gz': '1d4dd4b94b2937c33b018e5bcd1bb217f248965bd878c1e41136b75c6314f6b4',
+    'standings.json': '5d876124208d80146870458c6191ca17326ea162989f5c26d64b1c4be5c99622',
 }
 # 每个赛段的名称、参赛队在对照表 teams 中的下标，以及每组对手在每张地图上打几局（按同场队数）。
 STAGES = {
     'league': ('元素团队赛循环赛', (0, 1, 2, 3), {2: 20, 4: 40}),
+    'final': ('元素团队赛决赛', (4, 5), {2: 20}),
 }
 SIZE = 3
 FIELDS = {'id', 'map', 'seed', 'teams', 'corners', 'winner_side', 'places', 'knockouts', 'scores', 'players', 'tick', 'reason'}

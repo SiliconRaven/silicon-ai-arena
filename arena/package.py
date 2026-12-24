@@ -128,6 +128,8 @@ def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str
                         files[f"{prefix}/{folder}/{key}"] = path.read_bytes()
                 if rows:
                     files[f"{prefix}/{folder}/roster.json"] = (game.root / folder / "roster.json").read_bytes()
+            if (game.root / "workspace-final.zip").is_file():
+                files[f"{prefix}/workspace-final.zip"] = (game.root / "workspace-final.zip").read_bytes()
             files[f"{prefix}/README.md"] = (game.root / "README.md").read_bytes()
             files["README.md"] = (game.root / "AUDIENCE.md").read_bytes()
             files[f"{prefix}/AUDIENCE.md"] = files["README.md"]

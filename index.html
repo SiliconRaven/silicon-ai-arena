@@ -332,7 +332,7 @@ function setupSides() {
   $('sides-bot').value = game.default_bot;
   // A side is a list of three seats. Choosing one fills the seats, and changing a seat clears the choice.
   const sides = [
-    ...game.competitors.map(team => [`${team.name}（${team.version}）`, team.members.map(m => `${team.id}/${m.id}`)]),
+    ...game.competitors.map(team => [team.name.endsWith(team.version) ? team.name : `${team.name}（${team.version}）`, team.members.map(m => `${team.id}/${m.id}`)]),
     ['我的程序 ×3', ['self', 'self', 'self']],
     ...game.practice.map(row => [`${row.name} ×3`, [row.id, row.id, row.id]]),
   ];

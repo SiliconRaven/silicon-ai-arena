@@ -105,5 +105,59 @@
         "source_sha256": "1e93d29b475cfb43134ff80c89ee836e371dfbdd1344fc055c489f0cdb005ff1"
       }
     ]
+  },
+  {
+    "id": "yellow-final",
+    "name": "黄队决赛版",
+    "version": "决赛版",
+    "color": 2,
+    "formation_sha256": "98339e0b9aaf2c7ef61fbe2c65a809b35e5fdc96e188384e5e905da67bcdecb4",
+    "members": [
+      {
+        "id": "sol",
+        "name": "GPT-6.2 Sol",
+        "short": "Sol",
+        "source_sha256": "4888e2e7a2bb265bdaf16465f63ed6930a54eadf548b97f3bfe5a94df158e347"
+      },
+      {
+        "id": "step",
+        "name": "Step 5",
+        "short": "Step",
+        "source_sha256": "562e6ff946c94baebeb594e0871a5c09780afc8b4bd0235e77f2d618bd04d0b7"
+      },
+      {
+        "id": "opus",
+        "name": "Claude Opus 5.5",
+        "short": "Opus",
+        "source_sha256": "4a24fdc2a2117b709bcf14d9f8a323f9fb4003e9bfab9899246e264226ce0ab0"
+      }
+    ]
+  },
+  {
+    "id": "green-final",
+    "name": "绿队决赛版",
+    "version": "决赛版",
+    "color": 3,
+    "formation_sha256": "8b7191f29edc7b3eeef2af21cefb5881bae91d710061e8201940a4e8e876d856",
+    "members": [
+      {
+        "id": "astra",
+        "name": "GPT-6.3 Astra",
+        "short": "Astra",
+        "source_sha256": "7f221699bc16f7787658eb82326314a89cf6bdcf40d08c2a85a06a92b8dd9578"
+      },
+      {
+        "id": "qwen",
+        "name": "Qwen 4 Max",
+        "short": "千问",
+        "source_sha256": "c770f2e3c7ed72b0725e4cc0ee27392a61eaf61b503fa71ce4bcb96b8bf14b3f"
+      },
+      {
+        "id": "doubao",
+        "name": "豆包 Seed Evolving",
+        "short": "豆包",
+        "source_sha256": "1f86d56cd0bd475ca5abd88e07c4c8b076cfcc7fda106ada995d5c84fdb7004a"
+      }
+    ]
   }
 ]

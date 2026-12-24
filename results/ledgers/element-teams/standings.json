@@ -71,6 +71,42 @@
           "name": "豆包 Seed Evolving"
         }
       ]
+    },
+    {
+      "id": "yellow-final",
+      "name": "黄队决赛版",
+      "members": [
+        {
+          "id": "sol",
+          "name": "GPT-6.2 Sol"
+        },
+        {
+          "id": "step",
+          "name": "Step 5"
+        },
+        {
+          "id": "opus",
+          "name": "Claude Opus 5.5"
+        }
+      ]
+    },
+    {
+      "id": "green-final",
+      "name": "绿队决赛版",
+      "members": [
+        {
+          "id": "astra",
+          "name": "GPT-6.3 Astra"
+        },
+        {
+          "id": "qwen",
+          "name": "Qwen 4 Max"
+        },
+        {
+          "id": "doubao",
+          "name": "豆包 Seed Evolving"
+        }
+      ]
     }
   ],
   "maps": {
@@ -633,6 +669,270 @@
           "self_damage": 1.7,
           "team_damage": 3.5,
           "survived": "25.43%"
+        }
+      ]
+    },
+    "final": {
+      "games": 140,
+      "table": [
+        {
+          "rank": 1,
+          "id": "green-final",
+          "score": 101.48,
+          "games": 140,
+          "wins": 80,
+          "win_rate": "57.14%",
+          "knockouts": 266
+        },
+        {
+          "rank": 2,
+          "id": "yellow-final",
+          "score": 84.36,
+          "games": 140,
+          "wins": 60,
+          "win_rate": "42.86%",
+          "knockouts": 249
+        }
+      ],
+      "formats": {
+        "2": {
+          "games": 140,
+          "table": [
+            {
+              "rank": 1,
+              "id": "green-final",
+              "score": 101.48,
+              "games": 140,
+              "wins": 80,
+              "win_rate": "57.14%",
+              "knockouts": 266
+            },
+            {
+              "rank": 2,
+              "id": "yellow-final",
+              "score": 84.36,
+              "games": 140,
+              "wins": 60,
+              "win_rate": "42.86%",
+              "knockouts": 249
+            }
+          ]
+        }
+      },
+      "by_map": {
+        "meadow": [
+          {
+            "rank": 1,
+            "id": "yellow-final",
+            "score": 99.0,
+            "games": 20,
+            "wins": 10,
+            "win_rate": "50.00%",
+            "knockouts": 42
+          },
+          {
+            "rank": 2,
+            "id": "green-final",
+            "score": 93.17,
+            "games": 20,
+            "wins": 10,
+            "win_rate": "50.00%",
+            "knockouts": 37
+          }
+        ],
+        "skyisles": [
+          {
+            "rank": 1,
+            "id": "green-final",
+            "score": 102.83,
+            "games": 20,
+            "wins": 11,
+            "win_rate": "55.00%",
+            "knockouts": 41
+          },
+          {
+            "rank": 2,
+            "id": "yellow-final",
+            "score": 83.5,
+            "games": 20,
+            "wins": 9,
+            "win_rate": "45.00%",
+            "knockouts": 33
+          }
+        ],
+        "astral": [
+          {
+            "rank": 1,
+            "id": "yellow-final",
+            "score": 111.33,
+            "games": 20,
+            "wins": 12,
+            "win_rate": "60.00%",
+            "knockouts": 44
+          },
+          {
+            "rank": 2,
+            "id": "green-final",
+            "score": 69.17,
+            "games": 20,
+            "wins": 8,
+            "win_rate": "40.00%",
+            "knockouts": 25
+          }
+        ],
+        "frost": [
+          {
+            "rank": 1,
+            "id": "green-final",
+            "score": 138.33,
+            "games": 20,
+            "wins": 16,
+            "win_rate": "80.00%",
+            "knockouts": 50
+          },
+          {
+            "rank": 2,
+            "id": "yellow-final",
+            "score": 41.0,
+            "games": 20,
+            "wins": 4,
+            "win_rate": "20.00%",
+            "knockouts": 18
+          }
+        ],
+        "ember": [
+          {
+            "rank": 1,
+            "id": "green-final",
+            "score": 121.33,
+            "games": 20,
+            "wins": 14,
+            "win_rate": "70.00%",
+            "knockouts": 44
+          },
+          {
+            "rank": 2,
+            "id": "yellow-final",
+            "score": 67.33,
+            "games": 20,
+            "wins": 6,
+            "win_rate": "30.00%",
+            "knockouts": 32
+          }
+        ],
+        "spire": [
+          {
+            "rank": 1,
+            "id": "green-final",
+            "score": 105.5,
+            "games": 20,
+            "wins": 12,
+            "win_rate": "60.00%",
+            "knockouts": 39
+          },
+          {
+            "rank": 2,
+            "id": "yellow-final",
+            "score": 79.67,
+            "games": 20,
+            "wins": 8,
+            "win_rate": "40.00%",
+            "knockouts": 34
+          }
+        ],
+        "twin": [
+          {
+            "rank": 1,
+            "id": "yellow-final",
+            "score": 108.67,
+            "games": 20,
+            "wins": 11,
+            "win_rate": "55.00%",
+            "knockouts": 46
+          },
+          {
+            "rank": 2,
+            "id": "green-final",
+            "score": 80.0,
+            "games": 20,
+            "wins": 9,
+            "win_rate": "45.00%",
+            "knockouts": 30
+          }
+        ]
+      },
+      "duels": [
+        {
+          "yellow-final": 60,
+          "green-final": 80
+        }
+      ],
+      "players": [
+        {
+          "team": "yellow-final",
+          "player": "sol",
+          "games": 140,
+          "knockouts": 108,
+          "damage": 136.0,
+          "taken": 120.3,
+          "self_damage": 3.0,
+          "team_damage": 3.2,
+          "survived": "31.43%"
+        },
+        {
+          "team": "yellow-final",
+          "player": "step",
+          "games": 140,
+          "knockouts": 71,
+          "damage": 67.2,
+          "taken": 94.4,
+          "self_damage": 2.6,
+          "team_damage": 5.7,
+          "survived": "35.00%"
+        },
+        {
+          "team": "yellow-final",
+          "player": "opus",
+          "games": 140,
+          "knockouts": 70,
+          "damage": 96.6,
+          "taken": 100.2,
+          "self_damage": 2.3,
+          "team_damage": 4.3,
+          "survived": "40.00%"
+        },
+        {
+          "team": "green-final",
+          "player": "astra",
+          "games": 140,
+          "knockouts": 222,
+          "damage": 225.2,
+          "taken": 109.0,
+          "self_damage": 5.5,
+          "team_damage": 9.3,
+          "survived": "55.71%"
+        },
+        {
+          "team": "green-final",
+          "player": "qwen",
+          "games": 140,
+          "knockouts": 23,
+          "damage": 20.7,
+          "taken": 108.0,
+          "self_damage": 5.0,
+          "team_damage": 4.3,
+          "survived": "34.29%"
+        },
+        {
+          "team": "green-final",
+          "player": "doubao",
+          "games": 140,
+          "knockouts": 21,
+          "damage": 32.2,
+          "taken": 117.7,
+          "self_damage": 1.6,
+          "team_damage": 3.6,
+          "survived": "32.14%"
         }
       ]
     }
