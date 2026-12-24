@@ -119,7 +119,7 @@ def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str
                     if "formation_sha256" in entry:
                         names.append("formation.json")
                     for name in names:
-                        key = f"{entry['id']}/{name}"
+                        key = f"{entry.get('folder', entry['id'])}/{name}"
                         if not key.isascii() or not all(part.replace("-", "").isalnum() for part in key.split("/")[:-1]):
                             raise ValueError("Invalid contestant ID")
                         path = game.root / folder / key

@@ -1,0 +1,358 @@
+[
+  {
+    "stage": "淘汰赛",
+    "player": "neon",
+    "player_name": "Gemini 4 Neon",
+    "round_id": "blue-5-1-neon",
+    "coding_round_ids": [
+      "blue-5-1-neon"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-23T05:51:00+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "0b37a98904c47787be3cdf68b69e4cad77cfe25712270b6e0cfb9101f706a3ca"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "minimax",
+    "player_name": "MiniMax M4",
+    "round_id": "blue-5-2-minimax",
+    "coding_round_ids": [
+      "blue-5-2-minimax"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "MiniMax-M4",
+    "effort": "max",
+    "started_utc": "2026-12-23T05:51:00+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "284be617f8309fbe6fb333617ae8eee215c9b6c7dad88d5816af8b44f5636832"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "glm",
+    "player_name": "GLM 5.4",
+    "round_id": "blue-5-3-glm",
+    "coding_round_ids": [
+      "blue-5-3-glm"
+    ],
+    "harness": "zcode",
+    "version": "0.18.4",
+    "model": "glm-5.4",
+    "effort": "max",
+    "started_utc": "2026-12-23T05:51:00+00:00",
+    "recipe": "recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile",
+    "build_args": {
+      "ZCODE_DEB_URL": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.deb",
+      "ZCODE_CLI_VERSION": "0.18.4",
+      "ZCODE_DEB_SHA512": "T7U0QLOJmpny6JIggDE8Zr8ssLgoOIYO8M9ho1QMnjQUyeMbSX/cuGfF7ks1mHE8s3tUGRlUbdFsGun9TeABrA==",
+      "ZCODE_BUNDLE_SHA": "cef22d5b7c8fd5dcc068a6638fe1c588b07c65a1e84b75565d5b221569357c9b",
+      "ZCODE_BUILTIN_SHA": "a62f7b29069bf9911eff5c326ccbe603c1679f0be9358cb5cf9ad7cc8448326b"
+    },
+    "submission_sha256": "bbe5493b723a1e07179922b80bdcd0890c40a79152fc543fa423e2b081f98a24"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "fable",
+    "player_name": "Claude Fable 5.2",
+    "round_id": "red-3-r2-1-fable",
+    "coding_round_ids": [
+      "red-3-1-fable",
+      "red-3-r2-1-fable"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-fable-5-2",
+    "effort": "max",
+    "started_utc": "2026-12-23T06:49:03+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.355"
+    },
+    "submission_sha256": "df047415c05864cbe00b99ce2e60617be52c563dea14067363e1fed9e401a1f1"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "kimi",
+    "player_name": "Kimi K3.1 Pro",
+    "round_id": "red-3-r2-2-kimi",
+    "coding_round_ids": [
+      "red-3-2-kimi",
+      "red-3-r2-2-kimi"
+    ],
+    "harness": "kimi-code",
+    "version": "2.10.0",
+    "model": "kimi-k3.1-pro",
+    "effort": "max",
+    "started_utc": "2026-12-23T06:49:03+00:00",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.10.0"
+    },
+    "submission_sha256": "45a7df4ac862f42f0972d5d3d1a701359e7ac0f9ee29ad60c83ce5c907176421"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "deepseek",
+    "player_name": "DeepSeek V4.1 Flash",
+    "round_id": "red-3-r2-3-deepseek",
+    "coding_round_ids": [
+      "red-3-3-deepseek",
+      "red-3-r2-3-deepseek"
+    ],
+    "harness": "dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-23T06:49:03+00:00",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.5"
+    },
+    "submission_sha256": "9a8425afaa07b810cb9d309bd3e9306488408f8d4741232807f9005680bbde51"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "yellow-5-1-sol",
+    "coding_round_ids": [
+      "yellow-5-1-sol"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.2-sol",
+    "effort": "max",
+    "started_utc": "2026-12-23T04:31:02+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "4888e2e7a2bb265bdaf16465f63ed6930a54eadf548b97f3bfe5a94df158e347"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "step",
+    "player_name": "Step 5",
+    "round_id": "yellow-5-2-step",
+    "coding_round_ids": [
+      "yellow-5-2-step"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Step-5",
+    "effort": "max",
+    "started_utc": "2026-12-23T04:31:02+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "0f5d7d3fc94e2076a7c1fddbe870b2c0435f71c6189f831eeb57f1024f64284d"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "opus",
+    "player_name": "Claude Opus 5.5",
+    "round_id": "yellow-5-3-opus",
+    "coding_round_ids": [
+      "yellow-5-3-opus"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "started_utc": "2026-12-23T04:31:02+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.355"
+    },
+    "submission_sha256": "4a24fdc2a2117b709bcf14d9f8a323f9fb4003e9bfab9899246e264226ce0ab0"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "astra",
+    "player_name": "GPT-6.3 Astra",
+    "round_id": "green-3-1-astra",
+    "coding_round_ids": [
+      "green-3-1-astra"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "started_utc": "2026-12-23T05:50:59+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "c25844e965582669a63830beaf4814e19fb00029f299e5d8a48036593138f708"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "qwen",
+    "player_name": "Qwen 4 Max",
+    "round_id": "green-3-2-qwen",
+    "coding_round_ids": [
+      "green-3-2-qwen"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Qwen4-Max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-23T05:50:59+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "1c769d862a620b47c6cc40262fbff86fcf4930d418a9ae99c931dbd0bd1ea73d"
+  },
+  {
+    "stage": "淘汰赛",
+    "player": "doubao",
+    "player_name": "豆包 Seed Evolving",
+    "round_id": "green-3-3-doubao",
+    "coding_round_ids": [
+      "green-3-3-doubao"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "doubao-seed-evolving",
+    "effort": "max",
+    "started_utc": "2026-12-23T05:50:59+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "1e93d29b475cfb43134ff80c89ee836e371dfbdd1344fc055c489f0cdb005ff1"
+  },
+  {
+    "stage": "决赛",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "yellow-final-1-sol",
+    "coding_round_ids": [
+      "yellow-final-1-sol"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.2-sol",
+    "effort": "max",
+    "started_utc": "2026-12-23T21:59:38+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "4888e2e7a2bb265bdaf16465f63ed6930a54eadf548b97f3bfe5a94df158e347"
+  },
+  {
+    "stage": "决赛",
+    "player": "step",
+    "player_name": "Step 5",
+    "round_id": "yellow-final-2-step",
+    "coding_round_ids": [
+      "yellow-final-2-step"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Step-5",
+    "effort": "max",
+    "started_utc": "2026-12-23T21:59:38+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "562e6ff946c94baebeb594e0871a5c09780afc8b4bd0235e77f2d618bd04d0b7"
+  },
+  {
+    "stage": "决赛",
+    "player": "opus",
+    "player_name": "Claude Opus 5.5",
+    "round_id": "yellow-final-3-opus",
+    "coding_round_ids": [
+      "yellow-final-3-opus"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-opus-5-5",
+    "effort": "max",
+    "started_utc": "2026-12-23T21:59:38+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.355"
+    },
+    "submission_sha256": "4a24fdc2a2117b709bcf14d9f8a323f9fb4003e9bfab9899246e264226ce0ab0"
+  },
+  {
+    "stage": "决赛",
+    "player": "astra",
+    "player_name": "GPT-6.3 Astra",
+    "round_id": "green-final-r2-1-astra",
+    "coding_round_ids": [
+      "green-final-1-astra",
+      "green-final-r2-1-astra"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "started_utc": "2026-12-23T20:42:26+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "7f221699bc16f7787658eb82326314a89cf6bdcf40d08c2a85a06a92b8dd9578"
+  },
+  {
+    "stage": "决赛",
+    "player": "qwen",
+    "player_name": "Qwen 4 Max",
+    "round_id": "green-final-r2-2-qwen",
+    "coding_round_ids": [
+      "green-final-2-qwen",
+      "green-final-r2-2-qwen"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "Qwen4-Max",
+    "effort": "xhigh",
+    "started_utc": "2026-12-23T20:42:26+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "c770f2e3c7ed72b0725e4cc0ee27392a61eaf61b503fa71ce4bcb96b8bf14b3f"
+  },
+  {
+    "stage": "决赛",
+    "player": "doubao",
+    "player_name": "豆包 Seed Evolving",
+    "round_id": "green-final-r2-3-doubao",
+    "coding_round_ids": [
+      "green-final-3-doubao",
+      "green-final-r2-3-doubao"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "doubao-seed-evolving",
+    "effort": "max",
+    "started_utc": "2026-12-23T20:42:26+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "1f86d56cd0bd475ca5abd88e07c4c8b076cfcc7fda106ada995d5c84fdb7004a"
+  }
+]

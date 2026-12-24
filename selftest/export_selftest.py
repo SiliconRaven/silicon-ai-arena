@@ -58,7 +58,7 @@ def export(revision, output):
     recipes = set()
     for game, stages in {
         'chain': ('ep1-h1', 'extra10-h1', 'extra10-h2', 'extra12-h1', 'extra12-h2', 'challenge'),
-        'element': ('r1', 'r2', 'helium'), 'knockback': ('r1', 'r2'), 'smash': ('r2',),
+        'element': ('r1', 'r2', 'helium', 'opus56'), 'knockback': ('r1', 'r2'), 'smash': ('r2',),
         'mech': ('team1', 'team2', 'solo'), 'dungeon': ('matches',), 'escort': ('matches',),
         'element-teams': ('league', 'final'),
     }.items():
@@ -66,8 +66,6 @@ def export(revision, output):
         required.update({f"arena/ledger_{game.replace('-', '_')}.py", f'results/{game}.md',
                          base + ('index.json' if game == 'chain' else 'standings.json')})
         required.update(base + stage + '.jsonl.gz' for stage in stages)
-        if game not in ANALYSIS_GAMES:  # Its coding records are not published yet.
-            continue
         record = f'coding/records/{game}.json'
         required.add(record)
         for row in json.loads(git('cat-file', 'blob', f'{commit}:{record}')):

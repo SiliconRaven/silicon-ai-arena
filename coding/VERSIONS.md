@@ -4,7 +4,7 @@
 
 在表中找到选手，复制「轮次」列，在仓库根目录按[单轮构建说明](README.md)操作。例如 `python -m arena.coding chain --round cup1-astra` 只显示记录。工具列链接到该轮的 Dockerfile，版本参数和必要的辅助文件见每款游戏的 JSON。请用脚本一起导出。
 
-[链球大战](#链球大战) · [推车护送](#推车护送) · [机甲大战](#机甲大战) · [击退擂台](#击退擂台) · [机器人小队](#机器人小队) · [全明星大乱斗](#全明星大乱斗) · [元素反应乱斗](#元素反应乱斗)
+[链球大战](#链球大战) · [推车护送](#推车护送) · [机甲大战](#机甲大战) · [击退擂台](#击退擂台) · [机器人小队](#机器人小队) · [全明星大乱斗](#全明星大乱斗) · [元素反应乱斗](#元素反应乱斗) · [元素反应乱斗团队赛](#元素反应乱斗团队赛)
 
 时间采用 UTC，北京时间加 8 小时。模型列是当时请求的名称。表中会重复出现跨赛段复用的交卷。缺少原始记录的单元格标为「未知」。
 
@@ -284,3 +284,31 @@
 | 第二轮 | MiniMax M4 | `formal2-minimax` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | MiniMax-M4 | max | 2026-12-16 19:37:49 |
 | 第二轮 | Step 5 | `formal2l-step` | [opencode 2.5.1](recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile) | stepfun/step-5 | max | 2026-12-16 21:15:31 |
 | Helium 增补（不排名） | Gemini 4 Helium | `formal-helium` | [agy 1.5.29](recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile) | gemini-helium-xhigh | xhigh | 2026-12-19 13:52:35 |
+| Claude Opus 5.6 增补（不排名） | Claude Opus 5.6 | `ep1-opus56` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-opus-5-6 | max | 2026-12-22 09:37:23 |
+
+## 元素反应乱斗团队赛
+
+[轮次和参数](records/element-teams.json) · [比赛成绩](../results/element-teams.md) · `python -m arena.coding element-teams`
+
+红队在淘汰赛前、绿队在决赛前各中断过一次，下表列接着写到交卷的那一段，前一段的编号见 JSON 的 `coding_round_ids`。
+
+| 赛段 | 选手 | 轮次 | 编程工具和版本 | 请求模型 | 强度 | 开题时间 UTC |
+|---|---|---|---|---|---|---|
+| 淘汰赛 | Gemini 4 Neon | `blue-5-1-neon` | [agy 1.5.29](recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile) | gemini-4-neon-xhigh | xhigh | 2026-12-23 05:51:00 |
+| 淘汰赛 | MiniMax M4 | `blue-5-2-minimax` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | MiniMax-M4 | max | 2026-12-23 05:51:00 |
+| 淘汰赛 | GLM 5.4 | `blue-5-3-glm` | [zcode 0.18.4](recipes/modern/7970b265e1249b4864ada6fc9f47415a4ed262a537e924d6e48284d588156362.Dockerfile) | glm-5.4 | max | 2026-12-23 05:51:00 |
+| 淘汰赛 | Claude Fable 5.2 | `red-3-r2-1-fable` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-fable-5-2 | max | 2026-12-23 06:49:03 |
+| 淘汰赛 | Kimi K3.1 Pro | `red-3-r2-2-kimi` | [kimi-code 2.10.0](recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile) | kimi-k3.1-pro | max | 2026-12-23 06:49:03 |
+| 淘汰赛 | DeepSeek V4.1 Flash | `red-3-r2-3-deepseek` | [dsh 0.2.2-rc.5](recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile) | deepseek-flash | max | 2026-12-23 06:49:03 |
+| 淘汰赛 | GPT-6.2 Sol | `yellow-5-1-sol` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.2-sol | max | 2026-12-23 04:31:02 |
+| 淘汰赛 | Step 5 | `yellow-5-2-step` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | Step-5 | max | 2026-12-23 04:31:02 |
+| 淘汰赛 | Claude Opus 5.5 | `yellow-5-3-opus` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-opus-5-5 | max | 2026-12-23 04:31:02 |
+| 淘汰赛 | GPT-6.3 Astra | `green-3-1-astra` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.3-astra | max | 2026-12-23 05:50:59 |
+| 淘汰赛 | Qwen 4 Max | `green-3-2-qwen` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | Qwen4-Max | xhigh | 2026-12-23 05:50:59 |
+| 淘汰赛 | 豆包 Seed Evolving | `green-3-3-doubao` | [opencode 2.5.1](recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile) | doubao-seed-evolving | max | 2026-12-23 05:50:59 |
+| 决赛 | GPT-6.2 Sol | `yellow-final-1-sol` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.2-sol | max | 2026-12-23 21:59:38 |
+| 决赛 | Step 5 | `yellow-final-2-step` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | Step-5 | max | 2026-12-23 21:59:38 |
+| 决赛 | Claude Opus 5.5 | `yellow-final-3-opus` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-opus-5-5 | max | 2026-12-23 21:59:38 |
+| 决赛 | GPT-6.3 Astra | `green-final-r2-1-astra` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.3-astra | max | 2026-12-23 20:42:26 |
+| 决赛 | Qwen 4 Max | `green-final-r2-2-qwen` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | Qwen4-Max | xhigh | 2026-12-23 20:42:26 |
+| 决赛 | 豆包 Seed Evolving | `green-final-r2-3-doubao` | [opencode 2.5.1](recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile) | doubao-seed-evolving | max | 2026-12-23 20:42:26 |

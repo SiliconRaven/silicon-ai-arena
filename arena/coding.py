@@ -16,7 +16,7 @@ import tempfile
 from arena import ROOT
 
 DATA = ROOT / 'coding'
-GAMES = ('chain', 'escort', 'element', 'dungeon', 'smash', 'mech', 'knockback')
+GAMES = ('chain', 'escort', 'element', 'element-teams', 'dungeon', 'smash', 'mech', 'knockback')
 RUNTIME_NOTE = '镜像不会自动禁用外网搜索或子代理，也不会自动应用赛时的上下文设置。'
 VERSION = r'[0-9]+(?:\.[0-9]+)+(?:[-+][A-Za-z0-9.-]+)?'
 AGY_HELPER = 'ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf'
@@ -173,7 +173,7 @@ def _select(game, player, rid):
 
 def _run(args):
     chosen, labels = _select(args.game, args.player, args.round)
-    limits = 'MODERN_LIMITS.md' if args.game in ('chain', 'escort', 'element') else 'LEGACY_LIMITS.md'
+    limits = 'MODERN_LIMITS.md' if args.game in ('chain', 'escort', 'element', 'element-teams') else 'LEGACY_LIMITS.md'
     print(f'历史运行条件见 coding/{limits}。{RUNTIME_NOTE}', flush=True)
     if not (args.prepare or args.build):
         return

@@ -93,6 +93,10 @@ def encode(game, dataset, records):
     return json.dumps(doc, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
 
 
+def coding_records(game):
+    return json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
+
+
 def load_records(game, dataset):
     doc = json.loads(data_path(game, dataset).read_bytes(), object_pairs_hook=_object)
     return validate(game, dataset, doc)

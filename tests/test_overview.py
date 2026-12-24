@@ -16,7 +16,7 @@ class AnalysisIndexTests(unittest.TestCase):
     def test_one_task_per_set_of_launches(self):
         for game, expected in (("mech", 32), ("knockback", 20), ("chain", 57), ("element", 24)):
             self.assertEqual(len(overview.tasks(game)), expected)
-        self.assertNotIn("helium", [p for _, p in overview.tasks("element").values()])
+        self.assertFalse({"helium", "opus56"} & {p for _, p in overview.tasks("element").values()})
 
     def test_source_and_kit_changes(self):
         data = overview.load_records("mech", "revisions")

@@ -29,7 +29,7 @@ class ElementTest(unittest.TestCase):
         names = {p['id']: p['name'] for p in json.loads((LEDGER / 'standings.json').read_bytes())['players']}
         second, first = (json.loads((GAME.root / folder / 'roster.json').read_bytes())
                          for folder in ('entrants', 'entrants-extra'))
-        self.assertEqual({r['id'] for r in second}, {f'{p}-r2' for p in names if p != 'helium'})
+        self.assertEqual({r['id'] for r in second}, {f'{p}-r2' for p in names if p not in ('helium', 'opus56')})
         self.assertEqual({r['id'] for r in first}, {f'{p}-r1' for p in names})
         for folder, rows in (('entrants', second), ('entrants-extra', first)):
             self.assertEqual({p.parent.name for p in (GAME.root / folder).glob('*/*')}, {r['id'] for r in rows})
@@ -38,9 +38,9 @@ class ElementTest(unittest.TestCase):
                     source = (GAME.root / folder / row['id'] / 'bot.cpp').read_bytes()
                     self.assertEqual(hashlib.sha256(source).hexdigest(), row['source_sha256'])
                     self.assertEqual(row.get('short', row['name']), names[row['id'][:-3]])
-        helium = next(r for r in first if r['id'] == 'helium-r1')
-        self.assertTrue(helium['rerun'])
-        self.assertIn('不排名', helium['version'])
+        late = [r for r in first if r.get('rerun')]
+        self.assertEqual([r['id'] for r in late], ['helium-r1', 'opus56-r1'])
+        self.assertTrue(all('不排名' in r['version'] for r in late))
 
     def test_scores_equal_the_official_ledger(self):
         seen = set()
@@ -71,9 +71,9 @@ class ElementTest(unittest.TestCase):
         self.assertTrue(all(row['id'].endswith('-r2') for row in pool))
         first, _ = tournament._resolve_ffa_pool(GAME, ['r1'], None)
         self.assertEqual(len(first), 12)
-        self.assertNotIn('helium-r1', {row['id'] for row in first})
-        named, _ = tournament._resolve_ffa_pool(GAME, ['r1', 'helium-r1'], None)
-        self.assertEqual(len(named), 13)
+        self.assertFalse({'helium-r1', 'opus56-r1'} & {row['id'] for row in first})
+        named, _ = tournament._resolve_ffa_pool(GAME, ['r1', 'helium-r1', 'opus56-r1'], None)
+        self.assertEqual(len(named), 14)
 
         schedule = tournament._schedule_ffa(GAME, pool[:4], set(), [2, 4], 1, None, 1, 'all', False)
         records = {}
@@ -120,7 +120,7 @@ class ElementTest(unittest.TestCase):
                 self.assertIn(name, files)
             self.assertFalse([name for name in files if name.endswith(('.glb', '.png', '.jpg', '.webp'))])
         programs = [name for name in audience if '/entrants' in name and name.endswith('/bot.cpp')]
-        self.assertEqual(len(programs), 25)
+        self.assertEqual(len(programs), 26)
         self.assertFalse([name for name in player if '/entrants' in name and name.endswith('/bot.cpp')])
         with zipfile.ZipFile(io.BytesIO(package.bundle(GAME, with_entrants=True))) as archive:
             self.assertTrue(all(name.startswith('ai-arena-element/') for name in archive.namelist()))

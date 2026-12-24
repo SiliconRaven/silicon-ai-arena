@@ -75,7 +75,7 @@ def resolve(game, side, bot=None, name=''):
     known = {}
     for tid, row in roster.items():
         for m in row['members']:
-            entry = f"{tid}/{m['id']}", m['short'], game.root / 'entrants' / tid / m['id'] / 'bot.cpp'
+            entry = f"{tid}/{m['id']}", m['short'], game.root / 'entrants' / row['folder'] / m['id'] / 'bot.cpp'
             known[entry[0]] = entry
             known.setdefault(m['id'], entry)
     own = {'self': bot or game.root / 'workspace/my-bot'}
@@ -102,7 +102,7 @@ def resolve(game, side, bot=None, name=''):
     # A formation belongs to its own three programs in their slot order, and to nobody else.
     for tid, row in roster.items():
         if [s.entrant for s in seats] == [f"entrant:{tid}/{m['id']}" for m in row['members']]:
-            return Team(name or row['name'], tuple(seats), _formation(game, game.root / 'entrants' / tid / 'formation.json'),
+            return Team(name or row['name'], tuple(seats), _formation(game, game.root / 'entrants' / row['folder'] / 'formation.json'),
                         row['color'])
     if folders[0] and len(set(folders)) == 1:
         return Team(name or ('我的队伍' if seats[0].entrant == 'local:self' else folders[0].name), tuple(seats),

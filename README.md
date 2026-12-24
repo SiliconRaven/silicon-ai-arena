@@ -147,7 +147,7 @@ python3 server.py
 - `games/ai-escort/`：推车护送（规则、压测器、正式战队、陪练、引擎、测评工作区与 3D 回放）
 - `games/ai-mech/`：机甲大战（机甲裁判、64 席配装、测评工作区与 3D 回放）
 - `games/ai-element/`：元素反应乱斗单人赛（六张地图、两轮正式选手、陪练、裁判、测评工作区、3D 回放与招式图鉴）
-- `games/ai-element-teams/`：元素反应乱斗团队赛（七张地图、循环赛四支队伍和决赛两支队伍的程序与阵型、陪练、裁判、测评工作区、3D 回放与招式图鉴）
+- `games/ai-element-teams/`：元素反应乱斗团队赛（七张地图、淘汰赛四支队伍和决赛两支队伍的程序与阵型、陪练、裁判、测评工作区、3D 回放与招式图鉴）
 - `arena/`：七款游戏共用的编译、试玩（`play.py`）、单阵容对战（`public_match.py`）、批量循环赛（`tournament.py`）、本地组队枢纽（`team_hub.py`）、成绩复算（`verify_results.py`）与单游戏离线包打包（`package.py`）
 - `server.py`、`index.html`、`start.cmd`：本地网页控制台入口
 - `output/`：运行结果、回放与编译缓存（不纳入 Git）

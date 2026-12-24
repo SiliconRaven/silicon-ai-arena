@@ -14,10 +14,10 @@ REPORT = RESULTS / "effort.md"
 TITLES = {
     "chain": "链球大战", "chain-10p": "番外十人", "chain-12p": "番外十二人", "chain-rematch": "跨届挑战",
     "escort": "推车护送", "mech": "机甲大战", "smash": "全明星大乱斗", "knockback": "击退擂台",
-    "dungeon": "机器人小队", "element": "元素反应乱斗",
+    "dungeon": "机器人小队", "element": "元素反应乱斗", "element-teams": "元素反应乱斗团队赛",
 }
 STAGES = {"h1": "上半场", "h2": "下半场", "team1": "团体第一轮", "team2": "团体第二轮",
-          "r1": "第一轮", "r2": "第二轮", "overall": "正式赛"}
+          "r1": "第一轮", "r2": "第二轮", "overall": "正式赛", "league": "淘汰赛", "final": "决赛"}
 EXTRA_IDS = {"sol56": "sol-5.6", "sol61": "sol-6.1", "fable5": "fable-5",
              "gemini38": "gemini-3.8-flash", "deepseek1017": "deepseek", "deepseek1214": "deepseek-1214"}
 PARTS = ("input", "cacheRead", "cacheWrite", "output")
@@ -39,6 +39,20 @@ def decode(raw):
 
 def read(path):
     return decode(path.read_bytes())
+
+
+# Late Element entries. Listed on their own, never added to the totals.
+SUPPLEMENTS = {"helium": "Helium", "opus56": "Claude Opus 5.6"}
+
+
+TEAMS_NOTE = (
+    "淘汰赛前，四队 12 人各有最多 80 分钟，开头 10 分钟开会讨论也算在内。决赛前，黄队和绿队 6 人各有最多 60 分钟。"
+    "选秀、赛前预测和作废重来的轮次不计入，单价与单人赛相同。\n\n"
+    "红队在淘汰赛前、绿队在决赛前各中断过一次，接着写的用量并入同一轮。"
+    "Sol 和 Opus 决赛前也各写了一轮，最后交回淘汰赛的程序，用量照算。"
+    "Astra、Sol 和豆包在同一段对话里写完两轮，工具报告的是累计数，决赛一行已减去淘汰赛一行。"
+    "Fable 中断前的一段没有输出 Token 记录，按中断后平均每次请求的输出量估算。"
+    "Neon 缺少生成会话标题的用量记录，只列下限。")
 
 
 def roster():
@@ -63,8 +77,15 @@ def roster():
                 group[key] = row["player_name"]
                 rounds[game, stage, key] = row["round_id"]
 
-    for game in ("escort", "mech", "smash", "knockback", "dungeon", "element"):
+    for game in ("escort", "mech", "smash", "knockback", "dungeon", "element", "element-teams"):
         ledger = read(RESULTS / "ledgers" / game / "standings.json")
+        if game == "element-teams":
+            # Four squads in the first stage, then the two finalists with their new versions.
+            names[game] = {"league": {}, "final": {}}
+            for squad in ledger["teams"]:
+                stage = "final" if squad["id"].endswith("-final") else "league"
+                names[game][stage].update({m["id"]: f"{squad['name'][:2]} · {m['name']}" for m in squad["members"]})
+            continue
         players = ledger["players"]
         if game == "mech":
             # The effort file uses the requested model ID, the scoreboard uses the entrant ID.
@@ -85,7 +106,7 @@ def roster():
             names[game] = {"overall": {k: v for k, v in players.items() if k != "baseline"}}
         elif game == "element":
             labels = {row["id"]: row["name"] for row in players}
-            names[game] = {"r1": labels, "r2": {k: v for k, v in labels.items() if k != "helium"}}
+            names[game] = {"r1": labels, "r2": {k: v for k, v in labels.items() if k not in SUPPLEMENTS}}
         else:
             names[game] = {"r1": players, "r2": players}
     return names, rounds
@@ -104,7 +125,7 @@ def validate(data):
                 require(not (row.keys() - FLAGS - set(PARTS) -
                              {"minutes", "limit", "tokens", "usd", "usdMax", "lines"}), label)
                 require(all(type(row[f]) is bool for f in FLAGS & row.keys()), label)
-                require(bool(row.get("unranked")) == (label == "element/r1/helium"), label)
+                require(bool(row.get("unranked")) == (label in {f"element/r1/{key}" for key in SUPPLEMENTS}), label)
                 for field in ("tokens", "usd", "limit", "minutes"):
                     n = row[field]
                     if n is None and game == "element" and field in ("minutes", "limit"):
@@ -115,7 +136,7 @@ def validate(data):
                     require(type(row["lines"]) is int and row["lines"] > 0, label)
                 if "usdMax" in row:
                     require(not row.get("billed") and row["usdMax"] >= row["usd"], label)
-                if game == "element":
+                if game.startswith("element"):
                     parts = [row[f] for f in PARTS]
                     require(all(n is None or type(n) is int and n >= 0 for n in parts), label)
                     require(sum(n for n in parts if n is not None) == row["tokens"], label + " Token 分项")
@@ -230,14 +251,16 @@ def details(game, data, names):
     return table(HEADER, rows)
 
 
-def breakdown(data, names):
+def breakdown(data, names, game):
     rows = []
     everyone = []
-    for key, player in names["element"]["r2"].items():
-        records = [data["element"][stage][key] for stage in ("r1", "r2")]
+    for key, player in names[game]["r2" if game == "element" else "league"].items():
+        records = [stage[key] for stage in data[game].values() if key in stage]
         rows.append((player, records))
         everyone.extend(records)
-    rows += [("**正式赛合计**", everyone), ("Helium 补测", [data["element"]["r1"]["helium"]])]
+    rows.append(("**正式赛合计**", everyone))
+    if game == "element":
+        rows += ((f"{name} 补测", [data[game]["r1"][key]]) for key, name in SUPPLEMENTS.items())
     lines = ["| 选手 | 未缓存输入 | 读缓存 | 写缓存 | 输出 | 读缓存占总量 |", "|---|---:|---:|---:|---:|---:|"]
     for title, items in rows:
         values = [total(items, f) for f in PARTS]
@@ -257,14 +280,14 @@ def render(data, digest):
                       for key, row in element["r2"].items())
     sections = []
     summary = []
-    for key in ("chain", "extra", "escort", "mech", "smash", "knockback", "dungeon", "element"):
+    for key in ("chain", "extra", "escort", "mech", "smash", "knockback", "dungeon", "element", "element-teams"):
         title = "链球番外" if key == "extra" else TITLES[key]
         summary.append(line(f"[{title}](#{title})", str(len(groups[key])), groups[key]))
     sections.append(f"""# 选手编程用量与费用
 
 [赛事成绩](README.md) · [逐轮数据](effort.json) · [编程工具与版本](../coding/VERSIONS.md) · [离线核对](#离线核对)
 
-七款游戏共 **{len(combined)} 份编程记录**，合计约 **{total(combined, 'tokens') / 1e8:.2f} 亿 Token**，按记录汇总，含估算及下限。每位选手每轮算一份，续跑合在原轮，拿同一份程序打几万局也只算一次。下表已扣除重复记录，另列的 [Helium 补测](#helium-补测)不计入合计。
+七款游戏共 **{len(combined)} 份编程记录**，合计约 **{total(combined, 'tokens') / 1e8:.2f} 亿 Token**，按记录汇总，含估算及下限。每位选手每轮算一份，续跑合在原轮，拿同一份程序打几万局也只算一次。下表已扣除重复记录，另列的 [Helium 补测](#helium-补测)和 [Claude Opus 5.6 补测](#claude-opus-56-补测)不计入合计。
 
 {table(("游戏", "记录数", *HEADER[2:]), summary)}
 
@@ -319,11 +342,23 @@ Astra 上半场用 GPT-6.2，下半场用 GPT-6.3，个人合计包含两个版�
 [赛后补测](element.md#helium-补测)只有第一轮，不排名。费用另按 [Gemini Helium 官方标准价](https://aistudio.google.com/docs/pricing#gemini-helium)补算（2026-12-20 UTC 核对）。每百万 Token 的未缓存输入、隐式缓存读取、含推理的输出分别为 1.50、0.075、7.50 美元。由于缺少生成会话标题的用量记录，Token 和费用都只列下限。
 
 """ + table(HEADER, [line("Gemini 4 Helium", "补测", [helium])]))
+    sections.append("""### Claude Opus 5.6 补测
+
+[赛后补测](element.md#claude-opus-56-补测)只有第一轮，不排名。费用取自 Claude Code 按 API 标价给出的估算，与 Opus 5.5、Fable 的口径相同。
+
+""" + table(HEADER, [line("Claude Opus 5.6", "补测", [data["element"]["r1"]["opus56"]])]))
     sections.append("""### 元素两轮的缓存构成
 
 各列以 Token 为单位，读缓存占比按读缓存除以总 Token 计算。某轮没有单报写缓存时，两轮合计的该项也留空，不推断为零。漏报和估算标记见上表。
 
-""" + breakdown(data, names))
+""" + breakdown(data, names, "element"))
+    sections.append(f"## {TITLES['element-teams']}\n\n[赛事成绩](element-teams.md) · [回到总表](#选手编程用量与费用)\n\n"
+                    + TEAMS_NOTE + "\n\n" + details("element-teams", data, names))
+    sections.append("""### 团队赛的缓存构成
+
+黄队和绿队的队员合并两轮，红队和蓝队只有淘汰赛一轮。
+
+""" + breakdown(data, names, "element-teams"))
     sections.append(f"""## 离线核对
 
 在完整仓库根目录运行 `python selftest/render_effort.py`。只需 Python 3.10+ 标准库。脚本读取[公开用量](effort.json)、[编程轮次](../coding/records/)及[选手对照表](ledgers/)，检查选手、复用和分项，重新计算各表，与本页逐字节比对。更新数据后运行 `python selftest/render_effort.py --write` 生成此页。

@@ -11,7 +11,7 @@ from arena import ledger_element_teams as teams
 
 class ElementTeamsLedgerTests(unittest.TestCase):
     def test_complete_ledger_and_published_board(self):
-        self.assertEqual(teams.verify(), {'元素团队赛循环赛 · 3v3': 840, '元素团队赛循环赛 · 3v3v3v3': 280,
+        self.assertEqual(teams.verify(), {'元素团队赛淘汰赛 · 3v3': 840, '元素团队赛淘汰赛 · 3v3v3v3': 280,
                                           '元素团队赛决赛 · 3v3': 140})
         data = json.loads((teams.DATA / 'standings.json').read_bytes())
         league = data['stages']['league']

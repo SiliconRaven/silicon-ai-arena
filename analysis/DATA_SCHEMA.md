@@ -9,7 +9,7 @@
 | 游戏 | 编程与练习 | 代码改版 | 赛中故障 | 工具与续跑 | 排名敏感性 | 旧档与引用 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [链球大战](game/chain/data/) | [62](game/chain/data/practice.json) | [213](game/chain/data/revisions.json) | [7](game/chain/data/faults.json) | [62](game/chain/data/tools.json) | [134](game/chain/data/sensitivity.json) | [118](game/chain/data/archive.json) |
-| [元素反应乱斗](game/element/data/) | [41](game/element/data/practice.json) | [194](game/element/data/revisions.json) | [5](game/element/data/faults.json) | [41](game/element/data/tools.json) | [34](game/element/data/sensitivity.json) | [132](game/element/data/archive.json) |
+| [元素反应乱斗](game/element/data/) | [42](game/element/data/practice.json) | [198](game/element/data/revisions.json) | [6](game/element/data/faults.json) | [42](game/element/data/tools.json) | [34](game/element/data/sensitivity.json) | [132](game/element/data/archive.json) |
 | [机甲大战](game/mech/data/) | [33](game/mech/data/practice.json) | [269](game/mech/data/revisions.json) | [67](game/mech/data/faults.json) | [34](game/mech/data/tools.json) | [84](game/mech/data/sensitivity.json) | — |
 | [击退擂台](game/knockback/data/) | [21](game/knockback/data/practice.json) | [156](game/knockback/data/revisions.json) | [22](game/knockback/data/faults.json) | [25](game/knockback/data/tools.json) | [967](game/knockback/data/sensitivity.json) | — |
 | [推车护送](game/escort/data/) | [33](game/escort/data/practice.json) | — | [375](game/escort/data/faults.json) | [16](game/escort/data/tools.json) | [6](game/escort/data/sensitivity.json) | — |
@@ -114,12 +114,12 @@ print(counts["up"], counts["flat"], counts["down"])
 | `score_delta_sum`、`score_delta_mean` | 逐对以新版减旧版，记录原生分差总和及均值。均值最多保留八位小数。复算时使用总和除以场对数。 |
 | `direction` | 总差为正、零、负时分别为 `up`、`flat`、`down`。无配对时两项分差和方向均为 `null`。 |
 
-首页只计源码有变且有配对的记录，元素另排除 `player_id` 为 `helium` 的 5 次增补。机甲「装备未变」一行再筛掉 `loadout_changed` 为真的记录。机甲和击退保留了没有对照的尝试，链球和元素只保存严格配对，不能用各自的文件行数比较改版成功率。
+首页只计源码有变且有配对的记录，元素另排除 `player_id` 为 `helium` 和 `opus56` 的 9 次增补。机甲「装备未变」一行再筛掉 `loadout_changed` 为真的记录。机甲和击退保留了没有对照的尝试，链球和元素只保存严格配对，不能用各自的文件行数比较改版成功率。
 
 | 游戏 | 文件记录 | 至少配上一局 | 首页纳入的改版 | 筛选说明 |
 | --- | ---: | ---: | ---: | --- |
 | 链球大战 | 213 | 213 | 213 | 文件只列严格配对。 |
-| 元素反应乱斗 | 194 | 194 | 189 | 5 次 Helium 增补单列。 |
+| 元素反应乱斗 | 198 | 198 | 189 | 5 次 Helium 增补和 4 次 Claude Opus 5.6 增补单列。 |
 | 机甲大战 | 269 | 179 | 100 | 90 次无配对，另有 79 次未检出源码变化。100 次中有 82 次装备也没变。 |
 | 击退擂台 | 156 | 73 | 73 | 83 次无配对。 |
 
@@ -135,18 +135,18 @@ print(counts["up"], counts["flat"], counts["down"])
 
 | 记录与字段 | 含义 |
 | --- | --- |
-| `practice.json` 的 `practice_run` | 一次实际启动。链球 62 次、元素 41 次，含未产生新练习的启动。 |
+| `practice.json` 的 `practice_run` | 一次实际启动。链球 62 次、元素 42 次，含未产生新练习的启动。 |
 | `run_id`、`task_id`、`stage`、`player_id` | 公开启动编号、任务首次启动编号、归属阶段、归属选手。续跑沿用任务编号。 |
 | `copied_ok`、`copied_no_result` | 本次启动携带的成功和无结果练习拷贝数。0 表示没有对应拷贝。 |
 | `practices` | 本次启动新增的练习，按时间排序。空数组表示未见新记录。 |
 | `practice_id`、`version_id` | 前者为启动内原始 P 编号，可能接续旧轮。后者按源码摘要判等，仅在本游戏内可比，大小不表示先后。 |
-| `status` | `ok` 成功，`opponent_list` 查询名单，`bad_request` 其他参数错误，`round_over` 到时，`compile_error` 编译错误。后四种均无对局。 |
+| `status` | `ok` 成功，`opponent_list` 查询名单，`bad_request` 其他参数错误（Claude Opus 5.6 有一次交错文件名，也归在这里），`round_over` 到时，`compile_error` 编译错误。后四种均无对局。 |
 | `condition_id`、`complete_conditions` | 练习批次的条件编号及其证据是否完整。无结果用 `null` 和 `false`。成功但不完整的批次可用于弱比较，链球缺对手程序指纹，元素早期个别轮缺地图。 |
 | `games` | 批次内按条件排序的对局。同一条件编号内逐项对应。空数组表示无结果。 |
 | `score_field` | 记录在 `practice_run` 和 `archive_run`，指本次启动所有逐局分数对应的原始字段。元素早期独立轮为 `points`，元素参赛档（含 formal、增补）和链球为 `score`。引用样本从目标轮读取，不能跨字段合并。 |
 | `score`、`rank` | 原生分与从 1 开始的名次。0 分是实测值。 |
 | `down_causes`、`kills`、`rejected_casts` | 己方各席倒下原因原始标签，存活为 `null`。其余两项为己方击杀合计和施法拒绝次数。链球无施法机制，`rejected_casts` 为 `null`。元素的 0 表示未见施法拒绝。 |
-| `revisions.json` 的 `revision` | 同启动相邻成功练习，源码变化且整批同条件，双方条件完整。链球 213 对，元素 194 对，含 Helium 增补 5 对。弱配对只在练习中保留。 |
+| `revisions.json` 的 `revision` | 同启动相邻成功练习，源码变化且整批同条件，双方条件完整。链球 213 对，元素 198 对，含 Helium 增补 5 对、Claude Opus 5.6 增补 4 对。弱配对只在练习中保留。 |
 | `revision_index` | 任务内从 1 连续编号，按启动和练习顺序排列。 |
 | `before_practice_id`、`after_practice_id` | 结合 `run_id` 定位前后练习。两次成功练习之间可能有无结果请求。 |
 | `before_version_id`、`after_version_id` | 前后源码版本编号。 |
@@ -267,7 +267,7 @@ print(counts["up"], counts["flat"], counts["down"])
 | `record_type` | 范围和唯一键 |
 | --- | --- |
 | `deduplicated_stage` | 链球每个 `stage_id` 一行。十人番外与十二人番外复用的局只归十人榜，按半场、局号和有序程序 ID 查重并核对整行。 |
-| `replay_group` | 元素每个 `stage_id` 和 `match_id_prefix` 一行。`match_id_prefix` 是账本完整局号前缀，含末尾字母。`r2` 分三个前缀，`helium` 为非排名补测。 |
+| `replay_group` | 元素每个 `stage_id` 和 `match_id_prefix` 一行。`match_id_prefix` 是账本完整局号前缀，含末尾字母。`r2` 分三个前缀，`helium` 和 `opus56` 为非排名补测。 |
 | `stage_summary` | 机甲、击退、全明星每个 `stage_id` 一行，只计最终有效局。 |
 | `player_summary` | 上述三款每个 `stage_id` 和 `player_id` 一行。`player_id` 为账本 `seats` 中的程序标识。单人双机的两个程序各算一席。 |
 

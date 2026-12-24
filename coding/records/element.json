@@ -512,5 +512,25 @@
       "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
     },
     "submission_sha256": "60e9a7374437e1ac186b4d03a5b4a48ad57d32b9f40def9c235e2b1e1ac74c2b"
+  },
+  {
+    "stage": "Claude Opus 5.6 增补（不排名）",
+    "player": "opus56",
+    "player_name": "Claude Opus 5.6",
+    "round_id": "ep1-opus56",
+    "coding_round_ids": [
+      "ep1-opus56"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-opus-5-6",
+    "effort": "max",
+    "started_utc": "2026-12-22T09:37:23+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.355"
+    },
+    "submission_sha256": "d82fc88987fb114e39e8d4dde56585ef72faa578332846e6178a0701a9650599",
+    "note": "规则与首轮相同，文本换用游戏现名。任务书结尾多一条要求：用练习记录工具写明每次练习的原因和目标。"
   }
 ]

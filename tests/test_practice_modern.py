@@ -46,11 +46,11 @@ class PracticeModernTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 pm.load("chain")
 
-    def test_revision_values_and_helium(self):
+    def test_revision_values_and_supplements(self):
         runs = pm.load("element")
         rows = pm.load_records("element", "revisions")
-        self.assertEqual(sum(r["player_id"] == "helium" for r in rows), 5)
-        self.assertEqual(len(rows), 194)
+        self.assertEqual([sum(r["player_id"] == p for r in rows) for p in ("helium", "opus56")], [5, 4])
+        self.assertEqual(len(rows), 198)
         pm.verify_revisions("element", runs, rows[::-1])
         for field, value in (("after_practice_id", -1), ("source_changed", 1),
                              ("direction", "unknown"), ("score_delta_mean", 999)):

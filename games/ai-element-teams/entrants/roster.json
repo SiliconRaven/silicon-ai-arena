@@ -1,8 +1,9 @@
 [
   {
     "id": "red",
+    "folder": "league/red",
     "name": "红队",
-    "version": "循环赛版",
+    "version": "淘汰赛版",
     "color": 0,
     "members": [
       {
@@ -27,8 +28,9 @@
   },
   {
     "id": "blue",
+    "folder": "league/blue",
     "name": "蓝队",
-    "version": "循环赛版",
+    "version": "淘汰赛版",
     "color": 1,
     "formation_sha256": "f465a3656287f6ad9b2865e61559738afe70e76b4fdaa3d3168d0bff58642f11",
     "members": [
@@ -54,8 +56,9 @@
   },
   {
     "id": "yellow",
+    "folder": "league/yellow",
     "name": "黄队",
-    "version": "循环赛版",
+    "version": "淘汰赛版",
     "color": 2,
     "formation_sha256": "98339e0b9aaf2c7ef61fbe2c65a809b35e5fdc96e188384e5e905da67bcdecb4",
     "members": [
@@ -81,8 +84,9 @@
   },
   {
     "id": "green",
+    "folder": "league/green",
     "name": "绿队",
-    "version": "循环赛版",
+    "version": "淘汰赛版",
     "color": 3,
     "formation_sha256": "adf7c972450542bdbb8bf6903eea513677f30e09d5bf1f3952610932997067de",
     "members": [
@@ -108,6 +112,7 @@
   },
   {
     "id": "yellow-final",
+    "folder": "final/yellow",
     "name": "黄队决赛版",
     "version": "决赛版",
     "color": 2,
@@ -135,6 +140,7 @@
   },
   {
     "id": "green-final",
+    "folder": "final/green",
     "name": "绿队决赛版",
     "version": "决赛版",
     "color": 3,

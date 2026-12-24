@@ -56,7 +56,7 @@ python -m arena.verify_results escort
 
 ```text
 逐局复算通过。去重后计入排名 336,988 局。
-另核对 Helium 增补 44,736 局，不计入正式排名。
+另核对 Helium 增补 44,736 局、Claude Opus 5.6 增补 29,016 局，不计入正式排名。
 ```
 
 想查单局详情，可直接读取各成绩页对应的 `.jsonl.gz`。以推车护送为例，打印第一局并对照 [推车字段说明](results/escort.md)：

@@ -38,3 +38,6 @@ class ElementFaultsTests(unittest.TestCase):
         supplement = audit.exposures("helium")
         self.assertEqual(supplement[12], 44736)
         self.assertEqual(supplement.total(), 1440 * 2 + 5280 * 4 + 38016 * 8)
+        supplement = audit.exposures("opus56")
+        self.assertEqual(supplement[13], 29016)
+        self.assertEqual(supplement.total(), 1560 * 2 + 6864 * 4 + 20592 * 8)

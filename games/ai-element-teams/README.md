@@ -1,12 +1,12 @@
 # 元素反应乱斗 · 团队赛（ai-element-teams）
 
-[单人赛](../ai-element/README.md)的第二季，改成三人一队，两队或四队同场。每个角色由一份独立的程序控制，队友之间只能用消息板发一个 24 位整数。招式会误伤队友，一队的三个人全部倒下才出局。内置循环赛四支队伍的程序、决赛两支队伍改过的程序、各队自己交的开局阵型和 4 种陪练，附带 3D 回放台。
+[单人赛](../ai-element/README.md)的第二季，改成三人一队，两队或四队同场。每个角色由一份独立的程序控制，队友之间只能用消息板发一个 24 位整数。招式会误伤队友，一队的三个人全部倒下才出局。内置淘汰赛四支队伍的程序、决赛两支队伍改过的程序、各队自己交的开局阵型和 4 种陪练，附带 3D 回放台。
 
-[返回主页](../../README.md) · [直接用现有队伍打一局](../../REPRODUCE.md#七款游戏的单局命令) · [循环赛和决赛比分](../../results/element-teams.md) · [测评工作区 workspace.zip](workspace.zip) · [决赛工作区 workspace-final.zip](workspace-final.zip) · [完整规则](workspace/RULES.md) · [队伍名单](entrants/roster.json) · [回放与许可](assets/CREDITS.md)
+[返回主页](../../README.md) · [直接用现有队伍打一局](../../REPRODUCE.md#七款游戏的单局命令) · [淘汰赛和决赛比分](../../results/element-teams.md) · [测评工作区 workspace.zip](workspace.zip) · [决赛工作区 workspace-final.zip](workspace-final.zip) · [完整规则](workspace/RULES.md) · [队伍名单](entrants/roster.json) · [回放与许可](assets/CREDITS.md)
 
 **和单人赛相比**：多了一张地图「双生神殿」，生命从 100 点改成 120 点，雷系、冰系、水系和风系的数值都有调整，队伍可以自己定开局站位。逐项改动见 `workspace.zip` 里的 `BALANCE.md`，选手拿到的也是这一份。两季的程序接口不同，程序不能互换。
 
-四支队伍先打**循环赛**，前两名黄队和绿队各有 60 分钟改程序，再打**决赛**。两个版本的程序都收在这里，队伍 ID 带 `-final` 的是决赛版。
+四支队伍先打**淘汰赛**，两队局和四队局全部组合打一遍，发给选手的材料里叫循环赛。前两名黄队和绿队各有 60 分钟改程序，再打**决赛**。两个版本的程序分开放，淘汰赛版在 [`entrants/league/`](entrants/league/)，决赛版在 [`entrants/final/`](entrants/final/)。命令里的队伍 ID 带 `-final` 的是决赛版。
 
 ## 快速跑一局
 
@@ -23,9 +23,9 @@
 
 ## 1. 让你的 AI 写一支队伍
 
-从头写一支队伍用**原版测评工作区 [`workspace.zip`](workspace.zip)**，内容取自循环赛发给选手的工作区。`BRIEF.md` 开头的选手名和队名换成了「本地选手」「本地队」，号位以 0 号为例。没有收入 `previous/` 目录，那里面是每位选手各自的单人赛程序、笔记、抽样回放、交接信和本队选秀记录。其余文件没有改动。
+从头写一支队伍用**原版测评工作区 [`workspace.zip`](workspace.zip)**，内容取自淘汰赛发给选手的工作区。`BRIEF.md` 开头的选手名和队名换成了「本地选手」「本地队」，号位以 0 号为例。没有收入 `previous/` 目录，那里面是每位选手各自的单人赛程序、笔记、抽样回放、交接信和本队选秀记录。其余文件没有改动。
 
-想还原决赛前那 60 分钟，用 [`workspace-final.zip`](workspace-final.zip)。它在上面那份的基础上，多了当时发给选手的话 `NEXT_ROUND.md` 和循环赛成绩单 `inputs/`，没有附 1,120 局回放。用法见包内 `README.md`。
+想还原决赛前那 60 分钟，用 [`workspace-final.zip`](workspace-final.zip)。它在上面那份的基础上，多了当时发给选手的话 `NEXT_ROUND.md` 和淘汰赛成绩单 `inputs/`，没有附 1,120 局回放。用法见包内 `README.md`。
 
 比赛时三位选手各写一份程序，靠会议、邮件和合练配合。本地练习有两种做法，都**无需 Docker**：让一个 AI 写完整支队伍（方式 A），或者开三个 AI 组队（方式 B）。如需还原节目倒计时或批量循环赛，再按需看下面的第 2、3 节；如需复刻当时选手用的编程 CLI 版本，见 [coding/README.md](../../coding/README.md)。
 
@@ -94,7 +94,7 @@ python -c "import pathlib, time; hard, earliest = 80, 40; pathlib.Path('clock.py
 
 ## 3. 批量跑循环赛 & 覆盖所有组合
 
-正式循环赛有两队和四队两种对局，打遍全部组合、七张地图和各种出生角安排，共 1,120 局。决赛是黄队和绿队的 140 局两队对局。`arena.tournament` 会重新排座位和出生角、按场次轮换地图和递增种子，单改局数无法还原原赛程。核对正式榜请用 `python -m arena.verify_results element-teams`。下面的新比赛命令在仓库根目录执行，Linux / WSL 将 `py -3` 换成 `python3`。`--players` 在这里指同场几支队伍。
+正式淘汰赛有两队和四队两种对局，打遍全部组合、七张地图和各种出生角安排，共 1,120 局。决赛是黄队和绿队的 140 局两队对局。`arena.tournament` 会重新排座位和出生角、按场次轮换地图和递增种子，单改局数无法还原原赛程。核对正式榜请用 `python -m arena.verify_results element-teams`。下面的新比赛命令在仓库根目录执行，Linux / WSL 将 `py -3` 换成 `python3`。`--players` 在这里指同场几支队伍。
 
 ### 四支队伍，两种对局各跑七张地图
 
@@ -106,7 +106,7 @@ py -3 -m arena.tournament --game element-teams --players 2,4 --rounds 7 --worker
 
 榜单的「场均分」沿用正式赛算法：先算每种对局的场均分，再取平均，所以局数多的一种不会占更大比重。不写 `--players` 时只打四队。
 
-不写 `--entrants` 时，参赛的是循环赛四支队伍。写 `--entrants final` 换成决赛的两支，写 `--entrants all` 六支都上：
+不写 `--entrants` 时，参赛的是淘汰赛四支队伍。写 `--entrants final` 换成决赛的两支，写 `--entrants all` 六支都上：
 
 ```powershell
 # 决赛两队，七张地图各打 4 局，共 28 局
@@ -187,7 +187,7 @@ py -3 -m arena.package --game element-teams --with-entrants --out output/element
 
 正式赛只打两队和四队，三队同场是引擎自带的玩法，没有正式成绩可比。
 
-同一局重打，比分可能与正式记录不同。用 91 局循环赛（两种对局、七张地图）的动作记录喂给本仓库的裁判，每一帧、每个事件和最终结算都与原记录一致。决赛抽 21 局同样核对，也全部一致。再让选手程序把其中 14 局各重打三遍，42 场里有 33 场从头到尾的动作都与正式记录相同（两队 20/21，四队 13/21）。先出现分歧的都是 Fable、Astra 或 Opus，这三份程序会看自己已经用掉多少 CPU 时间，电脑快慢会改变它们的选择。
+同一局重打，比分可能与正式记录不同。用 91 局淘汰赛（两种对局、七张地图）的动作记录喂给本仓库的裁判，每一帧、每个事件和最终结算都与原记录一致。决赛抽 21 局同样核对，也全部一致。再让选手程序把其中 14 局各重打三遍，42 场里有 33 场从头到尾的动作都与正式记录相同（两队 20/21，四队 13/21）。先出现分歧的都是 Fable、Astra 或 Opus，这三份程序会看自己已经用掉多少 CPU 时间，电脑快慢会改变它们的选择。
 
 ---
 
@@ -206,16 +206,16 @@ py -3 -m arena.package --game element-teams --with-entrants --out output/element
 
 ### 队伍
 
-| 队伍 | 队伍 ID | 1 号位 | 2 号位 | 3 号位 | 阵型 |
-| --- | --- | --- | --- | --- | --- |
-| 黄队 | `yellow` | GPT-6.2 Sol `sol` | Step 5 `step` | Claude Opus 5.5 `opus` | 自己定 |
-| 绿队 | `green` | GPT-6.3 Astra `astra` | Qwen 4 Max `qwen` | 豆包 Seed Evolving `doubao` | 自己定 |
-| 蓝队 | `blue` | Gemini 4 Neon `neon` | MiniMax M4 `minimax` | GLM 5.4 `glm` | 自己定 |
-| 红队 | `red` | Claude Fable 5.2 `fable` | Kimi K3.1 Pro `kimi` | DeepSeek V4.1 Flash `deepseek` | 引擎默认 |
-| 黄队决赛版 | `yellow-final` | `yellow-final/sol`，同循环赛版 | `yellow-final/step` | `yellow-final/opus`，同循环赛版 | 同循环赛版 |
-| 绿队决赛版 | `green-final` | `green-final/astra` | `green-final/qwen` | `green-final/doubao` | 重新定过 |
+| 队伍 | 队伍 ID | 目录 | 1 号位 | 2 号位 | 3 号位 | 阵型 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 黄队 | `yellow` | [`league/yellow`](entrants/league/yellow/) | GPT-6.2 Sol `sol` | Step 5 `step` | Claude Opus 5.5 `opus` | 自己定 |
+| 绿队 | `green` | [`league/green`](entrants/league/green/) | GPT-6.3 Astra `astra` | Qwen 4 Max `qwen` | 豆包 Seed Evolving `doubao` | 自己定 |
+| 蓝队 | `blue` | [`league/blue`](entrants/league/blue/) | Gemini 4 Neon `neon` | MiniMax M4 `minimax` | GLM 5.4 `glm` | 自己定 |
+| 红队 | `red` | [`league/red`](entrants/league/red/) | Claude Fable 5.2 `fable` | Kimi K3.1 Pro `kimi` | DeepSeek V4.1 Flash `deepseek` | 引擎默认 |
+| 黄队决赛版 | `yellow-final` | [`final/yellow`](entrants/final/yellow/) | `yellow-final/sol`，同淘汰赛版 | `yellow-final/step` | `yellow-final/opus`，同淘汰赛版 | 同淘汰赛版 |
+| 绿队决赛版 | `green-final` | [`final/green`](entrants/final/green/) | `green-final/astra` | `green-final/qwen` | `green-final/doubao` | 重新定过 |
 
-选手的席位 ID 也可以写成 `yellow/sol` 这样的全称，只写 `sol` 指循环赛版。程序逐字节保留出战的版本，名单里附有每份 `bot.cpp` 和每份阵型内容的 SHA-256。阵型文件只重新排了版，坐标没有改动。
+选手的席位 ID 也可以写成 `yellow/sol` 这样的全称，只写 `sol` 指淘汰赛版。程序逐字节保留出战的版本，名单里附有每份 `bot.cpp` 和每份阵型内容的 SHA-256。阵型文件只重新排了版，坐标没有改动。
 
 ### 7 张地图（`--map all` 按顺序轮换）
 
@@ -233,7 +233,7 @@ py -3 -m arena.package --game element-teams --with-entrants --out output/element
 ## 6. 目录说明
 
 - `workspace.zip`：原版测评工作区。`workspace-final.zip`：决赛前改程序那一轮的工作区。`workspace/` 是仓内练习用的规则、模板和自己的程序目录。
-- `entrants/`：循环赛四支队伍和决赛两支队伍的程序、阵型和名单。
+- `entrants/league/`：淘汰赛四支队伍的程序和阵型。`entrants/final/`：黄队和绿队决赛版的程序和阵型。两版的名单都在 `entrants/roster.json`。
 - `rules.json`、`game/maps.json`、`game/modes.json`：规则数值、地图和对局模式。
 - `native/`：裁判、引擎、陪练和选手接口的 C++ 源码。
 - `replay/`：3D 回放台和招式图鉴。Three.js 与链球大战共用一份，放在 `games/ai-chain/replay/three/`。音效与单人赛共用一份，放在 `games/ai-element/replay/sfx/`。

@@ -34,15 +34,19 @@ class ElementTeamsTest(unittest.TestCase):
         board = json.loads((LEDGER / 'standings.json').read_bytes())
         self.assertEqual([(t['id'], t['name'], [m['name'] for m in t['members']]) for t in board['teams']],
                          [(t['id'], t['name'], [m['name'] for m in t['members']]) for t in ROSTER])
+        # The two versions of a squad never share a folder.
+        self.assertEqual({t['id']: t['folder'] for t in ROSTER},
+                         {'red': 'league/red', 'blue': 'league/blue', 'yellow': 'league/yellow', 'green': 'league/green',
+                          'yellow-final': 'final/yellow', 'green-final': 'final/green'})
         listed = {'roster.json'}
         for team in ROSTER:
             for member in team['members']:
-                name = f"{team['id']}/{member['id']}/bot.cpp"
+                name = f"{team['folder']}/{member['id']}/bot.cpp"
                 listed.add(name)
                 source = (GAME.root / 'entrants' / name).read_bytes()
                 self.assertEqual(hashlib.sha256(source).hexdigest(), member['source_sha256'], name)
             if 'formation_sha256' in team:
-                name = f"{team['id']}/formation.json"
+                name = f"{team['folder']}/formation.json"
                 listed.add(name)
                 value = json.loads((GAME.root / 'entrants' / name).read_bytes())
                 text = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
@@ -102,7 +106,7 @@ class ElementTeamsTest(unittest.TestCase):
             lineup = element_teams.lineup(GAME, sides)
             return element_teams.describe([t for _, t in lineup], [n for n, _ in lineup], GAME.rules, FIELDS[field], 1, order)
         duel = meta(['yellow', 'red'], [0, 1])
-        default = json.loads((GAME.root / 'entrants/yellow/formation.json').read_bytes())['meadow']['3v3']['default']
+        default = json.loads((GAME.root / 'entrants/league/yellow/formation.json').read_bytes())['meadow']['3v3']['default']
         self.assertEqual(duel['rules']['deployment'], {'order': [0, 1], 'cells': [default, None]})
         self.assertEqual([s['formationApplied'] for s in duel['seats']], [True] * 3 + [False] * 3)
         turned = meta(['yellow', 'red'], [1, 0])['rules']['deployment']['cells'][0]
@@ -124,7 +128,7 @@ class ElementTeamsTest(unittest.TestCase):
         translate_signals(doc, {0: book})
         self.assertEqual([e.get('text') for e in doc['EVNT']], ['集火', '撤退', None])
         spoken = [m['id'] for t in ROSTER for m in t['members']
-                  if codebook((GAME.root / 'entrants' / t['id'] / m['id'] / 'bot.cpp').read_bytes())]
+                  if codebook((GAME.root / 'entrants' / t['folder'] / m['id'] / 'bot.cpp').read_bytes())]
         self.assertLessEqual({'sol', 'step', 'opus', 'astra', 'qwen', 'neon', 'deepseek'}, set(spoken))
 
     def test_tournament_of_sides(self):
@@ -197,7 +201,7 @@ class ElementTeamsTest(unittest.TestCase):
             self.assertFalse([name for name in files if name.endswith(('.glb', '.png', '.jpg', '.webp'))])
         entrants = {name for name in audience if name.startswith(base + 'entrants/')}
         self.assertEqual(len([name for name in entrants if name.endswith('/bot.cpp')]), 3 * len(ROSTER))
-        self.assertLessEqual({base + 'entrants/yellow/formation.json', base + 'entrants/yellow-final/formation.json'}, entrants)
+        self.assertLessEqual({base + 'entrants/league/yellow/formation.json', base + 'entrants/final/yellow/formation.json'}, entrants)
         self.assertEqual([base + 'workspace-final.zip' in files for files in (player, audience)], [False, True])
         self.assertEqual([name for name in player if name.startswith(base + 'entrants/')], [base + 'entrants/roster.json'])
         self.assertEqual(player[base + 'entrants/roster.json'], b'[]\n')

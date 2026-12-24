@@ -15,12 +15,12 @@ class EffortTests(unittest.TestCase):
         report = effort.render(self.data, sha)
         self.assertEqual(effort.REPORT.read_bytes(), report)
         for anchor in ("链球大战", "链球番外", "跨届挑战", "机甲大战", "推车护送", "全明星大乱斗",
-                       "击退擂台", "机器人小队", "元素反应乱斗"):
+                       "击退擂台", "机器人小队", "元素反应乱斗", "元素反应乱斗团队赛"):
             self.assertIn("## " + anchor + "\n", report.decode("utf-8"))
 
     def test_separate_price_bases_and_unique_sessions(self):
         groups = effort.grouped(self.data)
-        self.assertEqual(sum(map(len, groups.values())), 176)
+        self.assertEqual(sum(map(len, groups.values())), 194)
         self.assertEqual(len(groups["mech"]), 32)
         self.assertEqual(len(groups["extra"]), 25)
         self.assertEqual(effort.total(groups["extra"], "tokens"), 536410444)
@@ -40,9 +40,23 @@ class EffortTests(unittest.TestCase):
         r1, r2 = (self.data["element"][stage] for stage in ("r1", "r2"))
         self.assertEqual(sum(round(r1[k]["usd"] + r2[k]["usd"], 2) for k in r2), Decimal("360.00"))
         self.assertNotIn(r1["helium"], official)
+        self.assertNotIn(r1["opus56"], official)
+        self.assertEqual(effort.money([r1["opus56"]]), "≈ 11.01")
         self.assertEqual(effort.money([r2["fable"]]), "≈ 12.78")
         self.assertEqual(effort.money([r1["helium"]]), "≥ 12.48")
         self.assertEqual(r1["step"]["tokens"] + r2["step"]["tokens"], 173712320)
+
+    def test_team_season_counts_each_round_once(self):
+        rows = effort.grouped(self.data)["element-teams"]
+        self.assertEqual(len(rows), 18)
+        self.assertEqual({stage: len(group) for stage, group in self.data["element-teams"].items()},
+                         {"league": 12, "final": 6})
+        self.assertEqual(effort.money([self.data["element-teams"]["final"]["doubao"]]), "≈ 1.84")
+        self.assertEqual(effort.tokens([self.data["element-teams"]["league"]["neon"]]), "≥ 92,999,840")
+        records = effort.read(effort.ROOT / "coding/records/element-teams.json")
+        self.assertEqual([(r["stage"], r["player"]) for r in records],
+                         [(effort.STAGES[stage], key) for stage, group in self.data["element-teams"].items()
+                          for key in group])
 
     def test_refuse_drift_in_reuse_flags_coverage_or_breakdown(self):
         for game, stage, key, field, value in (
