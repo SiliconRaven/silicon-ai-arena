@@ -51477,6 +51477,1969 @@
           ]
         }
       ]
+    },
+    {
+      "record_type": "practice_run",
+      "score_field": "score",
+      "run_id": "ep1-opus56",
+      "task_id": "ep1-opus56",
+      "stage": "Claude Opus 5.6 增补（不排名）",
+      "player_id": "opus56",
+      "copied_ok": 0,
+      "copied_no_result": 0,
+      "practices": [
+        {
+          "practice_id": 1,
+          "version_id": 85,
+          "status": "ok",
+          "condition_id": 1,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 4
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            }
+          ]
+        },
+        {
+          "practice_id": 2,
+          "version_id": 377,
+          "status": "ok",
+          "condition_id": 144,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 160.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 66.7,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 3
+            },
+            {
+              "score": 33.3,
+              "rank": 3,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "burning"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 146.7,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            },
+            {
+              "score": 240.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 0
+            },
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 193.3,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 3,
+          "version_id": 377,
+          "status": "ok",
+          "condition_id": 145,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 5
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 6
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 4,
+          "version_id": 378,
+          "status": "ok",
+          "condition_id": 145,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 3
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 3
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 8
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 5,
+          "version_id": 379,
+          "status": "ok",
+          "condition_id": 145,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 4
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 3
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 6,
+          "version_id": 379,
+          "status": "ok",
+          "condition_id": 144,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 193.3,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 240.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 160.0,
+              "rank": 2,
+              "down_causes": [
+                "jet"
+              ],
+              "kills": 2,
+              "rejected_casts": 11
+            },
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 240.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 7,
+          "version_id": 380,
+          "status": "ok",
+          "condition_id": 145,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "burning"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 1
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 100.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 8,
+          "version_id": 381,
+          "status": "ok",
+          "condition_id": 144,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 2
+            },
+            {
+              "score": 146.7,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 66.7,
+              "rank": 2,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 33.3,
+              "rank": 3,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 33.3,
+              "rank": 3,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "iceball"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 9,
+          "version_id": 381,
+          "status": "ok",
+          "condition_id": 146,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 111.4,
+              "rank": 3,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 125.7,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 97.1,
+              "rank": 4,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 205.7,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 3,
+              "rejected_casts": 0
+            },
+            {
+              "score": 111.4,
+              "rank": 3,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 57.1,
+              "rank": 4,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 0,
+              "rejected_casts": 2
+            },
+            {
+              "score": 82.9,
+              "rank": 5,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 260.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 4,
+              "rejected_casts": 2
+            },
+            {
+              "score": 165.7,
+              "rank": 2,
+              "down_causes": [
+                "jet"
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            }
+          ]
+        },
+        {
+          "practice_id": 10,
+          "version_id": 382,
+          "status": "ok",
+          "condition_id": 146,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 151.4,
+              "rank": 3,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 85.7,
+              "rank": 2,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            },
+            {
+              "score": 57.1,
+              "rank": 4,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 2
+            },
+            {
+              "score": 97.1,
+              "rank": 4,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 151.4,
+              "rank": 3,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 2,
+              "rejected_casts": 1
+            },
+            {
+              "score": 151.4,
+              "rank": 3,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 2,
+              "rejected_casts": 2
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 54.3,
+              "rank": 7,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 220.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 0
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 11,
+          "version_id": 383,
+          "status": "ok",
+          "condition_id": 146,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 220.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 1
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 151.4,
+              "rank": 3,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 42.9,
+              "rank": 5,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 220.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 0
+            },
+            {
+              "score": 125.7,
+              "rank": 2,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 122.9,
+              "rank": 5,
+              "down_causes": [
+                "spear"
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 71.4,
+              "rank": 3,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 97.1,
+              "rank": 4,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 12,
+          "version_id": 382,
+          "status": "bad_request",
+          "condition_id": null,
+          "complete_conditions": false,
+          "games": []
+        },
+        {
+          "practice_id": 13,
+          "version_id": 382,
+          "status": "ok",
+          "condition_id": 145,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "jet"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 2
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 0,
+              "rejected_casts": 2
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 14,
+          "version_id": 384,
+          "status": "ok",
+          "condition_id": 144,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 146.7,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 146.7,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 160.0,
+              "rank": 2,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 193.3,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 193.3,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 240.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 4,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 15,
+          "version_id": 384,
+          "status": "ok",
+          "condition_id": 146,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 125.7,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 1
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 0,
+              "rejected_casts": 2
+            },
+            {
+              "score": 125.7,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 2
+            },
+            {
+              "score": 151.4,
+              "rank": 3,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 180.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 4
+            },
+            {
+              "score": 180.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 11
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 220.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 3
+            },
+            {
+              "score": 180.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 16,
+          "version_id": 384,
+          "status": "ok",
+          "condition_id": 145,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 1
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "fire"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 2,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 170.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            }
+          ]
+        },
+        {
+          "practice_id": 17,
+          "version_id": 385,
+          "status": "bad_request",
+          "condition_id": null,
+          "complete_conditions": false,
+          "games": []
+        },
+        {
+          "practice_id": 18,
+          "version_id": 385,
+          "status": "ok",
+          "condition_id": 147,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 193.3,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 33.3,
+              "rank": 3,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 193.3,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 193.3,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 160.0,
+              "rank": 2,
+              "down_causes": [
+                "gust"
+              ],
+              "kills": 2,
+              "rejected_casts": 0
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 240.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 1
+            },
+            {
+              "score": 80.0,
+              "rank": 3,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 3
+            },
+            {
+              "score": 240.0,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 3,
+              "rejected_casts": 0
+            },
+            {
+              "score": 113.3,
+              "rank": 2,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 33.3,
+              "rank": 3,
+              "down_causes": [
+                "gust"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 193.3,
+              "rank": 1,
+              "down_causes": [
+                null
+              ],
+              "kills": 2,
+              "rejected_casts": 1
+            }
+          ]
+        },
+        {
+          "practice_id": 19,
+          "version_id": 385,
+          "status": "ok",
+          "condition_id": 148,
+          "complete_conditions": true,
+          "games": [
+            {
+              "score": 125.7,
+              "rank": 2,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 1
+            },
+            {
+              "score": 137.1,
+              "rank": 4,
+              "down_causes": [
+                "fall"
+              ],
+              "kills": 2,
+              "rejected_casts": 1
+            },
+            {
+              "score": 111.4,
+              "rank": 3,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 57.1,
+              "rank": 4,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 111.4,
+              "rank": 3,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 97.1,
+              "rank": 4,
+              "down_causes": [
+                "zap"
+              ],
+              "kills": 1,
+              "rejected_casts": 1
+            },
+            {
+              "score": 28.6,
+              "rank": 6,
+              "down_causes": [
+                "magma"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "tornado"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 14.3,
+              "rank": 7,
+              "down_causes": [
+                "chain"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            },
+            {
+              "score": 231.4,
+              "rank": 3,
+              "down_causes": [
+                "strike"
+              ],
+              "kills": 4,
+              "rejected_casts": 1
+            },
+            {
+              "score": 82.9,
+              "rank": 5,
+              "down_causes": [
+                "burning"
+              ],
+              "kills": 1,
+              "rejected_casts": 0
+            },
+            {
+              "score": 0.0,
+              "rank": 8,
+              "down_causes": [
+                "fireball"
+              ],
+              "kills": 0,
+              "rejected_casts": 0
+            }
+          ]
+        }
+      ]
     }
   ]
 }

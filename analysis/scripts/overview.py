@@ -9,6 +9,8 @@ from statistics import mean
 from .datasets import coding_records, load_records
 
 
+# Late Element entries have practice data but no rank, so the overview leaves them out.
+SUPPLEMENTS = ("helium", "opus56")
 START = "<!-- practice-summary -->"
 END = "<!-- /practice-summary -->"
 
@@ -18,7 +20,7 @@ def tasks(game, include_supplement=False):
     # A coding task can have several launches, then appear on multiple leaderboards.
     result = {}
     for row in rows:
-        if not include_supplement and game == "element" and row["player"] == "helium":
+        if not include_supplement and game == "element" and row["player"] in SUPPLEMENTS:
             continue
         key = tuple(row["coding_round_ids"])
         result.setdefault(key, (row["stage"], row["player"]))

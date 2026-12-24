@@ -226,7 +226,7 @@ def summarize(game, payload):
     verify_revisions(game, payload, load_records(game, "revisions"))
     stats = {i: measure(payload[i], game) for i in ids}
     stages, owners, totals, rows = {}, {}, Counter(), []
-    extra = Counter()
+    extra = {}
     boundary = Counter()
     legacy = Counter()
     for r in records:
@@ -253,14 +253,14 @@ def summarize(game, payload):
                         if x["status"] == y["status"] == "ok" and kind(x, y) == "S":
                             compare(legacy, x["games"], y["games"], "S")
             if "增补" in stage:
-                extra.update(c)
+                extra.setdefault(stage, Counter()).update(c)
             else:
                 totals.update(c)
         rows.append(line(tag, c))
     if sum(map(len, owners)) != len(ids):
         raise ValueError("overlapping groups")
-    n, ok, games = {"chain": (811, 757, 6914), "element": (1249, 1243, 9730)}[game]
-    all_stats = totals + extra
+    n, ok, games = {"chain": (811, 757, 6914), "element": (1268, 1260, 9928)}[game]
+    all_stats = sum(extra.values(), totals)
     if (all_stats["raw"], all_stats[0] + sum(x["copied_ok"] for x in payload.values())) != (n, ok):
         raise ValueError("record coverage changed")
     result = [f"共 {len(records)} 个参赛条目，{len(owners)} 个编程任务，{len(ids)} 次启动，"
@@ -269,9 +269,7 @@ def summarize(game, payload):
               f"共 {all_stats['runs']} 条、{all_stats[0]} 成功、{all_stats['games']} 局。", "",
               *HEADER, *(line(k, v) for k, v in stages.items()),
               line("去重合计（排除增补）" if extra else "去重合计", totals), ""]
-    for title, c in [("去重合计", totals), ("仅增补", extra)]:
-        if not c:
-            continue
+    for title, c in [("去重合计", totals), *extra.items()]:
         result.extend([f"**{title}**（{c['seats']} 个己方席位，倒下 {c['downs']} 次）", "",
                        *details(c), "- 倒下原因按原始标签统计，" +
                        "、".join(f"{k} {c[k]}" for k in CAUSES[game] if c[k]) + "。", ""])

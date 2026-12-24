@@ -93,14 +93,8 @@ def encode(game, dataset, records):
     return json.dumps(doc, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
 
 
-# Coding rounds published after the practice and tool datasets were extracted.
-LATER_ROUNDS = {"ep1-opus56"}
-
-
 def coding_records(game):
-    """The coding records that the practice and tool datasets cover."""
-    rows = json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
-    return [row for row in rows if row["round_id"] not in LATER_ROUNDS]
+    return json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
 
 
 def load_records(game, dataset):

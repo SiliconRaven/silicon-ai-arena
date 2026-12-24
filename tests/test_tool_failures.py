@@ -11,11 +11,11 @@ class ToolFailureTests(unittest.TestCase):
 
     def test_public_snapshot(self):
         audit.verify(self.rows, self.expected)
-        self.assertEqual(len(self.rows), 178)
+        self.assertEqual(len(self.rows), 179)
         counts = audit.totals(self.rows)
         self.assertEqual((counts["result_count"], counts["unknown_count"], counts["negative_count"],
-                          counts["excluded_negative_count"]), (19437, 2073, 418, 98))
-        self.assertEqual([counts[k] for k in audit.KINDS], [30, 53, 4, 233])
+                          counts["excluded_negative_count"]), (19574, 2073, 421, 98))
+        self.assertEqual([counts[k] for k in audit.KINDS], [30, 53, 4, 236])
 
     def test_rendered_pages(self):
         self.assertIn(audit.render(self.rows, self.following),
