@@ -40,6 +40,8 @@ class EffortTests(unittest.TestCase):
         r1, r2 = (self.data["element"][stage] for stage in ("r1", "r2"))
         self.assertEqual(sum(round(r1[k]["usd"] + r2[k]["usd"], 2) for k in r2), Decimal("360.00"))
         self.assertNotIn(r1["helium"], official)
+        self.assertNotIn(r1["opus56"], official)
+        self.assertEqual(effort.money([r1["opus56"]]), "≈ 11.01")
         self.assertEqual(effort.money([r2["fable"]]), "≈ 12.78")
         self.assertEqual(effort.money([r1["helium"]]), "≥ 12.48")
         self.assertEqual(r1["step"]["tokens"] + r2["step"]["tokens"], 173712320)

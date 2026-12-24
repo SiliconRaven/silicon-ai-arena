@@ -47,6 +47,15 @@
       "fault_count": 0,
       "affected_match_count": 0,
       "quarantined_match_count": 0
+    },
+    {
+      "record_type": "replay_group",
+      "stage_id": "opus56",
+      "match_id_prefix": "opus56-o",
+      "match_count": 29016,
+      "fault_count": 0,
+      "affected_match_count": 0,
+      "quarantined_match_count": 0
     }
   ]
 }

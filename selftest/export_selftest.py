@@ -58,7 +58,7 @@ def export(revision, output):
     recipes = set()
     for game, stages in {
         'chain': ('ep1-h1', 'extra10-h1', 'extra10-h2', 'extra12-h1', 'extra12-h2', 'challenge'),
-        'element': ('r1', 'r2', 'helium'), 'knockback': ('r1', 'r2'), 'smash': ('r2',),
+        'element': ('r1', 'r2', 'helium', 'opus56'), 'knockback': ('r1', 'r2'), 'smash': ('r2',),
         'mech': ('team1', 'team2', 'solo'), 'dungeon': ('matches',), 'escort': ('matches',),
     }.items():
         base = f'results/ledgers/{game}/'

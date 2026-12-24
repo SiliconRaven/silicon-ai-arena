@@ -4,7 +4,7 @@ import json
 from collections import Counter
 
 from analysis import HERE
-from analysis.datasets import load_records
+from analysis.datasets import coding_records, load_records
 
 GAMES = ("chain", "escort", "element", "mech", "knockback")
 KINDS = ("build", "edit", "read", "shell")
@@ -21,7 +21,7 @@ def index():
     expected = {}
     following = {}
     for game in GAMES:
-        for record in read(HERE.parent / "coding" / "records" / f"{game}.json"):
+        for record in coding_records(game):
             keys = [(game, run) for run in record["coding_round_ids"]]
             for key in keys:
                 identity = (record["stage"], record["player"], keys[0][1], record["harness"])

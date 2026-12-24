@@ -103,5 +103,14 @@
     "half": "r1",
     "rerun": true,
     "source_sha256": "60e9a7374437e1ac186b4d03a5b4a48ad57d32b9f40def9c235e2b1e1ac74c2b"
+  },
+  {
+    "id": "opus56-r1",
+    "short": "Claude Opus 5.6",
+    "name": "Claude Opus 5.6·第一轮",
+    "version": "赛后补测，不排名",
+    "half": "r1",
+    "rerun": true,
+    "source_sha256": "d82fc88987fb114e39e8d4dde56585ef72faa578332846e6178a0701a9650599"
   }
 ]

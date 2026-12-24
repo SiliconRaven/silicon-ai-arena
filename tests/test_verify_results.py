@@ -13,7 +13,7 @@ class ResultsTest(unittest.TestCase):
             verify_results.main([])
         text = output.getvalue()
         self.assertIn('去重后计入排名 335,728 局', text)
-        self.assertIn('另核对 Helium 增补 44,736 局', text)
+        self.assertIn('另核对 Helium 增补 44,736 局、Claude Opus 5.6 增补 29,016 局，不计入正式排名', text)
         self.assertIn('共用 10,752 局', text)
 
     def test_selected_game_does_not_load_other_ledgers(self):

@@ -30,7 +30,7 @@
 
 ## 元素反应乱斗
 
-两轮的[成绩和逐局数据](element.md)单独列在这里，[游戏和选手程序](../games/ai-element/README.md)可在本地运行。三种人数档的场均分等权计入各轮总分。补测只用于展示 Helium 的第一轮表现，未改动原排名。
+两轮的[成绩和逐局数据](element.md)单独列在这里，[游戏和选手程序](../games/ai-element/README.md)可在本地运行。三种人数档的场均分等权计入各轮总分。补测只用于展示 Helium 和 Claude Opus 5.6 的第一轮表现，未改动原排名。
 
 | 赛段 | 计分局数 | 第一名 | 第二名 |
 |---|---:|---|---|
@@ -59,7 +59,7 @@
 | [全明星](smash.md) | `python -m arena.verify_results smash` | [第二轮](ledgers/smash/) |
 | [击退](knockback.md) | `python -m arena.verify_results knockback` | [第一、二轮](ledgers/knockback/) |
 | [机器人小队](dungeon.md) | `python -m arena.verify_results dungeon` | [五档人数](ledgers/dungeon/) |
-| [元素](element.md) | `python -m arena.verify_results element` | [两轮及单独的 Helium 补测](ledgers/element/) |
+| [元素](element.md) | `python -m arena.verify_results element` | [两轮及单独的两次补测](ledgers/element/) |
 
 每份 `.jsonl.gz` 解压后每行代表一局。对局 ID 在各自的赛段内使用。不同游戏的名次、并列、击杀分等字段含义见各成绩页。保留了可核实的原始结算，缺失的地图种子等字段不会用推测值填充。这里不含完整操作录像。
 

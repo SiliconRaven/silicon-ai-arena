@@ -6,7 +6,7 @@ import json
 from analysis import HERE
 from statistics import mean
 
-from .datasets import load_records
+from .datasets import coding_records, load_records
 
 
 START = "<!-- practice-summary -->"
@@ -14,7 +14,7 @@ END = "<!-- /practice-summary -->"
 
 
 def tasks(game, include_supplement=False):
-    rows = json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
+    rows = coding_records(game)
     # A coding task can have several launches, then appear on multiple leaderboards.
     result = {}
     for row in rows:

@@ -6,7 +6,7 @@ from operator import itemgetter
 from statistics import median, mean
 
 from analysis import HERE
-from analysis.datasets import load_records
+from analysis.datasets import coding_records, load_records
 
 CAUSES = {
     "chain": "cliff_ko ball_ko self_cliff wall_ko slam_ko".split(),
@@ -20,9 +20,8 @@ IDENTITY = ("run_id", "task_id", "stage", "player_id")
 
 
 def owner_map(game):
-    records = json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
     owners = {}
-    for entry in records:
+    for entry in coding_records(game):
         task = entry["coding_round_ids"]
         for run in task:
             owners.setdefault(run, dict(run_id=run, task_id=task[0], stage=entry["stage"],
@@ -222,7 +221,7 @@ def details(c):
 
 
 def summarize(game, payload):
-    records = json.loads((HERE.parent / "coding/records" / f"{game}.json").read_bytes())
+    records = coding_records(game)
     ids = list(dict.fromkeys(i for r in records for i in r["coding_round_ids"]))
     verify_revisions(game, payload, load_records(game, "revisions"))
     stats = {i: measure(payload[i], game) for i in ids}

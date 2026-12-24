@@ -9,7 +9,7 @@
 | 游戏 | 编程与练习 | 代码改版 | 赛中故障 | 工具与续跑 | 排名敏感性 | 旧档与引用 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [链球大战](game/chain/data/) | [62](game/chain/data/practice.json) | [213](game/chain/data/revisions.json) | [7](game/chain/data/faults.json) | [62](game/chain/data/tools.json) | [134](game/chain/data/sensitivity.json) | [118](game/chain/data/archive.json) |
-| [元素反应乱斗](game/element/data/) | [41](game/element/data/practice.json) | [194](game/element/data/revisions.json) | [5](game/element/data/faults.json) | [41](game/element/data/tools.json) | [34](game/element/data/sensitivity.json) | [132](game/element/data/archive.json) |
+| [元素反应乱斗](game/element/data/) | [41](game/element/data/practice.json) | [194](game/element/data/revisions.json) | [6](game/element/data/faults.json) | [41](game/element/data/tools.json) | [34](game/element/data/sensitivity.json) | [132](game/element/data/archive.json) |
 | [机甲大战](game/mech/data/) | [33](game/mech/data/practice.json) | [269](game/mech/data/revisions.json) | [67](game/mech/data/faults.json) | [34](game/mech/data/tools.json) | [84](game/mech/data/sensitivity.json) | — |
 | [击退擂台](game/knockback/data/) | [21](game/knockback/data/practice.json) | [156](game/knockback/data/revisions.json) | [22](game/knockback/data/faults.json) | [25](game/knockback/data/tools.json) | [967](game/knockback/data/sensitivity.json) | — |
 | [推车护送](game/escort/data/) | [33](game/escort/data/practice.json) | — | [375](game/escort/data/faults.json) | [16](game/escort/data/tools.json) | [6](game/escort/data/sensitivity.json) | — |
@@ -267,7 +267,7 @@ print(counts["up"], counts["flat"], counts["down"])
 | `record_type` | 范围和唯一键 |
 | --- | --- |
 | `deduplicated_stage` | 链球每个 `stage_id` 一行。十人番外与十二人番外复用的局只归十人榜，按半场、局号和有序程序 ID 查重并核对整行。 |
-| `replay_group` | 元素每个 `stage_id` 和 `match_id_prefix` 一行。`match_id_prefix` 是账本完整局号前缀，含末尾字母。`r2` 分三个前缀，`helium` 为非排名补测。 |
+| `replay_group` | 元素每个 `stage_id` 和 `match_id_prefix` 一行。`match_id_prefix` 是账本完整局号前缀，含末尾字母。`r2` 分三个前缀，`helium` 和 `opus56` 为非排名补测。 |
 | `stage_summary` | 机甲、击退、全明星每个 `stage_id` 一行，只计最终有效局。 |
 | `player_summary` | 上述三款每个 `stage_id` 和 `player_id` 一行。`player_id` 为账本 `seats` 中的程序标识。单人双机的两个程序各算一席。 |
 

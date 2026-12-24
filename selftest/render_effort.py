@@ -41,6 +41,10 @@ def read(path):
     return decode(path.read_bytes())
 
 
+# Late Element entries. Listed on their own, never added to the totals.
+SUPPLEMENTS = {"helium": "Helium", "opus56": "Claude Opus 5.6"}
+
+
 def roster():
     """Link public names and coding rounds by IDs, never by row number or standings rank."""
     names, rounds = {}, {}
@@ -85,7 +89,7 @@ def roster():
             names[game] = {"overall": {k: v for k, v in players.items() if k != "baseline"}}
         elif game == "element":
             labels = {row["id"]: row["name"] for row in players}
-            names[game] = {"r1": labels, "r2": {k: v for k, v in labels.items() if k != "helium"}}
+            names[game] = {"r1": labels, "r2": {k: v for k, v in labels.items() if k not in SUPPLEMENTS}}
         else:
             names[game] = {"r1": players, "r2": players}
     return names, rounds
@@ -104,7 +108,7 @@ def validate(data):
                 require(not (row.keys() - FLAGS - set(PARTS) -
                              {"minutes", "limit", "tokens", "usd", "usdMax", "lines"}), label)
                 require(all(type(row[f]) is bool for f in FLAGS & row.keys()), label)
-                require(bool(row.get("unranked")) == (label == "element/r1/helium"), label)
+                require(bool(row.get("unranked")) == (label in {f"element/r1/{key}" for key in SUPPLEMENTS}), label)
                 for field in ("tokens", "usd", "limit", "minutes"):
                     n = row[field]
                     if n is None and game == "element" and field in ("minutes", "limit"):
@@ -237,7 +241,7 @@ def breakdown(data, names):
         records = [data["element"][stage][key] for stage in ("r1", "r2")]
         rows.append((player, records))
         everyone.extend(records)
-    rows += [("**正式赛合计**", everyone), ("Helium 补测", [data["element"]["r1"]["helium"]])]
+    rows += [("**正式赛合计**", everyone), *((f"{name} 补测", [data["element"]["r1"][key]]) for key, name in SUPPLEMENTS.items())]
     lines = ["| 选手 | 未缓存输入 | 读缓存 | 写缓存 | 输出 | 读缓存占总量 |", "|---|---:|---:|---:|---:|---:|"]
     for title, items in rows:
         values = [total(items, f) for f in PARTS]
@@ -264,7 +268,7 @@ def render(data, digest):
 
 [赛事成绩](README.md) · [逐轮数据](effort.json) · [编程工具与版本](../coding/VERSIONS.md) · [离线核对](#离线核对)
 
-七款游戏共 **{len(combined)} 份编程记录**，合计约 **{total(combined, 'tokens') / 1e8:.2f} 亿 Token**，按记录汇总，含估算及下限。每位选手每轮算一份，续跑合在原轮，拿同一份程序打几万局也只算一次。下表已扣除重复记录，另列的 [Helium 补测](#helium-补测)不计入合计。
+七款游戏共 **{len(combined)} 份编程记录**，合计约 **{total(combined, 'tokens') / 1e8:.2f} 亿 Token**，按记录汇总，含估算及下限。每位选手每轮算一份，续跑合在原轮，拿同一份程序打几万局也只算一次。下表已扣除重复记录，另列的 [Helium 补测](#helium-补测)和 [Claude Opus 5.6 补测](#claude-opus-56-补测)不计入合计。
 
 {table(("游戏", "记录数", *HEADER[2:]), summary)}
 
@@ -319,6 +323,11 @@ Astra 上半场用 GPT-6.2，下半场用 GPT-6.3，个人合计包含两个版�
 [赛后补测](element.md#helium-补测)只有第一轮，不排名。费用另按 [Gemini Helium 官方标准价](https://aistudio.google.com/docs/pricing#gemini-helium)补算（2026-12-20 UTC 核对）。每百万 Token 的未缓存输入、隐式缓存读取、含推理的输出分别为 1.50、0.075、7.50 美元。由于缺少生成会话标题的用量记录，Token 和费用都只列下限。
 
 """ + table(HEADER, [line("Gemini 4 Helium", "补测", [helium])]))
+    sections.append("""### Claude Opus 5.6 补测
+
+[赛后补测](element.md#claude-opus-56-补测)只有第一轮，不排名。费用取自 Claude Code 按 API 标价给出的估算，与 Opus 5.5、Fable 的口径相同。
+
+""" + table(HEADER, [line("Claude Opus 5.6", "补测", [data["element"]["r1"]["opus56"]])]))
     sections.append("""### 元素两轮的缓存构成
 
 各列以 Token 为单位，读缓存占比按读缓存除以总 Token 计算。某轮没有单报写缓存时，两轮合计的该项也留空，不推断为零。漏报和估算标记见上表。

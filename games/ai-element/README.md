@@ -74,14 +74,14 @@ py -3 -m arena.tournament --game element --bot "解压目录/workspace" --focus 
 
 ### 第一轮选手
 
-默认参赛池只有第二轮的 12 位。`r1` 是第一轮的 12 位正式选手。Gemini 4 Helium 是赛后补测，不排名，要用它的 ID 点名：
+默认参赛池只有第二轮的 12 位。`r1` 是第一轮的 12 位正式选手。Gemini 4 Helium 和 Claude Opus 5.6 是赛后补测，不排名，要用 ID 点名：
 
 ```powershell
 # 第一轮 12 位，4 人局跑一轮全部组合
 py -3 -m arena.tournament --game element --entrants r1 --players 4 --rounds 1 --workers 4
 
-# 第一轮 12 位加上赛后补测的 Helium
-py -3 -m arena.tournament --game element --entrants r1 helium-r1 --players 2,4,8 --games 3000 --workers 4
+# 第一轮 12 位加上赛后补测的 Helium 和 Claude Opus 5.6
+py -3 -m arena.tournament --game element --entrants r1 helium-r1 opus56-r1 --players 2,4,8 --games 3000 --workers 4
 
 # 同一位选手的两轮程序单挑，六张图各打一局
 py -3 -m arena.tournament --game element --entrants astra-r1 astra-r2 --players 2 --games 6 --workers 1
@@ -172,6 +172,7 @@ ID 末尾的 `-r2` 是第二轮程序，`-r1` 是第一轮程序。第二轮开�
 | Qwen 4 Max | `qwen-r2` | `qwen-r1` |
 | 豆包 Seed Evolving | `doubao-r2` | `doubao-r1` |
 | Gemini 4 Helium（赛后补测，不排名） | — | `helium-r1` |
+| Claude Opus 5.6（赛后补测，不排名） | — | `opus56-r1` |
 
 程序逐字节保留交卷原文，名单里附有每份 `bot.cpp` 的 SHA-256。Astra 和 MiniMax 的程序开头注释里还写着比赛时的旧游戏名。
 

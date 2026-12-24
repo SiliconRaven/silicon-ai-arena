@@ -284,3 +284,4 @@
 | 第二轮 | MiniMax M4 | `formal2-minimax` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | MiniMax-M4 | max | 2026-12-16 19:37:49 |
 | 第二轮 | Step 5 | `formal2l-step` | [opencode 2.5.1](recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile) | stepfun/step-5 | max | 2026-12-16 21:15:31 |
 | Helium 增补（不排名） | Gemini 4 Helium | `formal-helium` | [agy 1.5.29](recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile) | gemini-helium-xhigh | xhigh | 2026-12-19 13:52:35 |
+| Claude Opus 5.6 增补（不排名） | Claude Opus 5.6 | `ep1-opus56` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-opus-5-6 | max | 2026-12-22 09:37:23 |

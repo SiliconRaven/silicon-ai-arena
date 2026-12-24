@@ -18,7 +18,7 @@ class StabilityTests(unittest.TestCase):
                     for heading in ("正式赛跨轮比较", "地图与对手敏感性", "同组换位成绩", "复核方法"):
                         self.assertEqual(body.count(f"\n## {heading}\n"), 1)
         report = "\n".join(body for name, body in outputs.items() if name.endswith(".md"))
-        self.assertEqual(report.count("换位不完整"), 32)
+        self.assertEqual(report.count("换位不完整"), 35)
         self.assertIn("**3.44**", report)
         self.assertIn("**5.81**", report)
         self.assertIn("1/9 ·", report)
