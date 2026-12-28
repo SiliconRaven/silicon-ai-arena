@@ -107,7 +107,8 @@ class PlayTest(unittest.TestCase):
         self.native_match.side_effect = None
         self.native_match.return_value = sys.executable
 
-        def fake_match(lineup, *, games, seed, game, on_match):
+        def fake_match(lineup, *, games, seed, game, on_match, audit=False):
+            self.assertFalse(audit)
             self.assertEqual((games, seed), (1, 1))
             if game.id == 'escort':
                 slots = lineup['slots']

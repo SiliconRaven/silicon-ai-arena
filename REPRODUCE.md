@@ -113,6 +113,20 @@ docker run --rm --pull=never --network=none --cap-drop=ALL --security-opt=no-new
 
 **复算通过，重跑仍可能改变比分。** 公开版曾在同样条件下两次跑出不同结果，具体原因尚未确定，详见 [原分与重跑对照](results/chain.md#同一局重新执行会得到相同比分吗)。此命令用于对比结算，不提供原节目录像。
 
+### 只重模拟链球裁判，定位首个差异
+
+在本地练习时加 `--audit`，然后复制第一条命令打印的核验命令。也可用 `arena.public_match` 指定地图、种子和陪练。
+
+```sh
+python -m arena.play chain --audit
+python -m arena.audit_chain output/<本局目录>/0001.json
+python -m arena.public_match --game chain --opponents brawler anchor --map meadow_village --seed 20000 --games 1 --audit
+```
+
+核验只编译或复用本地原生裁判，无需选手程序。它检查协议、种子、席位和本地地图规则，逐回合比较每席预期观测包的 SHA-256、裁判输入摘要、生效动作、物理帧、事件和终局时机，最后核对排名与得分。链球没有单独的逐步奖励流。失败时退出码为 1，例如 `turn=2 FRAM[3].players[0].kills 不一致`。回合从 0 开始，FRAM[0] 是初始帧。裁判二进制摘要不同会警告并继续，以便比较不同构建的行为。
+
+原有 `aae.replay/1` 仅在开启时增加 `AUDIT`（`aae.chain.audit/1`）。原 ACTN 已经限幅、量化，因此额外保存送给裁判的数值动作或故障占位 `{}`。旧回放无法补齐这些输入。核验不证明选手收到观测、不复核超时等进程故障，也不保证重跑选手会得到相同结果。摘要只用于比对，没有签名。请仅核验可信本地文件，勿把包含动作、种子和规则的文件分发给隐藏测评参与者。
+
 ## 跑一局看回放
 
 ### 只装了 Python（机器人小队）

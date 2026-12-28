@@ -12,7 +12,7 @@ from arena import ROOT, public_match, replay
 
 SHARED_FILES = (
     "LICENSE", "AGENTS.md", "start.cmd", "server.py", "index.html",
-    "arena/__init__.py", "arena/native_match.py", "arena/escort_match.py", "arena/chain_match.py",
+    "arena/__init__.py", "arena/native_match.py", "arena/escort_match.py", "arena/chain_match.py", "arena/audit_chain.py",
     "arena/element_match.py", "arena/element_teams.py", "arena/element_formation.py", "arena/element_signals.py",
     "arena/public_match.py", "arena/replay.py", "arena/package.py", "arena/mech_match.py",
     "arena/tournament.py", "arena/team_hub.py", "arena/element_hub.py", "arena/dungeon_replay.py", "arena/play.py",

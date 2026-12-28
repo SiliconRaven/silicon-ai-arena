@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import asyncio
 from contextlib import AsyncExitStack, asynccontextmanager
+import hashlib
 import json
 from pathlib import Path
 import uuid
@@ -151,24 +152,42 @@ async def round_trip(referee, packet):
     return json.loads(line)
 
 
-async def run_match(setup, names, base, field, seed):
+def match_meta(names, base, field, seed):
     arena = {**base['arena'], **field['arena']}
     arena['pillar_count'] = len(arena['pillars'])
     rules = {**base, 'arena': arena}
     seats = [dict(seat=i, team=i, label=name) for i, name in enumerate(names)]
-    meta = dict(proto=PROTO, seed=seed, seats=seats, map=field['id'], theme=field['theme'],
+    return dict(proto=PROTO, seed=seed, seats=seats, map=field['id'], theme=field['theme'],
                 mapName=field['name'], rules=rules,
                 obstacleKinds={k: [item.get('kind', '') for item in arena[k]] for k in ('pillars', 'walls')})
-    return await simulate(setup, meta)
 
 
-async def simulate(setup, meta, seat_type=Seat):
+async def run_match(setup, names, base, field, seed, *, audit=False):
+    return await simulate(setup, match_meta(names, base, field, seed), audit=audit)
+
+
+def digest(packet):
+    return hashlib.sha256(json.dumps(packet, sort_keys=True, separators=(',', ':'), allow_nan=False).encode()).hexdigest()
+
+
+def observation(turn, obs):
+    return dict(t='obs', proto=PROTO, turn=turn, obs=obs)
+
+
+def observation_hash(packet):
+    return hashlib.sha256(encode(packet)).hexdigest()
+
+
+async def simulate(setup, meta, seat_type=Seat, *, audit=False):
     """Play one match between the referee and one process per seat, as described by the replay's META."""
     ref_exe, commands = setup
     seed, seats, rules = meta['seed'], meta['seats'], meta['rules']
     budgets = dict(firstCpuMs=rules['match']['first_cpu_ms'], stepCpuMs=rules['match']['step_cpu_ms'],
                    stepWallMs=2000, maxLineBytes=MAX_LINE, maxTotalBytes=MAX_OUTPUT)
     init = dict(t='init', rules=rules, seed=seed)
+    if audit:
+        trace = dict(schema='aae.chain.audit/1', metaSha256=digest(meta),
+                     refereeSha256=hashlib.sha256(Path(ref_exe).read_bytes()).hexdigest(), steps=[])
     async with AsyncExitStack() as stack:
         referee = await stack.enter_async_context(process([ref_exe], limit=2**20))
         clients = [seat_type(await stack.enter_async_context(process(cmd)), i) for i, cmd in enumerate(commands)]
@@ -180,8 +199,11 @@ async def simulate(setup, meta, seat_type=Seat):
         actions = []
         for turn in range(rules['match']['max_ticks']):
             obs = state['obsBySeat']
-            replies = await asyncio.gather(*(s.request(dict(t='obs', proto=PROTO, turn=turn,
-                                                            obs=obs[str(s.index)])) for s in clients))
+            packets = [observation(turn, obs[str(s.index)]) for s in clients]
+            replies = await asyncio.gather(*(s.request(packet) for s, packet in zip(clients, packets)))
+            if audit:
+                trace['steps'].append(dict(inputs=replies, inputsSha256=digest(replies),
+                                           obsSha256=[observation_hash(p) for p in packets]))
             state = await round_trip(referee, dict(t='step', actions=dict(enumerate(replies))))
             frames.append(state['frame'])
             events.extend(state['events'])
@@ -201,7 +223,10 @@ async def simulate(setup, meta, seat_type=Seat):
         # Give programs a short opportunity to consume the end packet.
         await asyncio.wait([asyncio.create_task(s.proc.wait()) for s in clients], timeout=.1)
         result = {**state['result'], 'faults': [s.fault for s in clients if s.fault], 'turns': len(actions)}
-    return dict(schema='aae.replay/1', META=meta, FRAM=frames, EVNT=events, ACTN=actions, RSLT=result)
+    doc = dict(schema='aae.replay/1', META=meta, FRAM=frames, EVNT=events, ACTN=actions, RSLT=result)
+    if audit:
+        doc['AUDIT'] = trace
+    return doc
 
 
 def tally(doc):
@@ -213,7 +238,7 @@ def tally(doc):
                 ranks=[result['ranks'].index(k)+1 for k in seats])
 
 
-async def play(bots, count, seed, progress, on_match, game, map_id):
+async def play(bots, count, seed, progress, on_match, game, map_id, *, audit=False):
     """Run a series for any game whose module offers what this one does (Game.runner)."""
     runner = game.runner
     fields = runner.schedule(game.root, map_id)
@@ -232,9 +257,10 @@ async def play(bots, count, seed, progress, on_match, game, map_id):
     progress(snapshot('running'))
     setup = runner.prepare(game.root, bots)
     out.mkdir(parents=True)
+    options = {'audit': True} if audit else {}
     for i in range(count):
         field = fields[i % len(fields)]
-        doc = await runner.run_match(setup, names, game.rules, field, seed+i)
+        doc = await runner.run_match(setup, names, game.rules, field, seed+i, **options)
         result = doc['RSLT']
         counts = runner.tally(doc)
         winner = result['winner']

@@ -177,13 +177,15 @@ def select(bot, ids, *, game=DEFAULT_GAME):
     return bots
 
 
-def play(bots, games, seed, progress=lambda _: None, on_match=lambda _: None, *, game=DEFAULT_GAME, character=None, map_id='all'):
+def play(bots, games, seed, progress=lambda _: None, on_match=lambda _: None, *, game=DEFAULT_GAME, character=None, map_id='all', audit=False):
     if type(games) is not int or not 1 <= games <= 100000:
         raise ValueError('场数必须是 1–100000 的整数')
     if type(seed) is not int or seed < 0 or seed + games - 1 > 2**31 - 1:
         raise ValueError('种子及最后一局种子须在 0–2147483647 之间')
+    if audit and game.id != 'chain':
+        raise ValueError('--audit 仅适用于链球')
     if game.runner:
-        return asyncio.run(chain_match.play(bots, games, seed, progress, on_match, game, map_id))
+        return asyncio.run(chain_match.play(bots, games, seed, progress, on_match, game, map_id, audit=audit))
     if game.mode == 'team_mech':
         return mech_match.play(bots, games, seed, progress, on_match, game, map_id)
     output = ROOT / 'output' / uuid.uuid4().hex
@@ -261,7 +263,10 @@ def main():
     parser.add_argument('--map', default='all', help='推车护送、链球大战或元素反应乱斗（含团队赛）的地图 ID，all 轮换全部地图')
     parser.add_argument('--games', type=int, default=2)
     parser.add_argument('--seed', type=int, default=1)
+    parser.add_argument('--audit', action='store_true', help='为链球回放记录逐回合核验数据')
     args = parser.parse_args()
+    if args.audit and args.game != 'chain':
+        parser.error('--audit 仅适用于链球')
     try:
         game = GAMES[args.game]
         if game.mode == 'team_escort':
@@ -290,7 +295,7 @@ def main():
                 bots = select(args.bot, args.opponents, game=game)
             result = play(bots, args.games, args.seed,
                           lambda state: print(f"\r已完成 {state['completed']}/{state['games']}", end='', flush=True),
-                          game=game, map_id=args.map)
+                          game=game, map_id=args.map, audit=args.audit)
         print('\n' + json.dumps(result, ensure_ascii=False, indent=2))
     except (ValueError, OSError, native_match.CompileError, RuntimeError) as exc:
         parser.exit(1, f'\n出错：{exc}\n')

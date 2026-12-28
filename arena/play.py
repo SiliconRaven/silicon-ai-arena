@@ -98,7 +98,7 @@ def _hint_submission(folder: Path, entry_file: str) -> str:
     return ''
 
 
-def play(game, bot):
+def play(game, bot, *, audit=False):
     folder = bot if bot is not None else game.root / 'workspace/baseline'
     if not (folder / game.entry_file).is_file():
         hint = _hint_submission(folder, game.entry_file)
@@ -119,12 +119,15 @@ def play(game, bot):
     else:
         bots = (element_teams.lineup(game, ['self', 'pyro'], folder) if game.id == 'element-teams'
                 else public_match.select(folder, PLAYERS[game.id], game=game))
-        result = public_match.play(bots, games=1, seed=1, game=game, on_match=matches.append)
+        result = public_match.play(bots, games=1, seed=1, game=game, on_match=matches.append,
+                                   audit=audit)
     for row in result['totals']:
         faults = f"  程序异常 {row['faults']}" if row.get('faults') else ''
         print(f"{row['name']}  得分 {row['score']}  击杀 {row['kills']}{faults}")
     output = ROOT / 'output' / result['output']
     print(f'结果目录 {output}')
+    if audit:
+        print(f'核验命令 python -m arena.audit_chain "output/{result["output"]}/0001.json"')
     replay = matches[0]['replay']
     if replay.endswith('.html'):
         print(f'双击查看回放 {output / Path(replay).name}')
@@ -139,13 +142,16 @@ def main(argv=None):
     group = parser.add_mutually_exclusive_group()
     group.add_argument('--prepare', type=Path, help='将原版测评工作区 workspace.zip 解压到新目录')
     group.add_argument('--bot', type=Path, help='用这个交卷目录的程序打一局，默认使用内置示例')
+    parser.add_argument('--audit', action='store_true', help='为链球回放记录逐回合核验数据')
     args = parser.parse_args(argv)
+    if args.audit and (args.game != 'chain' or args.prepare):
+        parser.error('--audit 仅适用于链球对局')
     game = public_match.GAMES[args.game]
     try:
         if args.prepare is not None:
             prepare(game, args.prepare.expanduser())
         else:
-            play(game, args.bot.expanduser() if args.bot is not None else None)
+            play(game, args.bot.expanduser() if args.bot is not None else None, audit=args.audit)
     except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
         parser.exit(1, f'出错：{exc}\n')
 
