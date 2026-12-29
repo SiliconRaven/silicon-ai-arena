@@ -12,6 +12,8 @@ python -m arena.play chain
 
 Windows 可用 `py -3`，Linux / macOS 可用 `python3` 代替 `python`。
 
+需要逐回合核验时，用 `python -m arena.play chain --audit` 运行，复制终端打印的命令即可只启动本地裁判重模拟。还可在核验命令末尾加 `--compare 第二局的JSON路径` 对比两份审计回放。请只核验可信文件。重新运行选手程序可能得到不同结果。
+
 ## 让你的 AI 写程序（使用原版测评工作区，无需 Docker）
 
 运行下面一行，把包内附带的节目同款原版工作区 `workspace.zip` 解压到包外的新目录（已有同名路径请换名字）：

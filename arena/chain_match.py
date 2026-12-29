@@ -17,6 +17,9 @@ PRACTICE = [
     {'id': 'starter', 'name': '起手陪练', 'version': 'starter'},
 ]
 PROTO = 'aae-step-1'
+AUDIT_SCHEMA = 'aae.chain.audit/2'
+REJECTIONS = ('输出超限', '未就绪', '动作格式或回合号有误', '动作参数有误', '协议标记有误')
+FAULT_REASONS = (*REJECTIONS, '响应超时', '程序退出或输出无效')
 MAX_LINE = 65536
 MAX_OUTPUT = 8 * 1024 * 1024
 VIEWER = '/chain-replay/viewer.html'
@@ -110,12 +113,16 @@ class Seat:
         self.fault = None
         self.used = 0
 
-    async def request(self, packet):
+    async def request(self, packet, hashes=None):
         if self.fault:
             return {}
         turn = packet.get('turn', -1)
         try:
-            line = await asyncio.wait_for(exchange(self.proc, self.encode(packet)), 5 if turn <= 0 else 2)
+            payload = self.encode(packet)
+            if hashes is not None:
+                # Fingerprint exactly the attempted write. Already-faulted seats stay null.
+                hashes[self.index] = hashlib.sha256(payload).hexdigest()
+            line = await asyncio.wait_for(exchange(self.proc, payload), 5 if turn <= 0 else 2)
             self.used += len(line)
             if not line or not line.endswith(b'\n'):
                 raise ValueError('进程提前退出')
@@ -128,13 +135,13 @@ class Seat:
                 if reply.get('t') != 'ready':
                     raise ValueError('未就绪')
                 return {}
-            if (reply.get('t') != 'act' or reply.get('turn') != turn
+            if (reply.get('t') != 'act' or type(reply.get('turn')) is not int or reply['turn'] != turn
                     or not isinstance(reply.get('act'), dict)):
                 raise ValueError('动作格式或回合号有误')
             return self.action(reply['act'])
         except (ValueError, RecursionError, OSError, asyncio.TimeoutError) as err:
             reason = '响应超时' if isinstance(err, asyncio.TimeoutError) else '程序退出或输出无效'
-            if isinstance(err, ValueError) and str(err) in ('输出超限', '未就绪', '动作格式或回合号有误', '动作参数有误', '协议标记有误'):
+            if isinstance(err, ValueError) and str(err) in REJECTIONS:
                 reason = str(err)
             self.fault = {'seat': self.index, 'turn': turn, 'reason': reason}
             if self.proc.returncode is None:
@@ -174,36 +181,39 @@ def observation(turn, obs):
     return dict(t='obs', proto=PROTO, turn=turn, obs=obs)
 
 
-def observation_hash(packet):
-    return hashlib.sha256(encode(packet)).hexdigest()
+def player_init(meta, index):
+    rules, seats = meta['rules'], meta['seats']
+    budgets = dict(firstCpuMs=rules['match']['first_cpu_ms'], stepCpuMs=rules['match']['step_cpu_ms'],
+                   stepWallMs=2000, maxLineBytes=MAX_LINE, maxTotalBytes=MAX_OUTPUT)
+    return dict(t='init', rules=rules, seed=meta['seed'], proto=PROTO, seat=index, team=seats[index]['team'],
+                seatCount=len(seats), budgets=budgets)
 
 
 async def simulate(setup, meta, seat_type=Seat, *, audit=False):
     """Play one match between the referee and one process per seat, as described by the replay's META."""
     ref_exe, commands = setup
     seed, seats, rules = meta['seed'], meta['seats'], meta['rules']
-    budgets = dict(firstCpuMs=rules['match']['first_cpu_ms'], stepCpuMs=rules['match']['step_cpu_ms'],
-                   stepWallMs=2000, maxLineBytes=MAX_LINE, maxTotalBytes=MAX_OUTPUT)
     init = dict(t='init', rules=rules, seed=seed)
+    init_hashes = [None] * len(seats) if audit else None
     if audit:
-        trace = dict(schema='aae.chain.audit/1', metaSha256=digest(meta),
+        trace = dict(schema=AUDIT_SCHEMA, metaSha256=digest(meta), initSha256=init_hashes,
                      refereeSha256=hashlib.sha256(Path(ref_exe).read_bytes()).hexdigest(), steps=[])
     async with AsyncExitStack() as stack:
         referee = await stack.enter_async_context(process([ref_exe], limit=2**20))
         clients = [seat_type(await stack.enter_async_context(process(cmd)), i) for i, cmd in enumerate(commands)]
         state = await round_trip(referee, {**init, 'seats': seats})
-        await asyncio.gather(*(s.request(dict(**init, proto=PROTO, seat=s.index, team=seats[s.index]['team'],
-                                              seatCount=len(seats), budgets=budgets)) for s in clients))
+        await asyncio.gather(*(s.request(player_init(meta, s.index), init_hashes) for s in clients))
         frames = [state['frame']]
         events = state['events']
         actions = []
         for turn in range(rules['match']['max_ticks']):
             obs = state['obsBySeat']
-            packets = [observation(turn, obs[str(s.index)]) for s in clients]
-            replies = await asyncio.gather(*(s.request(packet) for s, packet in zip(clients, packets)))
+            hashes = [None] * len(seats) if audit else None
+            replies = await asyncio.gather(*(s.request(observation(turn, obs[str(s.index)]), hashes)
+                                             for s in clients))
             if audit:
-                trace['steps'].append(dict(inputs=replies, inputsSha256=digest(replies),
-                                           obsSha256=[observation_hash(p) for p in packets]))
+                trace['steps'].append(dict(inputs=replies, inputsSha256=[digest(a) for a in replies],
+                                           obsSha256=hashes))
             state = await round_trip(referee, dict(t='step', actions=dict(enumerate(replies))))
             frames.append(state['frame'])
             events.extend(state['events'])
@@ -225,6 +235,7 @@ async def simulate(setup, meta, seat_type=Seat, *, audit=False):
         result = {**state['result'], 'faults': [s.fault for s in clients if s.fault], 'turns': len(actions)}
     doc = dict(schema='aae.replay/1', META=meta, FRAM=frames, EVNT=events, ACTN=actions, RSLT=result)
     if audit:
+        trace['faultsSha256'] = digest(result['faults'])
         doc['AUDIT'] = trace
     return doc
 
