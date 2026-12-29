@@ -86,7 +86,18 @@ class Seat:
             self.proc.stdout.close()
 
 
-def run(bots: list[tuple[str, Path]], seed: int) -> dict:
+def tally(doc):
+    # The referee scores by kill points. The arena also displays credited eliminations.
+    result = doc["result"]
+    kills = [0] * len(result["rank"])
+    for frame in doc["frames"]:
+        for event in frame["events"]:
+            if event["type"] == "kill" and event.get("player") in range(len(kills)):
+                kills[event["player"]] += 1
+    return dict(scores=result["score"], ranks=result["rank"], kills=kills)
+
+
+def run(bots: list[tuple[str, Path]], seed: int, *, audit=False) -> dict:
     """Step 2–10 trusted squads and return the native replay with no local paths or logs."""
     rules = load_rules()
     if not rules["min_players"] <= len(bots) <= rules["max_players"]:
@@ -99,6 +110,9 @@ def run(bots: list[tuple[str, Path]], seed: int) -> dict:
     header = game.header() | {"rules": rules, "names": [str(name) for name, _ in bots],
                               "programs": [folder.name for folder in folders]}
     frames = [{"turn": 0, "events": [], **game.frame()}]
+    if audit:
+        from arena import audit as audit_log, audit_dungeon
+        trace = audit_dungeon.begin(header)
     sight = game._sight
 
     @lru_cache(maxsize=4096)
@@ -116,17 +130,35 @@ def run(bots: list[tuple[str, Path]], seed: int) -> dict:
         strikes = [0] * len(seats)
         while not game.done:
             orders, faults = [{} for _ in seats], []
+            if audit:
+                hashes, inputs = [None] * len(seats), [None] * len(seats)
             for side, seat in enumerate(seats):
                 if game.out_turn[side] is not None:
                     continue
                 try:
-                    orders[side] = game.decode(side, seat.order(game.encode(side), game.limit(side)))
+                    packet = game.encode(side)
+                    if audit:
+                        hashes[side] = audit_log.sha(packet.encode())
+                    orders[side] = game.decode(side, seat.order(packet, game.limit(side)))
+                    if audit:
+                        for order in orders[side].values():
+                            if "error" in order:
+                                order["error"] = "program_error"  # Never archive program diagnostics.
+                        inputs[side] = dict(status="ok", orders=orders[side])
                 except (TypeError, ValueError):
+                    if audit:
+                        inputs[side] = dict(status="fault", orders={})
                     strikes[side] += 1
                     if strikes[side] >= rules["max_strikes"]:
                         faults.append(side)
             frames.append(game.step(orders, faults))
-    return {"header": header, "frames": frames, "result": game.result()}
+            if audit:
+                audit_log.record(trace, hashes, inputs, faults=faults, stateSha256=game.state_sha256())
+    doc = {"header": header, "frames": frames, "result": game.result()}
+    if audit:
+        trace["settlement"] = tally(doc)
+        doc["AUDIT"] = trace
+    return doc
 
 
 def main():

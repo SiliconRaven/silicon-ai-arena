@@ -113,25 +113,19 @@ docker run --rm --pull=never --network=none --cap-drop=ALL --security-opt=no-new
 
 **复算通过，重跑仍可能改变比分。** 公开版曾在同样条件下两次跑出不同结果，具体原因尚未确定，详见 [原分与重跑对照](results/chain.md#同一局重新执行会得到相同比分吗)。此命令用于对比结算，不提供原节目录像。
 
-### 只重模拟链球裁判，定位首个差异
+### 只重模拟裁判，定位首个差异
 
-用 `python -m arena.play chain --audit` 跑一局，结束后直接复制终端打印的核验命令。要指定地图、种子和陪练，可用下面这条命令。第一次编译需要 C++17 编译器。
-
-```sh
-python -m arena.public_match --game chain --opponents brawler anchor --map meadow_village --seed 20000 --games 1 --audit
-```
-
-把下方的 A、B 换成两次对局各自的输出目录名。第一条命令只启动本地原生裁判，按记录的输入重模拟。第二条先分别核验两份回放，再对比两次运行。核验通过返回 0，发现差异返回 1。
+八个本地游戏入口都支持 `--audit`。示例中用链球，可将第一行中的 `chain` 换成其他游戏 ID。结束后复制终端打印的核验命令，或把 A、B 换成实际输出目录名。
 
 ```sh
-python -m arena.audit_chain output/A/0001.json
-python -m arena.audit_chain output/A/0001.json --compare output/B/0001.json
+python -m arena.play chain --audit
+python -m arena.audit output/A/0001.json
+python -m arena.audit output/A/0001.json --compare output/B/0001.json
 ```
 
-- 核验协议、种子、席位和本地地图规则，再按回合检查初始化与观测包摘要、裁判输入、生效动作、物理帧、事件、终局时机、排名和得分。链球没有独立的逐步奖励流。回合与席位从 0 开始，`FRAM[0]` 是初始帧。例如 `turn=2 inputs[0].move_x` 指第 3 回合第一席送给裁判的横向移动量。比对两局要求 META 相同，包括席位名。
-- 默认要求裁判二进制 SHA-256 一致。不同系统或重新编译后，可显式加 `--allow-different-referee` 比对行为。只放宽二进制身份检查，数值不加误差容限。核验范围限于回放，另存的 `summary.json` 和历史榜不在其中。
-- 只有启用时才在 `aae.replay/1` 增加 `AUDIT`（`aae.chain.audit/2`）。原 ACTN 已限幅、量化，需另存各席送给裁判的七个数值或故障占位 `{}`。初始化和观测摘要来自尝试写入的协议行，故障后的跳过请求记作 `null`。核验故障记录与默认动作的一致性，无法证明选手收到了观测或确实超时。
-- 旧回放仍可观看，无法补齐这些输入。核验不执行选手，也不保证重新执行选手的结果相同。摘要没有签名，请只核验可信本地文件。记录含动作、种子和规则，勿将隐藏测评记录放进选手工作区或对外开放的回放目录。
+单局核验按记录输入复算本地裁判，对照观测、动作、帧、终局与结算。两局比对先分别核验，再报告首个差异。两种操作都不会执行选手，不保证重跑选手产生相同结果。旧的链球审计入口仍可用。普通历史回放不能补齐缺失的审计数据。
+
+详见[协议覆盖、批量录制、跨构建检查与数据边界](AUDIT.md)。请勿公开隐藏测评记录。
 
 ## 跑一局看回放
 

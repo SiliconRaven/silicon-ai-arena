@@ -115,7 +115,7 @@ def play(game, bot, *, audit=False):
     if game.id == 'escort':
         teams = [[kind] * 4 for kind in ('self', 'tier1_weak', 'tier2_mid')]
         lineup = escort_match.resolve_lineup(game, teams, bot_folder=folder)
-        result = escort_match.play(lineup, games=1, seed=1, game=game, on_match=matches.append)
+        result = escort_match.play(lineup, games=1, seed=1, game=game, on_match=matches.append, audit=audit)
     else:
         bots = (element_teams.lineup(game, ['self', 'pyro'], folder) if game.id == 'element-teams'
                 else public_match.select(folder, PLAYERS[game.id], game=game))
@@ -127,7 +127,7 @@ def play(game, bot, *, audit=False):
     output = ROOT / 'output' / result['output']
     print(f'结果目录 {output}')
     if audit:
-        print(f'核验命令 python -m arena.audit_chain "output/{result["output"]}/0001.json"')
+        print(f'核验命令 python -m arena.audit "output/{result["output"]}/0001.json"')
     replay = matches[0]['replay']
     if replay.endswith('.html'):
         print(f'双击查看回放 {output / Path(replay).name}')
@@ -142,10 +142,10 @@ def main(argv=None):
     group = parser.add_mutually_exclusive_group()
     group.add_argument('--prepare', type=Path, help='将原版测评工作区 workspace.zip 解压到新目录')
     group.add_argument('--bot', type=Path, help='用这个交卷目录的程序打一局，默认使用内置示例')
-    parser.add_argument('--audit', action='store_true', help='为链球回放记录逐回合核验数据')
+    parser.add_argument('--audit', action='store_true', help='为回放记录逐回合核验数据')
     args = parser.parse_args(argv)
-    if args.audit and (args.game != 'chain' or args.prepare):
-        parser.error('--audit 仅适用于链球对局')
+    if args.audit and args.prepare:
+        parser.error('--audit 不能与 --prepare 一起使用')
     game = public_match.GAMES[args.game]
     try:
         if args.prepare is not None:

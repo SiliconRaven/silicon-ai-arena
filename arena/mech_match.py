@@ -148,7 +148,7 @@ def played(replay):
     )
 
 
-def run_match(setup, seed, paints, mech_names):
+def run_match(setup, seed, paints, mech_names, *, audit=False):
     referee, inputs = setup
     run = subprocess.run(
         [referee, '--experimental-supervised'], input=json.dumps({**inputs, 'seed': seed}, allow_nan=False) + '\n',
@@ -165,10 +165,13 @@ def run_match(setup, seed, paints, mech_names):
         [{'turn': event['turn'], 'problem': event['problem'].split(':', 1)[0]} for event in faults]
         for faults in result['faults']
     ]
+    if audit:
+        from arena import audit_native
+        audit_native.capture(document, record['records'], referee)
     return document
 
 
-def play(bots, count, seed, progress, on_match, game, map_id='all'):
+def play(bots, count, seed, progress, on_match, game, map_id='all', *, audit=False):
     seeds = schedule(game.root, map_id, seed, count)
     output = ROOT / 'output' / uuid.uuid4().hex
     names = [name for name, _ in bots]
@@ -187,7 +190,7 @@ def play(bots, count, seed, progress, on_match, game, map_id='all'):
     setup = prepare(game.root, bots, game.rules)
     output.mkdir(parents=True)
     for number, match_seed in enumerate(seeds, start=1):
-        replay = run_match(setup, match_seed, paints, mech_names)
+        replay = run_match(setup, match_seed, paints, mech_names, audit=audit)
         winner, kills, scores, ranks, faults = played(replay)
         stage = replay['header']['stage']['map']
         for i, row in enumerate(totals):

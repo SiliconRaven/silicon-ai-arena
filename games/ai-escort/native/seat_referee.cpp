@@ -34,12 +34,14 @@ static int run(int argc, char** argv) {
     std::string map_id = "vortex", seats_arg = "0,1,2", replay_path;
     std::string progs_arg, styles_arg, names_arg = "Red,Blue,Green";
     uint64_t seed = 42;
+    bool record_builtins = false;
     for (int i = 1; i + 1 < argc; i += 2) {
         std::string k = argv[i], v = argv[i + 1];
         if (k == "--map") map_id = v;
         else if (k == "--seats") seats_arg = v;
         else if (k == "--seed") seed = std::stoull(v);
         else if (k == "--replay") replay_path = v;
+        else if (k == "--record-builtins") record_builtins = v == "1";
         else if (k == "--progs") progs_arg = v;
         else if (k == "--styles") styles_arg = v;
         else if (k == "--names") names_arg = v;
@@ -78,6 +80,11 @@ static int run(int argc, char** argv) {
                 cur[pid] = (prog_ids[pid] >= 0)
                     ? host.call(pid, remote_action)
                     : escort::decide_player(eng, nav, mems[pid / 4], pid, styles[pid]);
+                // The external seats already use A1. Emit built-in actions too so the
+                // offline controller can feed all 12 seats without executing policies.
+                if (record_builtins && prog_ids[pid] < 0) {
+                    std::cout << "B " << pid << ' ' << escort::wire::response(cur[pid], 0) << '\n';
+                }
             }
             host.end_decision();
         }

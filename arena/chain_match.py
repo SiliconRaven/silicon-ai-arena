@@ -3,12 +3,12 @@ from __future__ import annotations
 
 import asyncio
 from contextlib import AsyncExitStack, asynccontextmanager
-import hashlib
 import json
 from pathlib import Path
 import uuid
 
-from arena import ROOT, native_match
+from arena import ROOT, native_match, audit as audit_log
+from arena.audit import digest
 
 PRACTICE = [
     {'id': 'brawler', 'name': '近战陪练', 'version': 'brawler'},
@@ -17,7 +17,7 @@ PRACTICE = [
     {'id': 'starter', 'name': '起手陪练', 'version': 'starter'},
 ]
 PROTO = 'aae-step-1'
-AUDIT_SCHEMA = 'aae.chain.audit/2'
+AUDIT_SCHEMA = audit_log.SCHEMA
 REJECTIONS = ('输出超限', '未就绪', '动作格式或回合号有误', '动作参数有误', '协议标记有误')
 FAULT_REASONS = (*REJECTIONS, '响应超时', '程序退出或输出无效')
 MAX_LINE = 65536
@@ -121,7 +121,7 @@ class Seat:
             payload = self.encode(packet)
             if hashes is not None:
                 # Fingerprint exactly the attempted write. Already-faulted seats stay null.
-                hashes[self.index] = hashlib.sha256(payload).hexdigest()
+                hashes[self.index] = audit_log.sha(payload)
             line = await asyncio.wait_for(exchange(self.proc, payload), 5 if turn <= 0 else 2)
             self.used += len(line)
             if not line or not line.endswith(b'\n'):
@@ -173,10 +173,6 @@ async def run_match(setup, names, base, field, seed, *, audit=False):
     return await simulate(setup, match_meta(names, base, field, seed), audit=audit)
 
 
-def digest(packet):
-    return hashlib.sha256(json.dumps(packet, sort_keys=True, separators=(',', ':'), allow_nan=False).encode()).hexdigest()
-
-
 def observation(turn, obs):
     return dict(t='obs', proto=PROTO, turn=turn, obs=obs)
 
@@ -189,15 +185,15 @@ def player_init(meta, index):
                 seatCount=len(seats), budgets=budgets)
 
 
-async def simulate(setup, meta, seat_type=Seat, *, audit=False):
+async def simulate(setup, meta, seat_type=Seat, *, audit=False, game_id='chain', scorer=None):
     """Play one match between the referee and one process per seat, as described by the replay's META."""
     ref_exe, commands = setup
     seed, seats, rules = meta['seed'], meta['seats'], meta['rules']
     init = dict(t='init', rules=rules, seed=seed)
     init_hashes = [None] * len(seats) if audit else None
     if audit:
-        trace = dict(schema=AUDIT_SCHEMA, metaSha256=digest(meta), initSha256=init_hashes,
-                     refereeSha256=hashlib.sha256(Path(ref_exe).read_bytes()).hexdigest(), steps=[])
+        trace = audit_log.begin(game_id, seed, audit_log.sha(Path(ref_exe).read_bytes()), meta,
+                                initSha256=init_hashes)
     async with AsyncExitStack() as stack:
         referee = await stack.enter_async_context(process([ref_exe], limit=2**20))
         clients = [seat_type(await stack.enter_async_context(process(cmd)), i) for i, cmd in enumerate(commands)]
@@ -212,8 +208,7 @@ async def simulate(setup, meta, seat_type=Seat, *, audit=False):
             replies = await asyncio.gather(*(s.request(observation(turn, obs[str(s.index)]), hashes)
                                              for s in clients))
             if audit:
-                trace['steps'].append(dict(inputs=replies, inputsSha256=[digest(a) for a in replies],
-                                           obsSha256=hashes))
+                audit_log.record(trace, hashes, replies)
             state = await round_trip(referee, dict(t='step', actions=dict(enumerate(replies))))
             frames.append(state['frame'])
             events.extend(state['events'])
@@ -236,6 +231,7 @@ async def simulate(setup, meta, seat_type=Seat, *, audit=False):
     doc = dict(schema='aae.replay/1', META=meta, FRAM=frames, EVNT=events, ACTN=actions, RSLT=result)
     if audit:
         trace['faultsSha256'] = digest(result['faults'])
+        trace['settlement'] = (scorer or tally)(doc)
         doc['AUDIT'] = trace
     return doc
 

@@ -175,10 +175,11 @@ def describe(teams, names, base, field, seed, order=None):
     return dict(proto=chain_match.PROTO, seed=seed, seats=seats, map=field['id'], mapName=field['name'], rules=rules)
 
 
-async def run_match(setup, names, base, field, seed, order=None):
+async def run_match(setup, names, base, field, seed, order=None, *, audit=False):
     referee, sides = setup
     meta = describe([team for team, _, _ in sides], names, base, field, seed, order)
     commands = [command for _, group, _ in sides for command in group]
-    doc = await chain_match.simulate((referee, commands), meta, element_match.Seat)
+    doc = await chain_match.simulate((referee, commands), meta, element_match.Seat,
+                                     audit=audit, game_id='element-teams', scorer=tally)
     translate_signals(doc, dict(enumerate(book for _, _, group in sides for book in group)))
     return doc

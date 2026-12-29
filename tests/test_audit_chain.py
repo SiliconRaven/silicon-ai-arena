@@ -9,15 +9,10 @@ from contextlib import redirect_stderr
 from unittest.mock import Mock, patch
 from zipfile import ZipFile
 
-from arena import audit_chain, chain_match as chain, native_match, package, public_match
+from arena import audit, audit_chain, chain_match as chain, native_match, public_match
 
 
 class AuditOptions(unittest.TestCase):
-    def test_only_chain(self):
-        with self.assertRaisesRegex(ValueError, '链球'):
-            public_match.play([], 1, 1, game=public_match.GAMES['element'], audit=True)
-        self.assertIn('arena/audit_chain.py', package.SHARED_FILES)
-
     def test_legacy_replay(self):
         with self.assertRaisesRegex(ValueError, '--audit'):
             audit_chain.validate({'schema': 'aae.replay/1'})
@@ -71,6 +66,15 @@ class NativeAudit(unittest.TestCase):
     def test_resimulation(self):
         self.assertFalse(self.doc['RSLT']['faults'])
         self.assertEqual(asyncio.run(audit_chain.verify(self.doc)), self.doc['RSLT']['turns'])
+
+    def test_legacy_chain_schema(self):
+        old = copy.deepcopy(self.doc)
+        trace = old['AUDIT']
+        trace['schema'] = audit.LEGACY_CHAIN
+        for field in ('game', 'protocol', 'seed', 'settlement'):
+            del trace[field]
+        self.assertEqual(asyncio.run(audit.verify(old)), old['RSLT']['turns'])
+        audit_chain.compare_verified(self.doc, old)
 
     def test_divergence(self):
         for path, value, message in [

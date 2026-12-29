@@ -75,7 +75,7 @@ def read_replay(path: Path) -> dict:
 
 def render_html(replay: dict, colors: list | None = None, *, root: Path = KNOCKBACK_ROOT) -> str:
     """The viewer reads the header, frames and result; the records and debug output stay in the JSON beside it."""
-    shown = {key: value for key, value in replay.items() if key not in ("records", "debug")}
+    shown = {key: value for key, value in replay.items() if key not in ("records", "debug", "AUDIT")}
     if colors is not None:
         shown["presentation"] = dict(shown.get("presentation") or {}) | {"colors": colors}
     data = json.dumps(shown, separators=(",", ":")).replace("</", "<\\/")

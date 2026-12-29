@@ -206,9 +206,11 @@ def _replay_seats(slots: list[dict]) -> list[dict]:
     ]
 
 
-def _attach_replay_seats(path: Path, seats: list[dict], team_names: list[str]) -> None:
+def _attach_replay_seats(path: Path, seats: list[dict], team_names: list[str], trace=None) -> None:
     doc = json.loads(path.read_bytes().decode("utf-8"))
     doc.pop("seats", None)
+    if trace is not None:
+        doc["AUDIT"] = trace
     if isinstance(doc.get("teams"), list):
         for t_idx, name in enumerate(team_names):
             if t_idx < len(doc["teams"]) and isinstance(doc["teams"][t_idx], dict):
@@ -223,7 +225,7 @@ def _attach_replay_seats(path: Path, seats: list[dict], team_names: list[str]) -
 
 async def _run_one_async(referee: Path, workers_by_pid: dict[int, Path], styles: list[str],
                          team_names: list[str], map_id: str, spawn_seats: tuple[int, int, int],
-                         seed: int, replay_path: Path, game_root: Path) -> dict:
+                         seed: int, replay_path: Path, game_root: Path, *, recorder=None, playback=None) -> dict:
     procs: list[asyncio.subprocess.Process] = []
     workers: dict[int, asyncio.subprocess.Process] = {}
     try:
@@ -244,11 +246,13 @@ async def _run_one_async(referee: Path, workers_by_pid: dict[int, Path], styles:
             "--map", map_id,
             "--seats", ",".join(map(str, spawn_seats)),
             "--seed", str(seed),
-            "--progs", ",".join("0" if p in workers else "-1" for p in range(12)),
+            "--progs", ",".join("0" if playback or p in workers else "-1" for p in range(12)),
             "--styles", ",".join(styles),
             "--names", "Team0,Team1,Team2",
             "--replay", str(replay_path),
         ]
+        if recorder:
+            args.extend(["--record-builtins", "1"])
         ref = await asyncio.create_subprocess_exec(
             *args,
             cwd=str(game_root),
@@ -269,14 +273,25 @@ async def _run_one_async(referee: Path, workers_by_pid: dict[int, Path], styles:
                 clean = line.rstrip(b"\r\n")
                 if clean.startswith(b"R "):
                     result = json.loads(clean[2:].decode("utf-8"))
-                    await ref.wait()
+                    if await ref.wait():
+                        raise RuntimeError("护送裁判在终局后异常退出")
                     return result
                 parts = clean.split(b" ", 2)
                 if len(parts) == 3 and parts[0] == b"E" and parts[1].isdigit():
+                    if playback:
+                        raise ValueError(f"turn={(playback.calls-1)//12} seat={int(parts[1])} A1 动作遭裁判拒绝")
                     raise RuntimeError(f"席位 {int(parts[1])} 返回无效决策: {parts[2].decode('utf-8', 'replace')}")
+                if recorder and len(parts) == 3 and parts[0] == b"B":
+                    recorder.append(int(parts[1]), None, parts[2])
+                    continue
                 if len(parts) != 3 or parts[0] != b"Q" or not parts[1].isdigit():
                     raise RuntimeError(f"裁判协议输出异常: {clean[:120]!r}")
                 pid = int(parts[1])
+                if playback:
+                    ref.stdin.write(playback.reply(pid, parts[2]) + b"\n")
+                    await ref.stdin.drain()
+                    last_pid = pid
+                    continue
                 worker = workers.get(pid)
                 if worker is None:
                     raise RuntimeError(f"裁判请求了未启动的席位 {pid}")
@@ -289,6 +304,8 @@ async def _run_one_async(referee: Path, workers_by_pid: dict[int, Path], styles:
                 if not reply:
                     werr = (await worker.stderr.read()).decode("utf-8", "replace").strip()
                     raise RuntimeError(f"席位 {pid} 进程提前退出: {werr[-600:]}")
+                if recorder:
+                    recorder.append(pid, parts[2], reply.rstrip(b"\r\n"))
                 ref.stdin.write(reply.rstrip(b"\r\n") + b"\n")
                 await ref.stdin.drain()
                 last_pid = pid
@@ -312,8 +329,23 @@ async def _run_one_async(referee: Path, workers_by_pid: dict[int, Path], styles:
                 pass
 
 
+def tally(res, rules):
+    rank_points = rules.get("scoring", {}).get("rank_points", [30, 15, 0])
+    places = res.get("places") or [1, 2, 3]
+    team_kills = [0, 0, 0]
+    team_steals = [0, 0, 0]
+    for st in res.get("player_stats") or []:
+        t = int(st.get("team", 0))
+        if 0 <= t < 3:
+            team_kills[t] += int(st.get("kills", 0))
+            team_steals[t] += int(st.get("steals", 0))
+
+    scores = [int(rank_points[max(1, min(3, int(place))) - 1]) for place in places]
+    return dict(ranks=places, scores=scores, kills=team_kills, steals=team_steals)
+
+
 def play(lineup: dict, games: int, seed: int, progress=lambda _: None, on_match=lambda _: None,
-         *, game, map_id: str = "all") -> dict:
+         *, game, map_id: str = "all", audit=False) -> dict:
     if type(games) is not int or not 1 <= games <= 100000:
         raise ValueError("场数必须是 1–100000 的整数")
     if type(seed) is not int or seed < 0 or seed + games - 1 > 2**31 - 1:
@@ -368,7 +400,6 @@ def play(lineup: dict, games: int, seed: int, progress=lambda _: None, on_match=
                 built_workers[key] = build_seat_worker(spec["folder"], game.root, cache)
             workers_by_pid[pid] = built_workers[key]
 
-    rank_points = game.rules.get("scoring", {}).get("rank_points", [30, 15, 0])
     seats_meta = _replay_seats(slots)
     matches = []
 
@@ -377,28 +408,24 @@ def play(lineup: dict, games: int, seed: int, progress=lambda _: None, on_match=
         spawn_seats = PERMS_6[i % len(PERMS_6)]
         cur_seed = seed + i
         replay_file = output / f"{i + 1:04}.json"
+        recorder = None
+        if audit:
+            from arena.audit_escort import Recorder
+            recorder = Recorder(game, referee, cur_seed, cur_map, spawn_seats, seats_meta, team_names)
         res = asyncio.run(
-            _run_one_async(referee, workers_by_pid, styles, team_names, cur_map, spawn_seats, cur_seed, replay_file, game.root)
+            _run_one_async(referee, workers_by_pid, styles, team_names, cur_map, spawn_seats, cur_seed,
+                           replay_file, game.root, recorder=recorder)
         )
-        _attach_replay_seats(replay_file, seats_meta, team_names)
+        counts = tally(res, game.rules)
+        trace = recorder.finish(res, counts) if recorder else None
+        _attach_replay_seats(replay_file, seats_meta, team_names, trace)
 
-        places = res.get("places") or [1, 2, 3]
+        places, match_scores = counts["ranks"], counts["scores"]
+        team_kills, team_steals = counts["kills"], counts["steals"]
         progress_vals = res.get("progress") or [0.0, 0.0, 0.0]
-        team_kills = [0, 0, 0]
-        team_steals = [0, 0, 0]
-        for st in res.get("player_stats") or []:
-            t = int(st.get("team", 0))
-            if 0 <= t < 3:
-                team_kills[t] += int(st.get("kills", 0))
-                team_steals[t] += int(st.get("steals", 0))
-
-        match_scores = []
-        for t in range(3):
-            place = max(1, min(3, int(places[t])))
-            pts = int(rank_points[place - 1])
-            match_scores.append(pts)
+        for t, pts in enumerate(match_scores):
             totals[t]["score"] += pts
-            totals[t]["wins"] += int(place == 1)
+            totals[t]["wins"] += int(places[t] == 1)
             totals[t]["kills"] += team_kills[t]
             totals[t]["steals"] += team_steals[t]
             totals[t]["progress_sum"] += float(progress_vals[t])

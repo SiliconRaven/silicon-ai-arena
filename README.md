@@ -46,6 +46,8 @@
 | [元素反应乱斗](games/ai-element/README.md) | `element` | [workspace.zip](games/ai-element/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 | [元素反应乱斗 · 团队赛](games/ai-element-teams/README.md) | `element-teams` | [workspace.zip](games/ai-element-teams/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 
+上表八个入口都可加 `--audit` 录制，再按终端提示用 `python -m arena.audit` 重模拟本地裁判。详见[逐回合核验与两局比对](AUDIT.md)。
+
 > 表格里的 `workspace.zip` 在 GitHub 上点开后请点击页面右上角的 **Download / Raw** 下载；已有完整仓库时，直接用下面的 `--prepare` 命令一键解压更方便。
 
 ### 2. 让自己的 AI 写程序，直接挑战视频里的选手（无需 Docker）

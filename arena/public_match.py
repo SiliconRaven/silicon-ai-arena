@@ -182,12 +182,10 @@ def play(bots, games, seed, progress=lambda _: None, on_match=lambda _: None, *,
         raise ValueError('场数必须是 1–100000 的整数')
     if type(seed) is not int or seed < 0 or seed + games - 1 > 2**31 - 1:
         raise ValueError('种子及最后一局种子须在 0–2147483647 之间')
-    if audit and game.id != 'chain':
-        raise ValueError('--audit 仅适用于链球')
     if game.runner:
         return asyncio.run(chain_match.play(bots, games, seed, progress, on_match, game, map_id, audit=audit))
     if game.mode == 'team_mech':
-        return mech_match.play(bots, games, seed, progress, on_match, game, map_id)
+        return mech_match.play(bots, games, seed, progress, on_match, game, map_id, audit=audit)
     output = ROOT / 'output' / uuid.uuid4().hex
     output.mkdir(parents=True)
     totals = [{'name': name, 'score': 0, 'wins': 0, 'kills': 0} for name, _ in bots]
@@ -206,15 +204,13 @@ def play(bots, games, seed, progress=lambda _: None, on_match=lambda _: None, *,
                                         native=game.root / 'native', limit_workers=game.limit_workers)
     for i in range(games):
         if game.mode == 'dungeon':
-            result = runner.run(bots, seed + i)
-            # The original scoring distinguishes credited eliminations and their point values.
-            kills = [0] * len(bots)
-            for frame in result['frames']:
-                for event in frame['events']:
-                    if event['type'] == 'kill' and event.get('player') in range(len(bots)):
-                        kills[event['player']] += 1
+            result = runner.run(bots, seed + i, audit=audit)
+            kills = runner.tally(result)['kills']
         else:
             result = native_match.run_prepared(prepared, seed + i, game.rules)
+            if audit:
+                from arena import audit_native
+                audit_native.capture(result, result.pop('records'), prepared['referee'])
             kills = result['result']['kills']
         if character is not None:
             result.setdefault('presentation', {})['characters'] = {bots[0][0]: character}
@@ -225,7 +221,12 @@ def play(bots, games, seed, progress=lambda _: None, on_match=lambda _: None, *,
             total['wins'] += values['rank'][seat] == 1
         filename = f'{i + 1:04}.html'
         payload = json.dumps(result, ensure_ascii=False, separators=(',', ':'))
-        html = render_dungeon(payload) if game.mode == 'dungeon' else replay.render_html(result, root=game.root)
+        # Keep audit inputs in the local JSON, outside the portable viewer.
+        if game.mode == 'dungeon':
+            shown = {k: v for k, v in result.items() if k != 'AUDIT'}
+            html = render_dungeon(json.dumps(shown, ensure_ascii=False, separators=(',', ':')) if audit else payload)
+        else:
+            html = replay.render_html(result, root=game.root)
         (output / filename).write_text(html, encoding='utf-8')
         (output / f'{i + 1:04}.json').write_text(payload, encoding='utf-8')
         match = {'number': i + 1, 'seed': seed + i, 'replay': f'/output/{output.name}/{filename}',
@@ -263,10 +264,8 @@ def main():
     parser.add_argument('--map', default='all', help='推车护送、链球大战或元素反应乱斗（含团队赛）的地图 ID，all 轮换全部地图')
     parser.add_argument('--games', type=int, default=2)
     parser.add_argument('--seed', type=int, default=1)
-    parser.add_argument('--audit', action='store_true', help='为链球回放记录逐回合核验数据')
+    parser.add_argument('--audit', action='store_true', help='为回放记录逐回合核验数据')
     args = parser.parse_args()
-    if args.audit and args.game != 'chain':
-        parser.error('--audit 仅适用于链球')
     try:
         game = GAMES[args.game]
         if game.mode == 'team_escort':
@@ -282,7 +281,7 @@ def main():
             result = escort_match.play(
                 lineup, args.games, args.seed,
                 lambda state: print(f"\r已完成 {state['completed']}/{state['games']}", end='', flush=True),
-                game=game, map_id=args.map,
+                game=game, map_id=args.map, audit=args.audit,
             )
         else:
             if game.mode == 'team_element':

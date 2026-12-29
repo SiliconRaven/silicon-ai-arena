@@ -56,11 +56,11 @@ def match_rules(base, field, count, size=1):
     return {**base, 'teams': {**base['teams'], 'count': count, 'size': size}, 'map': field}
 
 
-async def run_match(setup, names, base, field, seed):
+async def run_match(setup, names, base, field, seed, *, audit=False):
     rules = match_rules(base, field, len(names))
     seats = [dict(seat=i, team=i, label=name) for i, name in enumerate(names)]
     meta = dict(proto=chain_match.PROTO, seed=seed, seats=seats, map=field['id'], mapName=field['name'], rules=rules)
-    return await chain_match.simulate(setup, meta, Seat)
+    return await chain_match.simulate(setup, meta, Seat, audit=audit, game_id='element', scorer=tally)
 
 
 def tally(doc):
