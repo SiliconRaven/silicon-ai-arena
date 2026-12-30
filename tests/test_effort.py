@@ -15,12 +15,12 @@ class EffortTests(unittest.TestCase):
         report = effort.render(self.data, sha)
         self.assertEqual(effort.REPORT.read_bytes(), report)
         for anchor in ("链球大战", "链球番外", "跨届挑战", "机甲大战", "推车护送", "全明星大乱斗",
-                       "击退擂台", "机器人小队", "元素反应乱斗", "元素反应乱斗团队赛"):
+                       "击退擂台", "机器人小队", "元素反应乱斗", "元素反应乱斗团队赛", "基地攻防"):
             self.assertIn("## " + anchor + "\n", report.decode("utf-8"))
 
     def test_separate_price_bases_and_unique_sessions(self):
         groups = effort.grouped(self.data)
-        self.assertEqual(sum(map(len, groups.values())), 194)
+        self.assertEqual(sum(map(len, groups.values())), 214)
         self.assertEqual(len(groups["mech"]), 32)
         self.assertEqual(len(groups["extra"]), 25)
         self.assertEqual(effort.total(groups["extra"], "tokens"), 536410444)
@@ -57,6 +57,24 @@ class EffortTests(unittest.TestCase):
         self.assertEqual([(r["stage"], r["player"]) for r in records],
                          [(effort.STAGES[stage], key) for stage, group in self.data["element-teams"].items()
                           for key in group])
+
+    def test_siege_leaves_unreported_usage_open(self):
+        rows = effort.grouped(self.data)["siege"]
+        coding, deploy = (self.data["siege"][stage] for stage in ("coding", "deploy"))
+        self.assertEqual((len(rows), len(effort.reported(rows))), (20, 19))
+        self.assertIsNone(deploy["astra"]["tokens"])
+        self.assertEqual((effort.tokens([deploy["astra"]]), effort.money([deploy["astra"]])), ("—", "—"))
+        # What is known still adds up, marked as a lower bound.
+        both = [coding["astra"], deploy["astra"]]
+        self.assertEqual((effort.tokens(both), effort.money(both)), ("† 66,715,919", "† 34.36–66.21"))
+        self.assertEqual(effort.tokens([deploy["sol"]]), "≈ 127,824,260")
+        records = effort.read(effort.ROOT / "coding/records/siege.json")
+        self.assertEqual([(r["stage"], r["player"]) for r in records],
+                         [(effort.STAGES[stage], key) for stage in ("coding", "deploy") for key in coding])
+        for value in (0, 1):
+            deploy["astra"]["tokens"] = value
+            with self.assertRaises(ValueError):
+                effort.validate(self.data)
 
     def test_refuse_drift_in_reuse_flags_coverage_or_breakdown(self):
         for game, stage, key, field, value in (

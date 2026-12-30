@@ -9,11 +9,11 @@ import subprocess
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech', 'element', 'element-teams')
+GAMES = ('chain', 'knockback', 'smash', 'dungeon', 'escort', 'mech', 'element', 'element-teams', 'siege')
 TOOLS = ('Dockerfile', '.dockerignore', 'README.md', 'SEED_EVOLVING.md', 'run.ps1', 'run.sh',
          'export_selftest.py', 'render_effort.py')
 # The reviewed analysis inputs retain public competition IDs for offline checks.
-ANALYSIS_GAMES = tuple(game for game in GAMES if game != 'element-teams')
+ANALYSIS_GAMES = tuple(game for game in GAMES if game not in ('element-teams', 'siege'))
 ANALYSIS_DATA = {
     'practice': ANALYSIS_GAMES,
     'faults': ANALYSIS_GAMES,
@@ -60,7 +60,7 @@ def export(revision, output):
         'chain': ('ep1-h1', 'extra10-h1', 'extra10-h2', 'extra12-h1', 'extra12-h2', 'challenge'),
         'element': ('r1', 'r2', 'helium', 'opus56'), 'knockback': ('r1', 'r2'), 'smash': ('r2',),
         'mech': ('team1', 'team2', 'solo'), 'dungeon': ('matches',), 'escort': ('matches',),
-        'element-teams': ('league', 'final'),
+        'element-teams': ('league', 'final'), 'siege': ('matches',),
     }.items():
         base = f'results/ledgers/{game}/'
         required.update({f"arena/ledger_{game.replace('-', '_')}.py", f'results/{game}.md',

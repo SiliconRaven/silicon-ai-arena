@@ -15,9 +15,11 @@ TITLES = {
     "chain": "链球大战", "chain-10p": "番外十人", "chain-12p": "番外十二人", "chain-rematch": "跨届挑战",
     "escort": "推车护送", "mech": "机甲大战", "smash": "全明星大乱斗", "knockback": "击退擂台",
     "dungeon": "机器人小队", "element": "元素反应乱斗", "element-teams": "元素反应乱斗团队赛",
+    "siege": "基地攻防",
 }
 STAGES = {"h1": "上半场", "h2": "下半场", "team1": "团体第一轮", "team2": "团体第二轮",
-          "r1": "第一轮", "r2": "第二轮", "overall": "正式赛", "league": "淘汰赛", "final": "决赛"}
+          "r1": "第一轮", "r2": "第二轮", "overall": "正式赛", "league": "淘汰赛", "final": "决赛",
+          "coding": "写程序", "deploy": "派兵"}
 EXTRA_IDS = {"sol56": "sol-5.6", "sol61": "sol-6.1", "fable5": "fable-5",
              "gemini38": "gemini-3.8-flash", "deepseek1017": "deepseek", "deepseek1214": "deepseek-1214"}
 PARTS = ("input", "cacheRead", "cacheWrite", "output")
@@ -45,6 +47,9 @@ def read(path):
 SUPPLEMENTS = {"helium": "Helium", "opus56": "Claude Opus 5.6"}
 
 
+# The tool was stopped at the time limit before it reported any usage. Null in the data, never zero.
+UNKNOWN = {"siege/deploy/astra"}
+
 TEAMS_NOTE = (
     "淘汰赛前，四队 12 人各有最多 80 分钟，开头 10 分钟开会讨论也算在内。决赛前，黄队和绿队 6 人各有最多 60 分钟。"
     "选秀、赛前预测和作废重来的轮次不计入，单价与单人赛相同。\n\n"
@@ -53,6 +58,20 @@ TEAMS_NOTE = (
     "Astra、Sol 和豆包在同一段对话里写完两轮，工具报告的是累计数，决赛一行已减去淘汰赛一行。"
     "Fable 中断前的一段没有输出 Token 记录，按中断后平均每次请求的输出量估算。"
     "Neon 缺少生成会话标题的用量记录，只列下限。")
+
+
+SIEGE_NOTE = (
+    "每位选手先用最多 60 分钟写程序、修三座基地，再用最多 105 分钟给九个对手各写三张图的派兵方案。"
+    "两轮在同一段对话里做，分开列。\n\n"
+    "Astra 派兵时用满了时间，工具被停止前没有报告用量，留空，不推断为零。交卷不受影响。"
+    "Kimi 派兵时重启过一次，两段合并，其中一次请求没有用量记录，只列下限。"
+    "Sol 和豆包的工具报告累计数，派兵一行已减去写程序一行。\n\n"
+    "费用按 API 标价折算。Astra 和 Sol 单次输入超过 272,000 Token 时单价更高，这里没有逐次请求的长度，"
+    "区间两端分别按全部短输入和全部长输入计算。Opus 和 Sonnet 取自 Claude Code 按标价给出的估算。"
+    "Kimi K3.2 Flash 经 OpenRouter 调用，按 [OpenRouter 标价](https://openrouter.ai/moonshotai/kimi-k3.2-flash)"
+    "（2026-12-30 核对），每百万 Token 的未缓存输入、缓存读取、输出分别为 0.30、0.006、1.20 美元，实扣金额没有记录。"
+    "DeepSeek 两轮都在低谷时段。其余选手的单价与元素反应乱斗相同，Helium 与它的补测相同。"
+    "Neon 和 Helium 缺少生成会话标题的用量记录，只列下限。")
 
 
 def roster():
@@ -77,7 +96,7 @@ def roster():
                 group[key] = row["player_name"]
                 rounds[game, stage, key] = row["round_id"]
 
-    for game in ("escort", "mech", "smash", "knockback", "dungeon", "element", "element-teams"):
+    for game in ("escort", "mech", "smash", "knockback", "dungeon", "element", "element-teams", "siege"):
         ledger = read(RESULTS / "ledgers" / game / "standings.json")
         if game == "element-teams":
             # Four squads in the first stage, then the two finalists with their new versions.
@@ -107,6 +126,10 @@ def roster():
         elif game == "element":
             labels = {row["id"]: row["name"] for row in players}
             names[game] = {"r1": labels, "r2": {k: v for k, v in labels.items() if k not in SUPPLEMENTS}}
+        elif game == "siege":
+            labels = {row["id"]: row["name"] for row in players}
+            labels = {row["id"]: labels[row["id"]] for row in ledger["table"]}
+            names[game] = {"coding": labels, "deploy": labels}
         else:
             names[game] = {"r1": players, "r2": players}
     return names, rounds
@@ -126,17 +149,21 @@ def validate(data):
                              {"minutes", "limit", "tokens", "usd", "usdMax", "lines"}), label)
                 require(all(type(row[f]) is bool for f in FLAGS & row.keys()), label)
                 require(bool(row.get("unranked")) == (label in {f"element/r1/{key}" for key in SUPPLEMENTS}), label)
+                if label in UNKNOWN:
+                    require(all(row[field] is None for field in ("tokens", "usd", *PARTS)), label + " 用量未知")
                 for field in ("tokens", "usd", "limit", "minutes"):
                     n = row[field]
+                    if label in UNKNOWN and field in ("tokens", "usd"):
+                        continue
                     if n is None and game == "element" and field in ("minutes", "limit"):
                         continue
                     require(type(n) in (Decimal, int) and n > 0, label + "/" + field)
-                require(type(row["tokens"]) is int, label)
+                require(label in UNKNOWN or type(row["tokens"]) is int, label)
                 if "lines" in row:
                     require(type(row["lines"]) is int and row["lines"] > 0, label)
                 if "usdMax" in row:
                     require(not row.get("billed") and row["usdMax"] >= row["usd"], label)
-                if game.startswith("element"):
+                if game.startswith("element") or game == "siege" and label not in UNKNOWN:
                     parts = [row[f] for f in PARTS]
                     require(all(n is None or type(n) is int and n >= 0 for n in parts), label)
                     require(sum(n for n in parts if n is not None) == row["tokens"], label + " Token 分项")
@@ -165,29 +192,37 @@ def total(rows, field):
     return None if None in values else sum(values)
 
 
+def reported(rows):
+    """Rows with usage. A sum over fewer rows than asked for is a lower bound."""
+    return [r for r in rows if r["tokens"] is not None]
+
+
 def price(value):
     # Element records retain sub-cent precision for summation before display.
     return f"{value:.2f}" if value == round(value, 2) or value != round(value, 4) else f"{value:f}"
 
 
 def money(rows, billed=False):
-    items = [r for r in rows if bool(r.get("billed")) == billed]
+    missing = len(reported(rows)) < len(rows) and not billed
+    items = [r for r in reported(rows) if bool(r.get("billed")) == billed]
     if not items or (low := total(items, "usd")) is None:
         return "—"
     high = sum(r.get("usdMax", r["usd"]) for r in items)
     text = price(low) if high == low else f"{price(low)}–{price(high)}"
-    if any(r.get("usdFloor") for r in items):
-        return ("≥ " if len(items) == 1 else "† ") + text
+    if missing or any(r.get("usdFloor") for r in items):
+        return ("≥ " if len(items) == 1 and not missing else "† ") + text
     return text if billed else "≈ " + text
 
 
 def tokens(rows):
-    value = total(rows, "tokens")
-    if value is None:
+    missing = len(reported(rows)) < len(rows)
+    rows = reported(rows)
+    if not rows:
         return "—"
+    value = total(rows, "tokens")
     text = f"{value // 10000:,} 万" if all(r.get("rounded") for r in rows) else f"{value:,}"
-    if any(r.get("tokenFloor") for r in rows):
-        return ("≥ " if len(rows) == 1 else "† ") + text
+    if missing or any(r.get("tokenFloor") for r in rows):
+        return ("≥ " if len(rows) == 1 and not missing else "† ") + text
     return ("≈ " if any(r.get("estimated") or r.get("rounded") for r in rows) else "") + text
 
 
@@ -204,6 +239,8 @@ def line(title, stage, rows):
         flags.append("万位精度")
     if any(r["minutes"] and r["limit"] and r["minutes"] > r["limit"] for r in rows):
         flags.append("含超时")
+    if missing := len(rows) - len(reported(rows)):
+        flags.append("用量未知" if len(rows) == 1 else f"缺 {missing} 份用量")
     return (title, stage, f"{clock} / {limit if limit else '—'}", tokens(rows), money(rows),
             money(rows, billed=True), "、".join(flags) or "—")
 
@@ -254,8 +291,8 @@ def details(game, data, names):
 def breakdown(data, names, game):
     rows = []
     everyone = []
-    for key, player in names[game]["r2" if game == "element" else "league"].items():
-        records = [stage[key] for stage in data[game].values() if key in stage]
+    for key, player in names[game][{"element": "r2", "siege": "coding"}.get(game, "league")].items():
+        records = reported([stage[key] for stage in data[game].values() if key in stage])
         rows.append((player, records))
         everyone.extend(records)
     rows.append(("**正式赛合计**", everyone))
@@ -280,14 +317,14 @@ def render(data, digest):
                       for key, row in element["r2"].items())
     sections = []
     summary = []
-    for key in ("chain", "extra", "escort", "mech", "smash", "knockback", "dungeon", "element", "element-teams"):
+    for key in ("chain", "extra", "escort", "mech", "smash", "knockback", "dungeon", "element", "element-teams", "siege"):
         title = "链球番外" if key == "extra" else TITLES[key]
         summary.append(line(f"[{title}](#{title})", str(len(groups[key])), groups[key]))
     sections.append(f"""# 选手编程用量与费用
 
 [赛事成绩](README.md) · [逐轮数据](effort.json) · [编程工具与版本](../coding/VERSIONS.md) · [离线核对](#离线核对)
 
-七款游戏共 **{len(combined)} 份编程记录**，合计约 **{total(combined, 'tokens') / 1e8:.2f} 亿 Token**，按记录汇总，含估算及下限。每位选手每轮算一份，续跑合在原轮，拿同一份程序打几万局也只算一次。下表已扣除重复记录，另列的 [Helium 补测](#helium-补测)和 [Claude Opus 5.6 补测](#claude-opus-56-补测)不计入合计。
+八款游戏共 **{len(combined)} 份编程记录**，合计约 **{total(reported(combined), 'tokens') / 1e8:.2f} 亿 Token**，按记录汇总，含估算及下限，缺 {len(combined) - len(reported(combined))} 份用量。每位选手每轮算一份，续跑合在原轮，拿同一份程序打几万局也只算一次。下表已扣除重复记录，另列的 [Helium 补测](#helium-补测)和 [Claude Opus 5.6 补测](#claude-opus-56-补测)不计入合计。
 
 {table(("游戏", "记录数", *HEADER[2:]), summary)}
 
@@ -296,7 +333,7 @@ def render(data, digest):
 - **上下文窗口**约束一次请求能带多少内容。表里的 Token 是多次请求的累计用量，同一段内容可能被反复读取。从推车护送起，部分工具的窗口或自动压缩阈值调大了。跨期比较前可核对[当时的工具权限与上下文设置](../coding/README.md#正式做题时的限制)。
 - **API 折合**按节目当时采用的模型、缓存和上下文费率估算。**实扣**只列明确记录的 OpenRouter 扣费。订阅支出、API 标价和实际扣费口径不同，分开看。编译、跑裁判和制作视频的费用均未计入。
 - **用时 / 限时**是做题分钟数和最初分配的时限。合计为多人或多轮分钟数之和，并行做题时不能当作节目经过的时间。按公开值相加，不截掉超出时限的部分。
-- **≈** 表示折算、估计或取整，**≥** 表示原记录给出的下限，**†** 表示合计含下限项，仅把已列数值相加。若同时含估计或取整，合计也有误差。**—** 表示未提供或不适用。金额相加后再显示，不补算缺失用量。
+- **≈** 表示折算、估计或取整，**≥** 表示原记录给出的下限，**†** 表示合计含下限项或缺用量的记录，仅把已列数值相加。若同时含估计或取整，合计也有误差。**—** 表示未提供或不适用。金额相加后再显示，不补算缺失用量。
 - Token 含已记录的输入、缓存和输出。不同工具的计数和缓存方式不同。估算标记沿用原资料，可能涉及用量或费率。表中按节目使用的名称列人，同名选手跨游戏或轮次可能换过模型，详见[版本记录](../coding/VERSIONS.md)。""")
 
     sections.append("""## 链球大战
@@ -359,6 +396,13 @@ Astra 上半场用 GPT-6.2，下半场用 GPT-6.3，个人合计包含两个版�
 黄队和绿队的队员合并两轮，红队和蓝队只有淘汰赛一轮。
 
 """ + breakdown(data, names, "element-teams"))
+    sections.append(f"## {TITLES['siege']}\n\n[赛事成绩](siege.md) · [回到总表](#选手编程用量与费用)\n\n"
+                    + SIEGE_NOTE + "\n\n" + details("siege", data, names))
+    sections.append("""### 基地攻防的缓存构成
+
+各行合并写程序和派兵两轮。Astra 只有写程序一轮。
+
+""" + breakdown(data, names, "siege"))
     sections.append(f"""## 离线核对
 
 在完整仓库根目录运行 `python selftest/render_effort.py`。只需 Python 3.10+ 标准库。脚本读取[公开用量](effort.json)、[编程轮次](../coding/records/)及[选手对照表](ledgers/)，检查选手、复用和分项，重新计算各表，与本页逐字节比对。更新数据后运行 `python selftest/render_effort.py --write` 生成此页。

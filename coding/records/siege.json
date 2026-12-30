@@ -1,0 +1,411 @@
+[
+  {
+    "stage": "写程序",
+    "player": "astra",
+    "player_name": "GPT-6.3 Astra",
+    "round_id": "s022-1227-a-codex",
+    "coding_round_ids": [
+      "s022-1227-a-codex"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "started_utc": "2026-12-27T21:32:22+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "7791069fb38cbe1f69cecb32e1d40145f5e598a893a0f90ce6d0d15cd6283d41"
+  },
+  {
+    "stage": "写程序",
+    "player": "opus",
+    "player_name": "Claude Opus 5.6",
+    "round_id": "s022-1227-a-opus",
+    "coding_round_ids": [
+      "s022-1227-a-opus"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-opus-5-6",
+    "effort": "max",
+    "started_utc": "2026-12-27T21:32:22+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.355"
+    },
+    "submission_sha256": "b9ceb8481a09a6cb4dc8cd9319c0e347e5c12ad8962c3dedc73b3306dd0bb2d5"
+  },
+  {
+    "stage": "写程序",
+    "player": "neon",
+    "player_name": "Gemini 4 Neon",
+    "round_id": "s022-1228-b-neon",
+    "coding_round_ids": [
+      "s022-1228-b-neon"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-28T10:52:41+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "7624a9a09531ad6a3f1affdcede4bc6070a007981cff90f1b32f70a3ca4e3e81"
+  },
+  {
+    "stage": "写程序",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "s022-1227-a-sol",
+    "coding_round_ids": [
+      "s022-1227-a-sol"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.2-sol",
+    "effort": "max",
+    "started_utc": "2026-12-27T21:32:22+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "c350a503c2319ee726e51dc92f35483581681d44fbec90cec6fbb585bc89cf9d"
+  },
+  {
+    "stage": "写程序",
+    "player": "sonnet",
+    "player_name": "Claude Sonnet 5.6",
+    "round_id": "s022-1228-b-sonnet",
+    "coding_round_ids": [
+      "s022-1228-b-sonnet"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-sonnet-5-6",
+    "effort": "max",
+    "started_utc": "2026-12-28T10:52:41+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.355"
+    },
+    "submission_sha256": "86923b9fa731ba647739a20199be0e4a03cb2ca1d60971c6c6a8146fff9943db"
+  },
+  {
+    "stage": "写程序",
+    "player": "helium",
+    "player_name": "Gemini 4 Helium",
+    "round_id": "s022-1227-a-agy",
+    "coding_round_ids": [
+      "s022-1227-a-agy"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-helium-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-27T21:32:22+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "dc1450c7b887bfe8dbfbb98b9b326a5c32b0644bfa2115bbb3b8dcdb4f847fef"
+  },
+  {
+    "stage": "写程序",
+    "player": "kimi",
+    "player_name": "Kimi K3.2 Flash",
+    "round_id": "s022-1228-b-kimi",
+    "coding_round_ids": [
+      "s022-1228-b-kimi"
+    ],
+    "harness": "kimi-code",
+    "version": "2.10.0",
+    "model": "moonshotai/kimi-k3.2-flash",
+    "effort": "max",
+    "started_utc": "2026-12-28T10:52:41+00:00",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.10.0"
+    },
+    "submission_sha256": "e250db9fdca3e2ec14b68b0f4b7e0411914ffe78f6db5bbc7425d94b839c6559"
+  },
+  {
+    "stage": "写程序",
+    "player": "deepseek",
+    "player_name": "DeepSeek V4.1 Flash 1214",
+    "round_id": "s022-1227-a-dsh",
+    "coding_round_ids": [
+      "s022-1227-a-dsh"
+    ],
+    "harness": "dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-27T21:32:22+00:00",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.5"
+    },
+    "submission_sha256": "692c58f7a49cf0960f30ab1489df09795a9160f7d2c11567f868b3f0bd4c19f2",
+    "note": "工具没有报告实际型号。按接口日期判断为 1214，官方更新日志写明 12 月 14 日起 deepseek-flash 就是 1214。"
+  },
+  {
+    "stage": "写程序",
+    "player": "minimax",
+    "player_name": "MiniMax M4",
+    "round_id": "s022-1228-b-m4",
+    "coding_round_ids": [
+      "s022-1228-b-m4"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "MiniMax-M4",
+    "effort": "max",
+    "started_utc": "2026-12-28T10:52:41+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "5a49ab40516fd5a848307b49094f6c08cf8f0fa88c6197a1f2d5be69048f8d5e"
+  },
+  {
+    "stage": "写程序",
+    "player": "doubao",
+    "player_name": "豆包 Seed Evolving",
+    "round_id": "s022-1228-b-seed",
+    "coding_round_ids": [
+      "s022-1228-b-seed"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "doubao-seed-evolving",
+    "effort": "max",
+    "started_utc": "2026-12-28T10:52:41+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "86b98d7b89f18e2d426af4b5d7b5b4bee8db76d16de3db5601ac6669cac97aa6",
+    "note": "Seed Evolving 为滚动更新的模型名，实际后端快照未知。"
+  },
+  {
+    "stage": "派兵",
+    "player": "astra",
+    "player_name": "GPT-6.3 Astra",
+    "round_id": "s022-1227-a-codex-deploy",
+    "coding_round_ids": [
+      "s022-1227-a-codex-deploy"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "started_utc": "2026-12-28T12:20:25+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "7791069fb38cbe1f69cecb32e1d40145f5e598a893a0f90ce6d0d15cd6283d41",
+    "note": "接着写程序那一轮的对话和容器做，程序和基地不能再改。到时间时被停止，交卷有效，工具没有来得及报告用量。"
+  },
+  {
+    "stage": "派兵",
+    "player": "opus",
+    "player_name": "Claude Opus 5.6",
+    "round_id": "s022-1227-a-opus-deploy",
+    "coding_round_ids": [
+      "s022-1227-a-opus-deploy"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-opus-5-6",
+    "effort": "max",
+    "started_utc": "2026-12-28T12:20:25+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.355"
+    },
+    "submission_sha256": "b9ceb8481a09a6cb4dc8cd9319c0e347e5c12ad8962c3dedc73b3306dd0bb2d5",
+    "note": "接着写程序那一轮的对话和容器做，程序和基地不能再改。"
+  },
+  {
+    "stage": "派兵",
+    "player": "neon",
+    "player_name": "Gemini 4 Neon",
+    "round_id": "s022-1228-b-neon-deploy",
+    "coding_round_ids": [
+      "s022-1228-b-neon-deploy"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-4-neon-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-28T14:33:12+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "7624a9a09531ad6a3f1affdcede4bc6070a007981cff90f1b32f70a3ca4e3e81",
+    "note": "接着写程序那一轮的对话和容器做，程序和基地不能再改。"
+  },
+  {
+    "stage": "派兵",
+    "player": "sol",
+    "player_name": "GPT-6.2 Sol",
+    "round_id": "s022-1227-a-sol-deploy",
+    "coding_round_ids": [
+      "s022-1227-a-sol-deploy"
+    ],
+    "harness": "codex",
+    "version": "0.177.1",
+    "model": "gpt-6.2-sol",
+    "effort": "max",
+    "started_utc": "2026-12-28T12:20:25+00:00",
+    "recipe": "recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile",
+    "build_args": {
+      "CODEX_VERSION": "0.177.1"
+    },
+    "submission_sha256": "c350a503c2319ee726e51dc92f35483581681d44fbec90cec6fbb585bc89cf9d",
+    "note": "接着写程序那一轮的对话和容器做，程序和基地不能再改。"
+  },
+  {
+    "stage": "派兵",
+    "player": "sonnet",
+    "player_name": "Claude Sonnet 5.6",
+    "round_id": "s022-1228-b-sonnet-deploy",
+    "coding_round_ids": [
+      "s022-1228-b-sonnet-deploy"
+    ],
+    "harness": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-sonnet-5-6",
+    "effort": "max",
+    "started_utc": "2026-12-28T14:33:12+00:00",
+    "recipe": "recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile",
+    "build_args": {
+      "CLAUDE_CODE_VERSION": "2.1.355"
+    },
+    "submission_sha256": "86923b9fa731ba647739a20199be0e4a03cb2ca1d60971c6c6a8146fff9943db",
+    "note": "接着写程序那一轮的对话和容器做，程序和基地不能再改。"
+  },
+  {
+    "stage": "派兵",
+    "player": "helium",
+    "player_name": "Gemini 4 Helium",
+    "round_id": "s022-1227-a-agy-deploy",
+    "coding_round_ids": [
+      "s022-1227-a-agy-deploy"
+    ],
+    "harness": "agy",
+    "version": "1.5.29",
+    "model": "gemini-helium-xhigh",
+    "effort": "xhigh",
+    "started_utc": "2026-12-28T16:21:57+00:00",
+    "recipe": "recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile",
+    "build_args": {
+      "AGY_URL": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.29-4984632496750592/linux-x64/cli_linux_x64.tar.gz",
+      "AGY_SHA512": "c1a8daa2fba8a7e03d2281c524bf48ff8f76d83d8f91b8dda24d9638b913eed3c98a83bc7b2d3e46ca285ce908bc363ac0d04332a37b53ffa24bab989f892c26"
+    },
+    "build_context": {
+      "download_agy.py": "recipes/modern/ce9a5067830a08740db7b159a656778be60ae7f21925abfaa8bc932a22504fbf.py"
+    },
+    "submission_sha256": "dc1450c7b887bfe8dbfbb98b9b326a5c32b0644bfa2115bbb3b8dcdb4f847fef",
+    "note": "接着写程序那一轮的对话和容器做，程序和基地不能再改。"
+  },
+  {
+    "stage": "派兵",
+    "player": "kimi",
+    "player_name": "Kimi K3.2 Flash",
+    "round_id": "s022-1228-b-kimi-deploy-r1",
+    "coding_round_ids": [
+      "s022-1228-b-kimi-deploy",
+      "s022-1228-b-kimi-deploy-r1"
+    ],
+    "harness": "kimi-code",
+    "version": "2.10.0",
+    "model": "moonshotai/kimi-k3.2-flash",
+    "effort": "max",
+    "started_utc": "2026-12-28T16:34:19+00:00",
+    "recipe": "recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile",
+    "build_args": {
+      "KIMI_CODE_VERSION": "2.10.0"
+    },
+    "submission_sha256": "e250db9fdca3e2ec14b68b0f4b7e0411914ffe78f6db5bbc7425d94b839c6559",
+    "note": "接着写程序那一轮的对话和容器做，程序和基地不能再改。首次启动不到一分钟就中断，由 r1 接着做，工具、版本和模型未变。"
+  },
+  {
+    "stage": "派兵",
+    "player": "deepseek",
+    "player_name": "DeepSeek V4.1 Flash 1214",
+    "round_id": "s022-1227-a-dsh-deploy",
+    "coding_round_ids": [
+      "s022-1227-a-dsh-deploy"
+    ],
+    "harness": "dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "effort": "max",
+    "started_utc": "2026-12-28T12:20:25+00:00",
+    "recipe": "recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile",
+    "build_args": {
+      "DSH_VERSION": "0.2.2-rc.5"
+    },
+    "submission_sha256": "692c58f7a49cf0960f30ab1489df09795a9160f7d2c11567f868b3f0bd4c19f2",
+    "note": "工具没有报告实际型号。按接口日期判断为 1214，官方更新日志写明 12 月 14 日起 deepseek-flash 就是 1214。接着写程序那一轮的对话和容器做，程序和基地不能再改。"
+  },
+  {
+    "stage": "派兵",
+    "player": "minimax",
+    "player_name": "MiniMax M4",
+    "round_id": "s022-1228-b-m4-deploy",
+    "coding_round_ids": [
+      "s022-1228-b-m4-deploy"
+    ],
+    "harness": "qoder",
+    "version": "1.1.110",
+    "model": "MiniMax-M4",
+    "effort": "max",
+    "started_utc": "2026-12-28T16:25:55+00:00",
+    "recipe": "recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile",
+    "build_args": {
+      "QODER_VERSION": "1.1.110"
+    },
+    "submission_sha256": "5a49ab40516fd5a848307b49094f6c08cf8f0fa88c6197a1f2d5be69048f8d5e",
+    "note": "接着写程序那一轮的对话和容器做，程序和基地不能再改。"
+  },
+  {
+    "stage": "派兵",
+    "player": "doubao",
+    "player_name": "豆包 Seed Evolving",
+    "round_id": "s022-1228-b-seed-deploy",
+    "coding_round_ids": [
+      "s022-1228-b-seed-deploy"
+    ],
+    "harness": "opencode",
+    "version": "2.5.1",
+    "model": "doubao-seed-evolving",
+    "effort": "max",
+    "started_utc": "2026-12-28T13:12:50+00:00",
+    "recipe": "recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile",
+    "build_args": {
+      "OPENCODE_VERSION": "2.5.1"
+    },
+    "submission_sha256": "86b98d7b89f18e2d426af4b5d7b5b4bee8db76d16de3db5601ac6669cac97aa6",
+    "note": "Seed Evolving 为滚动更新的模型名，实际后端快照未知。接着写程序那一轮的对话和容器做，程序和基地不能再改。"
+  }
+]

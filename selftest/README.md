@@ -25,7 +25,7 @@ docker build -t ai-arena-selftest:707a004 .
 | 只预览排赛 | `./run.ps1 chain --dry-run` | `bash run.sh chain --dry-run` |
 | 换自己的程序 | `./run.ps1 chain "../../prep/workspace/submission"` | `bash run.sh chain "../../prep/workspace/submission"` |
 
-默认用对应游戏的 `workspace/my-bot`，种子 1，并发 1。可在命令末尾加 `> result.txt` 保存终端总榜。脚本返回 Docker 的退出码。**还要看总榜确认完成 1 / 1、失败 0**，再核对得分和故障数。容器退出后，临时盘里的缓存、对局明细和回放都会消失。
+默认用对应游戏的 `workspace/my-bot`，种子 1，并发 1。可在命令末尾加 `> result.txt` 保存终端总榜。脚本返回 Docker 的退出码。**还要看总榜确认完成 1 / 1（基地攻防是 2 / 2）、失败 0**，再核对得分和故障数。容器退出后，临时盘里的缓存、对局明细和回放都会消失。
 
 只运行可信源码。容器禁用网络，以普通用户运行，限 2 个 CPU、3 GiB 内存。公开仓库与交卷目录只读挂载，裁判和选手都能读取。请使用干净的公开副本，勿放入私有文件、凭据或其他工作内容。不要挂载用户主目录或 Docker 套接字。路径可含空格，请用引号包住，避免使用逗号。
 
@@ -45,10 +45,11 @@ docker build -t ai-arena-selftest:707a004 .
 | 机甲大战 | `mech` | `workspace/round-1/starter/submission`，含 `bot.cpp` 和 `loadout.json`，搭档 baseline |
 | 元素反应乱斗 | `element` | `workspace`，含 `bot.cpp` |
 | 元素反应乱斗 · 团队赛 | `element-teams` | `workspace`，三席共用 `bot.cpp`，可另加 `bot2.cpp`、`bot3.cpp` 和 `formation.json` |
+| 基地攻防 | `siege` | `workspace/submission`，含 `bot.cpp`，可另加 `bases/` 和 `deploys/` |
 
 ## 结果范围
 
-使用所选源码版本的裁判和计分，许可见源码根目录的 `LICENSE` 及各游戏的素材说明。[707a004 版](https://github.com/SiliconRaven/silicon-ai-arena/tree/707a004695e3b2785cb2650d900db891ca6b9c84) 的六款示例均在 Linux x86-64、Python 3.12.15、g++ 14.2.0 下各完成一局。后来加入的元素反应乱斗和它的团队赛也用同一镜像各跑通过一局。镜像标签标记这次工具链验证，游戏源码在运行时挂载。Dockerfile 固定了 Python 基础镜像摘要，构建时 Debian 软件包版本可能更新。单局自测用于确认交卷能运行，无法据此复刻历史赛事。
+使用所选源码版本的裁判和计分，许可见源码根目录的 `LICENSE` 及各游戏的素材说明。[707a004 版](https://github.com/SiliconRaven/silicon-ai-arena/tree/707a004695e3b2785cb2650d900db891ca6b9c84) 的六款示例均在 Linux x86-64、Python 3.12.15、g++ 14.2.0 下各完成一局。后来加入的元素反应乱斗和它的团队赛也用同一镜像各跑通过一局，基地攻防跑通过一组（两局换边）。镜像标签标记这次工具链验证，游戏源码在运行时挂载。Dockerfile 固定了 Python 基础镜像摘要，构建时 Debian 软件包版本可能更新。单局自测用于确认交卷能运行，无法据此复刻历史赛事。
 
 - 推车并列时，批量赛按共享名次直接给分。例如两队并列第一各得 30 分，规则文档写的是各得 22.5 分。
 - 机甲的 `--map all` 按全局场次轮换地图，无法保证每组对阵在每张图都打过双边。

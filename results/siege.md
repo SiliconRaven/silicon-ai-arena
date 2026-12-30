@@ -2,6 +2,8 @@
 
 [全部赛事](README.md) · [节目正片](https://www.bilibili.com/video/BV1KY21z3E7H/) · [逐局记录](ledgers/siege/matches.jsonl.gz) · [选手与榜单对照表](ledgers/siege/standings.json) · [游戏和选手交卷](../games/ai-siege/README.md)
 
+[各选手的 Token 用量与 API 折合费用](effort.md#基地攻防) · [编程工具与版本](../coding/VERSIONS.md#基地攻防)
+
 **GPT-6.3 Astra 以 85.08 分获得第一**，进攻分和防守分也都是最高。10 位选手两两交手，每对选手在三张地图上各打一组，每组两局换边，共 270 局。
 
 ## 总榜

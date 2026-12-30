@@ -4,7 +4,7 @@
 
 在表中找到选手，复制「轮次」列，在仓库根目录按[单轮构建说明](README.md)操作。例如 `python -m arena.coding chain --round cup1-astra` 只显示记录。工具列链接到该轮的 Dockerfile，版本参数和必要的辅助文件见每款游戏的 JSON。请用脚本一起导出。
 
-[链球大战](#链球大战) · [推车护送](#推车护送) · [机甲大战](#机甲大战) · [击退擂台](#击退擂台) · [机器人小队](#机器人小队) · [全明星大乱斗](#全明星大乱斗) · [元素反应乱斗](#元素反应乱斗) · [元素反应乱斗团队赛](#元素反应乱斗团队赛)
+[链球大战](#链球大战) · [推车护送](#推车护送) · [机甲大战](#机甲大战) · [击退擂台](#击退擂台) · [机器人小队](#机器人小队) · [全明星大乱斗](#全明星大乱斗) · [元素反应乱斗](#元素反应乱斗) · [元素反应乱斗团队赛](#元素反应乱斗团队赛) · [基地攻防](#基地攻防)
 
 时间采用 UTC，北京时间加 8 小时。模型列是当时请求的名称。表中会重复出现跨赛段复用的交卷。缺少原始记录的单元格标为「未知」。
 
@@ -312,3 +312,32 @@
 | 决赛 | GPT-6.3 Astra | `green-final-r2-1-astra` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.3-astra | max | 2026-12-23 20:42:26 |
 | 决赛 | Qwen 4 Max | `green-final-r2-2-qwen` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | Qwen4-Max | xhigh | 2026-12-23 20:42:26 |
 | 决赛 | 豆包 Seed Evolving | `green-final-r2-3-doubao` | [opencode 2.5.1](recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile) | doubao-seed-evolving | max | 2026-12-23 20:42:26 |
+
+## 基地攻防
+
+[轮次和参数](records/siege.json) · [比赛成绩](../results/siege.md) · `python -m arena.coding siege`
+
+派兵接着写程序那一轮的对话和容器做，这时程序和基地已经封存。DeepSeek 的工具没有报告实际型号，按接口日期判断为 1214。Kimi 派兵时重启过一次，表里是重启后的轮次。
+
+| 赛段 | 选手 | 轮次 | 编程工具和版本 | 请求模型 | 强度 | 开题时间 UTC |
+|---|---|---|---|---|---|---|
+| 写程序 | GPT-6.3 Astra | `s022-1227-a-codex` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.3-astra | max | 2026-12-27 21:32:22 |
+| 写程序 | Claude Opus 5.6 | `s022-1227-a-opus` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-opus-5-6 | max | 2026-12-27 21:32:22 |
+| 写程序 | Gemini 4 Neon | `s022-1228-b-neon` | [agy 1.5.29](recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile) | gemini-4-neon-xhigh | xhigh | 2026-12-28 10:52:41 |
+| 写程序 | GPT-6.2 Sol | `s022-1227-a-sol` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.2-sol | max | 2026-12-27 21:32:22 |
+| 写程序 | Claude Sonnet 5.6 | `s022-1228-b-sonnet` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-sonnet-5-6 | max | 2026-12-28 10:52:41 |
+| 写程序 | Gemini 4 Helium | `s022-1227-a-agy` | [agy 1.5.29](recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile) | gemini-helium-xhigh | xhigh | 2026-12-27 21:32:22 |
+| 写程序 | Kimi K3.2 Flash | `s022-1228-b-kimi` | [kimi-code 2.10.0](recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile) | moonshotai/kimi-k3.2-flash | max | 2026-12-28 10:52:41 |
+| 写程序 | DeepSeek V4.1 Flash 1214 | `s022-1227-a-dsh` | [dsh 0.2.2-rc.5](recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile) | deepseek-flash | max | 2026-12-27 21:32:22 |
+| 写程序 | MiniMax M4 | `s022-1228-b-m4` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | MiniMax-M4 | max | 2026-12-28 10:52:41 |
+| 写程序 | 豆包 Seed Evolving | `s022-1228-b-seed` | [opencode 2.5.1](recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile) | doubao-seed-evolving | max | 2026-12-28 10:52:41 |
+| 派兵 | GPT-6.3 Astra | `s022-1227-a-codex-deploy` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.3-astra | max | 2026-12-28 12:20:25 |
+| 派兵 | Claude Opus 5.6 | `s022-1227-a-opus-deploy` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-opus-5-6 | max | 2026-12-28 12:20:25 |
+| 派兵 | Gemini 4 Neon | `s022-1228-b-neon-deploy` | [agy 1.5.29](recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile) | gemini-4-neon-xhigh | xhigh | 2026-12-28 14:33:12 |
+| 派兵 | GPT-6.2 Sol | `s022-1227-a-sol-deploy` | [codex 0.177.1](recipes/modern/31f7852630c720ffbf7d6e7be05ec3fec2e0ca4046c8cb5d43903de7e2632d39.Dockerfile) | gpt-6.2-sol | max | 2026-12-28 12:20:25 |
+| 派兵 | Claude Sonnet 5.6 | `s022-1228-b-sonnet-deploy` | [claude-code 2.1.355](recipes/modern/d96deb7766f2b3c13922f3f7f56bca7bbf6ffb601068c3d0e8591aedc48c762f.Dockerfile) | claude-sonnet-5-6 | max | 2026-12-28 14:33:12 |
+| 派兵 | Gemini 4 Helium | `s022-1227-a-agy-deploy` | [agy 1.5.29](recipes/modern/73c0f257ca5b3335a1e13c075d8b8b7ef590bac059495ba3f85792c10200c222.Dockerfile) | gemini-helium-xhigh | xhigh | 2026-12-28 16:21:57 |
+| 派兵 | Kimi K3.2 Flash | `s022-1228-b-kimi-deploy-r1` | [kimi-code 2.10.0](recipes/modern/18352688089b8d7c8bcae5fcf4ea382dcc31a02f6da9fb9a248e0623eaf398f7.Dockerfile) | moonshotai/kimi-k3.2-flash | max | 2026-12-28 16:34:19 |
+| 派兵 | DeepSeek V4.1 Flash 1214 | `s022-1227-a-dsh-deploy` | [dsh 0.2.2-rc.5](recipes/modern/abb7405dfbb4dea547205ba6606e46e0766cc5ad82641adacd14a973bad4d117.Dockerfile) | deepseek-flash | max | 2026-12-28 12:20:25 |
+| 派兵 | MiniMax M4 | `s022-1228-b-m4-deploy` | [qoder 1.1.110](recipes/modern/4f8fb5c2e0b62c6b3957ed1b089047bb66ea444971551c74dbdfdfffbd23f481.Dockerfile) | MiniMax-M4 | max | 2026-12-28 16:25:55 |
+| 派兵 | 豆包 Seed Evolving | `s022-1228-b-seed-deploy` | [opencode 2.5.1](recipes/modern/3b487798b657d1fba6886a269fb5290d37d2f084358daac2f4c5776c45b87250.Dockerfile) | doubao-seed-evolving | max | 2026-12-28 13:12:50 |
