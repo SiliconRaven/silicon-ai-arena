@@ -25,12 +25,13 @@ ANALYSIS_DATA = {
 ANALYSIS_SCRIPTS = ('chain_faults', 'replay_faults', 'element_faults', 'tool_failures',
                     'practice_legacy', 'practice_modern', 'revisions', 'early', 'escort',
                     'extra_dungeon', 'extra_practice', 'overview', 'cases', 'faults', 'practice',
-                    'outcomes', 'rotation', 'rounds', 'stability', 'datasets')
+                    'outcomes', 'rotation', 'rounds', 'stability', 'datasets', 'siege')
 ANALYSIS = (
     'README.md', 'METHODOLOGY.md', 'DATA_SCHEMA.md', '__init__.py', '__main__.py',
     *(f'game/{game}/data/{name}.json' for name, games in ANALYSIS_DATA.items() for game in games),
     *(f'scripts/{name}.py' for name in ANALYSIS_SCRIPTS),
     *(f'game/{game}/{page}.md' for game in ANALYSIS_GAMES for page in ('PRACTICE', 'FAULTS', 'RESULTS')),
+    'game/siege/RESULTS.md',
 )
 
 

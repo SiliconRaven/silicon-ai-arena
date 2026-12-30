@@ -34,7 +34,7 @@ class AnalysisIndexTests(unittest.TestCase):
         for name in ANALYSIS:
             self.assertTrue((overview.HERE / name).is_file(), name)
         checks = [args[-1].split(".")[1] for args in CHECKS if args[-1].startswith("analysis.")]
-        self.assertCountEqual(checks, ["datasets", "outcomes", "practice", "faults", "tool_failures", "overview"])
+        self.assertCountEqual(checks, ["datasets", "outcomes", "practice", "faults", "tool_failures", "overview", "siege"])
         for check in checks:
             self.assertIn(f"scripts/{check}.py", ANALYSIS)
         linked = set(re.findall(r"\]\(([^)#]+\.md)(?:#[^)]*)?\)", report))
@@ -46,7 +46,8 @@ class AnalysisIndexTests(unittest.TestCase):
         pages = ("PRACTICE.md", "FAULTS.md", "RESULTS.md")
         expected = {f"game/{g}/{p}" for g in games for p in pages}
         self.assertEqual({name for name in ANALYSIS if name.endswith(".md")},
-                         expected | {"README.md", "METHODOLOGY.md", "DATA_SCHEMA.md"})
+                         expected | {"README.md", "METHODOLOGY.md", "DATA_SCHEMA.md",
+                                     "game/siege/RESULTS.md"})  # Only this page so far
         for game in games:
             for page in pages:
                 body = (overview.HERE / "game" / game / page).read_text(encoding="utf-8")

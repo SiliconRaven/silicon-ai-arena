@@ -15,6 +15,9 @@
 | 推车护送 | [代码迭代与练习](game/escort/PRACTICE.md) | [赛中故障](game/escort/FAULTS.md) | [赛程与成绩](game/escort/RESULTS.md) | [比分](../results/escort.md) | [数据目录](game/escort/data/) |
 | 机器人小队 | [代码迭代与练习](game/dungeon/PRACTICE.md) | [赛中故障](game/dungeon/FAULTS.md) | [赛程与成绩](game/dungeon/RESULTS.md) | [比分](../results/dungeon.md) | [数据目录](game/dungeon/data/) |
 | 全明星大乱斗 | [代码迭代与练习](game/smash/PRACTICE.md) | [赛中故障](game/smash/FAULTS.md) | [赛程与成绩](game/smash/RESULTS.md) | [比分](../results/smash.md) | [数据目录](game/smash/data/) |
+| 基地攻防 | — | — | [赛程与成绩](game/siege/RESULTS.md) | [比分](../results/siege.md) | — |
+
+基地攻防刚加入，目前只有从逐局账本算出来的一页，不计入下面的统计。
 
 ## 改代码有多少次提分？
 

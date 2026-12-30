@@ -11,6 +11,7 @@ CHECKS = (
     ('正式榜、复用对局和补测', '-m', 'arena.verify_results'),
     ('编程记录与用量', 'selftest/render_effort.py'),
     ('各游戏的跨轮变化、换位成绩和排名稳定性', '-m', 'analysis.outcomes'),
+    ('基地攻防的赛程与成绩', '-m', 'analysis.siege'),
     ('各游戏的正式赛故障与回放', '-m', 'analysis.faults'),
     ('编程工具与启动结果', '-m', 'analysis.tool_failures'),
     ('各游戏的编程、练习和旧版存档', '-m', 'analysis.practice'),

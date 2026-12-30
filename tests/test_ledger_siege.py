@@ -7,6 +7,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+from analysis import siege as report
 from arena import ledger_siege as siege
 
 
@@ -61,6 +62,15 @@ class SiegeLedgerTests(unittest.TestCase):
                 siege.recalculate(rows, self.reference)
         with self.assertRaisesRegex(ValueError, '过多或不足'):
             siege.recalculate(self.rows[:-1], self.reference)
+
+    def test_analysis_page_matches_the_ledger(self):
+        self.assertEqual(report.REPORT.read_text(encoding='utf-8'), report.render())
+        # A whole half leaves both sides, and the weights of attack and defense stay equal.
+        board = report.Siege('t', {'a': 75.0, 'b': 25.0})
+        for attacker, defender, attack in (('a', 'b', 90.0), ('b', 'a', 40.0)):
+            board.add_half(dict(map=attacker, attacker=attacker, defender=defender, attack=attack, defense=100 - attack))
+        self.assertEqual({p: s[0] for p, s in board.check().items()}, {'a': 75.0, 'b': 25.0})
+        self.assertIsNone(board.rank(('map', 'a')))
 
     def test_equal_scores_share_a_rank(self):
         rows = [dict(attacker=a, defender=b, attack=50.0, defense=50.0, reason='time') for a, b in ('xy', 'yx')]
