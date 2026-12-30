@@ -20,6 +20,7 @@ PLAYERS = {
     'dungeon': ['baseline'],
     'mech': ['baseline', 'rush', 'orbit'],
     'element': ['pyro', 'storm', 'sage'],
+    'siege': ['starter'],
 }
 
 # (目录给 AI 打开, 交卷目录填给 --bot 或网页控制台)
@@ -32,6 +33,7 @@ WORKSPACE_LAYOUT = {
     'mech': ('workspace/round-1', 'workspace/round-1/starter/submission'),
     'element': ('workspace', 'workspace'),
     'element-teams': ('workspace', 'workspace'),
+    'siege': ('workspace', 'workspace/submission'),
 }
 
 
@@ -119,7 +121,10 @@ def play(game, bot):
     else:
         bots = (element_teams.lineup(game, ['self', 'pyro'], folder) if game.id == 'element-teams'
                 else public_match.select(folder, PLAYERS[game.id], game=game))
-        result = public_match.play(bots, games=1, seed=1, game=game, on_match=matches.append)
+        # A siege is two halves on one map, so that a hand-in both defends and attacks.
+        result = public_match.play(bots, games=2 if game.id == 'siege' else 1, seed=1, game=game, on_match=matches.append)
+    if game.id == 'siege':
+        return _show_siege(result, matches)
     for row in result['totals']:
         faults = f"  程序异常 {row['faults']}" if row.get('faults') else ''
         print(f"{row['name']}  得分 {row['score']}  击杀 {row['kills']}{faults}")
@@ -131,6 +136,21 @@ def play(game, bot):
     else:
         print('在仓库根目录运行 python server.py，然后用浏览器打开')
         print('http://127.0.0.1:8786' + replay)
+
+
+def _show_siege(result, matches):
+    for match in matches:
+        for note in match['notes']:
+            print(f'提示：{note}')
+        print(f"{match['map_name']} · {match['defender']}守 {match['defense']:.3f} : {match['attack']:.3f} {match['attacker']}攻 · {match['outcome']}")
+        for fault in match['faults']:
+            print(f"  程序异常 {fault['name']} 第 {fault['turn']} 回合 {fault['reason']}")
+    for row in result['totals']:
+        print(f"{row['name']}  总分 {row['score']:.2f}  进攻 {row['attack']:.2f}  防守 {row['defense']:.2f}")
+    print(f"结果目录 {ROOT / 'output' / result['output']}")
+    print('在仓库根目录运行 python server.py，然后用浏览器打开')
+    for match in matches:
+        print('http://127.0.0.1:8786' + match['replay'])
 
 
 def main(argv=None):

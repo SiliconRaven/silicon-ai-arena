@@ -83,7 +83,7 @@ def install(partial: Path, target: Path) -> None:
 
 
 def build_program(folder: Path, cache: Path, *, include: Path | None = None,
-                  entry: str | None = None) -> Path:
+                  entry: str | None = None, extra: tuple = ()) -> Path:
     """Compile a program folder as an official submission would be, reusing an identical earlier build."""
     folder = folder.resolve(strict=True)
     sources = [folder / entry] if entry else sorted(folder.glob('*.cpp'))
@@ -97,7 +97,10 @@ def build_program(folder: Path, cache: Path, *, include: Path | None = None,
     if include is not None:
         flags.extend(['-I', str(include.resolve())])
         key += ':' + folder_digest(include)
-    if entry or include:
+    if extra:
+        flags.extend(extra)
+        key += ':' + ' '.join(extra)
+    if entry or include or extra:
         key = hashlib.sha256(f'{key}:{entry}'.encode()).hexdigest()
     out = cache / key[:16]
     binary = out / ('bot' + EXE)

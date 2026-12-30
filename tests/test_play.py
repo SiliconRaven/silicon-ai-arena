@@ -25,7 +25,7 @@ class PlayTest(unittest.TestCase):
 
     def test_prepare_extracts_official_workspace_for_all_games(self):
         self.assertIn('arena/play.py', package.SHARED_FILES)
-        for key in ('chain', 'dungeon', 'escort', 'knockback', 'smash', 'mech', 'element', 'element-teams'):
+        for key in ('chain', 'dungeon', 'escort', 'knockback', 'smash', 'mech', 'element', 'element-teams', 'siege'):
             with self.subTest(game=key):
                 folder = self.root / 'new folder' / key
                 game = public_match.GAMES[key]
@@ -108,7 +108,7 @@ class PlayTest(unittest.TestCase):
         self.native_match.return_value = sys.executable
 
         def fake_match(lineup, *, games, seed, game, on_match):
-            self.assertEqual((games, seed), (1, 1))
+            self.assertEqual((games, seed), (2 if game.id == 'siege' else 1, 1))
             if game.id == 'escort':
                 slots = lineup['slots']
                 self.assertEqual([s['id'] for s in slots], ['self']*4 + ['tier1_weak']*4 + ['tier2_mid']*4)
@@ -119,15 +119,16 @@ class PlayTest(unittest.TestCase):
             else:
                 self.assertEqual(lineup[0][1], expected)
                 self.assertEqual([p if isinstance(p, str) else p.name for _, p in lineup[1:]], play.PLAYERS[game.id])
-            on_match({'replay': replay})
-            return {'output': 'test', 'totals': [{'name': '我', 'score': 1, 'kills': 0}]}
+            on_match({'replay': replay, 'map_name': '图', 'defender': '我', 'attacker': '它', 'defense': 60, 'attack': 40,
+                      'outcome': '', 'notes': [], 'faults': []})
+            return {'output': 'test', 'totals': [{'name': '我', 'score': 1, 'kills': 0, 'attack': 1, 'defense': 1}]}
 
         self.public_match.side_effect = self.escort_match.side_effect = fake_match
         for key, game in public_match.GAMES.items():
             bot_dir = self.root / f'bot-{key}'
             bot_dir.mkdir()
             (bot_dir / game.entry_file).write_text('{}' if key == 'dungeon' else '// bot', encoding='utf-8')
-            is_3d = key in ('chain', 'mech', 'escort', 'element', 'element-teams')
+            is_3d = key in ('chain', 'mech', 'escort', 'element', 'element-teams', 'siege')
             replay = '/viewer.html?src=/output/test/0001.json' if is_3d else '/output/test/0001.html'
             for expected, options in ((game.root / 'workspace/baseline', []), (bot_dir, ['--bot', str(bot_dir)])):
                 with self.subTest(game=key, options=options):

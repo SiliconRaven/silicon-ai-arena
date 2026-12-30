@@ -10,6 +10,7 @@ Examples:
     python -m arena.tournament --game dungeon --entrants all+practice --players 2,4,6,8,10 --games 5000 --workers 4
     python -m arena.tournament --game mech --bracket team2 --games 672 --workers 4
     python -m arena.tournament --game escort --bot path/to/workspace --games 360 --workers 4
+    python -m arena.tournament --game siege --bot path/to/submission --focus --rounds 1 --workers 4
 """
 from __future__ import annotations
 
@@ -30,7 +31,8 @@ import tempfile
 import threading
 import time
 
-from arena import ROOT, dungeon_replay, element_teams, escort_match, mech_match, native_match, public_match, replay
+from arena import (ROOT, dungeon_replay, element_teams, escort_match, mech_match, native_match, public_match, replay,
+                   siege_match)
 
 MAX_ENUMERATE_COMBOS = 50_000
 SEED_MAX = 2**31 - 1
@@ -751,6 +753,39 @@ def _schedule_escort(game, teams: list[dict], custom_ids: set[str], rounds: int 
     }
 
 
+def _schedule_siege(game, pool: list[dict], custom_ids: set[str], rounds: int | None,
+                    total_games: int | None, seed: int, map_id: str, focus: bool) -> dict:
+    """Seats are (defender, attacker). Every two in a row are one pairing on one map with the sides swapped."""
+    if focus and not custom_ids:
+        raise ValueError('使用 --focus 时需要至少指定一个 --bot')
+    if total_games is not None and total_games % 2:
+        raise ValueError('基地攻防每组打两局（换边），--games 要填偶数')
+    pairs = [pair for pair in itertools.combinations([row['id'] for row in pool], 2)
+             if not focus or custom_ids.intersection(pair)]
+    units = [(pair, field['id']) for pair in pairs for field in game.runner.schedule(game.root, map_id)]
+    wanted = total_games // 2 if total_games is not None else len(units) * (rounds or 1)
+    if seed + wanted * 2 - 1 > SEED_MAX:
+        raise ValueError('种子超出范围（0–2147483647）')
+    rng = random.Random(seed)
+    order = []
+    while len(order) < wanted:
+        order += rng.sample(units, len(units))
+    halves = [(pair[::turn], mid) for pair, mid in order[:wanted] for turn in (1, -1)]
+    return {
+        'format': 'ai-arena-tournament-1',
+        'created': _now_iso(),
+        'game': game.id,
+        'mode': game.mode,
+        'seed': seed,
+        'map': map_id,
+        'players': [2],
+        'combo_totals': {'pairs': len(pairs), 'pair_maps': len(units)},
+        'entrants': pool,
+        'matches': [{'index': i + 1, 'seed': seed + i, 'map': mid, 'seats': list(seats)}
+                    for i, (seats, mid) in enumerate(halves)],
+    }
+
+
 def _run_dungeon_worker(args: tuple) -> dict:
     """Top-level picklable worker for ProcessPoolExecutor (Robot Squad)."""
     match, entrants_by_id, replay_dir, save_replay = args
@@ -1168,7 +1203,41 @@ class PrebuiltRunner:
         }
 
 
+def _aggregate_siege(schedule: dict, records: dict[int, dict]) -> dict:
+    """Total = the mean of the attack mean and the defense mean, as at the event. Equal totals share a rank."""
+    halves = {row['id']: {'attack': [], 'defense': []} for row in schedule['entrants']}
+    faults = Counter()
+    done = [rec for rec in records.values() if rec.get('status') == 'ok']
+    for rec in done:
+        for eid, role, score, broken in zip(rec['seats'], ('defense', 'attack'), rec['scores'], rec['faults']):
+            halves[eid][role].append(score)
+            faults[eid] += broken
+    rows = []
+    for row in schedule['entrants']:
+        own = halves[row['id']]
+        means = siege_match.standing(**own)
+        rows.append({'id': row['id'], 'name': row['name'], 'custom': bool(row.get('custom')),
+                     'matches': len(own['attack']) + len(own['defense']), 'avg_score': means['score'],
+                     'avg_attack': means['attack'], 'avg_defense': means['defense'], 'faults': faults[row['id']]})
+    rows.sort(key=lambda r: -r['avg_score'])
+    for row in rows:
+        row['rank'] = 1 + sum(other['avg_score'] > row['avg_score'] for other in rows)
+    return {
+        'game': schedule['game'],
+        'mode': schedule['mode'],
+        'seed': schedule['seed'],
+        'map': schedule['map'],
+        'total_scheduled': len(schedule['matches']),
+        'completed': len(done),
+        'failed': len(records) - len(done),
+        'updated': _now_iso(),
+        'leaderboard': rows,
+    }
+
+
 def _aggregate(schedule: dict, records: dict[int, dict]) -> dict:
+    if schedule['mode'] == 'siege':
+        return _aggregate_siege(schedule, records)
     is_team = schedule['mode'] in ('team_mech', 'team_escort')
     entities = schedule['teams'] if is_team else schedule['entrants']
     stats = {
@@ -1289,6 +1358,13 @@ def _render_markdown(summary: dict) -> str:
                 f"| {r['rank']} | {r['name']} | {r['matches']} | {r['avg_score']:.2f} | "
                 f"{r['wins']} | {r['draws']} | {r['win_rate']:.1f}% | {r['avg_kills']:.2f} | {r['faults']} |"
             )
+    elif mode == 'siege':
+        lines[-1:] = ['- 每个对阵在一张图上打两局，换边。总分是进攻均分和防守均分的平均', '']
+        lines.append('| 排名 | 选手 | 局数 | 总分 | 进攻均分 | 防守均分 | 故障 |')
+        lines.append('| --- | --- | ---: | ---: | ---: | ---: | ---: |')
+        for r in summary['leaderboard']:
+            attack, defense = ('—' if r[key] is None else f'{r[key]:.2f}' for key in ('avg_attack', 'avg_defense'))
+            lines.append(f"| {r['rank']} | {r['name']} | {r['matches']} | {r['avg_score']:.2f} | {attack} | {defense} | {r['faults']} |")
     else:
         if mode in ('element', 'team_element'):
             size = '人数' if mode == 'element' else '队数'
@@ -1421,16 +1497,16 @@ def run_tournament(schedule: dict, out_dir: Path, workers: int, replay_limit: in
 def main(argv: list[str] | None = None) -> int:
     default_workers = max(1, min(8, (os.cpu_count() or 2) // 2))
     parser = argparse.ArgumentParser(description='AI Arena 跨游戏多组合批量循环赛工具')
-    parser.add_argument('--game', choices=public_match.GAMES, help='游戏 ID（knockback / smash / escort / chain / dungeon / mech / element / element-teams）')
+    parser.add_argument('--game', choices=public_match.GAMES, help='游戏 ID（knockback / smash / escort / chain / dungeon / mech / element / element-teams / siege）')
     parser.add_argument('--entrants', nargs='+', help='FFA 游戏参赛池：all（默认，全部内置正式选手）/ all+practice / practice / none，链球大战另有 extra1 / extra2（番外上、下半场），元素反应乱斗另有 r1（第一轮），或空格分隔的选手 ID。元素反应乱斗团队赛填队伍 ID，或 league（默认，循环赛四队）/ final（决赛两队）/ all')
     parser.add_argument('--bot', action='append', help='加入自定义程序：路径 或 名称=路径（可多次传入）')
     parser.add_argument('--team', action='append', help='团队赛自定义队伍：机甲用 队名=席位1,席位2；推车用 队名=席1,席2,席3,席4；元素反应乱斗团队赛用 队名=席1,席2,席3（可多次传入）')
     parser.add_argument('--bracket', help='团队赛内置阵容分组：机甲默认 team2（可选 team1 / solo / practice / none）；推车默认 ep1（可选 practice / ep1+practice / none）')
     parser.add_argument('--ally', default='baseline', help='机甲大战使用 --bot 时的默认队友 ID（默认 baseline）')
     parser.add_argument('--teammates', help='推车护送使用 --bot 时其余 3 席的队友 ID（不填则 4 席全用你的程序）')
-    parser.add_argument('--players', help='FFA 每局人数，支持单值（如 4）或逗号分隔多档（如 4,5,6,7,8）。元素反应乱斗团队赛填每局队数')
+    parser.add_argument('--players', help='FFA 每局人数，支持单值（如 4）或逗号分隔多档（如 4,5,6,7,8）。元素反应乱斗团队赛填每局队数，基地攻防固定 2 人')
     parser.add_argument('--rounds', type=int, help='全组合循环轮数（覆盖全部组合 × N 轮；与 --games 二选一，均不填默认 1 轮）')
-    parser.add_argument('--games', type=int, help='指定总对局数（如 10000、50000；自动先铺满全组合再均衡补足）')
+    parser.add_argument('--games', type=int, help='指定总对局数（如 10000、50000；自动先铺满全组合再均衡补足；基地攻防要填偶数）')
     parser.add_argument('--focus', action='store_true', help='只跑包含自定义 --bot / --team 的组合（适合专门评测自己的程序）')
     parser.add_argument('--map', default='all', help='地图 ID，或 all 轮换全部地图（默认 all）')
     parser.add_argument('--seed', type=int, default=1, help='起始随机种子（默认 1）')
@@ -1480,7 +1556,9 @@ def main(argv: list[str] | None = None) -> int:
             pool, custom_ids = (_resolve_element_teams(game, args.entrants, args.bot, args.team)
                                 if game.mode == 'team_element' else _resolve_ffa_pool(game, args.entrants, args.bot))
             counts = _parse_player_counts(args.players, game, len(pool))
-            schedule = _schedule_ffa(game, pool, custom_ids, counts, args.rounds, args.games, args.seed, args.map, args.focus)
+            schedule = (_schedule_siege(game, pool, custom_ids, args.rounds, args.games, args.seed, args.map, args.focus)
+                        if game.mode == 'siege' else
+                        _schedule_ffa(game, pool, custom_ids, counts, args.rounds, args.games, args.seed, args.map, args.focus))
 
         if args.dry_run:
             _print_dry_run(schedule)

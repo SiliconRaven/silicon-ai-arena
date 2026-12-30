@@ -1,0 +1,331 @@
+{
+ "units": [
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 12,
+   "program": "assault",
+   "params": {
+    "auto_bomb": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 13,
+   "program": "assault"
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 11,
+   "program": "assault"
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 5,
+   "y": 14,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 10,
+   "program": "assault"
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 5,
+   "y": 15,
+   "program": "assault"
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 28,
+   "program": "assault",
+   "params": {
+    "auto_bomb": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 29,
+   "program": "assault"
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 27,
+   "program": "assault"
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 5,
+   "y": 30,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 26,
+   "program": "assault"
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 5,
+   "y": 31,
+   "program": "assault"
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 12,
+   "program": "assault",
+   "params": {
+    "auto_bomb": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 13,
+   "program": "assault"
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 11,
+   "program": "assault"
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 4,
+   "y": 14,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 10,
+   "program": "assault"
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 4,
+   "y": 15,
+   "program": "assault"
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 28,
+   "program": "assault",
+   "params": {
+    "auto_bomb": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 29,
+   "program": "assault"
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 27,
+   "program": "assault"
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 4,
+   "y": 30,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 26,
+   "program": "assault"
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 4,
+   "y": 31,
+   "program": "assault"
+  }
+ ],
+ "waves": [
+  {
+   "at": 1,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 3,
+     "y": 12,
+     "program": "assault",
+     "params": {
+      "auto_bomb": true
+     }
+    },
+    {
+     "type": "tank",
+     "x": 3,
+     "y": 13,
+     "program": "assault"
+    },
+    {
+     "type": "mech",
+     "x": 3,
+     "y": 11,
+     "program": "assault"
+    },
+    {
+     "type": "gun_truck",
+     "module": "interceptor",
+     "x": 3,
+     "y": 14,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 3,
+     "y": 10,
+     "program": "assault"
+    },
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 3,
+     "y": 15,
+     "program": "assault"
+    },
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 3,
+     "y": 28,
+     "program": "assault",
+     "params": {
+      "auto_bomb": true
+     }
+    },
+    {
+     "type": "tank",
+     "x": 3,
+     "y": 29,
+     "program": "assault"
+    },
+    {
+     "type": "mech",
+     "x": 3,
+     "y": 27,
+     "program": "assault"
+    }
+   ]
+  },
+  {
+   "at": 30,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "interceptor",
+     "x": 3,
+     "y": 30,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 3,
+     "y": 26,
+     "program": "assault"
+    },
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 3,
+     "y": 31,
+     "program": "assault"
+    },
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 2,
+     "y": 12,
+     "program": "assault",
+     "params": {
+      "auto_bomb": true
+     }
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 13,
+     "program": "assault"
+    }
+   ]
+  },
+  {
+   "at": 60,
+   "units": [
+    {
+     "type": "mech",
+     "x": 2,
+     "y": 11,
+     "program": "assault"
+    },
+    {
+     "type": "gun_truck",
+     "module": "interceptor",
+     "x": 2,
+     "y": 14,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 10,
+     "program": "assault"
+    },
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 2,
+     "y": 15,
+     "program": "assault"
+    },
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 2,
+     "y": 28,
+     "program": "assault",
+     "params": {
+      "auto_bomb": true
+     }
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 29,
+     "program": "assault"
+    }
+   ]
+  }
+ ]
+}

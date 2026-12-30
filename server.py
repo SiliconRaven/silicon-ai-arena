@@ -93,13 +93,13 @@ class Handler(BaseHTTPRequestHandler):
                 return self.respond(200, image.read_bytes(), 'image/png')
             return self.respond(404, {'error': '找不到角色图片'})
         if url.path.startswith(('/escort-replay/', '/chain-replay/', '/mech-replay/', '/element-replay/',
-                                '/element-teams-replay/')):
+                                '/element-teams-replay/', '/siege-replay/')):
             prefix, _, asset = url.path[1:].partition('/')
             game = public_match.GAMES.get(prefix.removesuffix('-replay'))
             if game is not None:
                 directory = (game.root / 'replay').resolve()
                 # Three.js is kept once, with the chain game, and the element sounds once, with the solo game.
-                if game.mode in ('team_mech', 'element', 'team_element') and asset.startswith('three/'):
+                if game.mode in ('team_mech', 'element', 'team_element', 'siege') and asset.startswith('three/'):
                     directory = (public_match.CHAIN.root / 'replay').resolve()
                 if game.mode == 'team_element' and asset.startswith('sfx/'):
                     directory = (public_match.ELEMENT.root / 'replay').resolve()

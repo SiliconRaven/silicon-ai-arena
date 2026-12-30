@@ -9,9 +9,9 @@
 - **只想让自己的 AI 写个程序和视频选手打一局试试**：不需要配本页任何项目，按[首页路线 1](README.md#自己玩让-ai-写程序和视频选手对打)直接解压 `workspace.zip` 并在本地试打即可。
 - **想逐步还原节目里的正式比赛流程**：本页提供三个可独立开启的进阶环节——**限时倒计时**、**多模型本地组队沟通联调**、**万局全组合批量循环赛**。若还要进一步还原当时选手的编程 CLI 版本或容器隔离环境，再看 [coding/README.md](coding/README.md) 和 [selftest/README.md](selftest/README.md)。
 
-## 七款游戏的测评工作区与交卷目录
+## 八款游戏的测评工作区与交卷目录
 
-各游戏专属指南列出完整选手 ID、独立计时改法与批量赛示例。机器人小队使用 Python，其余六款使用 C++17。
+各游戏专属指南列出完整选手 ID、独立计时改法与批量赛示例。机器人小队使用 Python，其余七款使用 C++17。
 
 | 游戏 | 简介与内置内容 | 测评工作区 | 只交给 AI 打开的目录 | 交卷目录（填控制台或 `--bot`） | 默认计时器配置 |
 | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | **机甲大战**<br>[指南](games/ai-mech/README.md) · [规则](games/ai-mech/workspace/RULES.md) | 2v2 战术对抗，每队共用 140 金预算，12 张地图。内置两轮团体赛与双机单人赛全部 64 席与 3D 回放。 | [workspace.zip](games/ai-mech/workspace.zip) | `workspace/round-1/`（或 `round-2/`，在 `starter/` 内开发） | `starter/submission/`（单人双机为 `submission-solo/mech-1` 与 `mech-2`） | `~/.mech-lab/clock.json`（默认 60 分钟） |
 | **元素反应乱斗**<br>[指南](games/ai-element/README.md) · [规则](games/ai-element/workspace/RULES.md) | 2–8 人在六张地图上用火、水、雷、冰、风互相攻击。内置第二轮 12 位正式选手、第一轮 13 份程序和 4 种陪练。 | [workspace.zip](games/ai-element/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`） | 见[元素指南](games/ai-element/README.md#2-怎么计时以及怎么改时长) |
 | **元素反应乱斗 · 团队赛**<br>[指南](games/ai-element-teams/README.md) · [规则](games/ai-element-teams/workspace/RULES.md) | 三人一队，两队到四队在七张地图上对打，会误伤队友。内置淘汰赛四支队伍和决赛两支队伍的程序与阵型、4 种陪练。 | [workspace.zip](games/ai-element-teams/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`，可另加 `bot2.cpp`、`bot3.cpp`、`formation.json`） | 见[元素团队赛指南](games/ai-element-teams/README.md#2-怎么计时以及怎么改时长) |
+| **基地攻防**<br>[指南](games/ai-siege/README.md) · [规则](games/ai-siege/workspace/RULES.md) | 一方守主堡，一方派兵进攻，每个兵和炮塔各跑一个进程，三张地图，同图换边打两局。内置 4 种陪练。 | [workspace.zip](games/ai-siege/workspace.zip) | `workspace/` | `workspace/submission/`（含 `bot.cpp`、`bases/` 和 `deploys/`） | 见[攻防指南](games/ai-siege/README.md#2-怎么计时以及怎么改时长) |
 
 > 测评工作区保留节目原件与 SHA-256 校验，不包含赛务账号、在线练习服务、个人作答、队内邮箱或旧比赛回放。如只想给朋友单独打包某一款游戏的运行环境，可在网页控制台下载「单游戏离线包」。
 
@@ -38,7 +39,7 @@ python -c "import json, time, pathlib; p = pathlib.Path.home()/'.kb-lab'/'clock.
 
 > 请按 `python clock.py` 的倒计时推进，最早交卷时间前不要停，持续在本地测试和迭代优化，截止前把最强且通过验证的版本放到最终交卷目录。
 
-链球大战、推车护送和元素反应乱斗的本地计时改法见各自指南第 2 节（[链球](games/ai-chain/README.md#2-怎么计时以及怎么改时长) · [推车](games/ai-escort/README.md#2-怎么计时以及怎么改时长) · [元素](games/ai-element/README.md#2-怎么计时以及怎么改时长) · [元素团队赛](games/ai-element-teams/README.md#2-怎么计时以及怎么改时长)）。
+链球大战、推车护送、元素反应乱斗和基地攻防的本地计时改法见各自指南第 2 节（[链球](games/ai-chain/README.md#2-怎么计时以及怎么改时长) · [推车](games/ai-escort/README.md#2-怎么计时以及怎么改时长) · [元素](games/ai-element/README.md#2-怎么计时以及怎么改时长) · [元素团队赛](games/ai-element-teams/README.md#2-怎么计时以及怎么改时长) · [攻防](games/ai-siege/README.md#2-怎么计时以及怎么改时长)）。
 
 ## 多模型组队沟通与联调（机甲 2 人 / 元素团队赛 3 人 / 推车 4 人组队）
 
@@ -90,6 +91,9 @@ py -3 -m arena.tournament --game element --players 2,4,8 --rounds 1 --workers 4
 
 # 元素反应乱斗团队赛：四支队伍，两队和四队同场各跑七张地图（49 局）
 py -3 -m arena.tournament --game element-teams --players 2,4 --rounds 7 --workers 2
+
+# 基地攻防：自己的程序对四种陪练，每张图换边各打一局（24 局）
+py -3 -m arena.tournament --game siege --entrants practice --bot "解压目录/workspace/submission" --focus --rounds 1 --workers 2
 ```
 
 常用参数：`--dry-run`（只预览）、`--workers N`（并行局数）、`--replays 20`（只保存前 20 局回放供抽查）、`--resume output/tournament-xxx`（中断后续跑）。Linux / WSL 将 `py -3` 换成 `python3`。

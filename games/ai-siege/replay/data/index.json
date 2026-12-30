@@ -1,0 +1,5 @@
+[
+ {"id": "outpost", "file": "outpost.json", "title": "前哨 · 铁壁守 vs 天锤攻", "note": "陪练互打。火箭炮拆墙，战机投弹，75 秒打穿主堡。"},
+ {"id": "fork", "file": "fork.json", "title": "岔口 · 天锤守 vs 铁壁攻", "note": "陪练互打。守方用火箭炮和战机挡住坦克，主堡只掉了 360 点血。"},
+ {"id": "summits", "file": "summits.json", "title": "群峰 · 元帅守 vs 天锤攻", "note": "陪练互打。守方的防空火力打下 30 架战机，主堡守住。"}
+]

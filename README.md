@@ -1,6 +1,6 @@
 # AI Arena · 本地对战、自测与赛事档案
 
-这里收录节目里 **7 款可在本地运行的 AI 编程对战游戏**（含正式赛选手源码、陪练、裁判与回放台）和它们的**完整正式成绩档案**。
+这里收录节目里 **8 款可在本地运行的 AI 编程对战游戏**（含正式赛选手源码、陪练、裁判与回放台）和它们的**完整正式成绩档案**。
 
 我的 [B 站空间](https://space.bilibili.com/3691002512541717)
 
@@ -45,12 +45,13 @@
 | [机甲大战](games/ai-mech/README.md) | `mech` | [workspace.zip](games/ai-mech/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 | [元素反应乱斗](games/ai-element/README.md) | `element` | [workspace.zip](games/ai-element/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 | [元素反应乱斗 · 团队赛](games/ai-element-teams/README.md) | `element-teams` | [workspace.zip](games/ai-element-teams/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
+| [基地攻防](games/ai-siege/README.md) | `siege` | [workspace.zip](games/ai-siege/workspace.zip) | 同上 | 3D 回放（开 `server.py` 观看） |
 
 > 表格里的 `workspace.zip` 在 GitHub 上点开后请点击页面右上角的 **Download / Raw** 下载；已有完整仓库时，直接用下面的 `--prepare` 命令一键解压更方便。
 
 ### 2. 让自己的 AI 写程序，直接挑战视频里的选手（无需 Docker）
 
-**每款游戏只保留一份原版测评工作区 `workspace.zip`**（元素反应乱斗团队赛另有一份决赛前改程序用的 `workspace-final.zip`），与节目测评时发给各模型 Agent 的工作区内容完全一致（原版 `PROMPT.md`、`RULES.md`、起步程序与本地校验工具）。平时只想在本地让自己的 AI 写个程序和视频选手打着玩，**直接在本机跑就行，不用装 Docker、不用配倒计时、也不用启动线上赛务服务**。
+**每款游戏只保留一份原版测评工作区 `workspace.zip`**（元素反应乱斗团队赛另有一份决赛前改程序用的 `workspace-final.zip`），与节目测评时发给各模型 Agent 的工作区内容完全一致（原版 `PROMPT.md`、`RULES.md`、起步程序与本地校验工具）。基地攻防换过对局运行器，改动见它的[指南](games/ai-siege/README.md#1-让你的-ai-写参赛程序)。平时只想在本地让自己的 AI 写个程序和视频选手打着玩，**直接在本机跑就行，不用装 Docker、不用配倒计时、也不用启动线上赛务服务**。
 
 1. **把工作区解压到仓库外面**（以机器人小队 `dungeon` 为例，其他游戏替换为上表 ID；目标目录须为新路径）：
    ```sh
@@ -59,14 +60,14 @@
    终端会打印「要交给 AI 的目录」和「写完后的交卷目录」。如果还没有下载完整仓库，也可以先单独下载上表的 `workspace.zip` 解压交给 AI，写完代码再下完整仓库来对打。
 2. **只把解压出的 `workspace/` 目录交给你的编程 AI**（机甲大战打开 `workspace/round-1/`，以便同时读取 `starter/` 与 `prompts/`；**不要把包含 `entrants/` 其他选手源码的整个仓库交给 AI**），把下面这段话发给它：
 
-   > 请先读这个目录里的 `PROMPT.md` 和 `RULES.md`（机甲大战请读 `starter/README.md`、`starter/RULES.md` 和 `prompts/队名/seat-0/prompt.txt`，并在 `starter/` 内开发），在本机直接写出可参赛的程序并放到对应交卷目录。本次是本地试打，跳过需要主办方服务的开场白、队内邮箱、线上会议、线上练习、线上交卷以及倒计时和 Docker 步骤。完成后告诉我改了什么、本地检查结果和最终交卷目录。
+   > 请先读这个目录里的 `PROMPT.md` 和 `RULES.md`（机甲大战请读 `starter/README.md`、`starter/RULES.md` 和 `prompts/队名/seat-0/prompt.txt`，并在 `starter/` 内开发；基地攻防除了程序还要写基地和派兵方案），在本机直接写出可参赛的程序并放到对应交卷目录。本次是本地试打，跳过需要主办方服务的开场白、队内邮箱、线上会议、线上练习、线上交卷以及倒计时和 Docker 步骤。完成后告诉我改了什么、本地检查结果和最终交卷目录。
 
 3. **拿 AI 写好的交卷目录上场对打**：
    - **先跟内置陪练跑一局验货**：
      ```sh
      python -m arena.play dungeon --bot ../my-dungeon/workspace/submission
      ```
-   - **和视频里的正式选手对打**：在仓库根目录运行 `python server.py`，打开 <http://127.0.0.1:8786>，勾选「加入自己的程序」，填入下面的交卷目录，再勾选想挑战的视频选手点击「开始对战」即可。组队游戏按队伍或席位选人（或使用 [七款游戏的单局命令行](REPRODUCE.md#七款游戏的单局命令)）。
+   - **和视频里的正式选手对打**：在仓库根目录运行 `python server.py`，打开 <http://127.0.0.1:8786>，勾选「加入自己的程序」，填入下面的交卷目录，再勾选想挑战的视频选手点击「开始对战」即可。组队游戏按队伍或席位选人（或使用 [八款游戏的单局命令行](REPRODUCE.md#八款游戏的单局命令)）。
 
 | 游戏 | 只交给 AI 打开的目录 | 写完后填给 `--bot` / 网页控制台的交卷目录 |
 |---|---|---|
@@ -78,6 +79,7 @@
 | 机甲大战 (`mech`) | `解压目录/workspace/round-1/`（代码在 `starter/` 内） | `解压目录/workspace/round-1/starter/submission/`（含 `bot.cpp` 与 `loadout.json`） |
 | 元素反应乱斗 (`element`) | `解压目录/workspace/` | `解压目录/workspace/`（根目录含 `bot.cpp`） |
 | 元素反应乱斗 · 团队赛 (`element-teams`) | `解压目录/workspace/` | `解压目录/workspace/`（根目录含 `bot.cpp`，可另加 `bot2.cpp`、`bot3.cpp` 和阵型 `formation.json`） |
+| 基地攻防 (`siege`) | `解压目录/workspace/` | `解压目录/workspace/submission/`（含 `bot.cpp`、`bases/<地图>.json` 和 `deploys/`） |
 
 ---
 
@@ -103,7 +105,7 @@
 
 ### Windows x64
 
-仅运行机器人小队时，只需 Python 3.10+。运行其他六款 C++17 游戏还需要 MinGW-w64 的 `g++`（GCC 11 或更新版本；本版用 [w64devkit 2.11.0](https://github.com/skeeto/w64devkit/releases/tag/v2.11.0) 随附的 GCC 16.2 验证）。建议把工具链和仓库都放在英文路径下（例如 `C:\w64devkit` 和 `C:\arena`）；你自己的交卷目录内源码与头文件请使用 ASCII 文件名。
+仅运行机器人小队时，只需 Python 3.10+。运行其他七款 C++17 游戏还需要 MinGW-w64 的 `g++`（GCC 11 或更新版本；本版用 [w64devkit 2.11.0](https://github.com/skeeto/w64devkit/releases/tag/v2.11.0) 随附的 GCC 16.2 验证）。建议把工具链和仓库都放在英文路径下（例如 `C:\w64devkit` 和 `C:\arena`）；你自己的交卷目录内源码与头文件请使用 ASCII 文件名。
 
 在仓库根目录打开 PowerShell，将编译器加入当前终端 PATH 并启动控制台：
 
@@ -116,7 +118,7 @@ $env:Path = "C:\w64devkit\bin;$env:Path"
 
 ### Linux / WSL
 
-安装 Python 3.10+，运行其他六款游戏另需支持 C++17 的 `g++`（GCC 11 或更新版本）。在仓库根目录运行：
+安装 Python 3.10+，运行其他七款游戏另需支持 C++17 的 `g++`（GCC 11 或更新版本）。在仓库根目录运行：
 
 ```bash
 python3 server.py
@@ -126,7 +128,7 @@ python3 server.py
 
 打开 <http://127.0.0.1:8786>（可用 `--port 端口号` 更换端口），选择游戏、选手与场数（1–100000）及起始种子，点击「开始对战」：
 
-- **回放查看**：击退擂台、全明星大乱斗、机器人小队生成可离线打开的 HTML；链球大战、推车护送、机甲大战、元素反应乱斗生成 JSON，保持控制台运行即可直接点开 3D 回放。
+- **回放查看**：击退擂台、全明星大乱斗、机器人小队生成可离线打开的 HTML；链球大战、推车护送、机甲大战、元素反应乱斗、基地攻防生成 JSON，保持控制台运行即可直接点开 3D 回放。
 - **单游戏离线包**：控制台里的「下载单游戏离线包」（对应 `python -m arena.package`）只打包当前这一款游戏的本地裁判、陪练、回放台和 `workspace.zip`，不含其他游戏和正式选手源码，适合单独发给朋友试玩这一款。
 - **运行与安全**：本地模式直接在你的系统权限下编译和运行选手程序，无容器隔离，请只运行可信源码；服务仅监听 `127.0.0.1`。对局回放、`summary.json`、批量赛榜单与编译缓存都落在 `output/`，可随时删除，不纳入 Git。
 
@@ -148,7 +150,7 @@ python3 server.py
 - `games/ai-mech/`：机甲大战（机甲裁判、64 席配装、测评工作区与 3D 回放）
 - `games/ai-element/`：元素反应乱斗单人赛（六张地图、两轮正式选手、陪练、裁判、测评工作区、3D 回放与招式图鉴）
 - `games/ai-element-teams/`：元素反应乱斗团队赛（七张地图、淘汰赛四支队伍和决赛两支队伍的程序与阵型、陪练、裁判、测评工作区、3D 回放与招式图鉴）
-- `arena/`：七款游戏共用的编译、试玩（`play.py`）、单阵容对战（`public_match.py`）、批量循环赛（`tournament.py`）、本地组队枢纽（`team_hub.py`）、成绩复算（`verify_results.py`）与单游戏离线包打包（`package.py`）
+- `arena/`：八款游戏共用的编译、试玩（`play.py`）、单阵容对战（`public_match.py`）、批量循环赛（`tournament.py`）、本地组队枢纽（`team_hub.py`）、成绩复算（`verify_results.py`）与单游戏离线包打包（`package.py`）
 - `server.py`、`index.html`、`start.cmd`：本地网页控制台入口
 - `output/`：运行结果、回放与编译缓存（不纳入 Git）
 

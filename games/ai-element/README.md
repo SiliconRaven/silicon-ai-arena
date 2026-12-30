@@ -2,7 +2,7 @@
 
 2–8 名选手在六张格子地图上用火、水、雷、冰、风互相攻击。草会烧，水会导电，冰能把人冻住，风能把人推进坑里。程序每秒决策 5 次，一局最长 150 秒，最后留在场上的获胜。内置第一期第二轮 12 位正式选手、第一轮的 13 份程序和 4 种陪练，附带 3D 回放台。
 
-[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#七款游戏的单局命令) · [正式比分](../../results/element.md) · [测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [第二轮选手](entrants/roster.json) · [第一轮选手](entrants-extra/roster.json) · [回放与许可](assets/CREDITS.md)
+[返回主页](../../README.md) · [直接用现有选手打一局](../../REPRODUCE.md#八款游戏的单局命令) · [正式比分](../../results/element.md) · [测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [第二轮选手](entrants/roster.json) · [第一轮选手](entrants-extra/roster.json) · [回放与许可](assets/CREDITS.md)
 
 这里是第一季单人赛。第二季三人一队，规则数值和地图有调整，见[团队赛](../ai-element-teams/README.md)。
 

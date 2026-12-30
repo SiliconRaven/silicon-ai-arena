@@ -11,7 +11,7 @@ from pathlib import Path
 import uuid
 
 from arena import (GAMES_DIR, ROOT, chain_match, dungeon_replay, element_match, element_teams, escort_match, mech_match,
-                   native_match, replay)
+                   native_match, replay, siege_match)
 
 CHARACTER_NAMES = {
     'astra': 'GPT Astra', 'claude': 'Claude', 'deepseek': 'DeepSeek', 'doubao': '豆包',
@@ -35,7 +35,8 @@ class Game:
     @property
     def runner(self):
         """The module that plays this game over aae-step-1, or None for the other kinds of match."""
-        return {'chain': chain_match, 'element': element_match, 'team_element': element_teams}.get(self.mode)
+        return {'chain': chain_match, 'element': element_match, 'team_element': element_teams,
+                'siege': siege_match}.get(self.mode)
 
     @property
     def practice_root(self):
@@ -80,7 +81,7 @@ class Game:
     def player_limits(self):
         if self.mode == 'chain':
             return self.rules['match']['min_teams'], self.rules['match']['max_teams']
-        if self.mode in ('element', 'team_element'):
+        if self.mode in ('element', 'team_element', 'siege'):
             return self.runner.PLAYERS
         return self.rules['min_players'], self.rules['max_players']
 
@@ -132,7 +133,8 @@ DUNGEON = Game('dungeon', '机器人小队 · 首期三兵种', include_bot=Fals
 MECH = Game('mech', '机甲大战 · 双机联赛', include_bot=False, mode='team_mech')
 ELEMENT = Game('element', '元素反应乱斗', include_bot=False, mode='element')
 ELEMENT_TEAMS = Game('element-teams', '元素反应乱斗 · 团队赛', include_bot=False, mode='team_element')
-GAMES = {game.id: game for game in (KNOCKBACK, SMASH, ESCORT, CHAIN, DUNGEON, MECH, ELEMENT, ELEMENT_TEAMS)
+SIEGE = Game('siege', 'AI Siege · 基地攻防', include_bot=False, mode='siege')
+GAMES = {game.id: game for game in (KNOCKBACK, SMASH, ESCORT, CHAIN, DUNGEON, MECH, ELEMENT, ELEMENT_TEAMS, SIEGE)
          if game.rule_path.is_file()}
 DEFAULT_GAME = next(iter(GAMES.values()))
 RULES = DEFAULT_GAME.rules
@@ -183,7 +185,8 @@ def play(bots, games, seed, progress=lambda _: None, on_match=lambda _: None, *,
     if type(seed) is not int or seed < 0 or seed + games - 1 > 2**31 - 1:
         raise ValueError('种子及最后一局种子须在 0–2147483647 之间')
     if game.runner:
-        return asyncio.run(chain_match.play(bots, games, seed, progress, on_match, game, map_id))
+        series = getattr(game.runner, 'play', chain_match.play)
+        return asyncio.run(series(bots, games, seed, progress, on_match, game, map_id))
     if game.mode == 'team_mech':
         return mech_match.play(bots, games, seed, progress, on_match, game, map_id)
     output = ROOT / 'output' / uuid.uuid4().hex
@@ -258,7 +261,7 @@ def main():
     parser.add_argument('--team2', help='第 3 队，写法同上。元素反应乱斗团队赛可以不填')
     parser.add_argument('--team3', help='第 4 队，仅用于元素反应乱斗团队赛，可以不填')
     parser.add_argument('--names', help='各队队名（逗号分隔，可选）')
-    parser.add_argument('--map', default='all', help='推车护送、链球大战或元素反应乱斗（含团队赛）的地图 ID，all 轮换全部地图')
+    parser.add_argument('--map', default='all', help='推车护送、链球大战、元素反应乱斗（含团队赛）或基地攻防的地图 ID，all 轮换全部地图')
     parser.add_argument('--games', type=int, default=2)
     parser.add_argument('--seed', type=int, default=1)
     args = parser.parse_args()

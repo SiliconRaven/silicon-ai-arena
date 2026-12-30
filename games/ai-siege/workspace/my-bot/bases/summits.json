@@ -1,0 +1,747 @@
+{
+ "build": [
+  {
+   "type": "autocannon",
+   "x": 52,
+   "y": 16,
+   "priority": "mech",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "aa_gun",
+   "x": 54,
+   "y": 20,
+   "priority": "jet",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "interceptor",
+   "x": 54,
+   "y": 17,
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "at_gun",
+   "x": 19,
+   "y": 16,
+   "priority": "tank",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "at_gun",
+   "x": 19,
+   "y": 29,
+   "priority": "nearest",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "missile",
+   "x": 52,
+   "y": 21,
+   "priority": "jet",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 20,
+   "y": 19,
+   "priority": "car",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 30
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 29
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 31
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 15
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 28
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 32
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 27
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 34
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 25
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 35
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 36
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 10
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 37
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 9
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 25
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 38
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 8
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 7
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 27
+  },
+  {
+   "type": "wall",
+   "x": 22,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 6
+  },
+  {
+   "type": "wall",
+   "x": 18,
+   "y": 28
+  },
+  {
+   "type": "at_gun",
+   "x": 37,
+   "y": 16,
+   "priority": "mech",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "missile",
+   "x": 42,
+   "y": 26,
+   "priority": "nearest",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "at_gun",
+   "x": 55,
+   "y": 13,
+   "priority": "tank",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "aa_gun",
+   "x": 59,
+   "y": 17,
+   "priority": "jet",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "mine",
+   "x": 50,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 49,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 48,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 47,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 46,
+   "y": 16
+  },
+  {
+   "type": "at_gun",
+   "x": 21,
+   "y": 11,
+   "priority": "nearest",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "at_gun",
+   "x": 20,
+   "y": 33,
+   "priority": "nearest",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "at_gun",
+   "x": 20,
+   "y": 21,
+   "priority": "nearest",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "at_gun",
+   "x": 20,
+   "y": 23,
+   "priority": "nearest",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "mg_tower",
+   "x": 52,
+   "y": 19,
+   "priority": "car",
+   "program": "sentry",
+   "params": {
+    "team_memory": true
+   }
+  },
+  {
+   "type": "wall",
+   "x": 35,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 35,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 35,
+   "y": 15
+  },
+  {
+   "type": "wall",
+   "x": 35,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 35,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 35,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 35,
+   "y": 22
+  }
+ ],
+ "units": [
+  {
+   "type": "mech",
+   "program": "guard",
+   "x": 45,
+   "y": 23,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "program": "guard",
+   "x": 24,
+   "y": 28,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "tank",
+   "program": "guard",
+   "x": 45,
+   "y": 14,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "mech",
+   "program": "guard",
+   "x": 50,
+   "y": 23,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "mech",
+   "program": "guard",
+   "x": 47,
+   "y": 14,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "program": "guard",
+   "x": 20,
+   "y": 27,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "tank",
+   "program": "guard",
+   "x": 49,
+   "y": 14,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "mech",
+   "program": "guard",
+   "x": 48,
+   "y": 24,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "mech",
+   "program": "guard",
+   "x": 51,
+   "y": 13,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "program": "guard",
+   "x": 24,
+   "y": 26,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "tank",
+   "program": "guard",
+   "x": 47,
+   "y": 12,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "mech",
+   "program": "guard",
+   "x": 50,
+   "y": 25,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "mech",
+   "program": "guard",
+   "x": 49,
+   "y": 12,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "program": "guard",
+   "x": 26,
+   "y": 26,
+   "params": {
+    "radius": 14,
+    "team_memory": true
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 7,
+   "units": [
+    {
+     "type": "mech",
+     "program": "guard",
+     "x": 53,
+     "y": 14,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 12,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "program": "guard",
+     "x": 52,
+     "y": 24,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 17,
+   "units": [
+    {
+     "type": "tank",
+     "program": "guard",
+     "x": 55,
+     "y": 23,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 24,
+   "units": [
+    {
+     "type": "mech",
+     "program": "guard",
+     "x": 46,
+     "y": 25,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 32,
+   "units": [
+    {
+     "type": "mech",
+     "program": "guard",
+     "x": 45,
+     "y": 12,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 37,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "program": "guard",
+     "x": 54,
+     "y": 25,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 42,
+   "units": [
+    {
+     "type": "tank",
+     "program": "guard",
+     "x": 53,
+     "y": 12,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 49,
+   "units": [
+    {
+     "type": "mech",
+     "program": "guard",
+     "x": 48,
+     "y": 26,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 57,
+   "units": [
+    {
+     "type": "mech",
+     "program": "guard",
+     "x": 51,
+     "y": 11,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 62,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "program": "guard",
+     "x": 52,
+     "y": 26,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 67,
+   "units": [
+    {
+     "type": "tank",
+     "program": "guard",
+     "x": 46,
+     "y": 10,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 74,
+   "units": [
+    {
+     "type": "mech",
+     "program": "guard",
+     "x": 50,
+     "y": 27,
+     "params": {
+      "radius": 14,
+      "team_memory": true
+     }
+    }
+   ]
+  }
+ ],
+ "repair": {
+  "below": 50
+ }
+}

@@ -1,0 +1,128 @@
+{
+  "version": "siege-0.22",
+  "match": {
+    "roles": ["defense", "attack"],
+    "tick_rate": 30,
+    "battle_ticks": 2700,
+    "decision_ticks": 3,
+    "first_cpu_ms": 2000,
+    "step_cpu_ms": 200,
+    "max_line_bytes": 16777216,
+    "max_total_bytes": 67108864,
+    "max_message_bytes": 64,
+    "memory_slots": 64,
+    "memory_slot_bytes": 64,
+    "score_event_ticks": 15
+  },
+  "world": {
+    "cell": 1000,
+    "air_margin": 3000,
+    "arrive_dist": 60
+  },
+  "limits": {
+    "first_unit_id": 1001,
+    "first_attack_unit_id": 5001,
+    "max_params_bytes": 1024,
+    "max_plan_bytes": 1048576,
+    "max_plan_depth": 32,
+    "max_waves": 30,
+    "max_wave_items": 200,
+    "max_program_name_chars": 32
+  },
+  "economy": {
+    "start": 5400,
+    "income_per_second": 30,
+    "build_block_radius": 3000,
+    "build_start_hp_percent": 10,
+    "repair_hp_per_tick": 1,
+    "repair_cost_percent": 20,
+    "repair_budget_per_second": 30,
+    "repair_delay_seconds": 5
+  },
+  "defense": {
+    "max_buildings": 120,
+    "max_units": 48,
+    "core": {"size": 3, "hp": 8400},
+    "buildings": {
+      "wall": {"size": 1, "cost": 20, "hp": 300, "build_ticks": 30},
+      "at_gun": {
+        "weight": 3,
+        "size": 2, "cost": 100, "hp": 250, "build_ticks": 150,
+        "vision": 9000, "range": 8000, "cooldown": 48, "turn_deg": 4, "shot_speed": 1200,
+        "damage": {"building": 60, "tank": 80, "car": 55, "jet": 0, "gun_truck": 80, "mech": 80}
+      },
+      "mg_tower": {
+        "weight": 1,
+        "size": 1, "cost": 60, "hp": 160, "build_ticks": 90,
+        "vision": 7000, "range": 6000, "cooldown": 3, "turn_deg": 12, "shot_speed": 1500,
+        "damage": {"building": 0, "tank": 2, "car": 5, "jet": 3, "gun_truck": 3, "mech": 2}
+      },
+      "aa_gun": {
+        "weight": 2,
+        "size": 2, "cost": 80, "hp": 200, "build_ticks": 120,
+        "vision": 10000, "range": 9000, "cooldown": 9, "turn_deg": 8, "shot_speed": 1600,
+        "damage": {"building": 0, "tank": 0, "car": 0, "jet": 30, "gun_truck": 0, "mech": 0}
+      },
+      "mine": {
+        "size": 1, "cost": 40, "build_ticks": 60, "trigger_radius": 600, "blast_radius": 1200,
+        "damage": {"tank": 150, "car": 150, "jet": 0, "gun_truck": 150, "mech": 150}
+      },
+      "missile": {
+        "weight": 2,
+        "size": 2, "cost": 140, "hp": 200, "build_ticks": 150,
+        "vision": 12000, "range": 11000, "cooldown": 60, "turn_deg": 5, "shot_speed": 400,
+        "steer_deg": 8, "flight": 16000,
+        "damage": {"building": 0, "tank": 60, "car": 45, "jet": 70, "gun_truck": 60, "mech": 60}
+      },
+      "interceptor": {
+        "weight": 3,
+        "size": 2, "cost": 120, "hp": 200, "build_ticks": 120,
+        "vision": 9000, "range": 6500, "cooldown": 24, "turn_deg": 360, "shot_speed": 2200,
+        "damage": {"building": 0, "tank": 0, "car": 0, "jet": 0, "gun_truck": 0, "mech": 0}
+      },
+      "autocannon": {
+        "weight": 2,
+        "size": 2, "cost": 110, "hp": 280, "build_ticks": 120,
+        "vision": 9000, "range": 8000, "cooldown": 6, "turn_deg": 8, "shot_speed": 1500,
+        "damage": {"building": 0, "tank": 15, "car": 15, "jet": 12, "gun_truck": 15, "mech": 15}
+      }
+    }
+  },
+  "attack": {
+    "max_units": 72
+  },
+  "units": {
+    "tank": {
+      "cost": 150, "hp": 450, "radius": 450, "vision": 10000, "speed": 60, "accel": 6,
+      "range": 6500, "cooldown": 45, "shot_speed": 800,
+      "damage": {"building": 60, "tank": 60, "car": 60, "jet": 0, "gun_truck": 60, "mech": 60}
+    },
+    "car": {
+      "cost": 70, "hp": 80, "radius": 350, "vision": 10000, "speed": 140, "accel": 20,
+      "range": 5000, "cooldown": 6, "shot_speed": 1000,
+      "damage": {"building": 3, "tank": 2, "car": 8, "jet": 0, "gun_truck": 3, "mech": 2}
+    },
+    "jet": {
+      "bomb": {
+        "loaded_speed": 180, "fall_ticks": 12, "splash": 2700,
+        "damage": {"building": 120, "wall": 30, "core": 40, "tank": 150, "car": 150, "jet": 0, "gun_truck": 150, "mech": 150}
+      },
+      "cost": 120, "hp": 120, "radius": 400, "vision": 10000, "speed": 250, "min_speed": 150, "accel": 20,
+      "range": 7000, "cooldown": 45, "splash": 1000, "shot_speed": 600, "fire_cone_deg": 45,
+      "damage": {"building": 45, "core": 15, "tank": 45, "car": 45, "jet": 0, "gun_truck": 45, "mech": 45}
+    },
+    "gun_truck": {
+      "weight_speed_penalty": 6,
+      "cost": 50, "hp": 160, "radius": 400, "vision": 10000, "speed": 80, "accel": 10,
+      "modules": ["at_gun", "mg_tower", "aa_gun", "missile", "interceptor", "autocannon"]
+    },
+    "mech": {
+      "cost": 220, "hp": 600, "radius": 450, "vision": 10000, "speed": 70, "accel": 6,
+      "range": 1500, "cooldown": 45,
+      "damage": {"building": 150, "tank": 45, "car": 45, "jet": 0, "gun_truck": 45, "mech": 45}
+    }
+  },
+  "projectile": {"radius": 150, "extra_range": 1000},
+  "score": {"core": 70, "buildings": 10, "money": 15, "breach_time": 15},
+  "season": {"deploy_base_minutes": 15, "deploy_minutes_per_opponent": 10}
+}

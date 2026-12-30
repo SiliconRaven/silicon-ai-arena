@@ -15,6 +15,7 @@ SHARED_FILES = (
     "arena/__init__.py", "arena/native_match.py", "arena/escort_match.py", "arena/chain_match.py",
     "arena/element_match.py", "arena/element_teams.py", "arena/element_formation.py", "arena/element_signals.py",
     "arena/public_match.py", "arena/replay.py", "arena/package.py", "arena/mech_match.py",
+    "arena/siege_match.py", "arena/siege_runner.py",
     "arena/tournament.py", "arena/team_hub.py", "arena/element_hub.py", "arena/dungeon_replay.py", "arena/play.py",
 )
 GAME_FILES = (
@@ -40,6 +41,7 @@ ELEMENT_GAME_FILES = (
     "rules.json", "game/maps.json", "native/referee.cpp", "native/bot_sparring.cpp",
     "native/include/engine.hpp", "native/include/json.hpp", "native/include/player.hpp", "assets/CREDITS.md",
 )
+SIEGE_FOLDERS = ("game", "native", "replay", "workspace/baseline")
 PROGRAM_SUFFIXES = {".cpp", ".h", ".hpp", ".hh", ".inc"}
 REPLAY_SUFFIXES = {".html", ".css", ".js", ".json", ".mp3"}
 
@@ -59,7 +61,7 @@ def shared_three() -> dict[str, bytes]:
 
 def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str, bytes]:
     if with_entrants and not game.runner:
-        raise ValueError("The audience package is supported for Chain Arena and the Element Arena games only")
+        raise ValueError("The audience package is supported for Chain Arena, the Element Arena games and AI Siege only")
     prefix = game.root.relative_to(ROOT).as_posix()
     files = {name: (ROOT / name).read_bytes() for name in SHARED_FILES}
     if (game.root / 'workspace.zip').is_file():
@@ -103,6 +105,11 @@ def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str
             if game.mode == "team_element":
                 names.extend(["game/modes.json", "workspace/baseline/formation.json"])
             files.update(shared_three() | shared_sounds())
+        elif game.mode == "siege":
+            names = ["workspace/RULES.md", "prompts/PROMPT.md", "PLAYER_PACKAGE.md", "rules.json", "assets/CREDITS.md",
+                     *(path.relative_to(game.root).as_posix() for folder in SIEGE_FOLDERS
+                       for path in sorted((game.root / folder).rglob("*")) if path.is_file())]
+            files.update(shared_three())
         files.update({f"{prefix}/{name}": (game.root / name).read_bytes() for name in names})
         files["README.md"] = files[f"{prefix}/PLAYER_PACKAGE.md"]
         files[f"{prefix}/entrants/roster.json"] = b"[]\n"
@@ -118,6 +125,7 @@ def contents(game=public_match.DEFAULT_GAME, *, with_entrants=False) -> dict[str
                     names = [f"{m['id']}/bot.cpp" for m in entry.get("members", ())] or ["bot.cpp"]
                     if "formation_sha256" in entry:
                         names.append("formation.json")
+                    names = list(entry.get("files", names))
                     for name in names:
                         key = f"{entry.get('folder', entry['id'])}/{name}"
                         if not key.isascii() or not all(part.replace("-", "").isalnum() for part in key.split("/")[:-1]):
@@ -189,12 +197,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--game", choices=public_match.GAMES, default=public_match.DEFAULT_GAME.id)
     parser.add_argument("--out", type=Path)
-    parser.add_argument("--with-entrants", action="store_true", help="Include the public roster (chain, element or element-teams)")
+    parser.add_argument("--with-entrants", action="store_true", help="Include the public roster (chain, element, element-teams or siege)")
     args = parser.parse_args()
     name = "player-package.zip" if args.game == "knockback" else f"{args.game}-player-package.zip"
     if args.with_entrants:
         if not public_match.GAMES[args.game].runner:
-            parser.error("--with-entrants requires --game chain, element or element-teams")
+            parser.error("--with-entrants requires --game chain, element, element-teams or siege")
         name = f"{args.game}-audience.zip"
     out = args.out or ROOT / "output" / name
     data = bundle(public_match.GAMES[args.game], with_entrants=args.with_entrants)

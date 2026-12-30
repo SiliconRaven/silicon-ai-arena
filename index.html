@@ -388,7 +388,8 @@ function chooseGame() {
   $('mech-fields').hidden = !isMech;
   $('roster').hidden = $('roster-label').parentElement.hidden = isMech;
   const isElement = game.mode === 'element';
-  const isChain = game.mode === 'chain' || isElement;
+  const isSiege = game.mode === 'siege';
+  const isChain = game.mode === 'chain' || isElement || isSiege;
   $('roster').classList.toggle('chain', isChain);
   $('chain-fields').hidden = !isChain;
   $('skills-link').hidden = !isElement;
@@ -396,7 +397,8 @@ function chooseGame() {
   $('character-fields').hidden = isChain || isDungeon || isMech;
   $('dungeon-rules').hidden = !isDungeon;
   $('bot-hint').textContent = isDungeon ? '填写包含 squad.json 和对应 .py 文件的队伍目录。'
-    : isMech ? '填写包含 bot.cpp、loadout.json 与头文件的机甲目录。' : '填写含 bot.cpp 的文件夹路径。';
+    : isMech ? '填写包含 bot.cpp、loadout.json 与头文件的机甲目录。'
+    : isSiege ? '填写交卷目录：bot.cpp、bases/<地图>.json 和 deploys/。缺基地或派兵方案时用起步方案补上。' : '填写含 bot.cpp 的文件夹路径。';
   $('workspace-hint').textContent = isSides
     ? '让自己的 AI 写一支队伍挑战视频战队：解压测评工作区后只把 workspace/ 交给 AI，写完把同一个 workspace/ 填入下方即可（无需 Docker）。'
     : isElement
@@ -407,12 +409,16 @@ function chooseGame() {
       ? '让自己的 AI 写程序挑战视频原队：解压测评工作区后只把 workspace/round-1/ 交给 AI，在 starter/ 内开发，写完将 starter/submission/ 填入下方即可（无需 Docker）。'
       : '让自己的 AI 写程序挑战视频选手：解压测评工作区后只把 workspace/ 交给 AI，写完将 workspace/submission/ 填入下方即可（无需 Docker）。';
   if (isChain) {
-    $('chain-hint').textContent = isElement
+    $('chain-hint').textContent = isSiege
+      ? '一方守基地，一方派兵进攻。每张图打两局，第二局换边，局数请填偶数。'
+      : isElement
       ? '每局 2–8 人，在六张地图上用火、水、冰、雷、风互相攻击，最后留在场上的获胜。'
       : '每局 2–4 人，最后存活者获胜。回放用红、蓝、金、绿四种陪练小人区分席位。';
     $('chain-map').replaceChildren(new Option(`${game.maps.length} 张地图轮换`, 'all'),
       ...game.maps.map(field => new Option(field.name, field.id)));
   }
+  $('games').min = $('games').step = isSiege ? 2 : 1;
+  if (isSiege && $('games').value % 2) $('games').value = 2;
   $('ffa-fields').hidden = isEscort || isSides;
   $('sides-fields').hidden = !isSides;
   $('escort-fields').hidden = !isEscort;
@@ -455,7 +461,7 @@ function chooseGame() {
 
 function choosePractice() {
   $('include-bot').checked = true;
-  const selected = game.mode === 'chain' ? game.practice_ids.slice(0, game.max - 1) : game.practice_ids;
+  const selected = ['chain', 'siege'].includes(game.mode) ? game.practice_ids.slice(0, game.max - 1) : game.practice_ids;
   for (const input of $('roster').querySelectorAll('input')) {
     input.checked = selected.includes(input.value);
   }
@@ -505,6 +511,7 @@ function render(job) {
   if (job.error) out += `<p class="error">${escapeHtml(job.error)}</p>`;
   if (job.totals?.length) {
     const isSides = job.mode === 'team_element';
+    const isSiege = job.mode === 'siege';
     const isChain = isSides || ['chain', 'element'].includes(job.mode);
     const sorted = [...job.totals].sort((a, b) => b.score - a.score || (isChain
       ? b.wins - a.wins : (b.avg_progress || 0) - (a.avg_progress || 0)));
@@ -512,6 +519,12 @@ function render(job) {
       out += `<table><thead><tr><th>队伍</th><th>总分</th><th>胜场</th><th>均进度</th><th>击杀</th><th>偷电</th></tr></thead>
         <tbody>${sorted.map(team => `<tr><td>${escapeHtml(team.name)}<span class="team-sub">${escapeHtml((team.members || []).join(' / '))}</span></td>
           <td>${team.score}</td><td>${team.wins}</td><td>${team.avg_progress ?? 0}%</td><td>${team.kills}</td><td>${team.steals ?? 0}</td></tr>`).join('')}</tbody></table>`;
+    } else if (isSiege) {
+      const mean = value => value == null ? '—' : value.toFixed(2);
+      out += `<table><thead><tr><th>选手</th><th>总分</th><th>进攻均分</th><th>防守均分</th></tr></thead>
+        <tbody>${sorted.map(p => `<tr><td>${escapeHtml(p.name)}</td><td>${mean(p.score)}</td>
+          <td>${mean(p.attack)}</td><td>${mean(p.defense)}</td></tr>`).join('')}</tbody></table>
+        <p class="hint">每局进攻分和防守分合计 100。总分是进攻均分和防守均分的平均。</p>`;
     } else if (isChain) {
       const points = games.get(job.game).kill_points;
       const n = job.completed || 1;
@@ -536,11 +549,15 @@ function render(job) {
         ? `· ${escapeHtml(match.map_name)} · 种子 ${match.seed} · ${escapeHtml(match.winner)}`
         : job.mode === 'team_escort'
         ? `· ${escapeHtml(match.map_name || match.map || '')} · 种子 ${match.seed} · 胜：${escapeHtml(match.winner || '')}（${(match.progress || []).map(p => `${p}%`).join(' / ')}）`
+        : job.mode === 'siege'
+          ? `· ${escapeHtml(match.map_name)} · ${escapeHtml(match.defender)}守 ${match.defense.toFixed(3)} : ${match.attack.toFixed(3)} ${escapeHtml(match.attacker)}攻 · ${escapeHtml(match.outcome)}` +
+            match.notes.map(note => `<br>${escapeHtml(note)}`).join('') +
+            match.faults.map(f => `<br>⚠ ${escapeHtml(f.name)} · ${escapeHtml(f.reason)}`).join('')
         : ['chain', 'element', 'team_element'].includes(job.mode)
           ? `· ${escapeHtml(match.map_name)} · 种子 ${match.seed} · ${match.winner === '平局' ? '平局' : '胜者 ' + escapeHtml(match.winner)}` +
             match.faults.map(f => `<br>⚠ ${escapeHtml(job.mode === 'team_element' ? `${job.totals[Math.floor(f.seat / 3)].name} ${f.seat % 3 + 1} 号位` : job.totals[f.seat].name)} · ${escapeHtml(f.reason)}`).join('')
           : `· 种子 ${match.seed}`;
-      const label = ['team_escort','chain','team_mech','element','team_element'].includes(job.mode) ? '观看 3D 回放 ↗' : '观看回放 ↗';
+      const label = ['team_escort','chain','team_mech','element','team_element','siege'].includes(job.mode) ? '观看 3D 回放 ↗' : '观看回放 ↗';
       return `<div class="match"><div><b>第 ${match.number} 局</b> <span>${detail}</span></div>
         <a href="${escapeHtml(match.replay)}" target="_blank" rel="noopener">${label}</a></div>`;
     }).join('')}</div>
@@ -617,7 +634,7 @@ $('form').addEventListener('submit', async event => {
       game: game.id,
       bot: own ? $('bot').value : null,
       character: own ? $('character').value || null : null,
-      map: ['chain', 'element'].includes(game.mode) ? $('chain-map').value : isMech ? $('mech-map').value : undefined,
+      map: ['chain', 'element', 'siege'].includes(game.mode) ? $('chain-map').value : isMech ? $('mech-map').value : undefined,
       opponents,
       games: Number($('games').value),
       seed: Number($('seed').value),

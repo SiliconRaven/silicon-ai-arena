@@ -2,7 +2,7 @@
 
 [单人赛](../ai-element/README.md)的第二季，改成三人一队，两队或四队同场。每个角色由一份独立的程序控制，队友之间只能用消息板发一个 24 位整数。招式会误伤队友，一队的三个人全部倒下才出局。内置淘汰赛四支队伍的程序、决赛两支队伍改过的程序、各队自己交的开局阵型和 4 种陪练，附带 3D 回放台。
 
-[返回主页](../../README.md) · [直接用现有队伍打一局](../../REPRODUCE.md#七款游戏的单局命令) · [淘汰赛和决赛比分](../../results/element-teams.md) · [测评工作区 workspace.zip](workspace.zip) · [决赛工作区 workspace-final.zip](workspace-final.zip) · [完整规则](workspace/RULES.md) · [队伍名单](entrants/roster.json) · [回放与许可](assets/CREDITS.md)
+[返回主页](../../README.md) · [直接用现有队伍打一局](../../REPRODUCE.md#八款游戏的单局命令) · [淘汰赛和决赛比分](../../results/element-teams.md) · [测评工作区 workspace.zip](workspace.zip) · [决赛工作区 workspace-final.zip](workspace-final.zip) · [完整规则](workspace/RULES.md) · [队伍名单](entrants/roster.json) · [回放与许可](assets/CREDITS.md)
 
 **和单人赛相比**：多了一张地图「双生神殿」，生命从 100 点改成 120 点，雷系、冰系、水系和风系的数值都有调整，队伍可以自己定开局站位。逐项改动见 `workspace.zip` 里的 `BALANCE.md`，选手拿到的也是这一份。两季的程序接口不同，程序不能互换。
 

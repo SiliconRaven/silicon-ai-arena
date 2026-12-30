@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Siege · 基地攻防</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./scene3d.css">
+  <script type="importmap">
+    {"imports": {"three": "./three/three.module.min.js"}}
+  </script>
+</head>
+<body>
+  <header id="top">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor" stroke="none">
+        <path d="M2 3h7v5h4V3h6v5h4V3h7v10H2zm0 13h8v8l-8-5zm11 0h6v13l-3 2-3-2zm9 0h8v3l-8 5z"/>
+      </svg>
+      AI SIEGE
+    </div>
+    <div class="match">
+      <div class="side atk">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 18 7-7m-6 2 7 7M7 17l-4 4m5-9 10-10 4 0v4L12 16z"/></svg>
+        <div class="name"><b id="atk-name"></b><small>进攻<span id="atk-money"></span><span id="atk-balance"></span></small></div>
+        <div class="stat"><strong id="score">–</strong><small>进攻得分</small></div>
+      </div>
+      <div class="time">
+        <b id="clock">00:00.0</b>
+        <small><span id="phase"></span> <span id="limit"></span></small>
+      </div>
+      <div class="side def">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5c0 5 5 9 9 11 4-2 9-6 9-11V6Z"/><path d="M12 6v12"/></svg>
+        <div class="name"><b id="def-name"></b><small>防守<span id="def-money"></span><span id="def-balance"></span></small></div>
+        <div class="stat">
+          <div id="def-points" hidden><strong id="def-score">–</strong> <small>防守分</small></div>
+          <div class="health">
+            <strong id="core-text">–</strong>
+            <small>主堡<span class="core-bar"><span id="core-fill"></span></span></small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <label class="picker match-pick" title="切换对局">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3zm6-3v15m8-12v15"/></svg>
+      <span id="map-name">选择对局</span>
+      <select id="replay" aria-label="切换对局"></select>
+    </label>
+  </header>
+
+  <main id="stage">
+    <canvas id="gl" aria-label="基地攻防三维战场"></canvas>
+    <div id="cells"></div>
+    <aside id="gun-key" hidden aria-label="机关炮弹道图例">高平两用机关炮<i></i>对地<i></i>对空</aside>
+    <aside id="memory-panel" hidden aria-label="双方记忆板"></aside>
+    <div id="loading" role="status">正在载入战场…</div>
+  </main>
+
+  <footer id="bar">
+    <div class="transport">
+      <button id="restart" title="回到开局（Home）" aria-label="回到开局">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14"/><path d="M19 5 9 12l10 7z" fill="currentColor"/></svg>
+      </button>
+      <button id="play" title="播放 / 暂停（空格）" aria-label="播放">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="none">
+          <path class="play" d="M6 3v18l15-9z"/><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/>
+        </svg>
+      </button>
+      <label class="picker" title="播放速度">
+        <select id="speed" aria-label="播放速度">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="2">2×</option>
+          <option value="4">4×</option>
+        </select>
+      </label>
+    </div>
+    <div class="seek">
+      <canvas id="marks"></canvas>
+      <input id="seek" aria-label="回放进度" type="range" min="0" max="1" step="1" value="0">
+      <output id="preview" hidden></output>
+    </div>
+    <span id="tick" title="当前回放帧"></span>
+    <div class="tools">
+      <button id="reset" title="全景（F）" aria-label="全景" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5M8 12l4-4 4 4-4 4z"/></svg>
+        <span>全景</span>
+      </button>
+      <button id="close" title="主堡近景（C）" aria-label="近景" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+        <span>近景</span>
+      </button>
+      <label class="toggle" title="导播跟随交战区域">
+        <input id="director" type="checkbox" aria-label="导播">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="m15 10 7-4v12l-7-4z"/></svg>
+        <span>导播</span>
+      </label>
+      <label class="toggle" title="显示射程">
+        <input id="ranges" type="checkbox" aria-label="显示射程">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/><circle cx="12" cy="12" r="1"/></svg>
+        <span>射程</span>
+      </label>
+      <label class="toggle" title="显示双方的 4 KB 记忆板">
+        <input id="memory" type="checkbox" aria-label="显示记忆板" aria-controls="memory-panel">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9z"/></svg>
+        <span>记忆</span>
+      </label>
+      <label class="toggle" title="显示部队消息">
+        <input id="chat" type="checkbox" aria-label="显示部队消息">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-7l-6 4v-4a3 3 0 0 1-2-3V7a3 3 0 0 1 3-3Z"/><path d="M8 9h8m-8 4h5"/></svg>
+      </label>
+      <button id="log" title="战报与操作说明" aria-label="战报与操作说明" popovertarget="report">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h12M9 12h12M9 19h12M3 5h1m-1 7h1m-1 7h1"/></svg>
+      </button>
+      <button id="clean" title="净屏（H），按 Esc 或点击战场恢复" aria-label="净屏">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3l20 18M9 5a9 9 0 0 1 3-.5c6.5 0 10 7.5 10 7.5a21 21 0 0 1-3 4m-3 2.5a9 9 0 0 1-4 1C5.5 19.5 2 12 2 12s1.2-3 4.5-5.5M9 10a3.5 3.5 0 0 0 5 5"/></svg>
+        <span>净屏</span>
+      </button>
+    </div>
+    <nav id="looks" aria-label="场景风格">
+      <div id="featured"></div>
+      <button id="grid" title="四种风格同屏对比" aria-label="同屏对比" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M12 3v18M2 12h20"/></svg>
+        <span>对比</span>
+      </button>
+      <label class="picker" id="tabs" title="更多风格">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h1m6.5 0h1m6.5 0h1" stroke-width="3.5"/></svg>
+        <span id="more-name"></span>
+        <select id="style" aria-label="更多风格"></select>
+      </label>
+    </nav>
+  </footer>
+
+  <aside id="report" popover>
+    <h2 id="info-title"></h2>
+    <p id="info-note"></p>
+    <p id="funds"></p>
+    <p id="pair-rule" hidden>本局攻守双方合计 100 分。总排名按平均进攻分和平均防守分各占一半计算，同分并列。</p>
+    <div id="feed"></div>
+    <p>拖动旋转，右键平移，滚轮或双指缩放。双击切换风格对比。</p>
+    <p>按 1、2、3、4 切换风格，F 看全景，C 看主堡近景，H 切换净屏。</p>
+    <p>空格播放或暂停，← → 跳转一秒，Home 回到开局。</p>
+  </aside>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
