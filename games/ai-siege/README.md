@@ -171,11 +171,12 @@ py -3 -m arena.package --game siege --with-entrants --out output/siege-audience.
 每位选手一个文件夹 `entrants/<ID>/`：
 
 - `bot.cpp`：程序库，做题结束时封存。Opus 另有一个头文件 `brain.hpp`。
+- `PROGRAMS.md`：选手写的程序说明，做题时交的。每个程序给哪种兵用、怎么打，`params` 里每个参数是什么意思。看不懂派兵方案时先查这份。Helium 的是英文。
 - `bases/<地图>.json`：三张图的基地，同时封存。
 - `deploys/<地图>/<对手 ID>.json`：27 份派兵方案。派兵时对手是匿名的，原文件名是 `rival-1` 到 `rival-9`，这里改成对手 ID，内容没有动。
 - `forecast.json`：赛前预测，每个对手、每张图能不能打穿主堡，有几分把握，最担心什么。里面仍是匿名编号。
 
-所有文件逐字节保留交卷原文。`entrants/roster.json` 里有每个文件的 SHA-256，`rivals` 是这位选手看到的匿名编号对应谁。
+所有文件逐字节保留交卷原文。`PROGRAMS.md` 里提到的派兵小工具和试验记录（如 `dev/`、`lab/`、`tools_mine/`）留在选手自己的工作区，不在交卷里，这里没有；里面的战绩是选手自己试打的结果，不是正式成绩。`entrants/roster.json` 里有每个文件的 SHA-256，`rivals` 是这位选手看到的匿名编号对应谁。
 
 ### 陪练（4 种，按节目里标的难度从低到高）
 

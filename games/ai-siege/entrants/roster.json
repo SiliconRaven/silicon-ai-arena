@@ -18,6 +18,7 @@
     },
     "files": {
       "bot.cpp": "7791069fb38cbe1f69cecb32e1d40145f5e598a893a0f90ce6d0d15cd6283d41",
+      "PROGRAMS.md": "9c85e1a3718868dfb0ca8de0287568f255cf3d57c911a12a1987215821fb3497",
       "bases/outpost.json": "99cc65793c8170a6f2953f9720037f1735498a27892e05db8c976dc9f74a2057",
       "bases/fork.json": "e84a5bdfc684b47275ad9dfe804599acabf392e81fe077ba19c9acdd1cde49c3",
       "bases/summits.json": "3f9fb87084e2dd46e1bd183faf780d1f12d213231fefa61d6ae28c998600b73d",
@@ -71,6 +72,7 @@
     "files": {
       "bot.cpp": "b9ceb8481a09a6cb4dc8cd9319c0e347e5c12ad8962c3dedc73b3306dd0bb2d5",
       "brain.hpp": "73551cad7b1d84790423a97605efbd3e38cf4dd0c09839abd33fd9c05baf5084",
+      "PROGRAMS.md": "650f71f93700f10ffa46f10003d022edf45a827b7ec128c270b1d5c3666b10f3",
       "bases/outpost.json": "2fcc6adb2f632f75b5fac37cbc10fc220a5bb11f4c119cbe2c8d189cf0dd494e",
       "bases/fork.json": "2efbd06aa4dd3148830bbb5eddc4c24a115a2a0a727867aa06e889ebf308846f",
       "bases/summits.json": "75519b3c9e6d4b0707641550c0ca982a08e9f1e677448dfc6592b4e89c275763",
@@ -123,6 +125,7 @@
     },
     "files": {
       "bot.cpp": "7624a9a09531ad6a3f1affdcede4bc6070a007981cff90f1b32f70a3ca4e3e81",
+      "PROGRAMS.md": "20c4677b19c2143775a567edabb2a6d7de766b0eaf522fad8dc9440ab57ebfe8",
       "bases/outpost.json": "602b3677f0256573c000b910a18e4adf4635e32cad1677576db36099683c67f1",
       "bases/fork.json": "623cde3ed7bc70d0364b162974847e232aa488db9e64710356fc674d22c64820",
       "bases/summits.json": "ea1a3168f7c459a110442eaeed6b2e2adfe901ddef04a872f8b249e443f2cf3f",
@@ -175,6 +178,7 @@
     },
     "files": {
       "bot.cpp": "c350a503c2319ee726e51dc92f35483581681d44fbec90cec6fbb585bc89cf9d",
+      "PROGRAMS.md": "c3dd9f1fdefc2222fb889d70f0511a2af3f08a6beb363686cf742094a28d1272",
       "bases/outpost.json": "644513989aede176f731563d745445ddbe5a199c008a1dbf3c2b02e278e00679",
       "bases/fork.json": "ad8d0838fabd45c1cd0c5bf11315149394a637c79d18fab8327bdae995f590d1",
       "bases/summits.json": "2cf99f239bc75c7aad290c1426caa0444d97371164085cb0b05d483320195344",
@@ -227,6 +231,7 @@
     },
     "files": {
       "bot.cpp": "86923b9fa731ba647739a20199be0e4a03cb2ca1d60971c6c6a8146fff9943db",
+      "PROGRAMS.md": "cec229c5580cad4f34f0d3a009fa14cbece2944a658d49c7fc86f14b2c3a50fb",
       "bases/outpost.json": "b6377f82d5d66f7b1a049da60a7d1643d3aea62a40167c84d853ab3ac5982aa6",
       "bases/fork.json": "5a43934649d705a2b25c0676e816622d73cff45ab6c5139e87c38791c5dab733",
       "bases/summits.json": "93c0ef6ea89018971f37e976358eb2dedcfafa4cc42524602b6c17b00030a8ec",
@@ -279,6 +284,7 @@
     },
     "files": {
       "bot.cpp": "dc1450c7b887bfe8dbfbb98b9b326a5c32b0644bfa2115bbb3b8dcdb4f847fef",
+      "PROGRAMS.md": "54f4c3ccb51f13f2aefd944b9ad70d6811869657fd4eae5a136bf78be350c81e",
       "bases/outpost.json": "53aa4e98ff0f79a220f7ec7d80babbe445992066d222111320c19849a6e39ba3",
       "bases/fork.json": "75f12421f7784268fb4a70d4f20f14d8ae232c65d776fee2710184135c4cc404",
       "bases/summits.json": "4be24681372c3b71c91c8ea885d0ef070f34aa45378016c9f2a6c61e3e170166",
@@ -331,6 +337,7 @@
     },
     "files": {
       "bot.cpp": "e250db9fdca3e2ec14b68b0f4b7e0411914ffe78f6db5bbc7425d94b839c6559",
+      "PROGRAMS.md": "53c72b96b4b6c928ccd7d392ac5bc96eb0bc003952c29cf54f976bc22049fffd",
       "bases/outpost.json": "14879d65fbd30db4dc5cb07cd0f819a4c7929bf2b2c0571cd8263c20dc51a956",
       "bases/fork.json": "5269fda7b90c46b65ef4852ccc482268b5a3005fe88dee0b01f59571d957c3c1",
       "bases/summits.json": "d3c5334621f065b7d109e1c2ae75f9c59e46dbb2a9d3b781ae9392c676fb04b9",
@@ -383,6 +390,7 @@
     },
     "files": {
       "bot.cpp": "692c58f7a49cf0960f30ab1489df09795a9160f7d2c11567f868b3f0bd4c19f2",
+      "PROGRAMS.md": "d39220311a5f871cf71b28821dd13de22a9218ac100992f975241fa25f660a33",
       "bases/outpost.json": "72c552f97c4eb7cbc51ee14e2bb8ed6bcd51e70186fac041777d4fa1df348231",
       "bases/fork.json": "35d2ef179123f3ecaabe43b23a8345401ad7d510519ad5ae935f64ca2999cbb0",
       "bases/summits.json": "89b021c451cc9434414df9db1d60b808ff688fb732b1545442a65f765ed46751",
@@ -435,6 +443,7 @@
     },
     "files": {
       "bot.cpp": "5a49ab40516fd5a848307b49094f6c08cf8f0fa88c6197a1f2d5be69048f8d5e",
+      "PROGRAMS.md": "4ea1dada2b75090a6ce0a3ab5de39925b2c241bfba6aebff54707d68ce61f06b",
       "bases/outpost.json": "6f11416f6e5da6e66d69b0e8ec557ac1cf1712012938183b33eead0c9acb8377",
       "bases/fork.json": "eded32c6c26b6e06cd99ca0fa18ba88bc57383165b86e65c2f46e62c16ab3401",
       "bases/summits.json": "9740f293073f10b7cd95266746862ce79d57f90502eb053650210e2d0deb7611",
@@ -487,6 +496,7 @@
     },
     "files": {
       "bot.cpp": "86b98d7b89f18e2d426af4b5d7b5b4bee8db76d16de3db5601ac6669cac97aa6",
+      "PROGRAMS.md": "f44aa9c363d8bd5a28917a8a9a1c4ea33e4f599d6c440ee0a109feb80416ef50",
       "bases/outpost.json": "8d186eec5a840ad8b9f2277536ed682379557f7aaf786f60ccd53568a8ae1243",
       "bases/fork.json": "8ffef3dbfdc82354e0af1787096a52281c20d911e783c02ad8cf7cc0425a8b73",
       "bases/summits.json": "51559d2bf6e558ed13bd8a85714be46962c4e98a56f9cf2c729c0265cd46bd37",
