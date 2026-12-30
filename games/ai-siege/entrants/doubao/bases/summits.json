@@ -1,0 +1,670 @@
+{
+ "build": [
+  {
+   "type": "autocannon",
+   "x": 45,
+   "y": 12,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 45,
+   "y": 24,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 48,
+   "y": 9,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 48,
+   "y": 26,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 8,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 27,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 56,
+   "y": 8,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 56,
+   "y": 27,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 61,
+   "y": 10,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 61,
+   "y": 23,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 42,
+   "y": 16,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 42,
+   "y": 22,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 49,
+   "y": 14,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "mech"
+  },
+  {
+   "type": "autocannon",
+   "x": 53,
+   "y": 11,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "mech"
+  },
+  {
+   "type": "autocannon",
+   "x": 53,
+   "y": 24,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "car"
+  },
+  {
+   "type": "autocannon",
+   "x": 57,
+   "y": 11,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "mech"
+  },
+  {
+   "type": "autocannon",
+   "x": 57,
+   "y": 24,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "car"
+  },
+  {
+   "type": "autocannon",
+   "x": 61,
+   "y": 14,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "mech"
+  },
+  {
+   "type": "autocannon",
+   "x": 61,
+   "y": 21,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "car"
+  },
+  {
+   "type": "autocannon",
+   "x": 54,
+   "y": 15,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "mech"
+  },
+  {
+   "type": "aa_gun",
+   "x": 52,
+   "y": 13,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 58,
+   "y": 14,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 50,
+   "y": 23,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 47,
+   "y": 13,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 44,
+   "y": 9,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "jet"
+  },
+  {
+   "type": "interceptor",
+   "x": 49,
+   "y": 12,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "interceptor",
+   "x": 61,
+   "y": 18,
+   "program": "sentry",
+   "params": {
+    "focus": true
+   },
+   "priority": "nearest"
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 13
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 13
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 13
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 13
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 13
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 13
+  },
+  {
+   "type": "mine",
+   "x": 46,
+   "y": 17
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 20
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 21
+  },
+  {
+   "type": "mine",
+   "x": 52,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 52,
+   "y": 17
+  },
+  {
+   "type": "mine",
+   "x": 52,
+   "y": 18
+  },
+  {
+   "type": "mine",
+   "x": 52,
+   "y": 19
+  },
+  {
+   "type": "mine",
+   "x": 61,
+   "y": 17
+  },
+  {
+   "type": "mine",
+   "x": 61,
+   "y": 20
+  },
+  {
+   "type": "mine",
+   "x": 55,
+   "y": 22
+  },
+  {
+   "type": "mine",
+   "x": 56,
+   "y": 22
+  },
+  {
+   "type": "mine",
+   "x": 57,
+   "y": 22
+  },
+  {
+   "type": "mine",
+   "x": 55,
+   "y": 14
+  },
+  {
+   "type": "mine",
+   "x": 56,
+   "y": 14
+  }
+ ],
+ "units": [
+  {
+   "type": "tank",
+   "x": 51,
+   "y": 15,
+   "program": "guard",
+   "params": {
+    "radius": 11
+   }
+  },
+  {
+   "type": "tank",
+   "x": 51,
+   "y": 22,
+   "program": "guard",
+   "params": {
+    "radius": 11
+   }
+  },
+  {
+   "type": "mech",
+   "x": 52,
+   "y": 23,
+   "program": "guard",
+   "params": {
+    "radius": 11
+   }
+  },
+  {
+   "type": "tank",
+   "x": 60,
+   "y": 22,
+   "program": "guard",
+   "params": {
+    "radius": 11
+   }
+  },
+  {
+   "type": "tank",
+   "x": 60,
+   "y": 14,
+   "program": "guard",
+   "params": {
+    "radius": 11
+   }
+  },
+  {
+   "type": "mech",
+   "x": 48,
+   "y": 15,
+   "program": "guard",
+   "params": {
+    "radius": 11
+   }
+  },
+  {
+   "type": "tank",
+   "x": 62,
+   "y": 20,
+   "program": "guard",
+   "params": {
+    "radius": 11
+   }
+  },
+  {
+   "type": "tank",
+   "x": 46,
+   "y": 22,
+   "program": "guard",
+   "params": {
+    "radius": 11
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 12,
+   "units": [
+    {
+     "type": "mech",
+     "x": 51,
+     "y": 22,
+     "program": "guard",
+     "params": {
+      "radius": 12
+     }
+    }
+   ]
+  },
+  {
+   "at": 22,
+   "units": [
+    {
+     "type": "tank",
+     "x": 52,
+     "y": 23,
+     "program": "guard",
+     "params": {
+      "radius": 12
+     }
+    }
+   ]
+  },
+  {
+   "at": 32,
+   "units": [
+    {
+     "type": "tank",
+     "x": 60,
+     "y": 22,
+     "program": "guard",
+     "params": {
+      "radius": 12
+     }
+    }
+   ]
+  },
+  {
+   "at": 42,
+   "units": [
+    {
+     "type": "mech",
+     "x": 60,
+     "y": 14,
+     "program": "guard",
+     "params": {
+      "radius": 12
+     }
+    }
+   ]
+  },
+  {
+   "at": 52,
+   "units": [
+    {
+     "type": "tank",
+     "x": 48,
+     "y": 15,
+     "program": "guard",
+     "params": {
+      "radius": 12
+     }
+    }
+   ]
+  },
+  {
+   "at": 62,
+   "units": [
+    {
+     "type": "mech",
+     "x": 62,
+     "y": 20,
+     "program": "guard",
+     "params": {
+      "radius": 12
+     }
+    }
+   ]
+  },
+  {
+   "at": 72,
+   "units": [
+    {
+     "type": "tank",
+     "x": 46,
+     "y": 22,
+     "program": "guard",
+     "params": {
+      "radius": 12
+     }
+    }
+   ]
+  },
+  {
+   "at": 82,
+   "units": [
+    {
+     "type": "tank",
+     "x": 54,
+     "y": 22,
+     "program": "guard",
+     "params": {
+      "radius": 12
+     }
+    }
+   ]
+  }
+ ],
+ "repair": {
+  "below": 55
+ }
+}

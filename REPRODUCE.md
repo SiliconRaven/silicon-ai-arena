@@ -1,8 +1,8 @@
 # 成绩复算、重跑与命令行对战指南
 
-[返回首页](README.md) · [七款游戏正式成绩](results/README.md) · [限时、组队与批量赛](CHALLENGE.md) · [按轮次复刻编程工具](coding/README.md)
+[返回首页](README.md) · [八款游戏正式成绩](results/README.md) · [限时、组队与批量赛](CHALLENGE.md) · [按轮次复刻编程工具](coding/README.md)
 
-本页用于**查榜、离线复算节目里的 336,988 局正式成绩、重跑链球历史对局，以及用命令行指定视频选手跑单局或批量赛**。
+本页用于**查榜、离线复算节目里的 337,258 局正式成绩、重跑链球历史对局，以及用命令行指定视频选手跑单局或批量赛**。
 
 - 想让自己的 AI 写个程序和视频选手打一局（免 Docker），直接看 [首页路线 1](README.md#自己玩让-ai-写程序和视频选手对打)。
 - 想复刻节目的限时倒计时、多模型组队沟通或大样本循环赛，看 [CHALLENGE.md](CHALLENGE.md)。
@@ -10,10 +10,10 @@
 
 | 本页可以做什么 | 跳转 | 需要什么 |
 |---|---|---|
-| 查节目里的名次、逐局比分与计分口径 | [七款游戏正式成绩](results/README.md) | 无需下载，直接在 GitHub 查看 |
+| 查节目里的名次、逐局比分与计分口径 | [八款游戏正式成绩](results/README.md) | 无需下载，直接在 GitHub 查看 |
 | 看七款游戏的失败模式、代码改版效果与排名变化 | [评测与分析](analysis/README.md) | 在线读报告，或在根目录用 Python 3.10+ 运行 `python -m analysis` |
 | 查每位选手写代码用了多少 Token、折合多少美元 | [分轮用量和 API 折合费用](results/effort.md) · [公开数据](results/effort.json) | 在线查表或用 Python 离线核对 |
-| 离线核对全部 7 款游戏的正式榜 | [复算各款游戏的正式榜](#复算各款游戏的正式榜) | 仅需 Python 3.10+ |
+| 离线核对全部 8 款游戏的正式榜 | [复算各款游戏的正式榜](#复算各款游戏的正式榜) | 仅需 Python 3.10+ |
 | 校验链球下半场数据与 16 份公开源码 | [复算链球正式榜](#复算链球正式榜) | 仅需 Python 3.10+ |
 | 用原地图、席位和种子重新执行链球某一场 | [重跑一场正式比赛](#重跑一场正式比赛) | Python 3.10+ 与 C++17 `g++`（或 Docker） |
 | 指定视频选手新打一局并看回放 | [跑一局看回放](#跑一局看回放) · [八款游戏的单局命令](#八款游戏的单局命令) | Python 3.10+（除机器人小队外还需 `g++`） |
@@ -45,7 +45,7 @@ Windows 如只有 `py -3`，或 Linux / WSL 如只有 `python3`，请把后续�
 
 ## 复算各款游戏的正式榜
 
-在根目录运行第一行核对全部七款游戏；只想核对某一款时用第二行，把 `escort` 换成 `chain`、`mech`、`knockback`、`smash`、`dungeon`、`element` 或 `element-teams` 都可以：
+在根目录运行第一行核对全部八款游戏；只想核对某一款时用第二行，把 `escort` 换成 `chain`、`mech`、`knockback`、`smash`、`dungeon`、`element`、`element-teams` 或 `siege` 都可以：
 
 ```sh
 python -m arena.verify_results
@@ -55,7 +55,7 @@ python -m arena.verify_results escort
 脚本离线读取[逐局数据](results/README.md#数据怎么核对)，校验文件并按当时计分规则复算，不会编译或运行选手代码，不需要第三方 Python 包。全量运行结束时应看到：
 
 ```text
-逐局复算通过。去重后计入排名 336,988 局。
+逐局复算通过。去重后计入排名 337,258 局。
 另核对 Helium 增补 44,736 局、Claude Opus 5.6 增补 29,016 局，不计入正式排名。
 ```
 
@@ -182,7 +182,7 @@ python -m arena.public_match --game element-teams --team0 yellow-final --team1 g
 
 **基地攻防**（两位选手，先写的先守。同一张图打两局，第二局换边）
 ```sh
-python -m arena.public_match --game siege --opponents marshal skyhammer --map outpost --games 2
+python -m arena.public_match --game siege --opponents astra opus --map outpost --games 2
 ```
 
 **命令行打完后怎么回看？** 根据终端输出的 `output` 目录名打开 `output/<目录名>/summary.json`：

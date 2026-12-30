@@ -1,0 +1,633 @@
+{
+ "build": [
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 21
+  },
+  {
+   "type": "interceptor",
+   "x": 53,
+   "y": 18,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "interceptor",
+   "x": 60,
+   "y": 18,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "interceptor",
+   "x": 56,
+   "y": 15,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "interceptor",
+   "x": 56,
+   "y": 22,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "autocannon",
+   "x": 61,
+   "y": 21,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "aa_gun",
+   "x": 61,
+   "y": 23,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "autocannon",
+   "x": 59,
+   "y": 24,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "aa_gun",
+   "x": 57,
+   "y": 24,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "autocannon",
+   "x": 54,
+   "y": 23,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 21,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 18,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 53,
+   "y": 16,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 53,
+   "y": 14,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 55,
+   "y": 13,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 58,
+   "y": 14,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 61,
+   "y": 15,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "mg_tower",
+   "x": 60,
+   "y": 20,
+   "program": "turret",
+   "priority": "car"
+  },
+  {
+   "type": "mg_tower",
+   "x": 58,
+   "y": 22,
+   "program": "turret",
+   "priority": "car"
+  },
+  {
+   "type": "mg_tower",
+   "x": 55,
+   "y": 22,
+   "program": "turret",
+   "priority": "car"
+  },
+  {
+   "type": "mg_tower",
+   "x": 54,
+   "y": 21,
+   "program": "turret",
+   "priority": "car"
+  },
+  {
+   "type": "mg_tower",
+   "x": 52,
+   "y": 17,
+   "program": "turret",
+   "priority": "car"
+  },
+  {
+   "type": "mg_tower",
+   "x": 55,
+   "y": 15,
+   "program": "turret",
+   "priority": "car"
+  },
+  {
+   "type": "mg_tower",
+   "x": 60,
+   "y": 13,
+   "program": "turret",
+   "priority": "car"
+  },
+  {
+   "type": "mg_tower",
+   "x": 60,
+   "y": 17,
+   "program": "turret",
+   "priority": "car"
+  },
+  {
+   "type": "autocannon",
+   "x": 60,
+   "y": 28,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "missile",
+   "x": 56,
+   "y": 29,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "at_gun",
+   "x": 54,
+   "y": 25,
+   "program": "turret",
+   "priority": "tank"
+  },
+  {
+   "type": "aa_gun",
+   "x": 51,
+   "y": 25,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "autocannon",
+   "x": 49,
+   "y": 23,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "missile",
+   "x": 49,
+   "y": 14,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "at_gun",
+   "x": 51,
+   "y": 12,
+   "program": "turret",
+   "priority": "tank"
+  },
+  {
+   "type": "aa_gun",
+   "x": 54,
+   "y": 11,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "autocannon",
+   "x": 57,
+   "y": 10,
+   "program": "turret",
+   "priority": "nearest"
+  },
+  {
+   "type": "missile",
+   "x": 60,
+   "y": 10,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 13
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 13
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 13
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 24
+  },
+  {
+   "type": "mine",
+   "x": 51,
+   "y": 17
+  },
+  {
+   "type": "mine",
+   "x": 50,
+   "y": 21
+  },
+  {
+   "type": "mine",
+   "x": 49,
+   "y": 17
+  },
+  {
+   "type": "mine",
+   "x": 48,
+   "y": 23
+  },
+  {
+   "type": "mine",
+   "x": 47,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 46,
+   "y": 23
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 16
+  }
+ ],
+ "units": [
+  {
+   "type": "tank",
+   "x": 62,
+   "y": 13,
+   "program": "guard",
+   "params": {
+    "leash": 15
+   }
+  },
+  {
+   "type": "tank",
+   "x": 57,
+   "y": 27,
+   "program": "guard",
+   "params": {
+    "leash": 15
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 33,
+   "y": 3,
+   "program": "guard",
+   "params": {
+    "leash": 20,
+    "drop_val": 120
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 49,
+   "y": 9,
+   "program": "guard",
+   "params": {
+    "leash": 20,
+    "drop_val": 120
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 36,
+   "y": 20,
+   "program": "guard",
+   "params": {
+    "leash": 20,
+    "drop_val": 120
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 47,
+   "y": 29,
+   "program": "guard",
+   "params": {
+    "leash": 20,
+    "drop_val": 120
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 6,
+   "build": [],
+   "units": [
+    {
+     "type": "tank",
+     "x": 58,
+     "y": 27,
+     "program": "guard"
+    },
+    {
+     "type": "gun_truck",
+     "x": 62,
+     "y": 26,
+     "program": "guard",
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 12,
+   "build": [
+    {
+     "type": "mg_tower",
+     "x": 53,
+     "y": 20,
+     "program": "turret",
+     "priority": "car"
+    }
+   ],
+   "units": [
+    {
+     "type": "jet",
+     "x": 54,
+     "y": 28,
+     "program": "guard",
+     "bomb": true
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "build": [],
+   "units": [
+    {
+     "type": "tank",
+     "x": 53,
+     "y": 28,
+     "program": "guard"
+    },
+    {
+     "type": "tank",
+     "x": 55,
+     "y": 9,
+     "program": "guard"
+    }
+   ]
+  },
+  {
+   "at": 28,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 59,
+     "y": 22,
+     "program": "turret",
+     "priority": "nearest"
+    }
+   ],
+   "units": []
+  },
+  {
+   "at": 36,
+   "build": [],
+   "units": [
+    {
+     "type": "tank",
+     "x": 52,
+     "y": 10,
+     "program": "guard"
+    },
+    {
+     "type": "gun_truck",
+     "x": 52,
+     "y": 28,
+     "program": "guard",
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 44,
+   "build": [
+    {
+     "type": "mine",
+     "x": 47,
+     "y": 23
+    },
+    {
+     "type": "mine",
+     "x": 46,
+     "y": 16
+    },
+    {
+     "type": "autocannon",
+     "x": 51,
+     "y": 15,
+     "program": "turret",
+     "priority": "nearest"
+    }
+   ],
+   "units": []
+  },
+  {
+   "at": 54,
+   "build": [],
+   "units": [
+    {
+     "type": "tank",
+     "x": 54,
+     "y": 9,
+     "program": "guard"
+    },
+    {
+     "type": "tank",
+     "x": 54,
+     "y": 29,
+     "program": "guard"
+    }
+   ]
+  },
+  {
+   "at": 64,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 57,
+     "y": 12,
+     "program": "turret",
+     "priority": "nearest"
+    }
+   ],
+   "units": [
+    {
+     "type": "jet",
+     "x": 49,
+     "y": 26,
+     "program": "guard",
+     "bomb": true
+    }
+   ]
+  }
+ ],
+ "repair": {
+  "below": 70
+ }
+}

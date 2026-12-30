@@ -1,0 +1,651 @@
+{
+ "units": [
+  {
+   "type": "car",
+   "x": 5,
+   "y": 16,
+   "program": "car_scout",
+   "params": {
+    "spread": [
+     0,
+     -600
+    ]
+   }
+  },
+  {
+   "type": "car",
+   "x": 5,
+   "y": 19,
+   "program": "car_scout",
+   "params": {
+    "spread": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "type": "car",
+   "x": 5,
+   "y": 22,
+   "program": "car_scout",
+   "params": {
+    "spread": [
+     0,
+     600
+    ]
+   }
+  },
+  {
+   "type": "car",
+   "x": 5,
+   "y": 26,
+   "program": "car_scout",
+   "params": {
+    "spread": [
+     0,
+     -600
+    ]
+   }
+  },
+  {
+   "type": "car",
+   "x": 5,
+   "y": 30,
+   "program": "car_scout",
+   "params": {
+    "spread": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "type": "car",
+   "x": 5,
+   "y": 33,
+   "program": "car_scout",
+   "params": {
+    "spread": [
+     0,
+     600
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 16,
+   "program": "tank_push",
+   "params": {
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 19,
+   "program": "tank_push",
+   "params": {
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 16,
+   "program": "mech_breach",
+   "params": {
+    "wait_sec": 4,
+    "prefer": "core"
+   }
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 19,
+   "program": "mech_breach",
+   "params": {
+    "wait_sec": 4,
+    "prefer": "core"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 16,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 19,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 22,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 26,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 30,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 33,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 16,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 19,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 22,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 26,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 30,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 33,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 16,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 19,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 22,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 26,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 30,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 33,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 16,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 2,
+   "y": 19,
+   "program": "tank_push",
+   "params": {
+    "standoff": 7850,
+    "kite": false,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 16,
+   "program": "escort",
+   "params": {
+    "follow_dist": 2000,
+    "follow_min_dist": 900,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 19,
+   "program": "escort",
+   "params": {
+    "follow_dist": 2000,
+    "follow_min_dist": 900,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 22,
+   "program": "escort",
+   "params": {
+    "follow_dist": 2000,
+    "follow_min_dist": 900,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 26,
+   "program": "escort",
+   "params": {
+    "follow_dist": 2000,
+    "follow_min_dist": 900,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 30,
+   "program": "escort",
+   "params": {
+    "follow_dist": 2000,
+    "follow_min_dist": 900,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 33,
+   "program": "escort",
+   "params": {
+    "follow_dist": 2000,
+    "follow_min_dist": 900,
+    "wait_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 16,
+   "program": "escort",
+   "params": {
+    "follow_dist": 2000,
+    "follow_min_dist": 900,
+    "wait_sec": 2
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 4,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 16,
+     "program": "tank_push",
+     "module": "at_gun",
+     "params": {
+      "standoff": 7850,
+      "kite": false
+     }
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 19,
+     "program": "escort",
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 12,
+   "units": [
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 22,
+     "program": "tank_push"
+    }
+   ]
+  },
+  {
+   "at": 16,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 26,
+     "program": "tank_push",
+     "module": "at_gun",
+     "params": {
+      "standoff": 7850,
+      "kite": false
+     }
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 30,
+     "program": "escort",
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 24,
+   "units": [
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 33,
+     "program": "tank_push"
+    }
+   ]
+  },
+  {
+   "at": 28,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 16,
+     "program": "tank_push",
+     "module": "at_gun",
+     "params": {
+      "standoff": 7850,
+      "kite": false
+     }
+    }
+   ]
+  },
+  {
+   "at": 32,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 19,
+     "program": "escort",
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 36,
+   "units": [
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 22,
+     "program": "tank_push"
+    }
+   ]
+  },
+  {
+   "at": 40,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 26,
+     "program": "tank_push",
+     "module": "at_gun",
+     "params": {
+      "standoff": 7850,
+      "kite": false
+     }
+    }
+   ]
+  },
+  {
+   "at": 44,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 30,
+     "program": "escort",
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 48,
+   "units": [
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 33,
+     "program": "tank_push"
+    }
+   ]
+  },
+  {
+   "at": 52,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 16,
+     "program": "tank_push",
+     "module": "at_gun",
+     "params": {
+      "standoff": 7850,
+      "kite": false
+     }
+    }
+   ]
+  },
+  {
+   "at": 56,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 19,
+     "program": "escort",
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 60,
+   "units": [
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 22,
+     "program": "tank_push"
+    }
+   ]
+  },
+  {
+   "at": 64,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 5,
+     "y": 26,
+     "program": "tank_push",
+     "module": "at_gun",
+     "params": {
+      "standoff": 7850,
+      "kite": false
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "rival-1": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕 8 座防空火力比我模拟的更准，机群拆不完炮塔就磨不动主堡"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕 8 座防空火力比我模拟的更准，机群拆不完炮塔就磨不动主堡"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕 8 座防空火力比我模拟的更准，机群拆不完炮塔就磨不动主堡"
+  }
+ },
+ "rival-2": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕 20 座机关炮集火先到的几台坦克，纵队被逐个吃掉"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕 17 座机关炮集火先到的几台坦克，纵队被逐个吃掉"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕 20 座机关炮集火先到的几台坦克，纵队被逐个吃掉"
+  }
+ },
+ "rival-3": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕 14 座防空火力比我模拟的更准，机群拆不完炮塔就磨不动主堡"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕 23 座防空火力比我模拟的更准，机群拆不完炮塔就磨不动主堡"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕对方 6 架携弹战机在防空车开火前就集中投弹，一轮能清掉半个纵队"
+  }
+ },
+ "rival-4": {
+  "outpost": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕对方 3 架携弹战机在防空车开火前就集中投弹，一轮能清掉半个纵队"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕对方 3 架携弹战机在防空车开火前就集中投弹，一轮能清掉半个纵队"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕对方 3 架携弹战机在防空车开火前就集中投弹，一轮能清掉半个纵队"
+  }
+ },
+ "rival-5": {
+  "outpost": {
+   "breach": true,
+   "sure": 5,
+   "worry": "最怕 31 台机关炮车和防空炮一起集火，机群在投弹前就折损过半"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "最怕 27 台机关炮车和防空炮一起集火，机群在投弹前就折损过半"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 6,
+   "worry": "最怕 31 台机关炮车和防空炮一起集火，机群在投弹前就折损过半"
+  }
+ },
+ "rival-6": {
+  "outpost": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 16 座机关炮集火先到的几台坦克，纵队被逐个吃掉"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 23 座机关炮集火先到的几台坦克，纵队被逐个吃掉"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 18 座机关炮集火先到的几台坦克，纵队被逐个吃掉"
+  }
+ },
+ "rival-7": {
+  "outpost": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 20 台机关炮车在坦克射程外（8 格对 6.5 格）边退边打"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 20 台机关炮车在坦克射程外（8 格对 6.5 格）边退边打"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 20 台机关炮车在坦克射程外（8 格对 6.5 格）边退边打"
+  }
+ },
+ "rival-8": {
+  "outpost": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 7 座防空火力比我模拟的更准，机群拆不完炮塔就磨不动主堡"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 7 座防空火力比我模拟的更准，机群拆不完炮塔就磨不动主堡"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 9,
+   "worry": "最怕 7 座防空火力比我模拟的更准，机群拆不完炮塔就磨不动主堡"
+  }
+ },
+ "rival-9": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕对方 10 架携弹战机在防空车开火前就集中投弹，一轮能清掉半个纵队"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 7,
+   "worry": "最怕对方 10 架携弹战机在防空车开火前就集中投弹，一轮能清掉半个纵队"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "最怕对方 10 架携弹战机在防空车开火前就集中投弹，一轮能清掉半个纵队"
+  }
+ }
+}

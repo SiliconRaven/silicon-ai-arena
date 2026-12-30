@@ -1,0 +1,1642 @@
+{
+ "units": [
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 4,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "unit_bias": 320,
+    "focus_core": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 4,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "unit_bias": 320,
+    "focus_core": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 5,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "unit_bias": 320,
+    "focus_core": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 5,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "unit_bias": 320,
+    "focus_core": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 6,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "unit_bias": 320,
+    "focus_core": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 6,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "unit_bias": 320,
+    "focus_core": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 7,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "unit_bias": 320,
+    "focus_core": true
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 7,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "unit_bias": 320,
+    "focus_core": true
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     4
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     4
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     4
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     5
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     5
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     5
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     6
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     6
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     6
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     6
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     6
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 7,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     7
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 7,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     7
+    ],
+    "go_sec": 4,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "air_bias": 0,
+    "prefer": "gun_truck"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "aa_gun",
+   "x": 2,
+   "y": 3,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     3
+    ],
+    "go_sec": 3,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "aa_gun",
+   "x": 2,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     4
+    ],
+    "go_sec": 3,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "aa_gun",
+   "x": 2,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     5
+    ],
+    "go_sec": 3,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "aa_gun",
+   "x": 2,
+   "y": 7,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     7
+    ],
+    "go_sec": 3,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "aa_gun",
+   "x": 2,
+   "y": 8,
+   "program": "escort",
+   "params": {
+    "rally": [
+     4,
+     8
+    ],
+    "go_sec": 3,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none"
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 1,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "rally": [
+     3,
+     4
+    ],
+    "go_sec": 3,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "ix": 0,
+    "n": 3
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 1,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "rally": [
+     3,
+     6
+    ],
+    "go_sec": 3,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "ix": 1,
+    "n": 3
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 1,
+   "y": 7,
+   "program": "escort",
+   "params": {
+    "rally": [
+     3,
+     7
+    ],
+    "go_sec": 3,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "ix": 2,
+    "n": 3
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 4,
+   "program": "siege",
+   "params": {
+    "rally": [
+     4,
+     4
+    ],
+    "go_sec": 10,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "focus_core": true,
+    "ignore_units": true
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 5,
+   "program": "siege",
+   "params": {
+    "rally": [
+     4,
+     5
+    ],
+    "go_sec": 10,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "focus_core": true,
+    "ignore_units": true
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 6,
+   "program": "siege",
+   "params": {
+    "rally": [
+     4,
+     6
+    ],
+    "go_sec": 10,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "focus_core": true,
+    "ignore_units": true
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 7,
+   "program": "siege",
+   "params": {
+    "rally": [
+     4,
+     7
+    ],
+    "go_sec": 10,
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "spread": 0,
+    "focus_core": true,
+    "ignore_units": true
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 8,
+   "units": [
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 4,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 5,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 6,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 7,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 30,
+   "units": [
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 4,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 5,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 6,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 7,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    }
+   ]
+  },
+  {
+   "at": 52,
+   "units": [
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 4,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 5,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 6,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    },
+    {
+     "type": "mech",
+     "x": 5,
+     "y": 7,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "spread": 0,
+      "focus_core": true,
+      "ignore_units": true
+     }
+    }
+   ]
+  }
+ ]
+}

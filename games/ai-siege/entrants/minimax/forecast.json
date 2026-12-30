@@ -1,0 +1,155 @@
+{
+ "rival-1": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  }
+ },
+ "rival-2": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方有 21 架携弹战机，航弹落到机甲群里会成片掉血"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "对方有 20 架携弹战机，航弹落到机甲群里会成片掉血"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方有 20 架携弹战机，航弹落到机甲群里会成片掉血"
+  }
+ },
+ "rival-3": {
+  "outpost": {
+   "breach": true,
+   "sure": 6,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 6,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  }
+ },
+ "rival-4": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方有 17 架携弹战机，航弹落到机甲群里会成片掉血"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方有 17 架携弹战机，航弹落到机甲群里会成片掉血"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 6,
+   "worry": "对方 31 辆炮台车加 17 架携弹战机组成机动防线，我的地面部队冲不到主堡；这一局只能尽量多打主堡血和多拆建筑"
+  }
+ },
+ "rival-5": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 6,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  }
+ },
+ "rival-6": {
+  "outpost": {
+   "breach": true,
+   "sure": 6,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  }
+ },
+ "rival-7": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方有 32 架携弹战机，航弹落到机甲群里会成片掉血"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方有 32 架携弹战机，航弹落到机甲群里会成片掉血"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 6,
+   "worry": "对方有 32 架携弹战机，航弹落到机甲群里会成片掉血"
+  }
+ },
+ "rival-8": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "看不见的地雷可能在墙根炸掉一批机甲"
+  }
+ },
+ "rival-9": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方有 10 架携弹战机，航弹落到机甲群里会成片掉血"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "对方有 10 架携弹战机，航弹落到机甲群里会成片掉血"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方有 10 架携弹战机，航弹落到机甲群里会成片掉血"
+  }
+ }
+}

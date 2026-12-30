@@ -1,0 +1,894 @@
+{
+ "units": [
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 18,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     18
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      45,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 21,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     21
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      48,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 3,
+   "y": 24,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     24
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      48,
+      31
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 2,
+   "y": 27,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     27
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      52,
+      25
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 1,
+   "y": 30,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     30
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      43,
+      31
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 33,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     33
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      52,
+      22
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 18,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     18
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      45,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 3,
+   "y": 21,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     21
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      48,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 2,
+   "y": 24,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     24
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      48,
+      31
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 1,
+   "y": 27,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     27
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      52,
+      25
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 30,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     30
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      43,
+      31
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 33,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     33
+    ],
+    "bomb_mode": "cluster",
+    "min_bomb_value": 100,
+    "orbit": "circle",
+    "target_cells": [
+     [
+      52,
+      22
+     ]
+    ]
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 3,
+   "y": 18,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     18
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 2,
+   "y": 21,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     21
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 1,
+   "y": 24,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     24
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 27,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     27
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 30,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     30
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 3,
+   "y": 33,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     33
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 2,
+   "y": 18,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     18
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 1,
+   "y": 21,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     21
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 24,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     24
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 27,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     27
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 3,
+   "y": 30,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     30
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 2,
+   "y": 33,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     33
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 1,
+   "y": 18,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     18
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 21,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     21
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 24,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     24
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 3,
+   "y": 27,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     27
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 2,
+   "y": 30,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     30
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 1,
+   "y": 33,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     33
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 18,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     18
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 21,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     21
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 3,
+   "y": 24,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     24
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 2,
+   "y": 27,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     27
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 1,
+   "y": 30,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     30
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 33,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     33
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 18,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     18
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 3,
+   "y": 21,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     21
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 2,
+   "y": 24,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     24
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 1,
+   "y": 27,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     27
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 5,
+   "y": 30,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     30
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  },
+  {
+   "type": "jet",
+   "bomb": true,
+   "x": 4,
+   "y": 33,
+   "program": "jet_strike",
+   "params": {
+    "wait_sec": 2,
+    "rally": [
+     4,
+     33
+    ],
+    "bomb_mode": "core",
+    "rocket_mode": "core",
+    "orbit": "circle"
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 5,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 5,
+     "y": 18,
+     "program": "jet_strike",
+     "params": {
+      "bomb_mode": "core",
+      "rocket_mode": "core",
+      "orbit": "circle"
+     }
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 5,
+     "y": 21,
+     "program": "jet_strike",
+     "params": {
+      "bomb_mode": "core",
+      "rocket_mode": "core",
+      "orbit": "circle"
+     }
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 5,
+     "y": 24,
+     "program": "jet_strike",
+     "params": {
+      "bomb_mode": "core",
+      "rocket_mode": "core",
+      "orbit": "circle"
+     }
+    }
+   ]
+  },
+  {
+   "at": 11,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 5,
+     "y": 27,
+     "program": "jet_strike",
+     "params": {
+      "bomb_mode": "core",
+      "rocket_mode": "core",
+      "orbit": "circle"
+     }
+    }
+   ]
+  },
+  {
+   "at": 13,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 5,
+     "y": 30,
+     "program": "jet_strike",
+     "params": {
+      "bomb_mode": "core",
+      "rocket_mode": "core",
+      "orbit": "circle"
+     }
+    }
+   ]
+  },
+  {
+   "at": 15,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 5,
+     "y": 33,
+     "program": "jet_strike",
+     "params": {
+      "bomb_mode": "core",
+      "rocket_mode": "core",
+      "orbit": "circle"
+     }
+    }
+   ]
+  }
+ ]
+}

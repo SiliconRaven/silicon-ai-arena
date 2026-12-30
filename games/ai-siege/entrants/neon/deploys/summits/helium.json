@@ -1,0 +1,1789 @@
+{
+ "units": [
+  {
+   "type": "car",
+   "x": 5,
+   "y": 4,
+   "program": "scout",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "sweep": 0
+   }
+  },
+  {
+   "type": "car",
+   "x": 5,
+   "y": 7,
+   "program": "scout",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "sweep": 0
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 5,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 6,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 7,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 3,
+   "y": 7,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "autocannon",
+   "x": 2,
+   "y": 7,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "none",
+    "keep_safe": true,
+    "standoff": 9000,
+    "prefer": "gun_truck",
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 4,
+   "y": 4,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 4,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 4,
+   "y": 4,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 5,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 4,
+   "y": 5,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 5,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 4,
+   "y": 5,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 6,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 4,
+   "y": 6,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 6,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 4,
+   "y": 6,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 6,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 4,
+   "y": 7,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 3,
+   "y": 7,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "at_gun",
+   "x": 4,
+   "y": 7,
+   "program": "siege",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "snipe": true,
+    "standoff": 8900,
+    "focus_core": true,
+    "unit_bias": 320,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 2,
+   "y": 4,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "gun_truck",
+    "offset": 1000,
+    "keep_safe": true,
+    "standoff": 9100,
+    "ix": 0,
+    "n": 2,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  },
+  {
+   "type": "gun_truck",
+   "module": "interceptor",
+   "x": 2,
+   "y": 7,
+   "program": "escort",
+   "params": {
+    "route": [
+     [
+      15,
+      5
+     ],
+     [
+      27,
+      11
+     ],
+     [
+      39,
+      4
+     ],
+     [
+      50,
+      9
+     ],
+     [
+      57,
+      19
+     ]
+    ],
+    "follow": "gun_truck",
+    "offset": 1000,
+    "keep_safe": true,
+    "standoff": 9100,
+    "ix": 1,
+    "n": 2,
+    "rally": [
+     10,
+     5
+    ],
+    "go_sec": 2
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 62,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "at_gun",
+     "x": 5,
+     "y": 4,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "snipe": true,
+      "standoff": 8900,
+      "focus_core": true,
+      "unit_bias": 320
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "at_gun",
+     "x": 5,
+     "y": 5,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "snipe": true,
+      "standoff": 8900,
+      "focus_core": true,
+      "unit_bias": 320
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "at_gun",
+     "x": 5,
+     "y": 6,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "snipe": true,
+      "standoff": 8900,
+      "focus_core": true,
+      "unit_bias": 320
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "at_gun",
+     "x": 5,
+     "y": 7,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "snipe": true,
+      "standoff": 8900,
+      "focus_core": true,
+      "unit_bias": 320
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 4,
+     "y": 5,
+     "program": "escort",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "follow": "none",
+      "keep_safe": true,
+      "standoff": 9000,
+      "prefer": "gun_truck"
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "interceptor",
+     "x": 3,
+     "y": 5,
+     "program": "escort",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "follow": "gun_truck",
+      "offset": 1000,
+      "keep_safe": true,
+      "standoff": 9100,
+      "ix": 0,
+      "n": 2
+     }
+    }
+   ]
+  },
+  {
+   "at": 74,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "at_gun",
+     "x": 5,
+     "y": 4,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "snipe": true,
+      "standoff": 8900,
+      "focus_core": true,
+      "unit_bias": 320
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "at_gun",
+     "x": 5,
+     "y": 5,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "snipe": true,
+      "standoff": 8900,
+      "focus_core": true,
+      "unit_bias": 320
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "at_gun",
+     "x": 5,
+     "y": 6,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "snipe": true,
+      "standoff": 8900,
+      "focus_core": true,
+      "unit_bias": 320
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "at_gun",
+     "x": 5,
+     "y": 7,
+     "program": "siege",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "snipe": true,
+      "standoff": 8900,
+      "focus_core": true,
+      "unit_bias": 320
+     }
+    },
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 4,
+     "y": 5,
+     "program": "escort",
+     "params": {
+      "route": [
+       [
+        15,
+        5
+       ],
+       [
+        27,
+        11
+       ],
+       [
+        39,
+        4
+       ],
+       [
+        50,
+        9
+       ],
+       [
+        57,
+        19
+       ]
+      ],
+      "follow": "none",
+      "keep_safe": true,
+      "standoff": 9000,
+      "prefer": "gun_truck"
+     }
+    }
+   ]
+  }
+ ]
+}

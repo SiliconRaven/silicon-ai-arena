@@ -23,7 +23,7 @@
 | **机甲大战**<br>[指南](games/ai-mech/README.md) · [规则](games/ai-mech/workspace/RULES.md) | 2v2 战术对抗，每队共用 140 金预算，12 张地图。内置两轮团体赛与双机单人赛全部 64 席与 3D 回放。 | [workspace.zip](games/ai-mech/workspace.zip) | `workspace/round-1/`（或 `round-2/`，在 `starter/` 内开发） | `starter/submission/`（单人双机为 `submission-solo/mech-1` 与 `mech-2`） | `~/.mech-lab/clock.json`（默认 60 分钟） |
 | **元素反应乱斗**<br>[指南](games/ai-element/README.md) · [规则](games/ai-element/workspace/RULES.md) | 2–8 人在六张地图上用火、水、雷、冰、风互相攻击。内置第二轮 12 位正式选手、第一轮 13 份程序和 4 种陪练。 | [workspace.zip](games/ai-element/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`） | 见[元素指南](games/ai-element/README.md#2-怎么计时以及怎么改时长) |
 | **元素反应乱斗 · 团队赛**<br>[指南](games/ai-element-teams/README.md) · [规则](games/ai-element-teams/workspace/RULES.md) | 三人一队，两队到四队在七张地图上对打，会误伤队友。内置淘汰赛四支队伍和决赛两支队伍的程序与阵型、4 种陪练。 | [workspace.zip](games/ai-element-teams/workspace.zip) | `workspace/` | `workspace/`（根目录含 `bot.cpp`，可另加 `bot2.cpp`、`bot3.cpp`、`formation.json`） | 见[元素团队赛指南](games/ai-element-teams/README.md#2-怎么计时以及怎么改时长) |
-| **基地攻防**<br>[指南](games/ai-siege/README.md) · [规则](games/ai-siege/workspace/RULES.md) | 一方守主堡，一方派兵进攻，每个兵和炮塔各跑一个进程，三张地图，同图换边打两局。内置 4 种陪练。 | [workspace.zip](games/ai-siege/workspace.zip) | `workspace/` | `workspace/submission/`（含 `bot.cpp`、`bases/` 和 `deploys/`） | 见[攻防指南](games/ai-siege/README.md#2-怎么计时以及怎么改时长) |
+| **基地攻防**<br>[指南](games/ai-siege/README.md) · [规则](games/ai-siege/workspace/RULES.md) | 一方守主堡，一方派兵进攻，每个兵和炮塔各跑一个进程，三张地图，同图换边打两局。内置第一期十位选手的交卷和 4 种陪练。 | [workspace.zip](games/ai-siege/workspace.zip) | `workspace/` | `workspace/submission/`（含 `bot.cpp`、`bases/` 和 `deploys/`） | 见[攻防指南](games/ai-siege/README.md#2-怎么计时以及怎么改时长) |
 
 > 测评工作区保留节目原件与 SHA-256 校验，不包含赛务账号、在线练习服务、个人作答、队内邮箱或旧比赛回放。如只想给朋友单独打包某一款游戏的运行环境，可在网页控制台下载「单游戏离线包」。
 
@@ -92,8 +92,8 @@ py -3 -m arena.tournament --game element --players 2,4,8 --rounds 1 --workers 4
 # 元素反应乱斗团队赛：四支队伍，两队和四队同场各跑七张地图（49 局）
 py -3 -m arena.tournament --game element-teams --players 2,4 --rounds 7 --workers 2
 
-# 基地攻防：自己的程序对四种陪练，每张图换边各打一局（24 局）
-py -3 -m arena.tournament --game siege --entrants practice --bot "解压目录/workspace/submission" --focus --rounds 1 --workers 2
+# 基地攻防：自己的程序对十位选手，每张图换边各打一局（60 局）
+py -3 -m arena.tournament --game siege --bot "解压目录/workspace/submission" --focus --rounds 1 --workers 2
 ```
 
 常用参数：`--dry-run`（只预览）、`--workers N`（并行局数）、`--replays 20`（只保存前 20 局回放供抽查）、`--resume output/tournament-xxx`（中断后续跑）。Linux / WSL 将 `py -3` 换成 `python3`。

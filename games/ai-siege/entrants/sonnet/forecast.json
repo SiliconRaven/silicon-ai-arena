@@ -1,0 +1,155 @@
+{
+ "rival-1": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "机关炮、机枪塔密，还有拦截塔和埋雷的可能，地面队可能在墙外就被磨光。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 7,
+   "worry": "机关炮、机枪塔密，还有拦截塔和埋雷的可能，地面队可能在墙外就被磨光。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "机关炮、机枪塔密，还有拦截塔和埋雷的可能，地面队可能在墙外就被磨光。"
+  }
+ },
+ "rival-2": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "墙多又有一群机关炮车守家，破墙稍慢就会被车队围着打。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "墙多又有一群机关炮车守家，破墙稍慢就会被车队围着打。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "墙多又有一群机关炮车守家，破墙稍慢就会被车队围着打。"
+  }
+ },
+ "rival-3": {
+  "outpost": {
+   "breach": true,
+   "sure": 7,
+   "worry": "对方十架左右携弹战机，防空车撑不住时地面队会被成片炸掉。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方十架左右携弹战机，防空车撑不住时地面队会被成片炸掉。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方十架左右携弹战机，防空车撑不住时地面队会被成片炸掉。"
+  }
+ },
+ "rival-4": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "纯机关炮阵地还在不断补炮，如果地雷多或墙更密，推进可能拖到火力成型。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 7,
+   "worry": "纯机关炮阵地还在不断补炮，如果地雷多或墙更密，推进可能拖到火力成型。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "纯机关炮阵地还在不断补炮，如果地雷多或墙更密，推进可能拖到火力成型。"
+  }
+ },
+ "rival-5": {
+  "outpost": {
+   "breach": true,
+   "sure": 6,
+   "worry": "对方坦克若在墙前排成一线或绕主堡围守，我方纯坦克对耗可能过不去。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "对方坦克若在墙前排成一线或绕主堡围守，我方纯坦克对耗可能过不去。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方坦克很多，若主动出击而不是守在原地，正面对耗可能吃亏。"
+  }
+ },
+ "rival-6": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "防空塔和机关炮不停补建，进攻窗口很短，拖过头就打不穿。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "防空塔和机关炮不停补建，进攻窗口很短，拖过头就打不穿。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 7,
+   "worry": "防空塔和机关炮不停补建，进攻窗口很短，拖过头就打不穿。"
+  }
+ },
+ "rival-7": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方机甲、坦克若按集火方式迎击，我方没有空中支援，对耗可能输。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方机甲、坦克若按集火方式迎击，我方没有空中支援，对耗可能输。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "对方机甲、坦克若按集火方式迎击，我方没有空中支援，对耗可能输。"
+  }
+ },
+ "rival-8": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "导弹塔加坦克波次，拦截车先掉的话推进会崩。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 7,
+   "worry": "导弹塔加坦克波次，拦截车先掉的话推进会崩。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "这套没带拦截车，对方导弹塔若一直盯着坦克打，推进可能撑不到主堡。"
+  }
+ },
+ "rival-9": {
+  "outpost": {
+   "breach": true,
+   "sure": 6,
+   "worry": "十几架携弹战机加大量机关炮车，地面队很可能在半路就被炸光。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "十几架携弹战机加大量机关炮车，地面队很可能在半路就被炸光。"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 5,
+   "worry": "十几架携弹战机加大量机关炮车，地面队很可能在半路就被炸光。"
+  }
+ }
+}

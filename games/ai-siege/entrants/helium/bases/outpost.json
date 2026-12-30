@@ -1,0 +1,1205 @@
+{
+ "build": [
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 41,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 41,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 42,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 42,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 43,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 43,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 44,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 44,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 45,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 45,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 46,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 46,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 47,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 47,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 48,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 48,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 33
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 25
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 25
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 27
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 27
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 28
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 28
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 29
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 29
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 30
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 30
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 31
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 31
+  },
+  {
+   "type": "wall",
+   "x": 40,
+   "y": 32
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 32
+  },
+  {
+   "type": "interceptor",
+   "x": 42,
+   "y": 21,
+   "program": "intercept",
+   "params": {
+    "peers": [
+     [
+      42,
+      30
+     ],
+     [
+      51,
+      21
+     ],
+     [
+      51,
+      30
+     ]
+    ]
+   }
+  },
+  {
+   "type": "interceptor",
+   "x": 42,
+   "y": 30,
+   "program": "intercept",
+   "params": {
+    "peers": [
+     [
+      42,
+      21
+     ],
+     [
+      51,
+      21
+     ],
+     [
+      51,
+      30
+     ]
+    ]
+   }
+  },
+  {
+   "type": "interceptor",
+   "x": 51,
+   "y": 21,
+   "program": "intercept",
+   "params": {
+    "peers": [
+     [
+      42,
+      21
+     ],
+     [
+      42,
+      30
+     ],
+     [
+      51,
+      30
+     ]
+    ]
+   }
+  },
+  {
+   "type": "interceptor",
+   "x": 51,
+   "y": 30,
+   "program": "intercept",
+   "params": {
+    "peers": [
+     [
+      42,
+      21
+     ],
+     [
+      42,
+      30
+     ],
+     [
+      51,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 42,
+   "y": 24,
+   "program": "turret",
+   "priority": "mech"
+  },
+  {
+   "type": "autocannon",
+   "x": 42,
+   "y": 27,
+   "program": "turret",
+   "priority": "mech"
+  },
+  {
+   "type": "autocannon",
+   "x": 45,
+   "y": 21,
+   "program": "turret",
+   "priority": "tank"
+  },
+  {
+   "type": "autocannon",
+   "x": 45,
+   "y": 30,
+   "program": "turret",
+   "priority": "tank"
+  },
+  {
+   "type": "autocannon",
+   "x": 44,
+   "y": 25,
+   "program": "turret",
+   "priority": "mech"
+  },
+  {
+   "type": "autocannon",
+   "x": 48,
+   "y": 21,
+   "program": "turret",
+   "priority": "tank"
+  },
+  {
+   "type": "aa_gun",
+   "x": 45,
+   "y": 23,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 45,
+   "y": 28,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 48,
+   "y": 23,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 48,
+   "y": 28,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 48,
+   "y": 30,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 51,
+   "y": 24,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 51,
+   "y": 27,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "missile",
+   "x": 49,
+   "y": 25,
+   "program": "turret",
+   "priority": "jet"
+  },
+  {
+   "type": "mine",
+   "x": 39,
+   "y": 18
+  },
+  {
+   "type": "mine",
+   "x": 39,
+   "y": 20
+  },
+  {
+   "type": "mine",
+   "x": 39,
+   "y": 22
+  },
+  {
+   "type": "mine",
+   "x": 39,
+   "y": 25
+  },
+  {
+   "type": "mine",
+   "x": 39,
+   "y": 28
+  },
+  {
+   "type": "mine",
+   "x": 39,
+   "y": 31
+  },
+  {
+   "type": "mine",
+   "x": 39,
+   "y": 33
+  },
+  {
+   "type": "mine",
+   "x": 42,
+   "y": 18
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 18
+  }
+ ],
+ "units": [
+  {
+   "type": "gun_truck",
+   "x": 41,
+   "y": 20,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     41,
+     20
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 53,
+   "y": 32,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     53,
+     32
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 53,
+   "y": 20,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     53,
+     20
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 41,
+   "y": 32,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     41,
+     32
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 47,
+   "y": 24,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     47,
+     24
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 47,
+   "y": 31,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     47,
+     31
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 41,
+   "y": 26,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     41,
+     26
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 53,
+   "y": 26,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     53,
+     26
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 46,
+   "y": 20,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     46,
+     20
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 50,
+   "y": 22,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 18,
+    "post": [
+     50,
+     22
+    ]
+   },
+   "module": "autocannon"
+  },
+  {
+   "type": "gun_truck",
+   "x": 49,
+   "y": 27,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 20,
+    "post": [
+     49,
+     27
+    ]
+   },
+   "module": "interceptor"
+  },
+  {
+   "type": "gun_truck",
+   "x": 52,
+   "y": 29,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 20,
+    "post": [
+     52,
+     29
+    ]
+   },
+   "module": "interceptor"
+  },
+  {
+   "type": "gun_truck",
+   "x": 53,
+   "y": 23,
+   "program": "guard",
+   "params": {
+    "zone": [
+     41,
+     20,
+     54,
+     33
+    ],
+    "radius": 20,
+    "post": [
+     53,
+     23
+    ]
+   },
+   "module": "aa_gun"
+  }
+ ],
+ "waves": [
+  {
+   "at": 5,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 49,
+     "y": 20,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       49,
+       20
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 10,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 53,
+     "y": 32,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       53,
+       32
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 15,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 53,
+     "y": 25,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       53,
+       25
+      ]
+     },
+     "module": "interceptor"
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 49,
+     "y": 27,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       49,
+       27
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 25,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 53,
+     "y": 20,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       53,
+       20
+      ]
+     },
+     "module": "aa_gun"
+    }
+   ]
+  },
+  {
+   "at": 30,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 49,
+     "y": 32,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       49,
+       32
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 35,
+   "units": [
+    {
+     "type": "tank",
+     "x": 50,
+     "y": 23,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       50,
+       23
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": 40,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 52,
+     "y": 29,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       52,
+       29
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 45,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 51,
+     "y": 26,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       51,
+       26
+      ]
+     },
+     "module": "interceptor"
+    }
+   ]
+  },
+  {
+   "at": 50,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 50,
+     "y": 30,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       50,
+       30
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 55,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 51,
+     "y": 20,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       51,
+       20
+      ]
+     },
+     "module": "aa_gun"
+    }
+   ]
+  },
+  {
+   "at": 60,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 53,
+     "y": 22,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       53,
+       22
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 65,
+   "units": [
+    {
+     "type": "tank",
+     "x": 53,
+     "y": 27,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       53,
+       27
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": 70,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 51,
+     "y": 32,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       51,
+       32
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 75,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 50,
+     "y": 21,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       50,
+       21
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  },
+  {
+   "at": 80,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 52,
+     "y": 23,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       52,
+       23
+      ]
+     },
+     "module": "aa_gun"
+    }
+   ]
+  },
+  {
+   "at": 85,
+   "units": [
+    {
+     "type": "gun_truck",
+     "x": 50,
+     "y": 28,
+     "program": "guard",
+     "params": {
+      "zone": [
+       41,
+       20,
+       54,
+       33
+      ],
+      "radius": 20,
+      "post": [
+       50,
+       28
+      ]
+     },
+     "module": "autocannon"
+    }
+   ]
+  }
+ ],
+ "repair": {
+  "below": 95
+ }
+}

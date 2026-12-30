@@ -1,0 +1,1022 @@
+{
+ "build": [
+  {
+   "type": "interceptor",
+   "x": 53,
+   "y": 18,
+   "program": "turret",
+   "params": {
+    "ix": 0,
+    "n": 4
+   }
+  },
+  {
+   "type": "interceptor",
+   "x": 56,
+   "y": 15,
+   "program": "turret",
+   "params": {
+    "ix": 1,
+    "n": 4
+   }
+  },
+  {
+   "type": "interceptor",
+   "x": 56,
+   "y": 22,
+   "program": "turret",
+   "params": {
+    "ix": 2,
+    "n": 4
+   }
+  },
+  {
+   "type": "interceptor",
+   "x": 60,
+   "y": 18,
+   "program": "turret",
+   "params": {
+    "ix": 3,
+    "n": 4
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 11,
+   "priority": "mech",
+   "program": "turret",
+   "params": {
+    "hold_angle": 190,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 55,
+   "y": 11,
+   "priority": "mech",
+   "program": "turret",
+   "params": {
+    "hold_angle": 200,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 59,
+   "y": 11,
+   "priority": "tank",
+   "program": "turret",
+   "params": {
+    "hold_angle": 220,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 15,
+   "priority": "mech",
+   "program": "turret",
+   "params": {
+    "hold_angle": 200,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 60,
+   "y": 15,
+   "priority": "nearest",
+   "program": "turret",
+   "params": {
+    "hold_angle": 230,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 27,
+   "priority": "mech",
+   "program": "turret",
+   "params": {
+    "hold_angle": 170,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 55,
+   "y": 27,
+   "priority": "mech",
+   "program": "turret",
+   "params": {
+    "hold_angle": 160,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 59,
+   "y": 27,
+   "priority": "tank",
+   "program": "turret",
+   "params": {
+    "hold_angle": 140,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 22,
+   "priority": "mech",
+   "program": "turret",
+   "params": {
+    "hold_angle": 160,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "autocannon",
+   "x": 60,
+   "y": 22,
+   "priority": "nearest",
+   "program": "turret",
+   "params": {
+    "hold_angle": 130,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "aa_gun",
+   "x": 52,
+   "y": 8,
+   "priority": "jet",
+   "program": "turret",
+   "params": {
+    "hold_angle": 200
+   }
+  },
+  {
+   "type": "aa_gun",
+   "x": 57,
+   "y": 8,
+   "priority": "jet",
+   "program": "turret",
+   "params": {
+    "hold_angle": 220
+   }
+  },
+  {
+   "type": "aa_gun",
+   "x": 53,
+   "y": 15,
+   "priority": "jet",
+   "program": "turret",
+   "params": {
+    "hold_angle": 190
+   }
+  },
+  {
+   "type": "aa_gun",
+   "x": 53,
+   "y": 22,
+   "priority": "jet",
+   "program": "turret",
+   "params": {
+    "hold_angle": 170
+   }
+  },
+  {
+   "type": "aa_gun",
+   "x": 52,
+   "y": 30,
+   "priority": "jet",
+   "program": "turret",
+   "params": {
+    "hold_angle": 160
+   }
+  },
+  {
+   "type": "aa_gun",
+   "x": 57,
+   "y": 30,
+   "priority": "jet",
+   "program": "turret",
+   "params": {
+    "hold_angle": 140
+   }
+  },
+  {
+   "type": "missile",
+   "x": 50,
+   "y": 18,
+   "priority": "gun_truck",
+   "program": "turret",
+   "params": {
+    "hold_angle": 180,
+    "air_bias": 130
+   }
+  },
+  {
+   "type": "missile",
+   "x": 60,
+   "y": 29,
+   "priority": "gun_truck",
+   "program": "turret",
+   "params": {
+    "hold_angle": 150,
+    "air_bias": 130
+   }
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 15
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 14
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 49,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 23
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 24
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 24
+  },
+  {
+   "type": "mine",
+   "x": 46,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 47,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 48,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 48,
+   "y": 15
+  },
+  {
+   "type": "mine",
+   "x": 47,
+   "y": 14
+  },
+  {
+   "type": "mine",
+   "x": 48,
+   "y": 11
+  },
+  {
+   "type": "mine",
+   "x": 50,
+   "y": 10
+  },
+  {
+   "type": "mine",
+   "x": 57,
+   "y": 13
+  },
+  {
+   "type": "mine",
+   "x": 59,
+   "y": 14
+  },
+  {
+   "type": "mine",
+   "x": 62,
+   "y": 15
+  },
+  {
+   "type": "mine",
+   "x": 46,
+   "y": 23
+  },
+  {
+   "type": "mine",
+   "x": 47,
+   "y": 23
+  },
+  {
+   "type": "mine",
+   "x": 48,
+   "y": 23
+  },
+  {
+   "type": "mine",
+   "x": 48,
+   "y": 24
+  },
+  {
+   "type": "mine",
+   "x": 47,
+   "y": 25
+  },
+  {
+   "type": "mine",
+   "x": 48,
+   "y": 28
+  },
+  {
+   "type": "mine",
+   "x": 50,
+   "y": 29
+  },
+  {
+   "type": "mine",
+   "x": 57,
+   "y": 25
+  },
+  {
+   "type": "mine",
+   "x": 59,
+   "y": 24
+  },
+  {
+   "type": "mine",
+   "x": 62,
+   "y": 23
+  },
+  {
+   "type": "mine",
+   "x": 59,
+   "y": 17
+  }
+ ],
+ "units": [
+  {
+   "type": "gun_truck",
+   "x": 59,
+   "y": 14,
+   "module": "autocannon",
+   "program": "defender",
+   "params": {
+    "post": [
+     58,
+     14
+    ],
+    "radius": 24,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 59,
+   "y": 16,
+   "module": "autocannon",
+   "program": "defender",
+   "params": {
+    "post": [
+     58,
+     16
+    ],
+    "radius": 24,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 62,
+   "y": 16,
+   "module": "autocannon",
+   "program": "defender",
+   "params": {
+    "post": [
+     60,
+     16
+    ],
+    "radius": 24,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 59,
+   "y": 22,
+   "module": "autocannon",
+   "program": "defender",
+   "params": {
+    "post": [
+     58,
+     22
+    ],
+    "radius": 24,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 59,
+   "y": 24,
+   "module": "autocannon",
+   "program": "defender",
+   "params": {
+    "post": [
+     58,
+     24
+    ],
+    "radius": 24,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 62,
+   "y": 22,
+   "module": "autocannon",
+   "program": "defender",
+   "params": {
+    "post": [
+     60,
+     22
+    ],
+    "radius": 24,
+    "air_bias": 140
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 62,
+   "y": 12,
+   "module": "aa_gun",
+   "program": "defender",
+   "params": {
+    "post": [
+     59,
+     12
+    ],
+    "radius": 28
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 62,
+   "y": 26,
+   "module": "aa_gun",
+   "program": "defender",
+   "params": {
+    "post": [
+     59,
+     26
+    ],
+    "radius": 28
+   }
+  },
+  {
+   "type": "jet",
+   "x": 59,
+   "y": 7,
+   "bomb": true,
+   "program": "air_def",
+   "params": {
+    "post": [
+     55,
+     11
+    ],
+    "radius": 32,
+    "bomb_min": 210
+   }
+  },
+  {
+   "type": "jet",
+   "x": 61,
+   "y": 10,
+   "bomb": true,
+   "program": "air_def",
+   "params": {
+    "post": [
+     56,
+     13
+    ],
+    "radius": 32,
+    "bomb_min": 210
+   }
+  },
+  {
+   "type": "jet",
+   "x": 59,
+   "y": 31,
+   "bomb": true,
+   "program": "air_def",
+   "params": {
+    "post": [
+     55,
+     27
+    ],
+    "radius": 32,
+    "bomb_min": 210
+   }
+  },
+  {
+   "type": "jet",
+   "x": 61,
+   "y": 28,
+   "bomb": true,
+   "program": "air_def",
+   "params": {
+    "post": [
+     56,
+     25
+    ],
+    "radius": 32,
+    "bomb_min": 210
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 4,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 59,
+     "y": 16,
+     "program": "defender",
+     "params": {
+      "post": [
+       58,
+       16
+      ],
+      "radius": 25,
+      "air_bias": 140
+     }
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 60,
+     "y": 9,
+     "program": "air_def",
+     "params": {
+      "post": [
+       55,
+       12
+      ],
+      "radius": 34,
+      "bomb_min": 200
+     }
+    }
+   ]
+  },
+  {
+   "at": 14,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "aa_gun",
+     "x": 62,
+     "y": 13,
+     "program": "defender",
+     "params": {
+      "post": [
+       59,
+       13
+      ],
+      "radius": 28
+     }
+    }
+   ]
+  },
+  {
+   "at": 19,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 59,
+     "y": 22,
+     "program": "defender",
+     "params": {
+      "post": [
+       58,
+       22
+      ],
+      "radius": 25,
+      "air_bias": 140
+     }
+    }
+   ]
+  },
+  {
+   "at": 24,
+   "build": [
+    {
+     "type": "mine",
+     "x": 48,
+     "y": 16
+    },
+    {
+     "type": "mine",
+     "x": 48,
+     "y": 23
+    },
+    {
+     "type": "mine",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 60,
+     "y": 29,
+     "program": "air_def",
+     "params": {
+      "post": [
+       55,
+       26
+      ],
+      "radius": 34,
+      "bomb_min": 200
+     }
+    }
+   ]
+  },
+  {
+   "at": 30,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 62,
+     "y": 16,
+     "program": "defender",
+     "params": {
+      "post": [
+       58,
+       16
+      ],
+      "radius": 26,
+      "air_bias": 140
+     }
+    }
+   ]
+  },
+  {
+   "at": 35,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "aa_gun",
+     "x": 62,
+     "y": 25,
+     "program": "defender",
+     "params": {
+      "post": [
+       59,
+       25
+      ],
+      "radius": 28
+     }
+    }
+   ]
+  },
+  {
+   "at": 40,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 60,
+     "y": 11,
+     "program": "air_def",
+     "params": {
+      "post": [
+       55,
+       13
+      ],
+      "radius": 34,
+      "bomb_min": 190
+     }
+    }
+   ]
+  },
+  {
+   "at": 45,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 62,
+     "y": 22,
+     "program": "defender",
+     "params": {
+      "post": [
+       58,
+       22
+      ],
+      "radius": 26,
+      "air_bias": 140
+     }
+    }
+   ]
+  },
+  {
+   "at": 51,
+   "build": [
+    {
+     "type": "mine",
+     "x": 47,
+     "y": 16
+    },
+    {
+     "type": "mine",
+     "x": 47,
+     "y": 23
+    }
+   ],
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 59,
+     "y": 16,
+     "program": "defender",
+     "params": {
+      "post": [
+       58,
+       16
+      ],
+      "radius": 26,
+      "air_bias": 140
+     }
+    }
+   ]
+  },
+  {
+   "at": 56,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 60,
+     "y": 28,
+     "program": "air_def",
+     "params": {
+      "post": [
+       55,
+       26
+      ],
+      "radius": 34,
+      "bomb_min": 180
+     }
+    }
+   ]
+  },
+  {
+   "at": 61,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "aa_gun",
+     "x": 62,
+     "y": 13,
+     "program": "defender",
+     "params": {
+      "post": [
+       59,
+       13
+      ],
+      "radius": 28
+     }
+    }
+   ]
+  },
+  {
+   "at": 66,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 59,
+     "y": 22,
+     "program": "defender",
+     "params": {
+      "post": [
+       58,
+       22
+      ],
+      "radius": 26,
+      "air_bias": 140
+     }
+    }
+   ]
+  },
+  {
+   "at": 71,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 60,
+     "y": 9,
+     "program": "air_def",
+     "params": {
+      "post": [
+       56,
+       14
+      ],
+      "radius": 34,
+      "bomb_min": 160
+     }
+    }
+   ]
+  },
+  {
+   "at": 76,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 62,
+     "y": 16,
+     "program": "defender",
+     "params": {
+      "post": [
+       58,
+       16
+      ],
+      "radius": 26,
+      "air_bias": 140
+     }
+    }
+   ]
+  },
+  {
+   "at": 81,
+   "units": [
+    {
+     "type": "gun_truck",
+     "module": "autocannon",
+     "x": 62,
+     "y": 22,
+     "program": "defender",
+     "params": {
+      "post": [
+       58,
+       22
+      ],
+      "radius": 26,
+      "air_bias": 140
+     }
+    }
+   ]
+  },
+  {
+   "at": 85,
+   "units": [
+    {
+     "type": "jet",
+     "bomb": true,
+     "x": 60,
+     "y": 29,
+     "program": "air_def",
+     "params": {
+      "post": [
+       56,
+       24
+      ],
+      "radius": 34,
+      "bomb_min": 140
+     }
+    }
+   ]
+  }
+ ],
+ "repair": {
+  "below": 100
+ }
+}

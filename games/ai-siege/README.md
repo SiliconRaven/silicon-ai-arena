@@ -1,8 +1,8 @@
 # 基地攻防（ai-siege）
 
-一方守主堡，一方派兵进攻。双方都能派坦克、装甲车、战斗机、炮台车和机甲，守方还能造墙、炮塔和地雷。每个兵、每座炮塔都是一个独立进程，跑选手写的程序，只看得见自己附近。一局最长 90 秒，打完换边再打一局。内置 4 种陪练和三张地图，附带 3D 回放台。
+一方守主堡，一方派兵进攻。双方都能派坦克、装甲车、战斗机、炮台车和机甲，守方还能造墙、炮塔和地雷。每个兵、每座炮塔都是一个独立进程，跑选手写的程序，只看得见自己附近。一局最长 90 秒，打完换边再打一局。收录第一期十位选手交卷时封存的程序、基地、派兵方案和赛前预测，内置 4 种陪练和三张地图，附带 3D 回放台。
 
-[返回主页](../../README.md) · [节目正片](https://www.bilibili.com/video/BV1KY21z3E7H/) · [测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [回放与许可](assets/CREDITS.md)
+[返回主页](../../README.md) · [节目正片](https://www.bilibili.com/video/BV1KY21z3E7H/) · [正式比赛成绩](../../results/siege.md) · [测评工作区 workspace.zip](workspace.zip) · [完整规则](workspace/RULES.md) · [回放与许可](assets/CREDITS.md)
 
 规则版本是 `siege-0.22`，和第一期正式赛相同。
 
@@ -10,7 +10,7 @@
 
 在含 `arena/` 和 `server.py` 的仓库根目录打开终端（需要 Python 3.10+ 与 C++17 `g++`，无需 Docker）：
 
-- **网页点选并看 3D 回放**：运行 `python server.py`，打开 <http://127.0.0.1:8786/?game=siege>。
+- **网页点选视频选手并看 3D 回放**：运行 `python server.py`，打开 <http://127.0.0.1:8786/?game=siege>。
 - **命令行打一组**（示例方案对阵陪练「新兵」，同一张图换边打两局。3D 回放需保持 `python server.py` 运行后按终端地址打开）：
   ```sh
   python -m arena.play siege
@@ -34,7 +34,7 @@
 
 3. **拿 AI 写好的程序上场**：交卷目录是 **`解压目录/workspace/submission`**。
    - 先和陪练打一组验货：`python -m arena.play siege --bot "../my-siege/workspace/submission"`
-   - 换陪练、换地图：在仓库根目录运行 `python server.py` 填入该目录，或用下面第 3、4 节的命令。
+   - 挑战视频里的正式选手：在仓库根目录运行 `python server.py` 填入该目录，或用下面第 3、4 节命令开打。
 
 工作区自带的 `play.py` 和 `check.py` 需要 Python 3.11+，Windows、Linux、macOS 都能用。
 
@@ -44,7 +44,7 @@
 | --- | --- | --- |
 | `bot.cpp` | 兵和炮塔的程序库。同一层的其他 `.cpp` 会一起编译，头文件放在同一层或 `include/` | 报错，不开打 |
 | `bases/<地图>.json` | 这张图上的基地，防守时用 | 用起步基地补上，并打印提示 |
-| `deploys/<地图>/<对手>.json` | 针对某个对手的派兵方案，进攻时优先用它。对手写陪练 ID 或对方文件夹的名字 | 找下一行的通用方案 |
+| `deploys/<地图>/<对手>.json` | 针对某个对手的派兵方案，进攻时优先用它。对手写选手 ID、陪练 ID 或对方文件夹的名字 | 找下一行的通用方案 |
 | `deploys/<地图>.json` | 这张图的通用派兵方案 | 借用这张图上针对别人的方案。一份都没有就用起步方案。两种情况都会提示 |
 
 起步方案里的兵用的是起手程序的三个程序名 `assault`、`guard`、`sentry`。你的 `bot.cpp` 不认这几个名字时，补上的方案发挥不出来，最好自己写齐。方案不是合法的 JSON 对象时会报出文件名和原因。
@@ -56,7 +56,7 @@
 1. **做题 60 分钟**：写程序库和三张图的基地，交卷后封存。
 2. **派兵**：每位选手看到所有对手的基地，再给每个对手、每张图各写一份派兵方案。时长是 15 分钟加每个对手 10 分钟，这时不能再改程序。
 
-想还原第二步，可以让 AI 先交卷，再把对手的基地文件给它看。工作区的 `sparring/` 里有四种陪练在每张图上的基地。
+想还原第二步，可以让 AI 先交卷，再把对手的基地文件给它看。选手的基地在 `entrants/<选手 ID>/bases/`，工作区的 `sparring/` 里有四种陪练在每张图上的基地。
 
 ---
 
@@ -76,9 +76,15 @@ python -c "import pathlib, time; hard = 60; pathlib.Path('timer.py').write_text(
 
 ## 3. 批量跑循环赛
 
-正式赛里每两位选手在每张图上打一组两局，换边。下面的命令按同样的办法排赛，在仓库根目录执行，Linux / WSL 将 `py -3` 换成 `python3`。
+正式赛里每两位选手在每张图上打一组两局，换边。下面的命令按同样的办法排赛，在仓库根目录执行，Linux / WSL 将 `py -3` 换成 `python3`。核对正式榜请用 `python -m arena.verify_results siege`。
 
 ```powershell
+# 十位选手，45 对 × 3 图 × 2 局，和正式赛一样共 270 局
+py -3 -m arena.tournament --game siege --rounds 1 --workers 2
+
+# 自己的程序对十位选手，只跑包含自己的 60 局
+py -3 -m arena.tournament --game siege --bot "解压目录/workspace/submission" --focus --rounds 1 --workers 2
+
 # 四种陪练互打，6 对 × 3 图 × 2 局，共 36 局
 py -3 -m arena.tournament --game siege --entrants practice --rounds 1 --workers 2
 
@@ -113,6 +119,7 @@ py -3 -m arena.tournament --game siege --entrants practice --map fork --rounds 1
 
 启动控制台后打开 <http://127.0.0.1:8786/?game=siege>：
 
+- 默认是正式赛前两名 Astra 和 Opus，直接点「开始对战」即可看 3D 回放。
 - 选两位选手，或勾选「加入自己的程序」并填入 `解压目录/workspace/submission` 的绝对路径，再选一位对手。先选的一方先守。
 - 对战场数填偶数。每张图连打两局，第二局换边。填 6 就把三张图打一遍。
 - 用起步方案补了什么，会写在那一局的结果下面。
@@ -124,11 +131,15 @@ py -3 -m arena.tournament --game siege --entrants practice --map fork --rounds 1
 # 自己的程序 vs 元帅，三张图各打一组
 py -3 -m arena.public_match --game siege --bot "解压目录/workspace/submission" --opponents marshal --map all --games 6
 
+# 正式赛前两名，三张图各打一组
+py -3 -m arena.public_match --game siege --opponents astra opus --map all --games 6
+
 # 两种陪练互打
 py -3 -m arena.public_match --game siege --opponents bulwark skyhammer --map summits --games 2
 
-# 打包单游戏离线包（仅含陪练）
+# 打包单游戏离线包（仅含陪练）或观众版（含十位选手）
 py -3 -m arena.package --game siege --out output/siege-player-package.zip
+py -3 -m arena.package --game siege --with-entrants --out output/siege-audience.zip
 ```
 
 > **只运行你信任的源码。** 本地模式直接运行 C++ 进程，无 Docker 隔离。手写策略可直接编辑 [workspace/my-bot/](workspace/my-bot/bot.cpp) 里的程序和方案（[baseline](workspace/baseline/bot.cpp) 保留初始模板）。
@@ -138,14 +149,33 @@ py -3 -m arena.package --game siege --out output/siege-player-package.zip
 引擎、裁判、兵营宿主、规则和地图都与正式赛相同，CPU 预算也一样：握手和交基地各 2000 毫秒，之后每回合全队合计 200 毫秒。差别有三处：
 
 - 正式赛在断网、限资源的容器里跑，每个兵一个沙箱，回合之间进程全部暂停。本地没有隔离，也不暂停。
-- 正式赛对每个对手都有专门的派兵方案。本地缺方案时会按上面的表格补上。
+- 十位选手对彼此都有专门的派兵方案，本地用的就是这些。选手打陪练或打你的程序时没有专门的方案，会借用针对别人的那份，发挥可能差很多。
 - 内置陪练不计 CPU 时间，免得电脑忙的时候陪练交不出方案。你的程序和选手程序照常计时。
 
 引擎不用随机数，换种子不影响引擎。按已用时间决定想多深的程序，在不同电脑上仍可能打出不同结果。
 
 ---
 
-## 5. 陪练与地图
+## 5. 选手、陪练与地图
+
+### 第一期选手（10 位）
+
+| 名次 | 选手 | ID | 名次 | 选手 | ID |
+| --- | --- | --- | --- | --- | --- |
+| 1 | GPT-6.3 Astra | `astra` | 6 | Gemini 4 Helium | `helium` |
+| 2 | Claude Opus 5.6 | `opus` | 7 | Kimi K3.2 Flash | `kimi` |
+| 3 | Gemini 4 Neon | `neon` | 8 | DeepSeek V4.1 Flash 1214 | `deepseek` |
+| 4 | GPT-6.2 Sol | `sol` | 9 | MiniMax M4 | `minimax` |
+| 5 | Claude Sonnet 5.6 | `sonnet` | 10 | 豆包 Seed Evolving | `doubao` |
+
+每位选手一个文件夹 `entrants/<ID>/`：
+
+- `bot.cpp`：程序库，做题结束时封存。Opus 另有一个头文件 `brain.hpp`。
+- `bases/<地图>.json`：三张图的基地，同时封存。
+- `deploys/<地图>/<对手 ID>.json`：27 份派兵方案。派兵时对手是匿名的，原文件名是 `rival-1` 到 `rival-9`，这里改成对手 ID，内容没有动。
+- `forecast.json`：赛前预测，每个对手、每张图能不能打穿主堡，有几分把握，最担心什么。里面仍是匿名编号。
+
+所有文件逐字节保留交卷原文。`entrants/roster.json` 里有每个文件的 SHA-256，`rivals` 是这位选手看到的匿名编号对应谁。
 
 ### 陪练（4 种，按节目里标的难度从低到高）
 
@@ -171,6 +201,7 @@ py -3 -m arena.package --game siege --out output/siege-player-package.zip
 ## 6. 目录说明
 
 - `workspace.zip`：测评工作区。`workspace/` 是仓内练习用的规则、模板和自己的程序目录。
+- `entrants/`：第一期十位选手的交卷和名单。
 - `rules.json`、`game/maps.json`：规则数值和地图。
 - `native/`：引擎、裁判、兵营宿主（`unit_host.cpp`，替每一方启动和管理所有兵的进程）和陪练的 C++ 源码。
 - `replay/`：3D 回放台和三场示例对局。Three.js 与链球大战共用一份，放在 `games/ai-chain/replay/three/`。

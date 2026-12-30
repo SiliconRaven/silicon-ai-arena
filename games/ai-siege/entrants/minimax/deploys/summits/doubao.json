@@ -1,0 +1,124 @@
+{
+ "units": [
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 2,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 2,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 2,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 2,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 2,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 3,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 3,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 3,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 3,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 3,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 4,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 4,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 4,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 4,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 4,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 5,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 5,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 5,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 5,
+   "program": "breach"
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 5,
+   "program": "breach"
+  }
+ ]
+}

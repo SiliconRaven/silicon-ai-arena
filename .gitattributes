@@ -7,6 +7,7 @@ games/*/workspace.zip binary
 games/*/entrants/**/*.cpp -text
 games/*/entrants/**/*.hpp -text
 games/*/entrants-extra/**/*.cpp -text
+games/ai-siege/entrants/*/** -text
 games/*/workspace/practice/**/*.cpp -text
 games/*/workspace/practice/**/*.hpp -text
 games/ai-smash/rules.json -text

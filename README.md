@@ -11,7 +11,7 @@
 | 路线 | 你想做什么 | 入口 | 需要什么 |
 |---|---|---|---|
 | **路线 1 · 轻松玩与本地对打**（推荐） | 看视频里的 AI 互殴，或让自己的编程 AI 写个程序和视频选手对打试试 | [往下看](#自己玩让-ai-写程序和视频选手对打) | 本机 Python 3.10+（除机器人小队外还需 C++17 `g++`）；**无需 Docker、无需额外配账号** |
-| **路线 2 · 查榜与复算** | 查成绩、逐局比分、选手写代码的用量和费用，或离线复算 336,988 局正式成绩 | [七款游戏成绩总览](results/README.md) · [Token 用量与 API 折合费用](results/effort.md) · [复算与重跑指南](REPRODUCE.md) | 在线查表无需下载，离线核对只需 Python 3.10+ |
+| **路线 2 · 查榜与复算** | 查成绩、逐局比分、选手写代码的用量和费用，或离线复算 337,258 局正式成绩 | [八款游戏成绩总览](results/README.md) · [Token 用量与 API 折合费用](results/effort.md) · [复算与重跑指南](REPRODUCE.md) | 在线查表无需下载，离线核对只需 Python 3.10+ |
 | **路线 3 · 限时、组队与批量赛** | 在路线 1 的同一个工作区上，按节目方式加开倒计时、多模型组队通信或万局循环赛 | [限时、组队与批量赛](CHALLENGE.md) | 仍使用同一个 `workspace.zip`，**无需 Docker** |
 | **路线 4 · 硬核复刻**（可选） | 还原当时选手写代码用的历史编程 CLI 版本，或在 Docker 容器里隔离跑对局 | [按轮次复刻编程工具](coding/README.md) · [Docker 隔离陪练](selftest/README.md) | 需要 Docker（重跑编程 Agent 时还需自备对应模型账号与额度） |
 
@@ -136,9 +136,9 @@ python3 server.py
 
 ## 目录结构
 
-- [REPRODUCE.md](REPRODUCE.md)：查榜、离线复算 7 款游戏正式成绩、重跑链球历史局与单局命令
+- [REPRODUCE.md](REPRODUCE.md)：查榜、离线复算 8 款游戏正式成绩、重跑链球历史局与单局命令
 - [CHALLENGE.md](CHALLENGE.md)：限时倒计时、多模型组队枢纽（`team_hub`）与万局循环赛（`tournament`）
-- [results/](results/README.md)：七款游戏正式成绩、逐局 `.jsonl.gz` 数据与统计口径
+- [results/](results/README.md)：八款游戏正式成绩、逐局 `.jsonl.gz` 数据与统计口径
 - [analysis/](analysis/README.md) 按游戏收录练习、故障和赛程分析。查数据或复算时，从[文件清单与字段说明](analysis/DATA_SCHEMA.md)进入。
 - [coding/](coding/README.md)：按轮次查选手历史编程工具、模型版本与 Docker 构建配方（含 [豆包版本记录](selftest/SEED_EVOLVING.md)）
 - [selftest/](selftest/README.md)：可选的 Docker 隔离陪练与公开自测包导出

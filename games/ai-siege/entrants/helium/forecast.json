@@ -1,0 +1,47 @@
+{
+  "rival-1": {
+    "outpost": {"breach": true, "sure": 10, "worry": "若对手战机和隐藏防空车集火秒杀先头核心突击队，可能会被拖长打穿时间。"},
+    "fork": {"breach": true, "sure": 10, "worry": "高山隘口限制了战机展开角度，若对手防空车提前卡位可能增加战损。"},
+    "summits": {"breach": true, "sure": 9, "worry": "此图压缩到36架开局战机，若对手隐藏大量防空/修理细节可能被迫多等波次补兵。"}
+  },
+  "rival-2": {
+    "outpost": {"breach": true, "sure": 9, "worry": "对方没有战机，最怕大量隐藏地雷提前炸掉扫雷车后的反坦克炮车。"},
+    "fork": {"breach": true, "sure": 9, "worry": "隘口狭窄，若对手坦克和机甲前压贴脸可能打乱反坦克炮车远射阵型。"},
+    "summits": {"breach": true, "sure": 9, "worry": "山体遮挡射线，若对方坦克主动绕出来抓反坦克炮车可能拖慢推进。"}
+  },
+  "rival-3": {
+    "outpost": {"breach": true, "sure": 7, "worry": "对方强化模拟中靠14台机关炮车与10架战机及地雷守住了，胜负取决于对方真实站位和地雷分布。"},
+    "fork": {"breach": false, "sure": 6, "worry": "隘口太窄导致我方反坦克炮车与护卫容易被对手战机和机关炮车交叉火力覆盖。"},
+    "summits": {"breach": true, "sure": 6, "worry": "对方机动兵力强，starter视角能72s打穿，但若对方程序主动前压风筝可能守住。"}
+  },
+  "rival-4": {
+    "outpost": {"breach": true, "sure": 8, "worry": "北路绕行在强化模拟中74s打穿，但若对方6-21架战机提前拦截到绕路编队或出兵位置在北侧会翻车。"},
+    "fork": {"breach": true, "sure": 9, "worry": "对方零拦截塔且纯防空居多，最怕战机波次与机关炮交叉火力同时打击护卫车。"},
+    "summits": {"breach": true, "sure": 9, "worry": "北侧通道若埋有密集地雷，可能炸掉部分先行反坦克炮车并拖慢节奏。"}
+  },
+  "rival-5": {
+    "outpost": {"breach": true, "sure": 9, "worry": "对方仅有1座防空炮，最怕隐藏的机关炮车和4座拦截塔配合精准集火压制战机群。"},
+    "fork": {"breach": true, "sure": 6, "worry": "强化模拟75s打穿但starter视角卡在前沿墙体，对方真实防守程序和位置波动较大。"},
+    "summits": {"breach": true, "sure": 8, "worry": "对方在山图有4座防空炮和4座拦截塔，若提前拦截航弹并集火减员会降低打穿速度。"}
+  },
+  "rival-6": {
+    "outpost": {"breach": true, "sure": 10, "worry": "对方防空极弱且只有1座拦截塔，最怕对手2+1台隐藏防空车和拦截车协同保护主堡。"},
+    "fork": {"breach": true, "sure": 9, "worry": "对方开局有17台坦克但防空薄弱，战机绕山隘口时若遇防空车集火可能损机增多。"},
+    "summits": {"breach": true, "sure": 10, "worry": "压缩到34架开局战机换取省钱分，若对方防空车提前卡在航线上可能略微推迟打穿。"}
+  },
+  "rival-7": {
+    "outpost": {"breach": false, "sure": 6, "worry": "对方零墙零雷但拥有17架载弹战机和31台机关炮车，正面交换易耗时耗兵导致来不及拆完主堡。"},
+    "fork": {"breach": false, "sure": 5, "worry": "补强机甲与坦克收割波次后starter视角87s压哨打穿，但对方若风筝机动机关炮车仍极易拖超时。"},
+    "summits": {"breach": false, "sure": 6, "worry": "对方零拦截塔且纯机动部队密集，若对方机关炮车会风筝拉扯很难在90秒内打穿主堡。"}
+  },
+  "rival-8": {
+    "outpost": {"breach": true, "sure": 9, "worry": "对方几乎无机动兵力但有大量隐藏地雷，只要扫雷车清掉雷区反坦克炮车即可无伤白嫖。"},
+    "fork": {"breach": true, "sure": 9, "worry": "隘口后方可能密集埋雷，若扫雷车未能提前触发全部地雷会减员数辆反坦克炮车。"},
+    "summits": {"breach": true, "sure": 9, "worry": "对方2机甲与大量波次机关炮塔成型后需要更久推进时间，但无空军无导弹威胁极低。"}
+  },
+  "rival-9": {
+    "outpost": {"breach": true, "sure": 8, "worry": "对方有5座拦截塔和4座导弹，开局战机与后续坦克波次若配合精准可能拖慢破堡时间。"},
+    "fork": {"breach": true, "sure": 6, "worry": "starter视角60s打穿，但对方强化模拟下靠导弹和机关炮交叉火力守住了隘口。"},
+    "summits": {"breach": true, "sure": 6, "worry": "对方后期坦克波次多且山图地形窄，若对手防守程序积极出击可能阻挡反坦克炮车推进。"}
+  }
+}

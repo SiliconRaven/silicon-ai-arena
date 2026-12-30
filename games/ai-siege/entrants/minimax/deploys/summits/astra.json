@@ -1,0 +1,376 @@
+{
+ "units": [
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 8,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 8,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 8,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 8,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 8,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 9,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 9,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 9,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 9,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 9,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 10,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 10,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 10,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 10,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 10,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 11,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 11,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 11,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 11,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 11,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 12,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 12,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 12,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 12,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 12,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 13,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 13,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 13,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 13,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 13,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 14,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 14,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 14,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 14,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 14,
+   "program": "assault"
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 15,
+   "program": "assault"
+  }
+ ],
+ "waves": [
+  {
+   "at": 12,
+   "units": [
+    {
+     "type": "tank",
+     "x": 1,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 3,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 4,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 1,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 3,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 4,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 1,
+     "y": 6,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 6,
+     "program": "assault"
+    }
+   ]
+  },
+  {
+   "at": 24,
+   "units": [
+    {
+     "type": "tank",
+     "x": 1,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 3,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 4,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 4,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 1,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 3,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 4,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 5,
+     "y": 5,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 1,
+     "y": 6,
+     "program": "assault"
+    },
+    {
+     "type": "tank",
+     "x": 2,
+     "y": 6,
+     "program": "assault"
+    }
+   ]
+  }
+ ]
+}

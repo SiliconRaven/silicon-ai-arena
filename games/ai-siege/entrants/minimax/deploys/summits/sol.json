@@ -1,0 +1,422 @@
+{
+ "units": [
+  {
+   "type": "gun_truck",
+   "x": 1,
+   "y": 8,
+   "module": "aa_gun",
+   "program": "escort",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 2,
+   "y": 8,
+   "module": "aa_gun",
+   "program": "escort",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 3,
+   "y": 8,
+   "module": "aa_gun",
+   "program": "escort",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "gun_truck",
+   "x": 4,
+   "y": 8,
+   "module": "aa_gun",
+   "program": "escort",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 8,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 11,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 11,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 11,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 11,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 11,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 12,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 12,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 12,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      59,
+      16
+     ],
+     [
+      59,
+      21
+     ]
+    ]
+   }
+  }
+ ]
+}

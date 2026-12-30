@@ -1,0 +1,490 @@
+{
+ "units": [
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 8,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 8,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 8,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 8,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 8,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 9,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 2,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 3,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 4,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 5,
+   "y": 10,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mech",
+   "x": 1,
+   "y": 11,
+   "program": "breach",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 11,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 11,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 11,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 11,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 12,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 12,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 3,
+   "y": 12,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 4,
+   "y": 12,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 5,
+   "y": 12,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 1,
+   "y": 8,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tank",
+   "x": 2,
+   "y": 8,
+   "program": "assault",
+   "params": {
+    "focus": [
+     [
+      32,
+      23
+     ],
+     [
+      35,
+      19
+     ]
+    ]
+   }
+  }
+ ]
+}

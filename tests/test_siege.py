@@ -214,6 +214,33 @@ class SiegeTest(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(files['workspace/' + name], (GAME.root / path).read_bytes())
 
+    def test_contestants_are_the_sealed_hand_ins(self):
+        roster = GAME.competitors()
+        ids = [row['id'] for row in roster]
+        self.assertEqual((len(ids), ids[:2]), (10, ['astra', 'opus']))
+        for row in roster:
+            folder = GAME.root / 'entrants' / row['id']
+            with self.subTest(player=row['id']):
+                there = {p.relative_to(folder).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+                         for p in folder.rglob('*') if p.is_file()}
+                self.assertEqual(there, row['files'])
+                self.assertEqual(row['source_sha256'], there['bot.cpp'])
+                rivals = [i for i in ids if i != row['id']]
+                self.assertEqual(sorted(row['rivals'].values()), sorted(rivals))
+                self.assertEqual({n for n in there if n.startswith('deploys/')},
+                                 {f'deploys/{m}/{rival}.json' for m in MAPS for rival in rivals})
+                self.assertEqual(json.loads((folder / 'forecast.json').read_bytes()).keys(), row['rivals'].keys())
+                # Against each other they play the plan written for that opponent. Nothing is borrowed.
+                me = siege_match.Side(row['name'], row['id'], 'bot', folder=folder)
+                for role, sides in (('defense', rivals[:1]), ('attack', rivals)):
+                    for rival in sides:
+                        for m in MAPS:
+                            path, note = siege_match.find_plan(GAME.root, me, role, m, siege_match.Side(rival, rival, 'bot'))
+                            self.assertEqual((note, folder in path.parents), ('', True))
+
+        pool, _ = tournament._resolve_ffa_pool(GAME, None, None)
+        self.assertEqual(len(tournament._schedule_siege(GAME, pool, set(), None, None, 1, 'all', False)['matches']), 270)
+
     def test_packages(self):
         files = package.contents(GAME)
         base = 'games/ai-siege/'
@@ -227,6 +254,11 @@ class SiegeTest(unittest.TestCase):
         self.assertFalse([name for name in files if '/entrants/' in name and name.endswith('.cpp')])
         with zipfile.ZipFile(io.BytesIO(package.bundle(GAME))) as archive:
             self.assertTrue(all(name.startswith('ai-arena-player/') for name in archive.namelist()))
+        audience = package.contents(GAME, with_entrants=True)
+        entrants = {name for name in audience if name.startswith(base + 'entrants/')}
+        self.assertEqual(entrants, {base + 'entrants/roster.json'} |
+                         {f"{base}entrants/{row['id']}/{name}" for row in GAME.competitors() for name in row['files']})
+        self.assertEqual(audience['README.md'], (GAME.root / 'AUDIENCE.md').read_bytes())
 
     def test_console_serves_the_viewer_and_its_samples(self):
         quiet = patch.object(server.Handler, 'log_message')

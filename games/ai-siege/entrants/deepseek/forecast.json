@@ -1,0 +1,155 @@
+{
+ "rival-1": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "大量高平两用机关炮和波次加塔；若实际炮塔程序更强或隐藏地雷拖住机甲，可能打不穿"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 7,
+   "worry": "大量高平两用机关炮和波次加塔；若实际炮塔程序更强或隐藏地雷拖住机甲，可能打不穿"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "大量高平两用机关炮和波次加塔；若实际炮塔程序更强或隐藏地雷拖住机甲，可能打不穿"
+  }
+ },
+ "rival-2": {
+  "outpost": {
+   "breach": false,
+   "sure": 5,
+   "worry": "空袭与拦截很密，实际防守载具位置未知；重防下主堡血量可能比本地模拟高"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "空袭与拦截很密，实际防守载具位置未知；重防下主堡血量可能比本地模拟高"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "空袭与拦截很密，实际防守载具位置未知；重防下主堡血量可能比本地模拟高"
+  }
+ },
+ "rival-3": {
+  "outpost": {
+   "breach": false,
+   "sure": 5,
+   "worry": "多处导弹/拦截与波次坦克；实际炮塔程序若集火更准，推进队可能被提前清掉"
+  },
+  "fork": {
+   "breach": false,
+   "sure": 5,
+   "worry": "多处导弹/拦截与波次坦克；实际炮塔程序若集火更准，推进队可能被提前清掉"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "多处导弹/拦截与波次坦克；实际炮塔程序若集火更准，推进队可能被提前清掉"
+  }
+ },
+ "rival-4": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "高平两用机关炮密集且波次坦克/机甲多；地雷可能打乱近战节奏"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 7,
+   "worry": "高平两用机关炮密集且波次坦克/机甲多；地雷可能打乱近战节奏"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "高平两用机关炮密集且波次坦克/机甲多；地雷可能打乱近战节奏"
+  }
+ },
+ "rival-5": {
+  "outpost": {
+   "breach": false,
+   "sure": 6,
+   "worry": "双层城墙与大量守方战机；若对方防空/拦截程序比本地强，战机消耗会更快"
+  },
+  "fork": {
+   "breach": false,
+   "sure": 5,
+   "worry": "双层城墙与大量守方战机；若对方防空/拦截程序比本地强，战机消耗会更快"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "双层城墙与大量守方战机；若对方防空/拦截程序比本地强，战机消耗会更快"
+  }
+ },
+ "rival-6": {
+  "outpost": {
+   "breach": false,
+   "sure": 6,
+   "worry": "大量高平两用炮台车与守方战机位置未知；地面推进可能被集火"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "大量高平两用炮台车与守方战机位置未知；地面推进可能被集火"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 7,
+   "worry": "大量高平两用炮台车与守方战机位置未知；地面推进可能被集火"
+  }
+ },
+ "rival-7": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "城墙环与炮台车群，实际守军走位和拦截可能比本地更强"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "城墙环与炮台车群，实际守军走位和拦截可能比本地更强"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "城墙环与炮台车群，实际守军走位和拦截可能比本地更强"
+  }
+ },
+ "rival-8": {
+  "outpost": {
+   "breach": true,
+   "sure": 8,
+   "worry": "高平两用炮和导弹/拦截塔很多，波次还补塔；实际炮塔程序强时突破会慢"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 7,
+   "worry": "高平两用炮和导弹/拦截塔很多，波次还补塔；实际炮塔程序强时突破会慢"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 8,
+   "worry": "高平两用炮和导弹/拦截塔很多，波次还补塔；实际炮塔程序强时突破会慢"
+  }
+ },
+ "rival-9": {
+  "outpost": {
+   "breach": false,
+   "sure": 5,
+   "worry": "开局与波次防空炮海加守方战机；地面若被拦截/地雷拖住，核心伤害有限"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 8,
+   "worry": "开局与波次防空炮海加守方战机；地面若被拦截/地雷拖住，核心伤害有限"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 7,
+   "worry": "开局与波次防空炮海加守方战机；地面若被拦截/地雷拖住，核心伤害有限"
+  }
+ }
+}

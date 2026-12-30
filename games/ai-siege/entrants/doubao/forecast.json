@@ -1,0 +1,155 @@
+{
+ "rival-1": {
+  "outpost": {
+   "breach": false,
+   "sure": 6,
+   "worry": "大量机关炮车和载弹机会造成战损，空军输出可能不足。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "大量机关炮车和载弹机会造成战损，空军输出可能不足。"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 6,
+   "worry": "大量机关炮车和载弹机会造成战损，空军输出可能不足。"
+  }
+ },
+ "rival-2": {
+  "outpost": {
+   "breach": false,
+   "sure": 6,
+   "worry": "导弹、拦截塔和机动防空会削弱炮车推进，主堡可能残留较多血量。"
+  },
+  "fork": {
+   "breach": false,
+   "sure": 6,
+   "worry": "导弹、拦截塔和机动防空会削弱炮车推进，主堡可能残留较多血量。"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 6,
+   "worry": "导弹、拦截塔和机动防空会削弱炮车推进，主堡可能残留较多血量。"
+  }
+ },
+ "rival-3": {
+  "outpost": {
+   "breach": true,
+   "sure": 7,
+   "worry": "防空和坦克守军可能在主堡前耗尽战机，曾差300血未打穿。"
+  },
+  "fork": {
+   "breach": false,
+   "sure": 6,
+   "worry": "地面炮车能压制外围炮塔，但密集城墙和守军可能阻止打穿主堡。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 7,
+   "worry": "防空和坦克守军可能在主堡前耗尽战机，曾差300血未打穿。"
+  }
+ },
+ "rival-4": {
+  "outpost": {
+   "breach": false,
+   "sure": 6,
+   "worry": "未知地雷、修理和守军程序可能阻止最后一段推进。"
+  },
+  "fork": {
+   "breach": false,
+   "sure": 6,
+   "worry": "未知地雷、修理和守军程序可能阻止最后一段推进。"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 6,
+   "worry": "未知地雷、修理和守军程序可能阻止最后一段推进。"
+  }
+ },
+ "rival-5": {
+  "outpost": {
+   "breach": false,
+   "sure": 6,
+   "worry": "海量防空仍可能击落后续战机，若空袭断档就难以结束。"
+  },
+  "fork": {
+   "breach": false,
+   "sure": 6,
+   "worry": "海量防空仍可能击落后续战机，若空袭断档就难以结束。"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 6,
+   "worry": "海量防空仍可能击落后续战机，若空袭断档就难以结束。"
+  }
+ },
+ "rival-6": {
+  "outpost": {
+   "breach": true,
+   "sure": 7,
+   "worry": "未知地雷、修理和守军程序可能阻止最后一段推进。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 7,
+   "worry": "未知地雷、修理和守军程序可能阻止最后一段推进。"
+  },
+  "summits": {
+   "breach": true,
+   "sure": 7,
+   "worry": "未知地雷、修理和守军程序可能阻止最后一段推进。"
+  }
+ },
+ "rival-7": {
+  "outpost": {
+   "breach": false,
+   "sure": 6,
+   "worry": "远程导弹与多层拦截可能让地面纵队无法贴近主堡。"
+  },
+  "fork": {
+   "breach": false,
+   "sure": 6,
+   "worry": "空袭比地面更有效，但多层防空和拦截仍可能使主堡无法被击穿。"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 6,
+   "worry": "远程导弹与多层拦截可能让地面纵队无法贴近主堡。"
+  }
+ },
+ "rival-8": {
+  "outpost": {
+   "breach": false,
+   "sure": 6,
+   "worry": "密集城墙、机关炮和机动部队可能把战斗拖入消耗。"
+  },
+  "fork": {
+   "breach": false,
+   "sure": 6,
+   "worry": "密集城墙、机关炮和机动部队可能把战斗拖入消耗。"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 6,
+   "worry": "密集城墙、机关炮和机动部队可能把战斗拖入消耗。"
+  }
+ },
+ "rival-9": {
+  "outpost": {
+   "breach": true,
+   "sure": 6,
+   "worry": "连续空袭曾在视角测试中打穿，真实对手的修理和机动拦截可能更顽强。"
+  },
+  "fork": {
+   "breach": true,
+   "sure": 6,
+   "worry": "密集城墙、机关炮和机动部队可能把战斗拖入消耗。"
+  },
+  "summits": {
+   "breach": false,
+   "sure": 7,
+   "worry": "地面炮车曾把主堡打到450血，最后一段可能被守军或修理拖住。"
+  }
+ }
+}

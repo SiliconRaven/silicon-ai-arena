@@ -1,0 +1,919 @@
+{
+  "build": [
+    {
+      "type": "autocannon",
+      "x": 43,
+      "y": 12,
+      "program": "sentry",
+      "params": {
+        "face": 190,
+        "radio": true
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 44,
+      "y": 15,
+      "program": "sentry",
+      "params": {
+        "face": 190
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 43,
+      "y": 23,
+      "program": "sentry",
+      "params": {
+        "face": 165,
+        "radio": true
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 45,
+      "y": 25,
+      "program": "sentry",
+      "params": {
+        "face": 160
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 48,
+      "y": 15,
+      "program": "sentry",
+      "params": {
+        "face": 195
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 49,
+      "y": 23,
+      "program": "sentry",
+      "params": {
+        "face": 132
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 48,
+      "y": 26,
+      "program": "sentry",
+      "params": {
+        "face": 145
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 50,
+      "y": 9,
+      "program": "sentry",
+      "params": {
+        "face": 212
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 51,
+      "y": 13,
+      "program": "sentry",
+      "params": {
+        "face": 205
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 51,
+      "y": 17,
+      "program": "sentry",
+      "params": {
+        "face": 190
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 51,
+      "y": 21,
+      "program": "sentry",
+      "params": {
+        "face": 165
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 51,
+      "y": 25,
+      "program": "sentry",
+      "params": {
+        "face": 123
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 54,
+      "y": 12,
+      "program": "sentry",
+      "params": {
+        "face": 230
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 54,
+      "y": 15,
+      "program": "sentry",
+      "params": {
+        "face": 215
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 54,
+      "y": 22,
+      "program": "sentry",
+      "params": {
+        "face": 140
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 57,
+      "y": 12,
+      "program": "sentry",
+      "params": {
+        "face": 255
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 59,
+      "y": 16,
+      "program": "sentry",
+      "params": {
+        "face": 280
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 59,
+      "y": 21,
+      "program": "sentry",
+      "params": {
+        "face": 55
+      }
+    },
+    {
+      "type": "autocannon",
+      "x": 57,
+      "y": 25,
+      "program": "sentry",
+      "params": {
+        "face": 75
+      }
+    },
+    {
+      "type": "missile",
+      "x": 48,
+      "y": 8,
+      "program": "sentry",
+      "params": {
+        "face": 212
+      }
+    },
+    {
+      "type": "missile",
+      "x": 50,
+      "y": 19,
+      "program": "sentry",
+      "params": {
+        "radio": true
+      }
+    },
+    {
+      "type": "missile",
+      "x": 50,
+      "y": 29,
+      "program": "sentry",
+      "params": {
+        "face": 135
+      }
+    },
+    {
+      "type": "missile",
+      "x": 57,
+      "y": 23,
+      "program": "sentry",
+      "params": {
+        "face": 65
+      }
+    },
+    {
+      "type": "aa_gun",
+      "x": 45,
+      "y": 10,
+      "program": "sentry",
+      "params": {
+        "face": 210
+      },
+      "priority": "jet"
+    },
+    {
+      "type": "aa_gun",
+      "x": 47,
+      "y": 29,
+      "program": "sentry",
+      "params": {
+        "face": 135
+      },
+      "priority": "jet"
+    },
+    {
+      "type": "aa_gun",
+      "x": 53,
+      "y": 19,
+      "program": "sentry",
+      "params": {
+        "face": 180
+      },
+      "priority": "jet"
+    },
+    {
+      "type": "aa_gun",
+      "x": 58,
+      "y": 14,
+      "program": "sentry",
+      "params": {
+        "face": 273
+      },
+      "priority": "jet"
+    },
+    {
+      "type": "aa_gun",
+      "x": 60,
+      "y": 18,
+      "program": "sentry",
+      "params": {
+        "face": 0
+      },
+      "priority": "jet"
+    },
+    {
+      "type": "aa_gun",
+      "x": 60,
+      "y": 27,
+      "program": "sentry",
+      "params": {
+        "face": 40
+      },
+      "priority": "jet"
+    },
+    {
+      "type": "interceptor",
+      "x": 50,
+      "y": 15,
+      "program": "sentry",
+      "params": {
+        "face": 180
+      }
+    },
+    {
+      "type": "interceptor",
+      "x": 52,
+      "y": 23,
+      "program": "sentry",
+      "params": {
+        "face": 180
+      }
+    },
+    {
+      "type": "interceptor",
+      "x": 56,
+      "y": 14,
+      "program": "sentry",
+      "params": {
+        "face": 180
+      }
+    },
+    {
+      "type": "interceptor",
+      "x": 57,
+      "y": 21,
+      "program": "sentry",
+      "params": {
+        "face": 180
+      }
+    },
+    {
+      "type": "wall",
+      "x": 53,
+      "y": 14
+    },
+    {
+      "type": "wall",
+      "x": 53,
+      "y": 15
+    },
+    {
+      "type": "wall",
+      "x": 53,
+      "y": 16
+    },
+    {
+      "type": "wall",
+      "x": 53,
+      "y": 17
+    },
+    {
+      "type": "wall",
+      "x": 53,
+      "y": 18
+    },
+    {
+      "type": "wall",
+      "x": 53,
+      "y": 21
+    },
+    {
+      "type": "wall",
+      "x": 53,
+      "y": 22
+    },
+    {
+      "type": "wall",
+      "x": 55,
+      "y": 17
+    },
+    {
+      "type": "wall",
+      "x": 55,
+      "y": 18
+    },
+    {
+      "type": "wall",
+      "x": 55,
+      "y": 19
+    },
+    {
+      "type": "wall",
+      "x": 55,
+      "y": 20
+    },
+    {
+      "type": "wall",
+      "x": 55,
+      "y": 21
+    },
+    {
+      "type": "wall",
+      "x": 44,
+      "y": 11
+    },
+    {
+      "type": "wall",
+      "x": 47,
+      "y": 11
+    },
+    {
+      "type": "wall",
+      "x": 48,
+      "y": 11
+    },
+    {
+      "type": "wall",
+      "x": 51,
+      "y": 11
+    },
+    {
+      "type": "wall",
+      "x": 52,
+      "y": 11
+    },
+    {
+      "type": "wall",
+      "x": 54,
+      "y": 11
+    },
+    {
+      "type": "wall",
+      "x": 55,
+      "y": 11
+    },
+    {
+      "type": "wall",
+      "x": 56,
+      "y": 11
+    },
+    {
+      "type": "wall",
+      "x": 43,
+      "y": 25
+    },
+    {
+      "type": "wall",
+      "x": 44,
+      "y": 25
+    },
+    {
+      "type": "wall",
+      "x": 47,
+      "y": 25
+    },
+    {
+      "type": "wall",
+      "x": 50,
+      "y": 25
+    },
+    {
+      "type": "wall",
+      "x": 55,
+      "y": 29
+    },
+    {
+      "type": "wall",
+      "x": 56,
+      "y": 29
+    },
+    {
+      "type": "wall",
+      "x": 57,
+      "y": 29
+    },
+    {
+      "type": "mine",
+      "x": 46,
+      "y": 16
+    },
+    {
+      "type": "mine",
+      "x": 45,
+      "y": 23
+    },
+    {
+      "type": "mine",
+      "x": 46,
+      "y": 24
+    },
+    {
+      "type": "mine",
+      "x": 48,
+      "y": 24
+    },
+    {
+      "type": "wall",
+      "x": 48,
+      "y": 23
+    },
+    {
+      "type": "mine",
+      "x": 34,
+      "y": 16
+    },
+    {
+      "type": "mine",
+      "x": 37,
+      "y": 23
+    },
+    {
+      "type": "mine",
+      "x": 38,
+      "y": 24
+    },
+    {
+      "type": "mine",
+      "x": 41,
+      "y": 24
+    },
+    {
+      "type": "mine",
+      "x": 42,
+      "y": 24
+    },
+    {
+      "type": "mine",
+      "x": 25,
+      "y": 8
+    },
+    {
+      "type": "mine",
+      "x": 25,
+      "y": 9
+    },
+    {
+      "type": "mine",
+      "x": 28,
+      "y": 8
+    },
+    {
+      "type": "mine",
+      "x": 28,
+      "y": 9
+    },
+    {
+      "type": "mine",
+      "x": 31,
+      "y": 8
+    },
+    {
+      "type": "mine",
+      "x": 33,
+      "y": 7
+    },
+    {
+      "type": "mine",
+      "x": 34,
+      "y": 6
+    },
+    {
+      "type": "mine",
+      "x": 35,
+      "y": 6
+    },
+    {
+      "type": "mine",
+      "x": 40,
+      "y": 5
+    }
+  ],
+  "units": [
+    {
+      "type": "jet",
+      "x": 52,
+      "y": 13,
+      "program": "patrol",
+      "params": {
+        "patrol": [
+          [
+            45,
+            12
+          ],
+          [
+            44,
+            16
+          ],
+          [
+            52,
+            15
+          ],
+          [
+            56,
+            11
+          ]
+        ],
+        "leash": 24
+      },
+      "bomb": true
+    },
+    {
+      "type": "jet",
+      "x": 53,
+      "y": 26,
+      "program": "patrol",
+      "params": {
+        "patrol": [
+          [
+            45,
+            24
+          ],
+          [
+            44,
+            22
+          ],
+          [
+            54,
+            23
+          ],
+          [
+            59,
+            27
+          ]
+        ],
+        "leash": 24
+      },
+      "bomb": true
+    },
+    {
+      "type": "jet",
+      "x": 58,
+      "y": 17,
+      "program": "patrol",
+      "params": {
+        "patrol": [
+          [
+            53,
+            15
+          ],
+          [
+            52,
+            23
+          ],
+          [
+            59,
+            26
+          ],
+          [
+            62,
+            17
+          ]
+        ],
+        "leash": 24
+      },
+      "bomb": true
+    },
+    {
+      "type": "tank",
+      "x": 56,
+      "y": 17,
+      "program": "guard",
+      "params": {
+        "leash": 7
+      }
+    }
+  ],
+  "waves": [
+    {
+      "at": 2,
+      "build": [
+        {
+          "type": "mine",
+          "x": 39,
+          "y": 5
+        },
+        {
+          "type": "mine",
+          "x": 41,
+          "y": 6
+        }
+      ]
+    },
+    {
+      "at": 7,
+      "build": [
+        {
+          "type": "missile",
+          "x": 39,
+          "y": 18,
+          "program": "sentry",
+          "params": {
+            "face": 180
+          }
+        }
+      ]
+    },
+    {
+      "at": 20,
+      "units": [
+        {
+          "type": "tank",
+          "x": 31,
+          "y": 7,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        },
+        {
+          "type": "tank",
+          "x": 32,
+          "y": 7,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        },
+        {
+          "type": "tank",
+          "x": 32,
+          "y": 8,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        }
+      ]
+    },
+    {
+      "at": 36,
+      "units": [
+        {
+          "type": "tank",
+          "x": 42,
+          "y": 5,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        },
+        {
+          "type": "tank",
+          "x": 43,
+          "y": 7,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        },
+        {
+          "type": "tank",
+          "x": 41,
+          "y": 6,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        }
+      ]
+    },
+    {
+      "at": 41,
+      "build": [
+        {
+          "type": "aa_gun",
+          "x": 55,
+          "y": 9,
+          "program": "sentry",
+          "params": {
+            "face": 239
+          }
+        },
+        {
+          "type": "aa_gun",
+          "x": 55,
+          "y": 27,
+          "program": "sentry",
+          "params": {
+            "face": 114
+          }
+        }
+      ]
+    },
+    {
+      "at": 53,
+      "units": [
+        {
+          "type": "tank",
+          "x": 52,
+          "y": 7,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        },
+        {
+          "type": "tank",
+          "x": 52,
+          "y": 8,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        },
+        {
+          "type": "tank",
+          "x": 51,
+          "y": 8,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        }
+      ]
+    },
+    {
+      "at": 60,
+      "build": [
+        {
+          "type": "autocannon",
+          "x": 50,
+          "y": 32,
+          "program": "sentry",
+          "params": {
+            "face": 115
+          }
+        },
+        {
+          "type": "autocannon",
+          "x": 61,
+          "y": 12,
+          "program": "sentry",
+          "params": {
+            "face": 286
+          }
+        }
+      ]
+    },
+    {
+      "at": 68,
+      "build": [
+        {
+          "type": "wall",
+          "x": 55,
+          "y": 17
+        },
+        {
+          "type": "wall",
+          "x": 55,
+          "y": 18
+        },
+        {
+          "type": "wall",
+          "x": 55,
+          "y": 19
+        },
+        {
+          "type": "wall",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "type": "wall",
+          "x": 55,
+          "y": 21
+        }
+      ]
+    },
+    {
+      "at": 72,
+      "build": [
+        {
+          "type": "missile",
+          "x": 59,
+          "y": 10,
+          "program": "sentry",
+          "params": {
+            "face": 260
+          }
+        },
+        {
+          "type": "missile",
+          "x": 61,
+          "y": 30,
+          "program": "sentry",
+          "params": {
+            "face": 65
+          }
+        }
+      ]
+    },
+    {
+      "at": 81,
+      "units": [
+        {
+          "type": "tank",
+          "x": 52,
+          "y": 27,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        },
+        {
+          "type": "tank",
+          "x": 45,
+          "y": 27,
+          "program": "screen",
+          "params": {
+            "leash": 14,
+            "standoff": 6970,
+            "priority": "gun_truck",
+            "spread_fire": 4
+          }
+        }
+      ]
+    }
+  ],
+  "repair": {
+    "below": 95
+  }
+}

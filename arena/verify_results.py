@@ -15,6 +15,7 @@ GAMES = {
     'dungeon': ('机器人小队', 5000),
     'element': ('元素反应乱斗', 158400),
     'element-teams': ('元素反应乱斗团队赛', 1260),
+    'siege': ('基地攻防', 270),
 }
 REUSED = 6720 + 4032
 SUPPLEMENTS = {'Helium': 44736, 'Claude Opus 5.6': 29016}

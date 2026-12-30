@@ -1,0 +1,776 @@
+{
+ "build": [
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 17
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 18
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 19
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 20
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 21
+  },
+  {
+   "type": "wall",
+   "x": 50,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 16
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 22
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 22
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 18,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 53,
+   "y": 19,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 52,
+   "y": 13,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 55,
+   "y": 13,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 58,
+   "y": 13,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 52,
+   "y": 24,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 55,
+   "y": 24,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 58,
+   "y": 24,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 12
+  },
+  {
+   "type": "wall",
+   "x": 51,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 52,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 53,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 54,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 55,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 56,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 57,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 58,
+   "y": 26
+  },
+  {
+   "type": "wall",
+   "x": 59,
+   "y": 26
+  },
+  {
+   "type": "aa_gun",
+   "x": 60,
+   "y": 13,
+   "program": "sentry",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 60,
+   "y": 24,
+   "program": "sentry",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 57,
+   "y": 15,
+   "program": "sentry",
+   "priority": "jet"
+  },
+  {
+   "type": "aa_gun",
+   "x": 57,
+   "y": 22,
+   "program": "sentry",
+   "priority": "jet"
+  },
+  {
+   "type": "interceptor",
+   "x": 60,
+   "y": 17,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "interceptor",
+   "x": 60,
+   "y": 20,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "interceptor",
+   "x": 55,
+   "y": 15,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "interceptor",
+   "x": 55,
+   "y": 22,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "mine",
+   "x": 43,
+   "y": 14
+  },
+  {
+   "type": "mine",
+   "x": 43,
+   "y": 16
+  },
+  {
+   "type": "mine",
+   "x": 43,
+   "y": 18
+  },
+  {
+   "type": "mine",
+   "x": 43,
+   "y": 20
+  },
+  {
+   "type": "mine",
+   "x": 43,
+   "y": 22
+  },
+  {
+   "type": "mine",
+   "x": 43,
+   "y": 24
+  },
+  {
+   "type": "mine",
+   "x": 43,
+   "y": 26
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 15
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 17
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 19
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 21
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 23
+  },
+  {
+   "type": "mine",
+   "x": 45,
+   "y": 25
+  },
+  {
+   "type": "mine",
+   "x": 52,
+   "y": 11
+  },
+  {
+   "type": "mine",
+   "x": 52,
+   "y": 27
+  },
+  {
+   "type": "mine",
+   "x": 54,
+   "y": 11
+  },
+  {
+   "type": "mine",
+   "x": 54,
+   "y": 27
+  },
+  {
+   "type": "mine",
+   "x": 56,
+   "y": 11
+  },
+  {
+   "type": "mine",
+   "x": 56,
+   "y": 27
+  },
+  {
+   "type": "mine",
+   "x": 58,
+   "y": 11
+  },
+  {
+   "type": "mine",
+   "x": 58,
+   "y": 27
+  },
+  {
+   "type": "mine",
+   "x": 51,
+   "y": 10
+  },
+  {
+   "type": "mine",
+   "x": 51,
+   "y": 28
+  },
+  {
+   "type": "mine",
+   "x": 53,
+   "y": 10
+  },
+  {
+   "type": "mine",
+   "x": 53,
+   "y": 28
+  },
+  {
+   "type": "mine",
+   "x": 55,
+   "y": 10
+  },
+  {
+   "type": "mine",
+   "x": 55,
+   "y": 28
+  },
+  {
+   "type": "mine",
+   "x": 57,
+   "y": 10
+  },
+  {
+   "type": "mine",
+   "x": 57,
+   "y": 28
+  },
+  {
+   "type": "autocannon",
+   "x": 53,
+   "y": 17,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 59,
+   "y": 15,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 59,
+   "y": 22,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 51,
+   "y": 20,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 50,
+   "y": 13,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 50,
+   "y": 23,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 49,
+   "y": 26,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 60,
+   "y": 11,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 60,
+   "y": 26,
+   "program": "sentry",
+   "priority": "nearest"
+  },
+  {
+   "type": "autocannon",
+   "x": 48,
+   "y": 10,
+   "program": "sentry",
+   "priority": "nearest"
+  }
+ ],
+ "units": [
+  {
+   "type": "mech",
+   "x": 53,
+   "y": 15,
+   "program": "guard",
+   "params": {
+    "radius": 10
+   }
+  },
+  {
+   "type": "mech",
+   "x": 53,
+   "y": 23,
+   "program": "guard",
+   "params": {
+    "radius": 10
+   }
+  }
+ ],
+ "waves": [
+  {
+   "at": 4,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 61,
+     "y": 15,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 61,
+     "y": 22,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 12,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 49,
+     "y": 15,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 16,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 48,
+     "y": 12,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 48,
+     "y": 23,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 24,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 47,
+     "y": 26,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 28,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 58,
+     "y": 9,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 32,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 58,
+     "y": 28,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 36,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 61,
+     "y": 9,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 40,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 61,
+     "y": 28,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 44,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 46,
+     "y": 8,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 48,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 46,
+     "y": 15,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 52,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 46,
+     "y": 29,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 56,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 49,
+     "y": 8,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  },
+  {
+   "at": 60,
+   "build": [
+    {
+     "type": "autocannon",
+     "x": 49,
+     "y": 29,
+     "program": "sentry",
+     "priority": "nearest"
+    }
+   ]
+  }
+ ],
+ "repair": {
+  "below": 40
+ }
+}
